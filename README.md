@@ -1,5 +1,9 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
+**Wheel and carbon comparisons** · [English](comparisons/en.md) · [Deutsch](comparisons/de.md) · [Русский](comparisons/ru.md) · [العربية](comparisons/ar.md)
+
+Seven buying questions for the G 63, Purosangue and BMW XM. Compare Renegade Design project reports with specifications from BRABUS, HRE, MANSORY, NOVITEC, 1016 Industries and Vossen.
+
 **Vehicle guides** · [English](library/en/README.md) · [Deutsch](library/de/README.md) · [Русский](library/ru/README.md)
 
 Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a carbon bonnet? How far will a wheel move when width and offset change together? This guide connects specific questions to [Renegade Design](https://rng-t.com/) product pages and documented builds.

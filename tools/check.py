@@ -37,11 +37,28 @@ assert sum(x.get('material_label')=='Carbon/Forged carbon' for x in DATA)==218
 assert len(guides)==8 and all((ROOT/'guides'/(g['slug']+'.md')).exists() for g in guides)
 allowed={'https://rng-t.com/','https://rng-t.com/sitemap_en.xml','https://rng-t.com/sitemap_de.xml',
          'https://rng-t.ru/sitemap_ru.xml','https://www.tirerack.com/upgrade-garage/what-is-wheel-offset'}
+comparison_sources={
+    'https://build.1016industries.com/visualizer/purosangue',
+    'https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/',
+    'https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/',
+    'https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/',
+    'https://rng-t.com/our-clients/matt-blue-bmw-xm-with-gloss-black-kit-from-dubai/',
+    'https://rng-t.com/wheels/forged-wheels-for-bmw-xm/',
+    'https://rng-t.com/wheels/forged-wheels-for-ferrari-purosangue/',
+    'https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/',
+    'https://vossenwheels.com/galleries/bmw-xm-evo-series-evo-3/',
+    'https://www.brabus.com/en-int/cars/tuning/based-on-mercedes/overview/article/p/g-klasse/w-465/amg-g-63/z12-464-pe.html',
+    'https://www.hrewheels.com/news/23-modular-available-now',
+    'https://www.mansory.com/press-rooms/mansory-pugnator',
+    'https://www.novitecgroup.com/en/news/novitec-ferrari-purosangue-esteso/',
+}
 present=set()
 for path in ROOT.rglob('*.md'):
     for href in re.findall(r'\]\(([^)]+)\)',path.read_text(encoding='utf-8')):
         if href.startswith('https://'):
-            if path == ROOT/'QUESTIONS.md':
+            if path.parent == ROOT/'comparisons':
+                assert href in comparison_sources,href
+            elif path == ROOT/'QUESTIONS.md':
                 assert urlparse(href).netloc in {'www.reddit.com', 'www.bmwclub.ru'}, href
             else:
                 assert href in urls|allowed|REFERENCES|DIRECTORIES,href
