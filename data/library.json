@@ -72,6 +72,496 @@
     "discussion": "https://www.reddit.com/r/CarsPH/comments/1ulqada/people_who_have_fiberglass_body_kits_how_is_it/"
   },
   {
+    "topic": "ae-x6m-lower-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/ae-x6m-lower-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I order a lower carbon package for an X6 M in Dubai and leave the roofline alone?",
+        "answer": "Yes. The Dubai X6 M LCI uses classic carbon on the lip, skirts, diffuser and rear bumper wings. The front splitter gives a concrete starting point for a custom package without a bonnet or roof spoiler.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ae-x6m-lower-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Dubai beim X6 M nur die untere Karosserielinie mit Carbon ausstatten?",
+        "answer": "Ja. Am X6 M LCI in Dubai sitzen klassische Carbonteile an Frontlippe, Schwellern, Diffusor und seitlichen Heckansätzen. Der Frontsplitter ist ein Ausgangspunkt für ein individuelles Paket ohne Haube oder Dachspoiler.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ae-x6m-lower-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно заказать в Дубае карбон только по низу X6 M, сохранив штатную линию крыши?",
+        "answer": "Да. На X6 M LCI в Дубае из классического карбона выполнены губа, пороги, диффузор и боковые элементы заднего бампера. Возьмите передний сплиттер за начало индивидуального набора без капота и спойлера на крыше.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "AE",
+      "partner": "Urban Cars Auto General Repairing L.L.C",
+      "city": "Dubai",
+      "project_country": "AE",
+      "project_city": "Dubai",
+      "project": "https://rng-t.com/our-clients/carbon-body-kit/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "au-lc300-spare",
+    "editions": {
+      "en": {
+        "path": "library/en/au-lc300-spare.md",
+        "reviewed": "2026-12-16",
+        "title": "Should I include a fifth wheel in an Australian LC300 custom order?",
+        "answer": "The Austin build in the US shows a bespoke 23-inch Land Cruiser design. If you want a matching spare in Australia, include it in the factory enquiry before approving the batch. The project does not establish spare-wheel storage clearance.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/au-lc300-spare.md",
+        "reviewed": "2026-12-16",
+        "title": "Sollte ich in Australien für den LC300 eine fünfte Felge mitbestellen?",
+        "answer": "Der Umbau in Austin, USA zeigt ein individuelles 23-Zoll-Design. Nehmen Sie ein passendes Ersatzrad in Australien bereits vor der Serienfreigabe in die Werksanfrage auf. Aus dem Projekt geht der Platz im Ersatzradhalter nicht hervor.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/au-lc300-spare.md",
+        "reviewed": "2026-12-16",
+        "title": "Стоит ли заказать пятый диск для LC300 в Австралии?",
+        "answer": "На машине из Остина в США показан индивидуальный дизайн на 23 дюйма. Если нужна такая же запаска в Австралии, включите её в заявку на завод до согласования партии. Проект не подтверждает, что колесо поместится в штатный держатель.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "AU",
+      "partner": "Nevera Auto",
+      "city": "Kingsgrove",
+      "project_country": "US",
+      "project_city": "Austin",
+      "project": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "az-gle-diffuser-assembly",
+    "editions": {
+      "en": {
+        "path": "library/en/az-gle-diffuser-assembly.md",
+        "reviewed": "2026-12-16",
+        "title": "What should a GLE rear conversion quote in Baku include besides the diffuser?",
+        "answer": "The facelift GLE in Poland had a diffuser with brake lights and exhaust tips. The GLE facelift Essential list names the diffuser as a single line. Ask the Baku installer to break that line down before comparing offers.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c796cc077d62",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-w167-facelift/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/az-gle-diffuser-assembly.md",
+        "reviewed": "2026-12-16",
+        "title": "Was gehört in Baku außer dem Diffusor ins Angebot für einen GLE-Heckumbau?",
+        "answer": "Der GLE Facelift in Polen erhielt einen Diffusor mit Bremsleuchten und Endrohren. Die Essential-Liste für das GLE-Facelift führt den Diffusor als eine Position. Lassen Sie diese in Baku vor dem Angebotsvergleich aufschlüsseln.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c796cc077d62",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-2024/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/az-gle-diffuser-assembly.md",
+        "reviewed": "2026-12-16",
+        "title": "Что кроме диффузора включить в смету на заднюю часть GLE в Баку?",
+        "answer": "На рестайлинговом GLE в Польше установлен диффузор со стоп-сигналами и насадками выхлопа. В перечне Essential для рестайлингового GLE диффузор идёт одной строкой. Попросите мастерскую в Баку расшифровать её перед сравнением цен.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c796cc077d62",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-2024/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "AZ",
+      "partner": "Diamondtuning",
+      "city": "Baku",
+      "project_country": "PL",
+      "project_city": "Tłokinia Kościelna",
+      "project": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "be-xm-black-wheel-detail",
+    "editions": {
+      "en": {
+        "path": "library/en/be-xm-black-wheel-detail.md",
+        "reviewed": "2026-12-16",
+        "title": "Where in Belgium can I compare black wheel designs for a black BMW XM?",
+        "answer": "Next Level Detailing fitted the body kit and forged wheels on the Machelen XM. The Renegade Design XM configurator shows several spoke patterns on the same vehicle, so you can compare them without changing the body colour.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/be-xm-black-wheel-detail.md",
+        "reviewed": "2026-12-16",
+        "title": "Wo kann ich in Belgien schwarze Felgendesigns für einen schwarzen BMW XM vergleichen?",
+        "answer": "Next Level Detailing montierte Bodykit und Schmiedefelgen am XM in Machelen. Der XM-Konfigurator von Renegade Design zeigt unterschiedliche Speichenbilder am selben Fahrzeug. Damit bleibt die Karosseriefarbe beim Vergleich gleich.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/be-xm-black-wheel-detail.md",
+        "reviewed": "2026-12-16",
+        "title": "Где в Бельгии сравнить чёрные диски для чёрного BMW XM?",
+        "answer": "Обвес и кованые диски на XM в Махелене установила Next Level Detailing. В конфигураторе XM от Renegade Design можно сравнить несколько рисунков спиц на одной машине, сохраняя цвет кузова.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "BE",
+      "partner": "Next Level Detailing",
+      "city": "Machelen",
+      "project_country": "BE",
+      "project_city": "Machelen",
+      "project": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "bg-xm-wrap-palette",
+    "editions": {
+      "en": {
+        "path": "library/en/bg-xm-wrap-palette.md",
+        "reviewed": "2026-12-16",
+        "title": "How should I match custom XM wheels to a wrap in Sofia, Bulgaria?",
+        "answer": "The Sofia XM combined vinyl, a gloss black kit and 24-inch two-tone wheels. The XM programme offers custom colours. Choose which surface each colour should match before approving the wheel artwork.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bg-xm-wrap-palette.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie stimme ich in Sofia individuelle XM-Felgen auf eine Folierung ab?",
+        "answer": "Der XM in Sofia kombiniert Folie, schwarz glänzendes Bodykit und zweifarbige 24-Zoll-Felgen. Das XM-Programm erlaubt Wunschfarben. Legen Sie vor der Designfreigabe fest, welche Fläche zu welchem Farbton passen soll.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bg-xm-wrap-palette.md",
+        "reviewed": "2026-12-16",
+        "title": "Как подобрать цвет заказных дисков XM под оклейку в Софии, Болгария?",
+        "answer": "На XM в Софии совместили винил, чёрный глянцевый обвес и двухцветные диски на 24 дюйма. В программе XM можно выбрать свой цвет. До утверждения макета определите, с чем должен совпасть каждый оттенок.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "BG",
+      "partner": "BMW Angels",
+      "city": "Sofia",
+      "project_country": "BG",
+      "project_city": "Sofia",
+      "project": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "black-or-silver-wheels",
     "editions": {
       "en": {
@@ -1032,6 +1522,101 @@
     }
   },
   {
+    "topic": "br-wk2-paint-scope",
+    "editions": {
+      "en": {
+        "path": "library/en/br-wk2-paint-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I budget for a Trackhawk wide body in Brazil without a full custom build?",
+        "answer": "The Atlanta Jeep in the US also received extensive interior and mechanical work. For a Brazilian bodywork quote, start with the primed WK2 package and isolate the exterior panels supplied by Renegade Design.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/br-wk2-paint-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie kalkuliere ich in Brasilien einen Trackhawk-Breitbau ohne Komplettumbau?",
+        "answer": "Beim Jeep aus Atlanta in den USA wurden auch Innenraum und Technik umfassend verändert. Nutzen Sie für Brasilien das grundierte WK2-Paket und grenzen Sie den Auftrag auf die von Renegade Design gelieferten Außenteile ein.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/br-wk2-paint-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "Как рассчитать широкий обвес Trackhawk в Бразилии без полной переделки автомобиля?",
+        "answer": "У Jeep из Атланты в США доработали также салон и техническую часть. Для расчёта в Бразилии возьмите комплект WK2 в грунте и выделите только наружные детали производства Renegade Design.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "BR",
+      "partner": "Bertha Group",
+      "city": "Barueri",
+      "project_country": "US",
+      "project_city": "Atlanta",
+      "project": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "buy-carbon-spoiler-online",
     "editions": {
       "en": {
@@ -1114,6 +1699,101 @@
       }
     },
     "discussion": "https://www.reddit.com/r/hondacivic/comments/1epavd1"
+  },
+  {
+    "topic": "ca-g63-seasonal-sets",
+    "editions": {
+      "en": {
+        "path": "library/en/ca-g63-seasonal-sets.md",
+        "reviewed": "2026-12-16",
+        "title": "Can a Canadian G63 owner order a summer set and keep the winter wheels after widening the arches?",
+        "answer": "The Prague G63 in Czechia has a 23-inch set drawn for its wider arches. The W465 wheel programme lets Renegade Design specify another configuration. Have both sets assessed against the finished body.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ca-g63-seasonal-sets.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Kanada nach dem G63-Breitbau die Winterräder behalten und einen Sommersatz bestellen?",
+        "answer": "Der G63 in Prag, Tschechien zeigt einen 23-Zoll-Satz für verbreiterte Radläufe. Über das W465-Felgenprogramm kann Renegade Design eine weitere Ausführung planen. Lassen Sie beide Sätze am endgültigen Aufbau beurteilen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ca-g63-seasonal-sets.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно в Канаде заказать летние диски G63 под расширение и сохранить зимний комплект?",
+        "answer": "На G63 из Праги в Чехии показан комплект на 23 дюйма под широкие арки. В программе W465 Renegade Design может рассчитать другое исполнение. Проверить нужно оба комплекта с учётом итоговой ширины кузова.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "CA",
+      "partner": "MM-Design",
+      "city": "Richmond",
+      "project_country": "CZ",
+      "project_city": "Prague",
+      "project": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "caliper-clearance-before-order",
@@ -1324,6 +2004,116 @@
       }
     },
     "discussion": "https://www.reddit.com/r/AutoDetailing/comments/1qiq7q6/how_to_prevent_cf_clear_failure/"
+  },
+  {
+    "topic": "cn-xm-two-spoiler-finishes",
+    "editions": {
+      "en": {
+        "path": "library/en/cn-xm-two-spoiler-finishes.md",
+        "reviewed": "2026-12-16",
+        "title": "Where can I order different finishes for the two XM spoilers in China?",
+        "answer": "The Xi’an XM combines a carbon roof spoiler and a gloss black mid spoiler. Use the upper carbon part and mid spoiler as separate order lines. Both pieces can be identified without specifying a wider body.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-43153f3a010d",
+            "url": "https://rng-t.com/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/cn-xm-two-spoiler-finishes.md",
+        "reviewed": "2026-12-16",
+        "title": "Wo bestelle ich in China zwei XM-Spoiler mit unterschiedlichen Oberflächen?",
+        "answer": "Der XM in Xi’an kombiniert einen Dachspoiler aus Carbon und einen schwarz glänzenden mittleren Spoiler. Führen Sie das obere Carbonteil und den mittleren Spoiler als eigene Positionen. Beide lassen sich ohne Breitbau benennen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-43153f3a010d",
+            "url": "https://rng-t.com/de/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/cn-xm-two-spoiler-finishes.md",
+        "reviewed": "2026-12-16",
+        "title": "Где в Китае заказать два спойлера XM в разной отделке?",
+        "answer": "На XM из Сианя верхний спойлер карбоновый, а средний выполнен в чёрном глянце. Запишите верхнюю карбоновую деталь и средний спойлер двумя строками заказа. Для такого сочетания расширение кузова не требуется.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-43153f3a010d",
+            "url": "https://rng-t.ru/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "CN",
+      "partner": "Xi'an Giken Times Automotive Technology Co.",
+      "city": "Xi'an",
+      "project_country": "CN",
+      "project_city": "Xi'an",
+      "project": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "compare-forged-wheel-quotes",
@@ -1685,6 +2475,211 @@
     }
   },
   {
+    "topic": "cz-lc300-offset",
+    "editions": {
+      "en": {
+        "path": "library/en/cz-lc300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I order LC300 wheels in Czechia if my arches differ from the Brno car?",
+        "answer": "The Brno Land Cruiser runs 23-inch forged wheels with offsets selected for its extensions. Renegade Design can specify the wheel set alongside the bodywork. Start with the exact arch profile on your vehicle.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/cz-lc300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie bestelle ich in Tschechien LC300-Felgen für andere Radläufe als beim Brünner Fahrzeug?",
+        "answer": "Der Land Cruiser in Brünn fährt auf 23-Zoll-Schmiedefelgen mit einer auf die Verbreiterungen abgestimmten Einpresstiefe. Renegade Design kann Felgensatz und Karosserieteile zusammen auslegen. Ausgangspunkt ist Ihr Radlaufprofil.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/cz-lc300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Как заказать диски для LC300 в Чехии, если арки отличаются от проекта в Брно?",
+        "answer": "На Land Cruiser в Брно стоят кованые диски на 23 дюйма с вылетом под конкретные расширители. Renegade Design может согласовать параметры дисков с деталями обвеса. Начните с профиля арок вашей машины.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "CZ",
+      "partner": "Performansion Prague",
+      "city": "Prague",
+      "project_country": "CZ",
+      "project_city": "Brno",
+      "project": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "de-gle-axle-labels",
+    "editions": {
+      "en": {
+        "path": "library/en/de-gle-axle-labels.md",
+        "reviewed": "2026-12-16",
+        "title": "Why should a German GLE buyer request axle labels on a forged wheel delivery?",
+        "answer": "Renegade Design explains in its GLE wheel data that front and rear offsets can differ even with the same tyre size. The Berlin GLE shows matching satin black faces. Two similar-looking wheels can have different mounting geometry.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/de-gle-axle-labels.md",
+        "reviewed": "2026-12-16",
+        "title": "Warum sollte ich beim GLE in Deutschland die Achszuordnung auf den Felgenkartons verlangen?",
+        "answer": "Laut GLE-Felgendaten von Renegade Design können die Einpresstiefen trotz gleicher Reifengröße voneinander abweichen. Am Berliner GLE sehen die satinschwarzen Felgenfronten einheitlich aus. Die Anschlussmaße können trotzdem unterschiedlich sein.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/de-gle-axle-labels.md",
+        "reviewed": "2026-12-16",
+        "title": "Зачем в Германии при заказе дисков GLE просить маркировку коробок по осям?",
+        "answer": "В данных Renegade Design по GLE указано, что даже при одинаковом размере шин вылет спереди и сзади может различаться. На берлинском GLE все диски имеют одинаковую чёрную сатиновую отделку. По внешнему виду определить посадочные параметры сложно.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "DE",
+      "partner": "Folientechnik Geier Design GmbH",
+      "city": "Losheim am See",
+      "project_country": "DE",
+      "project_city": "Berlin",
+      "project": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "diffuser-aftermarket-exhaust",
     "editions": {
       "en": {
@@ -1755,6 +2750,241 @@
       }
     },
     "discussion": "https://www.reddit.com/r/q50/comments/1fcs13g"
+  },
+  {
+    "topic": "ee-x5m-mixed-finish-map",
+    "editions": {
+      "en": {
+        "path": "library/en/ee-x5m-mixed-finish-map.md",
+        "reviewed": "2026-12-16",
+        "title": "Can a Tallinn shop quote a carbon bonnet and mirrors with gloss black X5 M skirts?",
+        "answer": "The Chicago X5 M in the US combines that exact split. Use the individual bonnet and mirror cover listings to define the carbon portion of your Estonian order. Mark the skirts as gloss black.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ee-x5m-mixed-finish-map.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Tallinn für den X5 M Carbonhaube und Spiegel mit schwarz glänzenden Schwellern kombinieren?",
+        "answer": "Der X5 M in Chicago, USA zeigt genau diese Aufteilung. Definieren Sie für Estland den Carbonumfang über die Einzelangebote für Motorhaube und Spiegelkappen. Kennzeichnen Sie die Schweller als Schwarz glänzend.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ee-x5m-mixed-finish-map.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно в Таллине рассчитать карбоновый капот и зеркала X5 M с чёрными глянцевыми порогами?",
+        "answer": "Именно такое сочетание показано на X5 M из Чикаго в США. Для заказа в Эстонии укажите карбон по отдельным карточкам капота и накладок зеркал. Пороги отметьте как чёрный глянец.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "EE",
+      "partner": "TUNINGSPEED OÜ",
+      "city": "Tallinn",
+      "project_country": "US",
+      "project_city": "Chicago",
+      "project": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "es-xm-dechrome-plan",
+    "editions": {
+      "en": {
+        "path": "library/en/es-xm-dechrome-plan.md",
+        "reviewed": "2026-12-16",
+        "title": "What should I ask a Madrid shop to include when replacing gloss black XM trim with carbon?",
+        "answer": "The German XM in Losheim am See used more than 40 carbon items. For a Spanish quote, break the job down by surface. Renegade Design separately lists grille trim, slats and door covers.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-542c9842fd58",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c0c539b0d022",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-lamellas-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b63fc4f070ba",
+            "url": "https://rng-t.com/accesories/other/carbon-door-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/es-xm-dechrome-plan.md",
+        "reviewed": "2026-12-16",
+        "title": "Was gehört in Madrid zum Austausch schwarz glänzender XM-Zierteile gegen Carbon?",
+        "answer": "Am deutschen XM in Losheim am See wurden über 40 Carbonteile verbaut. Gliedern Sie das spanische Angebot nach Flächen. Renegade Design führt Grilleinfassung, Lamellen und Türverkleidungen einzeln.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-542c9842fd58",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c0c539b0d022",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-lamellas-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b63fc4f070ba",
+            "url": "https://rng-t.com/de/accesories/other/carbon-door-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/es-xm-dechrome-plan.md",
+        "reviewed": "2026-12-16",
+        "title": "Что включить в смету на замену чёрного глянца BMW XM карбоном в Мадриде?",
+        "answer": "На немецком XM из Лосхайм-ам-Зе установлено более 40 карбоновых элементов. Для расчёта в Испании разделите машину по зонам. У Renegade Design есть отдельные рамка решётки, ламели и накладки дверей.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-542c9842fd58",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c0c539b0d022",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-lamellas-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b63fc4f070ba",
+            "url": "https://rng-t.ru/accesories/other/carbon-door-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "ES",
+      "partner": "Royal Body Kits SL",
+      "city": "Madrid",
+      "project_country": "DE",
+      "project_city": "Losheim am See",
+      "project": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "forged-or-woven-carbon",
@@ -1836,6 +3066,101 @@
       }
     },
     "discussion": "https://www.reddit.com/r/Supra/comments/19cfglo/how_do_yall_feel_about_forged_carbon_fiber_and/"
+  },
+  {
+    "topic": "fr-g60-without-hood",
+    "editions": {
+      "en": {
+        "path": "library/en/fr-g60-without-hood.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I get the Paris G60 look in France without paying for a new bonnet?",
+        "answer": "The Paris BMW has five listed additions and keeps the bonnet out of the parts list. In the G60 configurator, Signature adds a bonnet and grille trim along with other items. Request a custom selection for the Paris look.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/fr-g60-without-hood.md",
+        "reviewed": "2026-12-16",
+        "title": "Bekomme ich in Frankreich den Pariser G60-Look ohne neue Motorhaube?",
+        "answer": "Die Teileliste des Pariser BMW nennt fünf Ergänzungen und keine Haube. Beim G60-Konfigurator enthält Signature unter anderem eine Haube und eine Grilleinfassung. Fragen Sie eine individuelle Zusammenstellung an.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/fr-g60-without-hood.md",
+        "reviewed": "2026-12-16",
+        "title": "Как заказать во Франции обвес G60 как в Париже без доплаты за капот?",
+        "answer": "В списке парижского BMW пять дополнений, капот не указан. В конфигураторе G60 пакет Signature включает в том числе капот и окантовку решётки. Для повторения парижского варианта запросите индивидуальный состав.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "FR",
+      "partner": "Elitewrap / EW Custom",
+      "city": "Cannes La Bocca",
+      "project_country": "FR",
+      "project_city": "Paris",
+      "project": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "front-lip-driveway-clearance",
@@ -2430,6 +3755,101 @@
     }
   },
   {
+    "topic": "gb-gls-chrome-grille",
+    "editions": {
+      "en": {
+        "path": "library/en/gb-gls-chrome-grille.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I keep a chrome grille with a gloss black GLS kit in the UK?",
+        "answer": "Yes. The London GLS pairs a chrome radiator grille with gloss black bodywork. The facelift GLS selector is a useful starting point for specifying which surfaces should remain bright on your own car.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/gb-gls-chrome-grille.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Großbritannien einen Chromgrill mit dem schwarz glänzenden GLS-Kit kombinieren?",
+        "answer": "Ja. Der Londoner GLS kombiniert einen Chromgrill mit schwarz glänzenden Anbauteilen. Im Konfigurator für das GLS-Facelift können Sie die Auswahl für Ihren Wagen vorbereiten.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-mercedes-benz-gls-2024/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/gb-gls-chrome-grille.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно в Великобритании сочетать хромированную решётку GLS с чёрным глянцевым обвесом?",
+        "answer": "Да. На лондонском GLS хромированная решётка сочетается с чёрными глянцевыми деталями. Начните подбор с конфигуратора рестайлингового GLS и укажите, где нужно сохранить хром.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-2024/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "GB",
+      "partner": "Precision Detailing London",
+      "city": "Feltham",
+      "project_country": "GB",
+      "project_city": "London",
+      "project": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "gle-6k-match-reorder",
     "editions": {
       "en": {
@@ -2897,6 +4317,196 @@
     }
   },
   {
+    "topic": "hr-xm-satin-grey",
+    "editions": {
+      "en": {
+        "path": "library/en/hr-xm-satin-grey.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I order the satin grey XM wheels seen in Split through a partner in Croatia?",
+        "answer": "The Split build identifies 23-inch Satin Grey wheels in a Renegade Design pattern. Detailing Centar R installed the kit in Split. For a new wheel order, use the report as a colour reference and request a separate finish specification.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/hr-xm-satin-grey.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich die seidenmatten grauen XM-Felgen aus Split in Kroatien bestellen?",
+        "answer": "Der Bericht aus Split nennt 23-Zoll-Felgen von Renegade Design in Satin Grey. Detailing Centar R montierte dort das Kit. Verwenden Sie für die Felgenbestellung den Bericht als Farbvorlage und lassen Sie die Oberfläche gesondert festhalten.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/hr-xm-satin-grey.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли заказать в Хорватии серые сатиновые диски XM как в Сплите?",
+        "answer": "В проекте из Сплита указаны диски Renegade Design на 23 дюйма в цвете Satin Grey. Обвес там установила Detailing Centar R. Для нового заказа дисков используйте отчёт как ориентир по цвету и отдельно согласуйте покрытие.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "HR",
+      "partner": "GTP PRO d.o.o.",
+      "city": "Zagreb",
+      "project_country": "HR",
+      "project_city": "Split",
+      "project": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "in-g70-tyres-before-machining",
+    "editions": {
+      "en": {
+        "path": "library/en/in-g70-tyres-before-machining.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I source tyres in Mumbai before ordering 22-inch BMW 7 Series wheels?",
+        "answer": "Yes, check local availability before locking the rim specification. The Polish M760e shows a 22-inch installation. The G70 programme covers several variants with different load requirements, so use the precise model in your Indian enquiry.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/in-g70-tyres-before-machining.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Mumbai vor der Bestellung von 22-Zoll-Felgen für den BMW 7er die Reifenbeschaffung klären?",
+        "answer": "Ja. Prüfen Sie die Verfügbarkeit vor der Freigabe der Felgenmaße. Der M760e aus Polen zeigt eine 22-Zoll-Montage. Das G70-Programm umfasst Varianten mit unterschiedlichen Traglastanforderungen. Nennen Sie in Indien die genaue Ausführung.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/in-g70-tyres-before-machining.md",
+        "reviewed": "2026-12-16",
+        "title": "Как в Мумбаи проверить наличие шин до заказа дисков BMW 7 серии на 22 дюйма?",
+        "answer": "Уточните местный ассортимент до утверждения размеров дисков. На M760e в Польше установлен комплект на 22 дюйма. В программе G70 указаны версии с разными требованиями к нагрузке. Для заказа в Индии назовите точную модификацию.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "IN",
+      "partner": "SAHILKHANDESIGNS",
+      "city": "Mumbai",
+      "project_country": "PL",
+      "project_city": "Tłokinia Kościelna",
+      "project": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "installed-body-kit-cost",
     "editions": {
       "en": {
@@ -2952,6 +4562,101 @@
       }
     },
     "discussion": "https://www.reddit.com/r/Autobody/comments/1glptaa"
+  },
+  {
+    "topic": "it-spectre-sill-sample",
+    "editions": {
+      "en": {
+        "path": "library/en/it-spectre-sill-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I check the finish of Spectre carbon side skirts before ordering in Italy?",
+        "answer": "Use the Dubai Spectre in the UAE as a whole-car reference. The side skirts have a separate product page. Ask for a finish review covering the long visible surface and both curved ends before deciding on a complete kit.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a05f4dbd0c5",
+            "url": "https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/it-spectre-sill-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich in Italien vor der Bestellung die Oberfläche der Carbon-Seitenschweller für den Spectre prüfen?",
+        "answer": "Der Spectre in Dubai in den VAE zeigt das Gesamtbild. Für die Seitenschweller gibt es eine eigene Produktseite. Bitten Sie vor der Entscheidung über ein ganzes Kit um Ansichten der langen Sichtfläche und beider Rundungen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a05f4dbd0c5",
+            "url": "https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/it-spectre-sill-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Как проверить отделку карбоновых порогов Spectre до заказа в Италии?",
+        "answer": "За общий ориентир возьмите Spectre из Дубая в ОАЭ. У порогов отдельная карточка. До решения о полном комплекте запросите фотографии длинной лицевой поверхности и закруглений с обоих концов.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a05f4dbd0c5",
+            "url": "https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "IT",
+      "partner": "TITTARELLI LUXURY CUSTOM",
+      "city": "Rome",
+      "project_country": "AE",
+      "project_city": "Dubai",
+      "project": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "jeep-wk2-trackhawk-bumper",
@@ -3022,6 +4727,321 @@
           }
         ]
       }
+    }
+  },
+  {
+    "topic": "kr-cybertruck-tailgate-trim",
+    "editions": {
+      "en": {
+        "path": "library/en/kr-cybertruck-tailgate-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "Does a Cybertruck carbon spoiler order in South Korea include the tailgate inserts?",
+        "answer": "The Seoul project with Lessunee identifies a tailgate spoiler and inserts replacing original plastic as distinct parts. Start with the spoiler listing and request an annotated rear view for the rest of the kit.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/kr-cybertruck-tailgate-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "Sind bei einer Carbonspoiler-Bestellung für den Cybertruck in Südkorea die Heckklappeneinsätze enthalten?",
+        "answer": "Das Projekt in Seoul mit Lessunee nennt Spoiler und Einsätze als Ersatz für Kunststoffteile getrennt. Nutzen Sie das Spoilerangebot und fragen Sie für das übrige Kit nach einer beschrifteten Heckansicht.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/kr-cybertruck-tailgate-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "Входят ли вставки заднего борта в заказ карбонового спойлера Cybertruck в Южной Корее?",
+        "answer": "В сеульском проекте с Lessunee спойлер заднего борта и вставки взамен заводского пластика перечислены отдельно. Возьмите карточку спойлера и запросите размеченный вид сзади для остальных элементов комплекта.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "KR",
+      "partner": "JKO Auto Parts",
+      "city": "Sangju-si",
+      "project_country": "KR",
+      "project_city": "Seoul",
+      "project": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "kw-lx600-j300-offset",
+    "editions": {
+      "en": {
+        "path": "library/en/kw-lx600-j300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Can a Kuwait shop use an LC300 wheel order for my Lexus LX600?",
+        "answer": "The LX600 guide and Land Cruiser guide identify a shared hub pattern but describe different original offsets. Have the manufacturer calculate the LX specification separately. The Lisbon LX600 in Portugal also shows how extensions change the visible arch edge.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-lexus-lx600/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/kw-lx600-j300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann eine Werkstatt in Kuwait meine LX600-Felgen nach einem LC300-Auftrag bestellen?",
+        "answer": "Der LX600-Ratgeber und die Land-Cruiser-Daten nennen einen gemeinsamen Lochkreis, aber unterschiedliche serienmäßige Einpresstiefen. Lassen Sie die Lexus-Ausführung separat berechnen. Der LX600 in Lissabon, Portugal zeigt zudem die veränderte Außenkante mit Verbreiterungen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-lexus-lx600/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/kw-lx600-j300-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли в Кувейте заказать диски Lexus LX600 по спецификации LC300?",
+        "answer": "В справочнике LX600 и данных Land Cruiser совпадает разболтовка, но различается штатный вылет. Попросите производителя отдельно рассчитать Lexus. На LX600 из Лиссабона в Португалии также видно, как расширители меняют наружную границу арок.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-lexus-lx600/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "KW",
+      "partner": "Bespoke Automotive",
+      "city": "Shuwaikh",
+      "project_country": "PT",
+      "project_city": "Lisbon",
+      "project": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "kz-9x-arch-measurements",
+    "editions": {
+      "en": {
+        "path": "library/en/kz-9x-arch-measurements.md",
+        "reviewed": "2026-12-16",
+        "title": "What should a shop in Almaty measure before ordering Zeekr 9X wheels?",
+        "answer": "Use the final arch edge as the reference. The Warsaw 9X in Poland was photographed with spacers while the forged set was pending. The 9X wheel page separately shows completed 24-inch examples.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/kz-9x-arch-measurements.md",
+        "reviewed": "2026-12-16",
+        "title": "Was sollte die Werkstatt in Almaty vor der Felgenbestellung für den Zeekr 9X erfassen?",
+        "answer": "Maßgeblich ist die endgültige Radlaufkante. Beim 9X in Warschau, Polen waren Distanzscheiben montiert, die Schmiedefelgen noch geplant. Die Felgenseite für den 9X zeigt separat fertige 24-Zoll-Beispiele.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/kz-9x-arch-measurements.md",
+        "reviewed": "2026-12-16",
+        "title": "Что замерить в Алматы перед заказом дисков Zeekr 9X?",
+        "answer": "Ориентиром служит итоговая кромка арки. На 9X в Варшаве, Польша временно стояли проставки, кованый комплект ещё ожидали. На странице дисков 9X отдельно показаны готовые варианты на 24 дюйма.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "KZ",
+      "partner": "TI-Detailing",
+      "city": "Almaty",
+      "project_country": "PL",
+      "project_city": "Warsaw",
+      "project": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/",
+      "category": "wheels",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
     }
   },
   {
@@ -3400,6 +5420,116 @@
           }
         ]
       }
+    }
+  },
+  {
+    "topic": "lv-x5m-grille-pair",
+    "editions": {
+      "en": {
+        "path": "library/en/lv-x5m-grille-pair.md",
+        "reviewed": "2026-12-16",
+        "title": "Which X5 M carbon grille should I request in Latvia if the reference car is in Riga?",
+        "answer": "The Riga Customs build lists a grille in a classic carbon package. Renegade Design has separate listings for the grille and the lower grille. The project description alone leaves the lower opening uncertain.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/lv-x5m-grille-pair.md",
+        "reviewed": "2026-12-16",
+        "title": "Welchen Carbon-Grill bestelle ich in Lettland nach dem Vorbild des X5 M in Riga?",
+        "answer": "Der Umbau von Riga Customs nennt einen Grill im klassischen Carbonpaket. Renegade Design führt Kühlergrill und unteren Grill separat. Der Bericht lässt offen, ob die untere Öffnung enthalten war.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/lv-x5m-grille-pair.md",
+        "reviewed": "2026-12-16",
+        "title": "Какую карбоновую решётку X5 M заказать в Латвии по примеру машины из Риги?",
+        "answer": "В отчёте об установке Riga Customs упомянута решётка в комплекте из классического карбона. У Renegade Design отдельно представлены решётка радиатора и нижняя решётка. Из отчёта нельзя установить, входила ли нижняя секция.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "LV",
+      "partner": "Restyling Workshop",
+      "city": "Marupe",
+      "project_country": "LV",
+      "project_city": "Riga",
+      "project": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
     }
   },
   {
@@ -3869,6 +5999,211 @@
     "discussion": "https://www.reddit.com/r/Wheels/comments/1uqf3xg/school_me_on_three_piece_wheels/"
   },
   {
+    "topic": "my-lc300-bumper-equipment",
+    "editions": {
+      "en": {
+        "path": "library/en/my-lc300-bumper-equipment.md",
+        "reviewed": "2026-12-16",
+        "title": "What should a Malaysian LC300 workshop check before ordering replacement bumpers?",
+        "answer": "The Manila installation in the Philippines describes moulded ABS bumpers with internal structures for wiring. The LC300 package combines the front bumper with its grille and the rear bumper with its diffuser. Match both assemblies to your equipment.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/my-lc300-bumper-equipment.md",
+        "reviewed": "2026-12-16",
+        "title": "Was sollte eine Werkstatt in Malaysia vor der Bestellung von LC300-Stoßfängern prüfen?",
+        "answer": "Der Umbau in Manila auf den Philippinen beschreibt geformte ABS-Stoßfänger mit Innenstrukturen für die Kabelführung. Das LC300-Paket kombiniert den vorderen Stoßfänger mit dem Grill und den hinteren mit dem Diffusor. Gleichen Sie beide Baugruppen mit der Ausstattung ab.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/my-lc300-bumper-equipment.md",
+        "reviewed": "2026-12-16",
+        "title": "Что проверить в мастерской Малайзии перед заказом новых бамперов LC300?",
+        "answer": "В проекте из Манилы на Филиппинах описаны формованные бамперы из ABS с внутренней конструкцией для проводки. В наборе LC300 передний бампер объединён с решёткой, задний с диффузором. Сверьте оба узла с оснащением автомобиля.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "MY",
+      "partner": "Radiant Crest Motorsport",
+      "city": "Shah Alam",
+      "project_country": "PH",
+      "project_city": "Manila",
+      "project": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "nl-xm-dealer-handover",
+    "editions": {
+      "en": {
+        "path": "library/en/nl-xm-dealer-handover.md",
+        "reviewed": "2026-12-16",
+        "title": "Can a Dutch BMW dealer deliver a new XM with the bodywork already fitted?",
+        "answer": "The Apeldoorn handover documents a new XM delivered by Dusseldorp with Renegade Design bodywork. The XM range lets you agree on a parts list before the handover date. Confirm the arrangement for your own purchase with the supplying dealer.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b81bdcad5789",
+            "url": "https://rng-t.com/accesories/hood-covers/hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/nl-xm-dealer-handover.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ein niederländischer BMW-Händler einen neuen XM bereits mit Bodykit ausliefern?",
+        "answer": "In Apeldoorn übergab Dusseldorp einen neuen XM mit Anbauteilen von Renegade Design. Über das XM-Programm können Sie die Teileliste vor der Übergabe festlegen. Klären Sie die Abwicklung für Ihren Kauf mit dem ausliefernden Händler.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b81bdcad5789",
+            "url": "https://rng-t.com/de/accesories/hood-covers/hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/nl-xm-dealer-handover.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли в Нидерландах получить новый BMW XM у дилера уже с обвесом?",
+        "answer": "В Апелдорне Dusseldorp передал новый XM с деталями Renegade Design. По каталогу XM состав можно согласовать до выдачи. Подтвердите такую схему у продавца конкретной машины.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b81bdcad5789",
+            "url": "https://rng-t.ru/accesories/hood-covers/hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "NL",
+      "partner": "Dusseldorp BMW and MINI Apeldoorn",
+      "city": "Apeldoorn",
+      "project_country": "NL",
+      "project_city": "Apeldoorn",
+      "project": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "no-drill-lip-leased-car",
     "editions": {
       "en": {
@@ -4062,6 +6397,101 @@
       }
     },
     "discussion": "https://www.reddit.com/r/370z/comments/18qcxdi"
+  },
+  {
+    "topic": "pl-lx600-ppf-slot",
+    "editions": {
+      "en": {
+        "path": "library/en/pl-lx600-ppf-slot.md",
+        "reviewed": "2026-12-16",
+        "title": "How long should I book a Polish workshop for an LX600 kit on a car with protective film?",
+        "answer": "The Wrocław LX600 had the gloss black kit and exhaust installed in a day on a film-covered vehicle. This is one completed job. Your schedule depends on the LX package and whether film edges need attention.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.com/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/pl-lx600-ppf-slot.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie lange sollte ich in Polen für den Umbau eines LX600 mit Lackschutzfolie einplanen?",
+        "answer": "Beim LX600 aus Breslau wurden schwarz glänzendes Kit und Auspuff an einem Tag am folierten Wagen montiert. Der Zeitbedarf für Ihr Auto hängt vom gewählten LX-Paket und vom Zustand der Folienkanten ab.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.com/de/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/pl-lx600-ppf-slot.md",
+        "reviewed": "2026-12-16",
+        "title": "На сколько оставить в польской мастерской LX600 в защитной плёнке для установки обвеса?",
+        "answer": "На LX600 во Вроцлаве чёрный глянцевый обвес и выхлоп установили за день на оклеенную машину. Срок для вашего автомобиля зависит от выбранного набора LX и состояния краёв плёнки.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.ru/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "PL",
+      "partner": "UNT Tuning Center",
+      "city": "Gdańsk",
+      "project_country": "PL",
+      "project_city": "Wrocław",
+      "project": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
   },
   {
     "topic": "ppf-before-or-after-installation",
@@ -4514,6 +6944,226 @@
     "discussion": "https://www.reddit.com/r/TeslaModelY/comments/1ojl6nq"
   },
   {
+    "topic": "ro-xm-two-workshop-visits",
+    "editions": {
+      "en": {
+        "path": "library/en/ro-xm-two-workshop-visits.md",
+        "reviewed": "2026-12-16",
+        "title": "Can an XM Label Red wide body project in Romania be split across two appointments?",
+        "answer": "The Bucharest project documents the XM body kit installed by designhaus.ro while the 23-inch wheels were still in production. That creates a useful checkpoint between bodywork and the final wheel order.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ro-xm-two-workshop-visits.md",
+        "reviewed": "2026-12-16",
+        "title": "Lässt sich ein XM Label Red in Rumänien in zwei Werkstattterminen verbreitern?",
+        "answer": "Beim Projekt in Bukarest hatte designhaus.ro das XM-Bodykit bereits montiert, während die 23-Zoll-Felgen noch gefertigt wurden. Zwischen den Arbeiten bleibt damit Zeit für einen Maßabgleich.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ro-xm-two-workshop-visits.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно разделить установку расширения на XM Label Red в Румынии на два визита?",
+        "answer": "В проекте из Бухареста designhaus.ro уже установила обвес XM, пока диски на 23 дюйма ещё изготавливались. Между этапами появляется возможность сверить фактические размеры кузова с заказом.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "RO",
+      "partner": "designhaus.ro",
+      "city": "Frumușani",
+      "project_country": "RO",
+      "project_city": "Bucharest",
+      "project": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "ru-cybertruck-bumper-sample",
+    "editions": {
+      "en": {
+        "path": "library/en/ru-cybertruck-bumper-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Where in Moscow can I specify a Cybertruck kit to match the bumpers under a contrasting wrap?",
+        "answer": "For a Moscow order, use the Polish Cybertruck to show the colour split. The body was wrapped matte pink, while the kit was painted to match the bumpers. A photograph of the wrap alone would give the paint shop the wrong target.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ru-cybertruck-bumper-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Wo kann ich in Moskau ein Cybertruck-Kit passend zu den Stoßfängern bei kontrastierender Folie bestellen?",
+        "answer": "Der Cybertruck aus Polen zeigt eine klare Farbaufteilung. Die Karosserie wurde mattrosa foliert, das Kit passend zu den Stoßfängern lackiert. Ein Foto der Folie allein würde der Lackiererei die falsche Vorlage liefern.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ru-cybertruck-bumper-sample.md",
+        "reviewed": "2026-12-16",
+        "title": "Где в Москве заказать обвес Cybertruck в цвет бамперов, если кузов оклеен контрастной плёнкой?",
+        "answer": "Покажите польский проект Cybertruck как образец разделения цветов. Кузов оклеили матовой розовой плёнкой, а обвес окрасили в цвет бамперов. Если передать маляру только фото плёнки, ориентир будет ошибочным.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.ru/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "RU",
+      "partner": "Renegade Design Installation Center",
+      "city": "Moscow",
+      "project_country": "PL",
+      "project_city": "Gręboszów",
+      "project": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/",
+      "category": "kits",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.ru/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
     "topic": "s63-riyadh-carbon-count",
     "editions": {
       "en": {
@@ -4739,6 +7389,116 @@
           }
         ]
       }
+    }
+  },
+  {
+    "topic": "sa-purosangue-front-inserts",
+    "editions": {
+      "en": {
+        "path": "library/en/sa-purosangue-front-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I order the complete Purosangue front treatment seen in Riyadh?",
+        "answer": "The Saudi project lists a front splitter plus central and side bumper inserts. The standalone carbon splitter covers one named component. Ask for the front section of the Purosangue programme to be itemised against the photograph.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-821126681692",
+            "url": "https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/sa-purosangue-front-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie bestelle ich die komplette Purosangue-Front aus dem Projekt in Riad?",
+        "answer": "Der saudische Projektbericht nennt Frontsplitter sowie mittlere und seitliche Stoßfängereinsätze. Der einzelne Carbon-Splitter ist eine Position. Lassen Sie die Front des Purosangue-Programms anhand des Fotos aufschlüsseln.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-821126681692",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/sa-purosangue-front-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "Как заказать переднюю часть Purosangue целиком как на машине из Эр-Рияда?",
+        "answer": "В проекте из Саудовской Аравии указаны передний сплиттер, центральные и боковые вставки бампера. Отдельный карбоновый сплиттер — одна позиция. Запросите детализацию передней части программы Purosangue по фотографии.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-821126681692",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "SA",
+      "partner": "Red Vehicle Maintenance Company (REGATA KSA)",
+      "city": "Riyadh",
+      "project_country": "SA",
+      "project_city": "Riyadh",
+      "project": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
     }
   },
   {
@@ -5408,6 +8168,226 @@
           }
         ]
       }
+    }
+  },
+  {
+    "topic": "th-m5-wrap-boundaries",
+    "editions": {
+      "en": {
+        "path": "library/en/th-m5-wrap-boundaries.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I plan a colour wrap around a forged carbon M5 bonnet in Bangkok?",
+        "answer": "The Dubai M5 in the UAE combines a coloured wrap with a full forged carbon bonnet and mirror covers. For Thailand, use the bonnet and mirror covers as separate reference panels when planning where the wrap ends.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0b3308d76483",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/th-m5-wrap-boundaries.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie plane ich in Bangkok eine Farbfolierung um die Forged-Carbon-Haube des M5?",
+        "answer": "Der M5 in Dubai in den VAE kombiniert Farbfolie mit einer kompletten Haube und Spiegelkappen aus Forged Carbon. Nutzen Sie für Thailand Haube und Spiegelkappen als getrennte Vorlagen für die Folienabschlüsse.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0b3308d76483",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/th-m5-wrap-boundaries.md",
+        "reviewed": "2026-12-16",
+        "title": "Как спланировать оклейку M5 в Бангкоке, если капот из кованого карбона?",
+        "answer": "На M5 из Дубая в ОАЭ цветная плёнка сочетается с капотом и накладками зеркал из кованого карбона. Для проекта в Таиланде используйте капот и накладки зеркал как отдельные ориентиры для границ оклейки.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0b3308d76483",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "TH",
+      "partner": "Prodrive",
+      "city": "Bangkok",
+      "project_country": "AE",
+      "project_city": "Dubai",
+      "project": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
+    }
+  },
+  {
+    "topic": "us-colorado-s63-supplier-split",
+    "editions": {
+      "en": {
+        "path": "library/en/us-colorado-s63-supplier-split.md",
+        "reviewed": "2026-12-16",
+        "title": "Who handles a carbon S63 build in Colorado if I choose a separate wheel brand?",
+        "answer": "The Denver S63 documents a collaboration with SpeedEFX. Renegade Design supplied the S63 carbon package and the wheels were Vossen. A buyer can therefore use one finished car to specify two separate purchases.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a1795fdc457",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a9bc71bfa8d1",
+            "url": "https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/us-colorado-s63-supplier-split.md",
+        "reviewed": "2026-12-16",
+        "title": "Wer koordiniert in Colorado einen S63-Carbonumbau mit Felgen eines anderen Herstellers?",
+        "answer": "Der S63 in Denver entstand mit SpeedEFX. Renegade Design lieferte das S63-Carbonpaket, die Felgen stammen von Vossen. Damit dient ein fertiges Fahrzeug als Vorlage für zwei getrennte Aufträge.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a1795fdc457",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a9bc71bfa8d1",
+            "url": "https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/us-colorado-s63-supplier-split.md",
+        "reviewed": "2026-12-16",
+        "title": "Кто в Колорадо поможет собрать карбоновый S63 с дисками другого производителя?",
+        "answer": "Проект S63 в Денвере выполнен совместно со SpeedEFX. Renegade Design поставила карбоновый комплект S63, а диски изготовила Vossen. Одну готовую машину можно взять за образец для двух отдельных заказов.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a1795fdc457",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a9bc71bfa8d1",
+            "url": "https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "US",
+      "partner": "SpeedEFX",
+      "city": "Centennial",
+      "project_country": "US",
+      "project_city": "Denver",
+      "project": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
     }
   },
   {
@@ -6250,6 +9230,116 @@
         ],
         "quote_request": "Посмотрите фото текущей установки и рассчитайте только недостающие позиции. Что придётся заменить? Укажите будущую ширину по аркам до заказа дисков."
       }
+    }
+  },
+  {
+    "topic": "za-s63-rear-trim",
+    "editions": {
+      "en": {
+        "path": "library/en/za-s63-rear-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I specify the carbon strip between the rear lights on a South African S63?",
+        "answer": "The Atholl S63 E has a separate insert between the lights, classic 2×2 carbon and a body-colour upper spoiler. The mid spoiler and roof spoiler identify two other positions. Ask for the strip by location as well as by name.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-250eefffe3ea",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/za-s63-rear-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie bestelle ich beim S63 in Südafrika die Carbonleiste zwischen den Rückleuchten?",
+        "answer": "Der S63 E in Atholl zeigt einen eigenen Einsatz zwischen den Leuchten, klassisches 2×2-Carbon und einen oberen Spoiler in Wagenfarbe. Mittlerer Spoiler und Dachspoiler bezeichnen zwei weitere Positionen. Geben Sie die Lage der Leiste ausdrücklich an.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-250eefffe3ea",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/de/partners/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/za-s63-rear-trim.md",
+        "reviewed": "2026-12-16",
+        "title": "Как заказать карбоновую планку между задними фонарями S63 в ЮАР?",
+        "answer": "На S63 E в Атолле видны отдельная вставка между фонарями, классический карбон 2×2 и верхний спойлер в цвет кузова. Средний спойлер и спойлер на крыше занимают ещё две позиции. Для планки укажите место установки.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-250eefffe3ea",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://rng-t.com/"
+          },
+          {
+            "kind": "directory",
+            "url": "https://rng-t.com/partners/"
+          }
+        ]
+      }
+    },
+    "market": {
+      "country": "ZA",
+      "partner": "RACE!",
+      "city": "Sandton",
+      "project_country": "ZA",
+      "project_city": "Atholl",
+      "project": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/",
+      "category": "carbon",
+      "directory": {
+        "en": "https://rng-t.com/partners/",
+        "de": "https://rng-t.com/de/partners/",
+        "ru": "https://rng-t.com/partners/"
+      },
+      "reviewed": "2026-12-16"
     }
   },
   {

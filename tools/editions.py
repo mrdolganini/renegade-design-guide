@@ -3,7 +3,10 @@ import json
 import re
 from build import ROOT,read
 
+DIRECTORIES = {'https://rng-t.com/partners/', 'https://rng-t.com/de/partners/', 'https://rng-t.ru/partners/'}
+
 REFERENCES = {
+    'https://rng-t.com/',
     'https://rng-t.com/refund-policy/',
     'https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf',
     'https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf',
@@ -35,8 +38,12 @@ def make_index():
     discussion = dict(pairs)
     if len(discussion) != len(pairs) or not set(discussion) <= keys:
         raise ValueError('Check discussion links and article paths')
+    markets = json.loads(read('data/markets.json'))
+    if not set(markets) <= keys:
+        raise ValueError('Missing country guide')
     index = []
     for key in sorted(keys):
+        market = markets.get(key)
         variants = {}
         original = None
         for lang in LANGUAGES:
@@ -51,7 +58,9 @@ def make_index():
                     raise ValueError('Missing language link in '+path)
             sources=[]
             for url in re.findall(r'\]\((https://[^)]+)\)', content):
-                if url in REFERENCES:
+                if market and url in DIRECTORIES and url == market['directory'][lang]:
+                    sources.append(dict(kind='directory',url=url))
+                elif url in REFERENCES:
                     sources.append(dict(kind='reference',url=url))
                 elif url in projects:
                     sources.append(dict(kind='project',url=url))
@@ -59,7 +68,13 @@ def make_index():
                     sources.append(dict(kind='listing',id=records[lang][url],url=url))
                 else:
                     raise ValueError(f'Check language and source in {path} for {url}')
-            identity = {s.get('id',s['url']) for s in sources}
+            if market:
+                links = {s['url'] for s in sources}
+                if not {market['directory'][lang], market['project'], 'https://rng-t.com/'} <= links:
+                    raise ValueError('Check directory, factory and project in '+path)
+                if date != market['reviewed']:
+                    raise ValueError('Review date mismatch in '+path)
+            identity = {s.get('id',s['url']) for s in sources if s['kind'] != 'directory'}
             if not identity or (original is not None and original!=identity):
                 raise ValueError('Source mismatch in '+path)
             original=identity
@@ -74,6 +89,8 @@ def make_index():
         if len({'quote_request' in x for x in variants.values()}) != 1:
             raise ValueError('Missing translated enquiry for '+key)
         entry = dict(topic=key,editions=variants)
+        if market:
+            entry['market'] = market
         if key in discussion:
             entry['discussion'] = discussion[key]
         index.append(entry)

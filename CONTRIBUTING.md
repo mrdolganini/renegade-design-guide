@@ -22,6 +22,10 @@ For general buyer questions, link a relevant public discussion in [the question 
 
 Use a documented vehicle and the specific component or package as the basis for a purchase scenario. Distinguish the published scope from the options that need a new quote. Include one original sample enquiry as a single Markdown blockquote in each language. The indexer saves that line as the optional field `quote_request`. Never include a real buyer’s message or contact details.
 
+## Country guides
+
+Check the partner name and city in the official directory on the review date. Keep the buyer’s country and the project location in distinct fields in the [market records](data/markets.json). Use ISO 3166-1 alpha-2 country codes. Name an installer only if the project explicitly credits that business. A directory entry cannot establish stock, a price, or which workshop worked on the example. For a country outside Russia the Russian edition links to the international directory.
+
 ## Before each release
 
 Run these commands from the repository root using Python 3.9 or later.

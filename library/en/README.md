@@ -2,7 +2,50 @@
 
 [Renegade Design](../../README.md) · English · [Deutsch](../de/README.md) · [Русский](../ru/README.md) · 2026-12-16
 
-The 94 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+The 124 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+
+## 30 country guides
+
+Choose your country below. The directory contact and the workshop in the project may differ. Each article identifies where the example was built.
+
+### Forged wheels
+
+- **Czechia** · [How do I order LC300 wheels in Czechia if my arches differ from the Brno car?](cz-lc300-offset.md)
+- **Belgium** · [Where in Belgium can I compare black wheel designs for a black BMW XM?](be-xm-black-wheel-detail.md)
+- **Croatia** · [Can I order the satin grey XM wheels seen in Split through a partner in Croatia?](hr-xm-satin-grey.md)
+- **Bulgaria** · [How should I match custom XM wheels to a wrap in Sofia, Bulgaria?](bg-xm-wrap-palette.md)
+- **Canada** · [Can a Canadian G63 owner order a summer set and keep the winter wheels after widening the arches?](ca-g63-seasonal-sets.md)
+- **Australia** · [Should I include a fifth wheel in an Australian LC300 custom order?](au-lc300-spare.md)
+- **India** · [Can I source tyres in Mumbai before ordering 22-inch BMW 7 Series wheels?](in-g70-tyres-before-machining.md)
+- **Kuwait** · [Can a Kuwait shop use an LC300 wheel order for my Lexus LX600?](kw-lx600-j300-offset.md)
+- **Kazakhstan** · [What should a shop in Almaty measure before ordering Zeekr 9X wheels?](kz-9x-arch-measurements.md)
+- **Germany** · [Why should a German GLE buyer request axle labels on a forged wheel delivery?](de-gle-axle-labels.md)
+
+### Body kits
+
+- **United Kingdom** · [Can I keep a chrome grille with a gloss black GLS kit in the UK?](gb-gls-chrome-grille.md)
+- **France** · [Can I get the Paris G60 look in France without paying for a new bonnet?](fr-g60-without-hood.md)
+- **Romania** · [Can an XM Label Red wide body project in Romania be split across two appointments?](ro-xm-two-workshop-visits.md)
+- **China** · [Where can I order different finishes for the two XM spoilers in China?](cn-xm-two-spoiler-finishes.md)
+- **Netherlands** · [Can a Dutch BMW dealer deliver a new XM with the bodywork already fitted?](nl-xm-dealer-handover.md)
+- **Poland** · [How long should I book a Polish workshop for an LX600 kit on a car with protective film?](pl-lx600-ppf-slot.md)
+- **Russia** · [Where in Moscow can I specify a Cybertruck kit to match the bumpers under a contrasting wrap?](ru-cybertruck-bumper-sample.md)
+- **Brazil** · [How do I budget for a Trackhawk wide body in Brazil without a full custom build?](br-wk2-paint-scope.md)
+- **Malaysia** · [What should a Malaysian LC300 workshop check before ordering replacement bumpers?](my-lc300-bumper-equipment.md)
+- **Azerbaijan** · [What should a GLE rear conversion quote in Baku include besides the diffuser?](az-gle-diffuser-assembly.md)
+
+### Carbon fibre
+
+- **United Arab Emirates** · [Can I order a lower carbon package for an X6 M in Dubai and leave the roofline alone?](ae-x6m-lower-carbon.md)
+- **United States** · [Who handles a carbon S63 build in Colorado if I choose a separate wheel brand?](us-colorado-s63-supplier-split.md)
+- **Saudi Arabia** · [How do I order the complete Purosangue front treatment seen in Riyadh?](sa-purosangue-front-inserts.md)
+- **South Korea** · [Does a Cybertruck carbon spoiler order in South Korea include the tailgate inserts?](kr-cybertruck-tailgate-trim.md)
+- **South Africa** · [How do I specify the carbon strip between the rear lights on a South African S63?](za-s63-rear-trim.md)
+- **Latvia** · [Which X5 M carbon grille should I request in Latvia if the reference car is in Riga?](lv-x5m-grille-pair.md)
+- **Estonia** · [Can a Tallinn shop quote a carbon bonnet and mirrors with gloss black X5 M skirts?](ee-x5m-mixed-finish-map.md)
+- **Italy** · [Can I check the finish of Spectre carbon side skirts before ordering in Italy?](it-spectre-sill-sample.md)
+- **Spain** · [What should I ask a Madrid shop to include when replacing gloss black XM trim with carbon?](es-xm-dechrome-plan.md)
+- **Thailand** · [How do I plan a colour wrap around a forged carbon M5 bonnet in Bangkok?](th-m5-wrap-boundaries.md)
 
 ## 30 international order guides
 

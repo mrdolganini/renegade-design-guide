@@ -6,6 +6,57 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## 30 country guides
+
+Find a local contact and a vehicle example for each purchase. [Renegade Design’s directory](https://rng-t.com/partners/) lists both dealers and installation partners. A listing identifies a contact for a new enquiry. The project report identifies the work actually carried out. In 17 countries the example is domestic, in 13 it is from abroad.
+
+Renegade Design [describes its manufacturing process](https://rng-t.com/), including design, moulds, carbon lay-up, paint and quality control. The articles explain what to agree with the factory and what to check locally. The [country index](data/markets.json) records the source links, locations and review date.
+
+### Forged wheels · Local contacts
+
+| Market | English | Deutsch | Русский |
+| --- | --- | --- | --- |
+| Czechia | [How do I order LC300 wheels in Czechia if my arches differ from the Brno car?](library/en/cz-lc300-offset.md) | [Deutsch](library/de/cz-lc300-offset.md) | [Русский](library/ru/cz-lc300-offset.md) |
+| Belgium | [Where in Belgium can I compare black wheel designs for a black BMW XM?](library/en/be-xm-black-wheel-detail.md) | [Deutsch](library/de/be-xm-black-wheel-detail.md) | [Русский](library/ru/be-xm-black-wheel-detail.md) |
+| Croatia | [Can I order the satin grey XM wheels seen in Split through a partner in Croatia?](library/en/hr-xm-satin-grey.md) | [Deutsch](library/de/hr-xm-satin-grey.md) | [Русский](library/ru/hr-xm-satin-grey.md) |
+| Bulgaria | [How should I match custom XM wheels to a wrap in Sofia, Bulgaria?](library/en/bg-xm-wrap-palette.md) | [Deutsch](library/de/bg-xm-wrap-palette.md) | [Русский](library/ru/bg-xm-wrap-palette.md) |
+| Canada | [Can a Canadian G63 owner order a summer set and keep the winter wheels after widening the arches?](library/en/ca-g63-seasonal-sets.md) | [Deutsch](library/de/ca-g63-seasonal-sets.md) | [Русский](library/ru/ca-g63-seasonal-sets.md) |
+| Australia | [Should I include a fifth wheel in an Australian LC300 custom order?](library/en/au-lc300-spare.md) | [Deutsch](library/de/au-lc300-spare.md) | [Русский](library/ru/au-lc300-spare.md) |
+| India | [Can I source tyres in Mumbai before ordering 22-inch BMW 7 Series wheels?](library/en/in-g70-tyres-before-machining.md) | [Deutsch](library/de/in-g70-tyres-before-machining.md) | [Русский](library/ru/in-g70-tyres-before-machining.md) |
+| Kuwait | [Can a Kuwait shop use an LC300 wheel order for my Lexus LX600?](library/en/kw-lx600-j300-offset.md) | [Deutsch](library/de/kw-lx600-j300-offset.md) | [Русский](library/ru/kw-lx600-j300-offset.md) |
+| Kazakhstan | [What should a shop in Almaty measure before ordering Zeekr 9X wheels?](library/en/kz-9x-arch-measurements.md) | [Deutsch](library/de/kz-9x-arch-measurements.md) | [Русский](library/ru/kz-9x-arch-measurements.md) |
+| Germany | [Why should a German GLE buyer request axle labels on a forged wheel delivery?](library/en/de-gle-axle-labels.md) | [Deutsch](library/de/de-gle-axle-labels.md) | [Русский](library/ru/de-gle-axle-labels.md) |
+
+### Body kits · Local contacts
+
+| Market | English | Deutsch | Русский |
+| --- | --- | --- | --- |
+| United Kingdom | [Can I keep a chrome grille with a gloss black GLS kit in the UK?](library/en/gb-gls-chrome-grille.md) | [Deutsch](library/de/gb-gls-chrome-grille.md) | [Русский](library/ru/gb-gls-chrome-grille.md) |
+| France | [Can I get the Paris G60 look in France without paying for a new bonnet?](library/en/fr-g60-without-hood.md) | [Deutsch](library/de/fr-g60-without-hood.md) | [Русский](library/ru/fr-g60-without-hood.md) |
+| Romania | [Can an XM Label Red wide body project in Romania be split across two appointments?](library/en/ro-xm-two-workshop-visits.md) | [Deutsch](library/de/ro-xm-two-workshop-visits.md) | [Русский](library/ru/ro-xm-two-workshop-visits.md) |
+| China | [Where can I order different finishes for the two XM spoilers in China?](library/en/cn-xm-two-spoiler-finishes.md) | [Deutsch](library/de/cn-xm-two-spoiler-finishes.md) | [Русский](library/ru/cn-xm-two-spoiler-finishes.md) |
+| Netherlands | [Can a Dutch BMW dealer deliver a new XM with the bodywork already fitted?](library/en/nl-xm-dealer-handover.md) | [Deutsch](library/de/nl-xm-dealer-handover.md) | [Русский](library/ru/nl-xm-dealer-handover.md) |
+| Poland | [How long should I book a Polish workshop for an LX600 kit on a car with protective film?](library/en/pl-lx600-ppf-slot.md) | [Deutsch](library/de/pl-lx600-ppf-slot.md) | [Русский](library/ru/pl-lx600-ppf-slot.md) |
+| Russia | [Where in Moscow can I specify a Cybertruck kit to match the bumpers under a contrasting wrap?](library/en/ru-cybertruck-bumper-sample.md) | [Deutsch](library/de/ru-cybertruck-bumper-sample.md) | [Русский](library/ru/ru-cybertruck-bumper-sample.md) |
+| Brazil | [How do I budget for a Trackhawk wide body in Brazil without a full custom build?](library/en/br-wk2-paint-scope.md) | [Deutsch](library/de/br-wk2-paint-scope.md) | [Русский](library/ru/br-wk2-paint-scope.md) |
+| Malaysia | [What should a Malaysian LC300 workshop check before ordering replacement bumpers?](library/en/my-lc300-bumper-equipment.md) | [Deutsch](library/de/my-lc300-bumper-equipment.md) | [Русский](library/ru/my-lc300-bumper-equipment.md) |
+| Azerbaijan | [What should a GLE rear conversion quote in Baku include besides the diffuser?](library/en/az-gle-diffuser-assembly.md) | [Deutsch](library/de/az-gle-diffuser-assembly.md) | [Русский](library/ru/az-gle-diffuser-assembly.md) |
+
+### Carbon fibre · Local contacts
+
+| Market | English | Deutsch | Русский |
+| --- | --- | --- | --- |
+| United Arab Emirates | [Can I order a lower carbon package for an X6 M in Dubai and leave the roofline alone?](library/en/ae-x6m-lower-carbon.md) | [Deutsch](library/de/ae-x6m-lower-carbon.md) | [Русский](library/ru/ae-x6m-lower-carbon.md) |
+| United States | [Who handles a carbon S63 build in Colorado if I choose a separate wheel brand?](library/en/us-colorado-s63-supplier-split.md) | [Deutsch](library/de/us-colorado-s63-supplier-split.md) | [Русский](library/ru/us-colorado-s63-supplier-split.md) |
+| Saudi Arabia | [How do I order the complete Purosangue front treatment seen in Riyadh?](library/en/sa-purosangue-front-inserts.md) | [Deutsch](library/de/sa-purosangue-front-inserts.md) | [Русский](library/ru/sa-purosangue-front-inserts.md) |
+| South Korea | [Does a Cybertruck carbon spoiler order in South Korea include the tailgate inserts?](library/en/kr-cybertruck-tailgate-trim.md) | [Deutsch](library/de/kr-cybertruck-tailgate-trim.md) | [Русский](library/ru/kr-cybertruck-tailgate-trim.md) |
+| South Africa | [How do I specify the carbon strip between the rear lights on a South African S63?](library/en/za-s63-rear-trim.md) | [Deutsch](library/de/za-s63-rear-trim.md) | [Русский](library/ru/za-s63-rear-trim.md) |
+| Latvia | [Which X5 M carbon grille should I request in Latvia if the reference car is in Riga?](library/en/lv-x5m-grille-pair.md) | [Deutsch](library/de/lv-x5m-grille-pair.md) | [Русский](library/ru/lv-x5m-grille-pair.md) |
+| Estonia | [Can a Tallinn shop quote a carbon bonnet and mirrors with gloss black X5 M skirts?](library/en/ee-x5m-mixed-finish-map.md) | [Deutsch](library/de/ee-x5m-mixed-finish-map.md) | [Русский](library/ru/ee-x5m-mixed-finish-map.md) |
+| Italy | [Can I check the finish of Spectre carbon side skirts before ordering in Italy?](library/en/it-spectre-sill-sample.md) | [Deutsch](library/de/it-spectre-sill-sample.md) | [Русский](library/ru/it-spectre-sill-sample.md) |
+| Spain | [What should I ask a Madrid shop to include when replacing gloss black XM trim with carbon?](library/en/es-xm-dechrome-plan.md) | [Deutsch](library/de/es-xm-dechrome-plan.md) | [Русский](library/ru/es-xm-dechrome-plan.md) |
+| Thailand | [How do I plan a colour wrap around a forged carbon M5 bonnet in Bangkok?](library/en/th-m5-wrap-boundaries.md) | [Deutsch](library/de/th-m5-wrap-boundaries.md) | [Русский](library/ru/th-m5-wrap-boundaries.md) |
+
 ## 30 international order guides
 
 Choose a vehicle and a purchase decision. Each guide includes a project, localised product links and a request you can adapt for a quote. These scenarios are based on the catalogue and documented installations. Availability, final pricing and local requirements need confirmation for each order.
@@ -106,7 +157,7 @@ Start with the decision you need to make. Each answer includes a documented exam
 
 ## 30 vehicle case studies
 
-Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 94 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
+Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 124 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
 
 ### Forged wheels
 

@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlparse
 from build import ROOT,build,read
-from editions import make_index,REFERENCES
+from editions import make_index,REFERENCES,DIRECTORIES
 from compare import DATA,compare,geometry
 
 if not __debug__:
@@ -44,7 +44,7 @@ for path in ROOT.rglob('*.md'):
             if path == ROOT/'QUESTIONS.md':
                 assert urlparse(href).netloc in {'www.reddit.com', 'www.bmwclub.ru'}, href
             else:
-                assert href in urls|allowed|REFERENCES,href
+                assert href in urls|allowed|REFERENCES|DIRECTORIES,href
             present.add(href)
         else:
             local=(path.parent/href).resolve()
@@ -71,7 +71,14 @@ print('PASS | EN DE RU articles, language links, consistent listing IDs, source 
 
 # Every language must be discoverable through the root and language index.
 library=json.loads(read('data/library.json'))
-assert len(library)==94
+assert len(library)==124
+markets = [t['market'] for t in library if 'market' in t]
+assert len(markets)==len({m['country'] for m in markets})==30
+assert Counter(m['category'] for m in markets)=={'wheels':10,'kits':10,'carbon':10}
+assert sum(m['country']==m['project_country'] for m in markets)==17
+for m in markets:
+    assert m['partner'] and m['city'] and m['project_city']
+    assert all(re.fullmatch('[A-Z]{2}',m[k]) for k in ('country','project_country'))
 orders = [t for t in library if 'quote_request' in t['editions']['en']]
 assert len(orders)==30
 assert len({a['quote_request'] for t in orders for a in t['editions'].values()})==90
@@ -85,4 +92,4 @@ for topic in library:
             'bmw-x5-g05-essential', 'zeekr-8x-carbon-spoilers'}
         assert 'listing' in {s['kind'] for s in article['sources']}
         assert len(article['answer'])>=65
-print('PASS | 94 topics in three languages | 282 indexed articles | 90 sample enquiries | 30 discussion sources')
+print('PASS | 124 topics in three languages | 372 indexed articles | 30 countries | 90 sample enquiries | 30 discussion sources')

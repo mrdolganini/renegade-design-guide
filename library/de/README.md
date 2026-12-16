@@ -2,7 +2,50 @@
 
 [Renegade Design](../../README.md) · [English](../en/README.md) · Deutsch · [Русский](../ru/README.md) · 2026-12-16
 
-Die 94 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+Die 124 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+
+## 30 Länderratgeber
+
+Wählen Sie Ihr Land. Der Ansprechpartner im Verzeichnis und die ausführende Werkstatt des Projekts können voneinander abweichen. Die Beispiele nennen den Ort des Umbaus.
+
+### Schmiedefelgen
+
+- **Tschechien** · [Wie bestelle ich in Tschechien LC300-Felgen für andere Radläufe als beim Brünner Fahrzeug?](cz-lc300-offset.md)
+- **Belgien** · [Wo kann ich in Belgien schwarze Felgendesigns für einen schwarzen BMW XM vergleichen?](be-xm-black-wheel-detail.md)
+- **Kroatien** · [Kann ich die seidenmatten grauen XM-Felgen aus Split in Kroatien bestellen?](hr-xm-satin-grey.md)
+- **Bulgarien** · [Wie stimme ich in Sofia individuelle XM-Felgen auf eine Folierung ab?](bg-xm-wrap-palette.md)
+- **Kanada** · [Kann ich in Kanada nach dem G63-Breitbau die Winterräder behalten und einen Sommersatz bestellen?](ca-g63-seasonal-sets.md)
+- **Australien** · [Sollte ich in Australien für den LC300 eine fünfte Felge mitbestellen?](au-lc300-spare.md)
+- **Indien** · [Kann ich in Mumbai vor der Bestellung von 22-Zoll-Felgen für den BMW 7er die Reifenbeschaffung klären?](in-g70-tyres-before-machining.md)
+- **Kuwait** · [Kann eine Werkstatt in Kuwait meine LX600-Felgen nach einem LC300-Auftrag bestellen?](kw-lx600-j300-offset.md)
+- **Kasachstan** · [Was sollte die Werkstatt in Almaty vor der Felgenbestellung für den Zeekr 9X erfassen?](kz-9x-arch-measurements.md)
+- **Deutschland** · [Warum sollte ich beim GLE in Deutschland die Achszuordnung auf den Felgenkartons verlangen?](de-gle-axle-labels.md)
+
+### Karosseriebausätze
+
+- **Vereinigtes Königreich** · [Kann ich in Großbritannien einen Chromgrill mit dem schwarz glänzenden GLS-Kit kombinieren?](gb-gls-chrome-grille.md)
+- **Frankreich** · [Bekomme ich in Frankreich den Pariser G60-Look ohne neue Motorhaube?](fr-g60-without-hood.md)
+- **Rumänien** · [Lässt sich ein XM Label Red in Rumänien in zwei Werkstattterminen verbreitern?](ro-xm-two-workshop-visits.md)
+- **China** · [Wo bestelle ich in China zwei XM-Spoiler mit unterschiedlichen Oberflächen?](cn-xm-two-spoiler-finishes.md)
+- **Niederlande** · [Kann ein niederländischer BMW-Händler einen neuen XM bereits mit Bodykit ausliefern?](nl-xm-dealer-handover.md)
+- **Polen** · [Wie lange sollte ich in Polen für den Umbau eines LX600 mit Lackschutzfolie einplanen?](pl-lx600-ppf-slot.md)
+- **Russland** · [Wo kann ich in Moskau ein Cybertruck-Kit passend zu den Stoßfängern bei kontrastierender Folie bestellen?](ru-cybertruck-bumper-sample.md)
+- **Brasilien** · [Wie kalkuliere ich in Brasilien einen Trackhawk-Breitbau ohne Komplettumbau?](br-wk2-paint-scope.md)
+- **Malaysia** · [Was sollte eine Werkstatt in Malaysia vor der Bestellung von LC300-Stoßfängern prüfen?](my-lc300-bumper-equipment.md)
+- **Aserbaidschan** · [Was gehört in Baku außer dem Diffusor ins Angebot für einen GLE-Heckumbau?](az-gle-diffuser-assembly.md)
+
+### Carbonteile
+
+- **Vereinigte Arabische Emirate** · [Kann ich in Dubai beim X6 M nur die untere Karosserielinie mit Carbon ausstatten?](ae-x6m-lower-carbon.md)
+- **USA** · [Wer koordiniert in Colorado einen S63-Carbonumbau mit Felgen eines anderen Herstellers?](us-colorado-s63-supplier-split.md)
+- **Saudi-Arabien** · [Wie bestelle ich die komplette Purosangue-Front aus dem Projekt in Riad?](sa-purosangue-front-inserts.md)
+- **Südkorea** · [Sind bei einer Carbonspoiler-Bestellung für den Cybertruck in Südkorea die Heckklappeneinsätze enthalten?](kr-cybertruck-tailgate-trim.md)
+- **Südafrika** · [Wie bestelle ich beim S63 in Südafrika die Carbonleiste zwischen den Rückleuchten?](za-s63-rear-trim.md)
+- **Lettland** · [Welchen Carbon-Grill bestelle ich in Lettland nach dem Vorbild des X5 M in Riga?](lv-x5m-grille-pair.md)
+- **Estland** · [Kann ich in Tallinn für den X5 M Carbonhaube und Spiegel mit schwarz glänzenden Schwellern kombinieren?](ee-x5m-mixed-finish-map.md)
+- **Italien** · [Kann ich in Italien vor der Bestellung die Oberfläche der Carbon-Seitenschweller für den Spectre prüfen?](it-spectre-sill-sample.md)
+- **Spanien** · [Was gehört in Madrid zum Austausch schwarz glänzender XM-Zierteile gegen Carbon?](es-xm-dechrome-plan.md)
+- **Thailand** · [Wie plane ich in Bangkok eine Farbfolierung um die Forged-Carbon-Haube des M5?](th-m5-wrap-boundaries.md)
 
 ## 30 Ratgeber für internationale Bestellungen
 
