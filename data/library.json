@@ -1,5 +1,322 @@
 [
   {
+    "topic": "bmw-g60-paris-five-parts",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-g60-paris-five-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 5 Series G60. Which two parts complete the Paris look?",
+        "answer": "The Paris G60 adds front bumper inserts and a spoiler to the three categories in Essential. Its gloss black finish visually joins the separate front pieces, which makes the inserts easy to miss in a photograph.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-g60-paris-five-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 5er G60. Welche zwei Teile ergänzen den Pariser Umbau?",
+        "answer": "Beim G60 aus Paris ergänzen Einsätze für den Frontstoßfänger und ein Spoiler die drei Kategorien von Essential. Durch den schwarzen Hochglanz wirken die vorderen Bauteile wie eine Einheit. Auf Fotos sind die Einsätze leicht zu übersehen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-g60-paris-five-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 5 серии G60. Какие две позиции дополняют обвес из Парижа?",
+        "answer": "На парижском G60 к трём позициям Essential добавили вставки переднего бампера и спойлер. Чёрный глянец визуально объединяет передние элементы, поэтому на фотографии вставки легко пропустить.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c5f19143f536",
+            "url": "https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-5-g60-hybrid-with-gloss-black-kit/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-g70-22-inch-versions",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-g70-22-inch-versions.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 7 Series G70. Which versions have documented 22-inch forged wheels?",
+        "answer": "Three G70 projects document 22-inch forged wheels on a 740d, a 760i and an M760e. The same diameter appears alongside both carbon and gloss black bodywork.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-7-g70-kit-for-pachura-moto-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a7389f6ac11",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70-lci/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-g70-22-inch-versions.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 7er G70. Für welche Varianten sind 22-Zoll-Schmiedefelgen dokumentiert?",
+        "answer": "Für den G70 sind 22-Zoll-Schmiedefelgen am 740d, 760i und M760e dokumentiert. Die gleiche Größe kommt bei Anbauteilen in Carbon und in Hochglanzschwarz zum Einsatz.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-7-g70-kit-for-pachura-moto-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a7389f6ac11",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70-lci/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-g70-22-inch-versions.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW 7 серии G70. На каких версиях показаны кованые диски на 22 дюйма?",
+        "answer": "В проектах G70 кованые диски на 22 дюйма показаны на 740d, 760i и M760e. Один диаметр встречается и в сочетании с карбоном, и с чёрным глянцем.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-7-g70-kit-for-pachura-moto-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7a7389f6ac11",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70-lci/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-g70-carbon-upper-parts",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-g70-carbon-upper-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW G70 in carbon. What did the M760e add above the sill line?",
+        "answer": "The Polish M760e report lists mirror covers and two spoiler positions in addition to the lip, diffuser and skirts. The Dallas 760i report records one spoiler without identifying the position in its short parts list. These orders cannot be compared by counting the word “spoiler”.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-d6a4cdf39a55",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-7-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-g70-carbon-upper-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW G70 in Carbon. Welche zusätzlichen Teile trägt der M760e oberhalb der Schweller?",
+        "answer": "Beim polnischen M760e nennt der Bericht zusätzlich zu Lippe, Diffusor und Seitenschwellern Spiegelkappen und zwei Spoilerpositionen. Die kurze Liste des 760i aus Dallas nennt einen Spoiler ohne genaue Position. Die Bezeichnung allein reicht für einen Vergleich nicht aus.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-d6a4cdf39a55",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-7-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-g70-carbon-upper-parts.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW G70 в карбоне. Какие детали добавили на M760e выше линии порогов?",
+        "answer": "На польской M760e помимо губы, диффузора и порогов указаны накладки зеркал и два спойлера. В коротком списке 760i из Далласа упомянут один спойлер без уточнения позиции. Сравнивать заказы только по слову «спойлер» трудно.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-d6a4cdf39a55",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-7-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-m5-g90-forged-carbon-scope",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-m5-g90-forged-carbon-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW M5 G90 in forged carbon. Does the order include a complete bonnet?",
+        "answer": "The Dubai M5 G90 build explicitly lists a complete bonnet. The Los Angeles project also describes forged carbon across the bonnet, front lip, diffuser, spoiler and grille details. Both go beyond the three Essential categories.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5207493025e2",
+            "url": "https://rng-t.com/body_kit/bmw/body-kit-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c93bc2aa8cde",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-m5-g90-forged-carbon-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW M5 G90 in Forged Carbon. Ist die komplette Motorhaube enthalten?",
+        "answer": "Beim M5 G90 in Dubai ist eine komplette Motorhaube ausdrücklich aufgeführt. In Los Angeles beschreibt der Bericht Forged Carbon an Haube, Frontlippe, Diffusor, Spoiler und Grilldetails. Beide Projekte gehen über die drei Essential-Kategorien hinaus.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5207493025e2",
+            "url": "https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c93bc2aa8cde",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-m5-g90-forged-carbon-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW M5 G90 в кованом карбоне. Как проверить, входит ли капот целиком?",
+        "answer": "В списке дубайского M5 G90 прямо указан полноценный капот. В Лос-Анджелесе кованый карбон использовали на капоте, передней губе, диффузоре, спойлере и элементах решётки. Оба проекта выходят за пределы трёх базовых позиций.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5207493025e2",
+            "url": "https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c93bc2aa8cde",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/"
+          }
+        ]
+      }
+    }
+  },
+  {
     "topic": "bmw-x5-g05-essential",
     "editions": {
       "en": {
@@ -53,6 +370,302 @@
             "kind": "listing",
             "id": "rd-2e5f771c50e9",
             "url": "https://rng-t.ru/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-x5-lci-torun-spoilers",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-x5-lci-torun-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05 LCI. Can you reproduce the Toruń build without a new bonnet?",
+        "answer": "The gloss black X5 LCI in Toruń retained its bonnet. The project lists six positions, including mirror covers and two spoilers. A single line reading “rear spoiler” would miss part of the treatment.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-dfb4a648ea68",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-x5-lci-torun-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05 LCI. Wie gelingt der Umbau aus Toruń ohne neue Motorhaube?",
+        "answer": "Der hochglänzend schwarze X5 LCI aus Toruń behielt seine Motorhaube. Die Einbauliste umfasst sechs Positionen, darunter Spiegelkappen und zwei Spoiler. Ein einzelner Eintrag „Heckspoiler“ wäre zu ungenau.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-dfb4a648ea68",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-x5-lci-torun-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05 LCI. Как повторить проект из Торуни без замены капота?",
+        "answer": "На чёрном глянцевом X5 LCI из Торуни сохранили капот. В перечне шесть позиций, включая накладки зеркал и два спойлера. Если записать одной строкой «задний спойлер», часть заказа легко пропустить.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-dfb4a648ea68",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-x5-g05-facelift/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-x5m-lci-mixed-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-x5m-lci-mixed-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M LCI. Which parts were carbon on the Chicago build?",
+        "answer": "Chicago used carbon on the bonnet, mirror covers, roof spoiler and mid spoiler. The front splitter, side skirts and rear bumper wings were gloss black. This creates a useful finish map for a seven-entry order.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-x5m-lci-mixed-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M LCI. Welche Teile waren in Chicago aus Carbon?",
+        "answer": "In Chicago erhielten Motorhaube, Spiegelkappen, Dachspoiler und mittlerer Heckspoiler eine Carbonausführung. Frontsplitter, Seitenschweller und Flügelelemente am Heckstoßfänger waren hochglänzend schwarz. Das ergibt eine klare Zuordnung für sieben Positionen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-x5m-lci-mixed-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M LCI. Какие детали сделали из карбона в Чикаго?",
+        "answer": "В Чикаго из карбона сделали капот, накладки зеркал, верхний и средний спойлеры. Передний сплиттер, пороги и крылышки заднего бампера выполнили в чёрном глянце. Получается карта отделки для семи позиций.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-x6m-lci-dubai-rear-wings",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-x6m-lci-dubai-rear-wings.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X6 M LCI. What is the fourth item on the Nardo Grey car in Dubai?",
+        "answer": "The fourth entry covers the rear bumper wing elements. The Dubai report places them on the bumper, distinct from an upper spoiler. The other three categories are the front lip, diffuser and side skirts.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-x6m-lci-dubai-rear-wings.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X6 M LCI. Was ist die vierte Position beim Nardograu-Umbau in Dubai?",
+        "answer": "Die vierte Position bezeichnet seitliche Flügelelemente am Heckstoßfänger. Der Bericht aus Dubai verortet sie unten am Stoßfänger. Ein Dachspoiler sitzt an anderer Stelle. Die drei übrigen Kategorien sind Frontlippe, Diffusor und Seitenschweller.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-x6m-lci-dubai-rear-wings.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X6 M LCI. Какая четвёртая деталь появилась на машине Nardo Grey в Дубае?",
+        "answer": "Четвёртая позиция в дубайском проекте — боковые крылышки заднего бампера. В отчёте они привязаны к бамперу. Верхний спойлер расположен в другой зоне. Ещё три позиции — передняя губа, диффузор и пороги.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-756c6645dd20",
+            "url": "https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-0853db3c343b",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-xm-carbon-bonnet-cover",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-xm-carbon-bonnet-cover.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Is the carbon bonnet cover the same item as the carbon bonnet?",
+        "answer": "Renegade Design lists the carbon bonnet cover and the carbon bonnet separately. A request for “carbon on the bonnet” leaves the scope unresolved even when the visible surface looks similar.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-07736a7a788c",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2103f76a4007",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-xm-2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-xm-carbon-bonnet-cover.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Sind Carbon-Haubenabdeckung und Carbonhaube derselbe Artikel?",
+        "answer": "Renegade Design führt die Haubenabdeckung und die Motorhaube aus Carbon getrennt. Der Wunsch „Carbon auf der Haube“ lässt den Lieferumfang offen, selbst wenn die sichtbare Oberfläche ähnlich wirkt.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-07736a7a788c",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2103f76a4007",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-xm-2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-xm-carbon-bonnet-cover.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Чем различаются карбоновая накладка и карбоновый капот в каталоге?",
+        "answer": "Renegade Design отдельно публикует карбоновую накладку капота и карбоновый капот. Формулировка «карбон на капот» не определяет состав поставки, даже если на виде сверху поверхности похожи.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-07736a7a788c",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2103f76a4007",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-xm-2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
           }
         ]
       }
@@ -121,6 +734,1366 @@
             "kind": "listing",
             "id": "rd-626e10c2b0d3",
             "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-xm-standard-width-vs-wide",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-xm-standard-width-vs-wide.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Which parts distinguish the Xi’an and Miami body kits?",
+        "answer": "The Xi’an XM has neither arch extensions nor side skirts. The gloss black wide body build in Miami includes both. A rear diffuser and two spoilers appear in both projects, so the rear view alone is a poor way to identify body width.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-xm-standard-width-vs-wide.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Was unterscheidet die Bodykits aus Xi’an und Miami?",
+        "answer": "Der XM aus Xi’an hat weder Radlaufverbreiterungen noch Seitenschweller. Beim hochglänzend schwarzen Breitbau aus Miami sind beide vorhanden. Beide Fahrzeuge tragen einen Diffusor und zwei Spoiler. Die Heckansicht allein sagt daher wenig über die Karosseriebreite aus.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-xm-standard-width-vs-wide.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM. Чем отличаются обвесы из Сианя и Майами?",
+        "answer": "На BMW XM из Сианя нет расширителей и порогов. На машине с широким чёрным глянцевым обвесом из Майами есть и то и другое. У обеих машин стоят диффузор и два спойлера, поэтому по виду сзади трудно судить о ширине кузова.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-xm-stock-wheels-arches",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-xm-stock-wheels-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "Can a BMW XM wide body project retain the factory wheels?",
+        "answer": "Yes, one documented BMW XM in Lanaken retained its factory wheels with body extensions. Another XM in Nijmegen combined a wide body with 23-inch forged wheels. These are two approaches to staging the conversion.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/military-green-xm-with-full-kit-for-frijns-unlimited-bv/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-xm-stock-wheels-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM mit Radlaufverbreiterungen. Können die Serienräder bleiben?",
+        "answer": "Ja. Beim BMW XM in Lanaken blieben die Serienräder trotz Verbreiterungen am Fahrzeug. Der XM in Nijmegen kombiniert einen Breitbau mit 23-Zoll-Schmiedefelgen. Die Projekte zeigen zwei verschiedene Wege beim Umbau.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/military-green-xm-with-full-kit-for-frijns-unlimited-bv/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-xm-stock-wheels-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM с расширителями арок. Можно ли сохранить штатные колёса?",
+        "answer": "Да, на BMW XM в Ланакене сохранили штатные колёса после установки расширителей. В Неймегене широкий кузов совместили с коваными дисками на 23 дюйма. Это два варианта последовательности работ.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/military-green-xm-with-full-kit-for-frijns-unlimited-bv/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "cybertruck-forged-wheel-evidence",
+    "editions": {
+      "en": {
+        "path": "library/en/cybertruck-forged-wheel-evidence.md",
+        "reviewed": "2026-12-16",
+        "title": "Cybertruck on 26-inch forged wheels. Which build shows them?",
+        "answer": "The Seoul report describes a Cybertruck fitted with custom 26-inch forged wheels. A separate Polish report mentions a future 24-inch set while describing factory wheels on the truck at that stage.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/cybertruck-forged-wheel-evidence.md",
+        "reviewed": "2026-12-16",
+        "title": "Cybertruck mit 26-Zoll-Schmiedefelgen. Welcher Umbau zeigt sie?",
+        "answer": "Der Bericht aus Seoul beschreibt einen Cybertruck mit individuell gefertigten 26-Zoll-Schmiedefelgen. Im polnischen Bericht waren 24-Zoll-Felgen noch geplant. Zum beschriebenen Zeitpunkt fuhr das Fahrzeug auf Serienrädern.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/cybertruck-forged-wheel-evidence.md",
+        "reviewed": "2026-12-16",
+        "title": "Cybertruck на 26-дюймовых кованых дисках. Где их действительно установили?",
+        "answer": "В отчёте из Сеула описан Cybertruck с заказными 26-дюймовыми коваными дисками. В польском проекте комплект на 24 дюйма на момент съёмки оставался в планах, на автомобиле стояли штатные колёса.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "g63-essential-roof-arches",
+    "editions": {
+      "en": {
+        "path": "library/en/g63-essential-roof-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463 and W465. Which Essential kit includes roof parts and arches?",
+        "answer": "The W465 Essential list includes arch extensions, a roof light bar and a roof spoiler. The W463 selection stops at a front lip, diffuser and side skirts. Even the side treatment changes between the two.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/g63-essential-roof-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463 und W465. Welches Essential-Paket enthält Dachteile und Verbreiterungen?",
+        "answer": "Beim W465 enthält Essential Radlaufverbreiterungen, eine Dachlichtleiste und einen Dachspoiler. Beim W463 umfasst die Auswahl Frontlippe, Diffusor und Seitenschweller. Auch die seitlichen Anbauteile unterscheiden sich.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/g63-essential-roof-arches.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463 и W465. В какой Essential входят расширители и детали на крышу?",
+        "answer": "В Essential для W465 входят расширители арок, световая панель на крыше и верхний спойлер. У W463 стартовый комплект состоит из губы переднего бампера, диффузора и порогов. Боковые элементы у этих машин тоже различаются.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "g63-w463-matte-forged-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/g63-w463-matte-forged-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463. How do you specify matte forged carbon inside and out?",
+        "answer": "The Brussels G63 combined a forged carbon pattern with a matte surface across the exterior and cabin. Reproducing it requires separate decisions on the pattern, the sheen and which surfaces are covered.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.com/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/g63-w463-matte-forged-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463. Wie stimmt man mattes Forged Carbon innen und außen ab?",
+        "answer": "Der G63 aus Brüssel verbindet die Struktur von Forged Carbon mit einer matten Oberfläche an Karosserie und Innenraum. Für einen ähnlichen Umbau müssen Muster, Glanzgrad und Umfang einzeln festgelegt werden.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.com/de/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/g63-w463-matte-forged-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "G63 W463. Как согласовать матовый кованый карбон снаружи и в салоне?",
+        "answer": "В Брюсселе на G63 совместили рисунок кованого карбона и матовую поверхность снаружи и в салоне. Чтобы повторить эффект, нужно раздельно согласовать рисунок, степень блеска и перечень поверхностей.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7361f8682c0a",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.ru/accesories/other/carbon-grille-trim-for-mercedes-benz-g-class-w463/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "g63-w465-wheel-manufacturer",
+    "editions": {
+      "en": {
+        "path": "library/en/g63-w465-wheel-manufacturer.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465. Who made the wheels in Prague and Manila?",
+        "answer": "The Prague G63 has 23-inch forged wheels in a Renegade Design pattern. The Manila report names Brixton for its 24-inch wheels. Both cars feature carbon exterior work, so the body kit alone cannot identify the wheel maker.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/g63-w465-wheel-manufacturer.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465. Von wem stammen die Felgen in Prag und Manila?",
+        "answer": "Der Prager G63 fährt auf 23-Zoll-Schmiedefelgen im Design von Renegade Design. Der Bericht aus Manila nennt Brixton als Hersteller der 24-Zoll-Felgen. Beide Fahrzeuge tragen Carbonteile. Das Bodykit verrät daher wenig über die Herkunft der Räder.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/g63-w465-wheel-manufacturer.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465. Чьи диски установлены в Праге и Маниле?",
+        "answer": "На G63 из Праги установлены 23-дюймовые кованые диски дизайна Renegade Design. В отчёте из Манилы производителем 24-дюймовых дисков указан Brixton. На обеих машинах есть карбоновый обвес, поэтому по нему одному марку дисков не определить.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "gle-satin-black-centre-caps",
+    "editions": {
+      "en": {
+        "path": "library/en/gle-satin-black-centre-caps.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. How do you specify satin black forged wheels with personalised caps?",
+        "answer": "For the Berlin GLE, the wheel finish and the centre cap artwork were two separate decisions. The forged wheels are satin black and the caps carry the owner’s initials.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/gle-satin-black-centre-caps.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. Wie bestellt man satinschwarze Schmiedefelgen mit individuellen Nabendeckeln?",
+        "answer": "Beim Berliner GLE wurden die Oberfläche der Schmiedefelgen und das Motiv der Nabendeckel getrennt festgelegt. Die Felgen sind satinschwarz, die Deckel tragen die Initialen des Besitzers.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/gle-satin-black-centre-caps.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. Как заказать сатиновые диски с инициалами на колпачках?",
+        "answer": "На берлинском GLE отдельно выбрали сатиновый чёрный цвет кованых дисков и рисунок центральных колпачков. На колпачки нанесли инициалы владельца.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "gle-v167-6k-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/gle-v167-6k-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. What does 6K carbon tell you about the Berlin car?",
+        "answer": "The Berlin GLE report describes classic 6K carbon. The 6K designation means about 6,000 filaments in a fibre bundle. It does not specify the weave, the orientation on the part or the gloss of the clear coat.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.toraycma.com/products/carbon-fiber/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/gle-v167-6k-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. Was sagt 6K-Carbon beim Berliner Umbau aus?",
+        "answer": "Beim Berliner GLE nennt der Bericht klassisches 6K-Carbon. 6K bezeichnet rund 6.000 Einzelfilamente in einem Faserbündel. Daraus ergeben sich weder die Webart noch die Ausrichtung am Bauteil oder der Glanzgrad des Klarlacks.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.toraycma.com/products/carbon-fiber/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/gle-v167-6k-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167. Что означает карбон 6K в берлинском проекте?",
+        "answer": "В отчёте о берлинском GLE указан классический карбон 6K. Обозначение 6K говорит о том, что в одном жгуте около 6000 элементарных волокон. Оно не определяет схему плетения, направление рисунка на детали или блеск лака.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.toraycma.com/products/carbon-fiber/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "gls-x167-22-inch-axles",
+    "editions": {
+      "en": {
+        "path": "library/en/gls-x167-22-inch-axles.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 on 22-inch wheels. Why does the quote need two axle lines?",
+        "answer": "One 22-inch factory example in the RNG catalogue lists 9.5J at the front and 11.5J at the rear. Both rims take a 22-inch tyre, yet their nominal widths differ by 50.8 mm.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-34bc4fbca136",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gls-x167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/gls-x167-22-inch-axles.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 auf 22 Zoll. Warum braucht das Angebot zwei Achsangaben?",
+        "answer": "Eine 22-Zoll-Werkskombination im RNG-Katalog hat vorn 9,5J und hinten 11,5J. Trotz gleichen Durchmessers unterscheiden sich die Maulweiten um 50,8 mm.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-34bc4fbca136",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gls-x167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/gls-x167-22-inch-axles.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 на 22 дюймах. Зачем в спецификации две строки по осям?",
+        "answer": "В одном из заводских примеров каталога RNG для диаметра 22 дюйма указаны 9,5J спереди и 11,5J сзади. При одинаковом диаметре номинальная ширина обода различается на 50,8 мм.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-34bc4fbca136",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gls-x167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "gls-x167-running-boards",
+    "editions": {
+      "en": {
+        "path": "library/en/gls-x167-running-boards.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 facelift. Can the factory running boards stay?",
+        "answer": "The London GLS retained its original running boards. The customer prioritised easy entry and chose a different combination from the four-item Essential selector. This is a useful precedent for a tailored quote.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-2025-front-fascia-improvement-by-rng-design/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/gls-x167-running-boards.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 Facelift. Können die serienmäßigen Trittbretter bleiben?",
+        "answer": "Beim Londoner GLS blieben die serienmäßigen Trittbretter erhalten. Der einfache Einstieg hatte Vorrang. Die gewählte Kombination unterscheidet sich deshalb von den vier Positionen der Essential-Auswahl.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-mercedes-benz-gls-2024/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-2025-front-fascia-improvement-by-rng-design/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/gls-x167-running-boards.md",
+        "reviewed": "2026-12-16",
+        "title": "GLS X167 после рестайлинга. Можно ли оставить штатные подножки?",
+        "answer": "На лондонском GLS сохранили штатные подножки. Владельцу был важен удобный доступ в салон, поэтому состав заказа отличается от четырёх позиций Essential. Это пример индивидуальной комплектации.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7c18eba8cd55",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-2024/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-facelift-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gls-2025-front-fascia-improvement-by-rng-design/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "jeep-wk2-trackhawk-bumper",
+    "editions": {
+      "en": {
+        "path": "library/en/jeep-wk2-trackhawk-bumper.md",
+        "reviewed": "2026-12-16",
+        "title": "Jeep Trackhawk WK2. Is the lower lip part of the front bumper order?",
+        "answer": "The WK2 Essential selection includes a front bumper. The lower splitter has a separate listing and is absent from the five Essential entries. Specify both if the reference image shows the lower projection.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-510ff7da6a89",
+            "url": "https://rng-t.com/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/jeep-wk2-trackhawk-bumper.md",
+        "reviewed": "2026-12-16",
+        "title": "Jeep Trackhawk WK2. Gehört die Frontlippe zum Stoßfänger?",
+        "answer": "Bei Essential für den WK2 ist ein Frontstoßfänger enthalten. Der untere Splitter hat eine eigene Produktseite und fehlt in der Liste der fünf Positionen. Wer den vorstehenden unteren Abschluss möchte, sollte beide Teile angeben.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-510ff7da6a89",
+            "url": "https://rng-t.com/de/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/jeep-wk2-trackhawk-bumper.md",
+        "reviewed": "2026-12-16",
+        "title": "Jeep Trackhawk WK2. Входит ли нижняя губа в заказ переднего бампера?",
+        "answer": "В Essential для WK2 входит передний бампер. Для нижней губы есть отдельная карточка. В перечне из пяти позиций её нет. Если на выбранном фото видна выступающая нижняя кромка, уточните обе детали.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-510ff7da6a89",
+            "url": "https://rng-t.ru/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "lc300-23-inch-brno-austin",
+    "editions": {
+      "en": {
+        "path": "library/en/lc300-23-inch-brno-austin.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 on 23-inch forged wheels. What do Brno and Austin have in common?",
+        "answer": "Both LC300s pair 23-inch forged wheels with wider bodywork. They give a useful reference for the proportions of a finished car. Neither report supplies a wheel specification for a stock LC300.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/lc300-23-inch-brno-austin.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 auf 23 Zoll. Was verbindet Brünn und Austin?",
+        "answer": "Beide LC300 kombinieren 23-Zoll-Schmiedefelgen mit breiteren Karosserien. Die Fotos zeigen die Proportionen des fertigen Fahrzeugs. Für einen serienmäßigen Land Cruiser lässt sich daraus keine verbindliche Felgengröße ableiten.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/lc300-23-inch-brno-austin.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 на 23-дюймовых дисках. Что общего у машин из Брно и Остина?",
+        "answer": "Оба Land Cruiser 300 получили кованые диски на 23 дюйма и расширенный кузов. По этим машинам удобно выбирать пропорции готового проекта. Размеры для автомобиля со штатными арками нужно уточнять отдельно.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "lc300-bumper-package",
+    "editions": {
+      "en": {
+        "path": "library/en/lc300-bumper-package.md",
+        "reviewed": "2026-12-16",
+        "title": "Land Cruiser 300. Does a wide body quotation include the arch extensions?",
+        "answer": "The LC300 Essential selector lists four entries. They cover the front bumper with grille, rear bumper with diffuser, exhaust system and tips. Arch extensions are a separate decision even though the programme is described as wide body.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/lc300-bumper-package.md",
+        "reviewed": "2026-12-16",
+        "title": "Land Cruiser 300. Sind die Radlaufverbreiterungen im Breitbauangebot enthalten?",
+        "answer": "Die vier Positionen von Essential umfassen den Frontstoßfänger mit Grill, den Heckstoßfänger mit Diffusor, die Abgasanlage und die Endrohrblenden. Die Radlaufverbreiterungen sind trotz der Bezeichnung Breitbau gesondert zu klären.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/lc300-bumper-package.md",
+        "reviewed": "2026-12-16",
+        "title": "Land Cruiser 300. Входят ли расширители в базовый комплект широкого обвеса?",
+        "answer": "В Essential для LC300 четыре позиции. Это передний бампер с решёткой, задний с диффузором, выхлопная система и насадки. Расширители арок нужно оговаривать отдельно, даже если в названии программы упомянут широкий кузов.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "lexus-lx600-lisbon-arch-finish",
+    "editions": {
+      "en": {
+        "path": "library/en/lexus-lx600-lisbon-arch-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. How was the two-tone arch treatment in Lisbon created?",
+        "answer": "The Lisbon LX600 uses matte grey wrapping on the extensions with gloss black accents at the arches. Ordering every piece in one final colour would lose that contrast.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.com/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/lexus-lx600-lisbon-arch-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. Wie entstanden die zweifarbigen Radläufe in Lissabon?",
+        "answer": "Beim LX600 aus Lissabon tragen die Verbreiterungen eine mattgraue Folie mit hochglänzend schwarzen Akzenten an den Radläufen. Eine einheitliche Endfarbe für alle Teile würde diesen Kontrast aufheben.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.com/de/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/lexus-lx600-lisbon-arch-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. Как сделали двухцветные арки в Лиссабоне?",
+        "answer": "На LX600 из Лиссабона расширители оклеили матовой серой плёнкой, оставив чёрные глянцевые акценты на арках. Если заказать единый финиш для всех деталей, этот контраст пропадёт.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a6cd05ae4a1",
+            "url": "https://rng-t.ru/body_kit/lexus/lexus-lx600/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-full-widebody-kit-gloss-black-power-matte-grey-contrast/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "lexus-lx600-original-wheels",
+    "editions": {
+      "en": {
+        "path": "library/en/lexus-lx600-original-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. How do you plan forged wheels after fitting a body kit?",
+        "answer": "The LX600 in Wrocław retained its original wheels after the body kit and exhaust were fitted. A useful starting point for the second stage is the actual wheel marking on that particular Lexus.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-lexus-lx600/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/lexus-lx600-original-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. Wie plant man Schmiedefelgen nach dem Karosserieumbau?",
+        "answer": "Beim LX600 in Breslau blieben nach der Montage von Bodykit und Abgasanlage die Originalräder am Fahrzeug. Für den zweiten Schritt ist die tatsächliche Felgenkennzeichnung dieses Lexus entscheidend.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-lexus-lx600/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/lexus-lx600-original-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Lexus LX600. Как подобрать кованые диски после установки обвеса?",
+        "answer": "На LX600 во Вроцлаве после установки обвеса и выхлопной системы оставили штатные колёса. Для второго этапа отправной точкой служит маркировка дисков конкретного Lexus.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-bb7709851ed3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-lexus-lx600/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "purosangue-carbon-hood-inserts",
+    "editions": {
+      "en": {
+        "path": "library/en/purosangue-carbon-hood-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. How do bonnet inserts differ from a full carbon bonnet?",
+        "answer": "The Riyadh build lists bonnet side inserts. The Miami report mentions a bonnet as part of a larger carbon build. These descriptions support different levels of detail. Confirm the exact supplied assembly before treating either photo as an order specification.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/purosangue-carbon-hood-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. Was unterscheidet Haubeneinsätze von einer Carbonhaube?",
+        "answer": "In Riad sind seitliche Haubeneinsätze aufgeführt. Der Bericht aus Miami erwähnt eine Haube im Rahmen eines größeren Carbonumbaus. Die Angaben sind unterschiedlich detailliert. Vor einer Bestellung die tatsächlich gelieferte Baugruppe klären.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/purosangue-carbon-hood-inserts.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. Чем отличаются вставки капота от карбонового капота целиком?",
+        "answer": "В Эр-Рияде в перечне указаны боковые вставки капота. В Майами в составе карбонового проекта упомянут капот. Подробность описаний различается. До заказа по фотографии уточните, какой именно узел будет поставлен.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "purosangue-essential-riyadh",
+    "editions": {
+      "en": {
+        "path": "library/en/purosangue-essential-riyadh.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. How much of the Riyadh build is in Essential?",
+        "answer": "The four Essential categories are present in the Riyadh report. They comprise the front splitter, rear diffuser, skirts and arch extensions. The visible details around the lamps and upper body require further selections.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/purosangue-essential-riyadh.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. Welche Teile des Umbaus in Riad gehören zu Essential?",
+        "answer": "Die vier Essential-Kategorien finden sich im Bericht aus Riad wieder. Dazu gehören Frontsplitter, Heckdiffusor, Seitenschweller und Radlaufverbreiterungen. Für die sichtbaren Details an den Leuchten und im oberen Karosseriebereich sind weitere Positionen nötig.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/purosangue-essential-riyadh.md",
+        "reviewed": "2026-12-16",
+        "title": "Ferrari Purosangue. Какая часть проекта из Эр-Рияда входит в Essential?",
+        "answer": "Все четыре категории Essential присутствуют в описании машины из Эр-Рияда. Это передняя губа, задний диффузор, пороги и расширители. Детали вокруг фонарей и в верхней части кузова требуют дополнительных позиций.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-bc1aecf25be3",
+            "url": "https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "s63-w223-carbon-painted-spoiler",
+    "editions": {
+      "en": {
+        "path": "library/en/s63-w223-carbon-painted-spoiler.md",
+        "reviewed": "2026-12-16",
+        "title": "S63 W223. Which spoiler was painted on the South African carbon build?",
+        "answer": "The upper spoiler was painted in body colour. The lower spoiler is listed among the classic 2×2 carbon parts. On a black car, reflections can conceal the difference between the two finishes.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-47066d17b8b2",
+            "url": "https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/s63-w223-carbon-painted-spoiler.md",
+        "reviewed": "2026-12-16",
+        "title": "S63 W223. Welcher Spoiler wurde beim südafrikanischen Carbonumbau lackiert?",
+        "answer": "Der obere Spoiler wurde in Wagenfarbe lackiert. Der untere Spoiler ist unter den Teilen aus klassischem 2×2-Carbon aufgeführt. Bei einem schwarzen Fahrzeug können Spiegelungen den Unterschied zwischen beiden Oberflächen verdecken.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-47066d17b8b2",
+            "url": "https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/s63-w223-carbon-painted-spoiler.md",
+        "reviewed": "2026-12-16",
+        "title": "S63 W223. Какой спойлер покрасили на карбоновом проекте в ЮАР?",
+        "answer": "В цвет кузова окрасили верхний спойлер. Нижний указан в перечне деталей из классического карбона 2×2. На чёрной машине отражения могут скрыть разницу между этими поверхностями.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-558caaa8d2ab",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-47066d17b8b2",
+            "url": "https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "s63-w223-vossen-wheel-reference",
+    "editions": {
+      "en": {
+        "path": "library/en/s63-w223-vossen-wheel-reference.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG S63 W223. Which wheels are on the matte white Denver car?",
+        "answer": "The Denver project credits Vossen for the forged wheels and Renegade Design for the carbon kit. It documents the visual combination. The report does not identify a Renegade Design wheel code for this car.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-88391f035762",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-s63/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/s63-w223-vossen-wheel-reference.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG S63 W223. Welche Räder trägt der mattweiße Wagen aus Denver?",
+        "answer": "Beim Fahrzeug aus Denver stammen die Schmiedefelgen laut Projektbericht von Vossen und das Carbonpaket von Renegade Design. Eine RNG-Designnummer für die abgebildeten Räder lässt sich daraus nicht ableiten.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-88391f035762",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-s63/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/s63-w223-vossen-wheel-reference.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG S63 W223. Какие диски стоят на белом матовом автомобиле из Денвера?",
+        "answer": "В проекте из Денвера указаны кованые диски Vossen и карбоновый обвес Renegade Design. Определить код дизайна RNG для этих колёс по фотографии нельзя.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/exclusive-carbon-mercedes-s63-w223-in-colorado/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-88391f035762",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-s63/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "spectre-carbon-spoiler-positions",
+    "editions": {
+      "en": {
+        "path": "library/en/spectre-carbon-spoiler-positions.md",
+        "reviewed": "2026-12-16",
+        "title": "Rolls-Royce Spectre. How do you identify the two carbon spoilers?",
+        "answer": "The Spectre catalogue lists a roof spoiler and a rear spoiler as distinct products. Neither appears in the three-item Essential selection. A quote that simply says “carbon spoiler” needs a position before it can be checked.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-a140424387cb",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-911e2d3621dc",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-49169ea65fb0",
+            "url": "https://rng-t.com/body_kit/rolls-royce/rolls-royce-spectre/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/spectre-carbon-spoiler-positions.md",
+        "reviewed": "2026-12-16",
+        "title": "Rolls-Royce Spectre. Wie lassen sich die beiden Carbonspoiler zuordnen?",
+        "answer": "Für den Spectre führt der Katalog einen Dachspoiler und einen Heckspoiler als eigene Artikel. Beide fehlen in der dreiteiligen Essential-Auswahl. Bei einem Angebot über einen „Carbonspoiler“ muss deshalb die Position geklärt werden.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-a140424387cb",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-911e2d3621dc",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-49169ea65fb0",
+            "url": "https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-spectre/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/spectre-carbon-spoiler-positions.md",
+        "reviewed": "2026-12-16",
+        "title": "Rolls-Royce Spectre. Как различить два карбоновых спойлера?",
+        "answer": "В каталоге Spectre верхний и нижний спойлеры представлены отдельными изделиями. В стартовом комплекте из трёх позиций их нет. Для проверки строки «карбоновый спойлер» нужно уточнить место установки.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-a140424387cb",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-911e2d3621dc",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-49169ea65fb0",
+            "url": "https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/"
           }
         ]
       }
@@ -323,6 +2296,148 @@
             "kind": "listing",
             "id": "rd-4cf312e7e5dc",
             "url": "https://rng-t.ru/body_kit/zeekr-ru/zeekr-8x-shadow-edition-body-kit/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "zeekr-9x-24-inch-projects",
+    "editions": {
+      "en": {
+        "path": "library/en/zeekr-9x-24-inch-projects.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X. Which source actually documents 24-inch forged wheels?",
+        "answer": "The 9X wheel programme shows RNG vehicles on 24-inch forged wheels. The Warsaw body kit report describes an earlier stage with a wheel change still pending. These sources answer different questions.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/zeekr-9x-24-inch-projects.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X. Wo sind 24-Zoll-Schmiedefelgen tatsächlich dokumentiert?",
+        "answer": "Das Felgenprogramm für den 9X zeigt RNG-Fahrzeuge auf 24-Zoll-Schmiedefelgen. Beim Warschauer Bodykit-Projekt stand der Radwechsel zum Zeitpunkt des Berichts noch aus. Die Quellen dokumentieren unterschiedliche Ausbaustufen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-9x/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/zeekr-9x-24-inch-projects.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X. Где показаны установленные кованые диски на 24 дюйма?",
+        "answer": "На странице дисков 9X показаны автомобили RNG на 24-дюймовых кованых дисках. Отчёт об установке обвеса в Варшаве описывает более ранний этап, когда замена колёс ещё предстояла.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "zeekr-9x-diffuser-finish",
+    "editions": {
+      "en": {
+        "path": "library/en/zeekr-9x-diffuser-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X rear diffuser. How do you distinguish visible carbon and gloss black?",
+        "answer": "The 9X has separate rear diffuser listings for visible carbon and gloss black. A dark rear photograph can make the surfaces look alike. The product reference and a close-up resolve different parts of the decision.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-03bae560ea22",
+            "url": "https://rng-t.com/accesories/diffusers/carbon-diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-73873c755ba9",
+            "url": "https://rng-t.com/accesories/diffusers/diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/zeekr-9x-diffuser-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X Heckdiffusor. Wie unterscheiden sich Sichtcarbon und Hochglanzschwarz?",
+        "answer": "Für den 9X gibt es getrennte Einträge für einen Heckdiffusor in Sichtcarbon und in Hochglanzschwarz. Auf einer dunklen Heckaufnahme können beide ähnlich aussehen. Produktreferenz und Nahaufnahme beantworten unterschiedliche Fragen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-03bae560ea22",
+            "url": "https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-73873c755ba9",
+            "url": "https://rng-t.com/de/accesories/diffusers/diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/zeekr-9x-diffuser-finish.md",
+        "reviewed": "2026-12-16",
+        "title": "Диффузор Zeekr 9X. Как различить видовой карбон и чёрный глянец?",
+        "answer": "Для Zeekr 9X опубликованы разные карточки заднего диффузора в видовом карбоне и чёрном глянце. На тёмном снимке сзади поверхности легко перепутать. Ссылка на изделие и крупный план отвечают на разные вопросы.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-03bae560ea22",
+            "url": "https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-73873c755ba9",
+            "url": "https://rng-t.ru/accesories/diffusers/diffuser-for-zeekr-9x/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
           }
         ]
       }

@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlparse
 from build import ROOT,build,read
+from editions import make_index,REFERENCES
 from compare import DATA,compare,geometry
 
 if not __debug__:
@@ -40,7 +41,7 @@ present=set()
 for path in ROOT.rglob('*.md'):
     for href in re.findall(r'\]\(([^)]+)\)',path.read_text(encoding='utf-8')):
         if href.startswith('https://'):
-            assert href in urls|allowed,href
+            assert href in urls|allowed|REFERENCES,href
             present.add(href)
         else:
             local=(path.parent/href).resolve()
@@ -62,6 +63,18 @@ r=compare(by_id['rd-30ab2a37f6ee'],by_id['rd-2e5f771c50e9'])
 assert not r['same_labels_only'] and 'Exhaust tips' in r['only_first'] and 'Side skirts' in r['only_second']
 print('PASS | 550 listings + 53 builds | 1699 linked source and regional URLs | 39 lists | 8 guides | Markdown | offline build | rim math | kit comparison')
 
-from editions import make_index
 assert read('data/library.json')==make_index(), 'Run python3 tools/editions.py after editing the library'
 print('PASS | EN DE RU articles, language links, consistent listing IDs, source URLs and project references')
+
+# Every language must be discoverable through the root and language index.
+library=json.loads(read('data/library.json'))
+assert len(library)==34
+for topic in library:
+    for language, article in topic['editions'].items():
+        assert '('+article['path']+')' in read('README.md')
+        assert '('+topic['topic']+'.md)' in read('library/'+language+'/README.md')
+        assert 'project' in {s['kind'] for s in article['sources']} or topic['topic'] in {
+            'bmw-x5-g05-essential', 'zeekr-8x-carbon-spoilers'}
+        assert 'listing' in {s['kind'] for s in article['sources']}
+        assert len(article['answer'])>=65
+print('PASS | 34 topics in three languages | 102 indexed articles')

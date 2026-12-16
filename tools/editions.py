@@ -3,6 +3,7 @@ import json
 import re
 from build import ROOT,read
 
+REFERENCES = {'https://www.toraycma.com/products/carbon-fiber/'}
 LANGUAGES = ('en', 'de', 'ru')
 
 def make_index():
@@ -33,7 +34,9 @@ def make_index():
                     raise ValueError('Missing language link in '+path)
             sources=[]
             for url in re.findall(r'\]\((https://[^)]+)\)', content):
-                if url in projects:
+                if url in REFERENCES:
+                    sources.append(dict(kind='reference',url=url))
+                elif url in projects:
                     sources.append(dict(kind='project',url=url))
                 elif url in records[lang]:
                     sources.append(dict(kind='listing',id=records[lang][url],url=url))

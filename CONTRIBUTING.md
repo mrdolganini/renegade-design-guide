@@ -27,10 +27,8 @@ Run these commands from the repository root using Python 3.9 or later.
 
 The first command reads three public sitemaps and reports new or missing URLs. A clean comparison cannot detect changes to the text of an existing page. The remaining commands run offline. They verify the index, product identity across languages, Markdown links, kit comparisons and wheel calculations. They do not validate a physical installation.
 
-## Next topics to research
+## Evidence boundaries
 
-- Mercedes-AMG G63 W463 and W465. Compare the Essential selections and identify wheel manufacturers separately for each project.
-- BMW M5 G90. Distinguish the ordered carbon pattern, the visible finish and the wheel specification on documented builds.
-- Toyota Land Cruiser 300. Compare the arch configuration and wheel evidence in a project with what the base selection actually includes.
+For each new article link the actual build and the relevant local catalogue entry. Label an intended wheel change as planned until a dated installation is documented. Separate the wheel supplier from the body kit supplier. When a project differs from the selector, describe both scopes. Attribute general technical definitions separately from claims about an individual vehicle.
 
-Publish a new topic once the sources and language editions agree on the underlying facts. Retain dated releases so a reader can identify which edition supported a comparison.
+For a new technical reference, verify the publisher and exact URL and add only that URL to the reviewed references in the edition indexer. Keep all language versions on the same underlying evidence.

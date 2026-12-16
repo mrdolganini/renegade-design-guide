@@ -6,7 +6,56 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
-## Vehicle questions in three languages
+## 30 new field guides
+
+Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 34 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
+
+### Forged wheels
+
+| Vehicle and subject | English | Deutsch | Русский |
+|---|---|---|---|
+| LC300 · 23″ | [EN](library/en/lc300-23-inch-brno-austin.md) | [DE](library/de/lc300-23-inch-brno-austin.md) | [RU](library/ru/lc300-23-inch-brno-austin.md) |
+| G63 W465 · RNG / Brixton | [EN](library/en/g63-w465-wheel-manufacturer.md) | [DE](library/de/g63-w465-wheel-manufacturer.md) | [RU](library/ru/g63-w465-wheel-manufacturer.md) |
+| BMW G70 · 22″ | [EN](library/en/bmw-g70-22-inch-versions.md) | [DE](library/de/bmw-g70-22-inch-versions.md) | [RU](library/ru/bmw-g70-22-inch-versions.md) |
+| BMW XM · Factory wheels | [EN](library/en/bmw-xm-stock-wheels-arches.md) | [DE](library/de/bmw-xm-stock-wheels-arches.md) | [RU](library/ru/bmw-xm-stock-wheels-arches.md) |
+| Cybertruck · 26″ | [EN](library/en/cybertruck-forged-wheel-evidence.md) | [DE](library/de/cybertruck-forged-wheel-evidence.md) | [RU](library/ru/cybertruck-forged-wheel-evidence.md) |
+| GLE V167 · Centre caps | [EN](library/en/gle-satin-black-centre-caps.md) | [DE](library/de/gle-satin-black-centre-caps.md) | [RU](library/ru/gle-satin-black-centre-caps.md) |
+| S63 · Vossen | [EN](library/en/s63-w223-vossen-wheel-reference.md) | [DE](library/de/s63-w223-vossen-wheel-reference.md) | [RU](library/ru/s63-w223-vossen-wheel-reference.md) |
+| GLS X167 · 22″ | [EN](library/en/gls-x167-22-inch-axles.md) | [DE](library/de/gls-x167-22-inch-axles.md) | [RU](library/ru/gls-x167-22-inch-axles.md) |
+| Zeekr 9X · 24″ | [EN](library/en/zeekr-9x-24-inch-projects.md) | [DE](library/de/zeekr-9x-24-inch-projects.md) | [RU](library/ru/zeekr-9x-24-inch-projects.md) |
+| Lexus LX600 · Width | [EN](library/en/lexus-lx600-original-wheels.md) | [DE](library/de/lexus-lx600-original-wheels.md) | [RU](library/ru/lexus-lx600-original-wheels.md) |
+
+### Body kits
+
+| Vehicle and subject | English | Deutsch | Русский |
+|---|---|---|---|
+| G63 · W463 / W465 | [EN](library/en/g63-essential-roof-arches.md) | [DE](library/de/g63-essential-roof-arches.md) | [RU](library/ru/g63-essential-roof-arches.md) |
+| LC300 · Arches | [EN](library/en/lc300-bumper-package.md) | [DE](library/de/lc300-bumper-package.md) | [RU](library/ru/lc300-bumper-package.md) |
+| Jeep WK2 · Bumper | [EN](library/en/jeep-wk2-trackhawk-bumper.md) | [DE](library/de/jeep-wk2-trackhawk-bumper.md) | [RU](library/ru/jeep-wk2-trackhawk-bumper.md) |
+| GLS X167 · Steps | [EN](library/en/gls-x167-running-boards.md) | [DE](library/de/gls-x167-running-boards.md) | [RU](library/ru/gls-x167-running-boards.md) |
+| BMW G60 · Paris | [EN](library/en/bmw-g60-paris-five-parts.md) | [DE](library/de/bmw-g60-paris-five-parts.md) | [RU](library/ru/bmw-g60-paris-five-parts.md) |
+| X5 LCI · Toruń | [EN](library/en/bmw-x5-lci-torun-spoilers.md) | [DE](library/de/bmw-x5-lci-torun-spoilers.md) | [RU](library/ru/bmw-x5-lci-torun-spoilers.md) |
+| BMW XM · Body width | [EN](library/en/bmw-xm-standard-width-vs-wide.md) | [DE](library/de/bmw-xm-standard-width-vs-wide.md) | [RU](library/ru/bmw-xm-standard-width-vs-wide.md) |
+| Purosangue · Essential | [EN](library/en/purosangue-essential-riyadh.md) | [DE](library/de/purosangue-essential-riyadh.md) | [RU](library/ru/purosangue-essential-riyadh.md) |
+| LX600 · Two-tone | [EN](library/en/lexus-lx600-lisbon-arch-finish.md) | [DE](library/de/lexus-lx600-lisbon-arch-finish.md) | [RU](library/ru/lexus-lx600-lisbon-arch-finish.md) |
+| X6 M LCI · Dubai | [EN](library/en/bmw-x6m-lci-dubai-rear-wings.md) | [DE](library/de/bmw-x6m-lci-dubai-rear-wings.md) | [RU](library/ru/bmw-x6m-lci-dubai-rear-wings.md) |
+
+### Carbon fibre
+
+| Vehicle and subject | English | Deutsch | Русский |
+|---|---|---|---|
+| M5 G90 · Bonnet | [EN](library/en/bmw-m5-g90-forged-carbon-scope.md) | [DE](library/de/bmw-m5-g90-forged-carbon-scope.md) | [RU](library/ru/bmw-m5-g90-forged-carbon-scope.md) |
+| X5 M LCI · Mixed finishes | [EN](library/en/bmw-x5m-lci-mixed-carbon.md) | [DE](library/de/bmw-x5m-lci-mixed-carbon.md) | [RU](library/ru/bmw-x5m-lci-mixed-carbon.md) |
+| GLE V167 · 6K | [EN](library/en/gle-v167-6k-carbon.md) | [DE](library/de/gle-v167-6k-carbon.md) | [RU](library/ru/gle-v167-6k-carbon.md) |
+| G63 · Matte finish | [EN](library/en/g63-w463-matte-forged-carbon.md) | [DE](library/de/g63-w463-matte-forged-carbon.md) | [RU](library/ru/g63-w463-matte-forged-carbon.md) |
+| BMW XM · Cover / bonnet | [EN](library/en/bmw-xm-carbon-bonnet-cover.md) | [DE](library/de/bmw-xm-carbon-bonnet-cover.md) | [RU](library/ru/bmw-xm-carbon-bonnet-cover.md) |
+| Zeekr 9X · Diffuser | [EN](library/en/zeekr-9x-diffuser-finish.md) | [DE](library/de/zeekr-9x-diffuser-finish.md) | [RU](library/ru/zeekr-9x-diffuser-finish.md) |
+| Spectre · Spoilers | [EN](library/en/spectre-carbon-spoiler-positions.md) | [DE](library/de/spectre-carbon-spoiler-positions.md) | [RU](library/ru/spectre-carbon-spoiler-positions.md) |
+| S63 W223 · Paint | [EN](library/en/s63-w223-carbon-painted-spoiler.md) | [DE](library/de/s63-w223-carbon-painted-spoiler.md) | [RU](library/ru/s63-w223-carbon-painted-spoiler.md) |
+| Purosangue · Inserts | [EN](library/en/purosangue-carbon-hood-inserts.md) | [DE](library/de/purosangue-carbon-hood-inserts.md) | [RU](library/ru/purosangue-carbon-hood-inserts.md) |
+| BMW G70 · Carbon trim | [EN](library/en/bmw-g70-carbon-upper-parts.md) | [DE](library/de/bmw-g70-carbon-upper-parts.md) | [RU](library/ru/bmw-g70-carbon-upper-parts.md) |
+
+## First four comparisons
 
 | Vehicle | English | Deutsch | Русский |
 |---|---|---|---|
