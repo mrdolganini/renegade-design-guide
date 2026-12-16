@@ -60,3 +60,7 @@ Review the three official pages and the individual report before updating [body-
 ## Individual parts
 
 Review the original pages, variants and linked report text before editing [parts.json](data/parts.json). Keep a single record per catalogue ID, including regional entries. Review any discrepancies between the title, material selector, description and FAQ. Do not copy generic carbon or mounting claims to unrelated equipment. Keep workshop checks separate. Rebuild with `python3 tools/parts_book.py` and run the full release checks. Verify the offline filters, language switch, A/B selection and direct source links on narrow and wide screens.
+
+## Carbon fibre encyclopaedia
+
+Review the three localized product pages, the manufacturer process or care article and every linked project before revising [carbon.json](data/carbon.json). Keep the technical references in the approved URL list. Run `python3 tools/carbon_book.py` and the standard release checks. Exercise offline search, language switching, diagram rendering and worksheet export at phone and desktop widths. Keep worksheet data local.

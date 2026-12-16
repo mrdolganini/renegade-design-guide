@@ -10,6 +10,12 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## Carbon fibre encyclopaedia · 12 chapters
+
+[English](carbon/en/README.md) · [Deutsch](carbon/de/README.md) · [Русский](carbon/ru/README.md) · [17 project reports](carbon/en/projects.md) · [Offline reader and worksheet](carbon.html) · [JSON](data/carbon.json)
+
+See how [2×2 twill differs from 6K](carbon/en/tow.md), compare [forged carbon](carbon/en/forged.md) on a Cybertruck and M5, or identify [four mounting arrangements](carbon/en/mounting.md) on the Zeekr 8X. Download the HTML file to search the chapters, view weave diagrams and prepare a local order worksheet.
+
 ## Individual parts reference · 391 listings
 
 [English](parts/en/README.md) · [Deutsch](parts/de/README.md) · [Русский](parts/ru/README.md) · [Offline comparison](parts.html) · [Project reports](parts/en/projects.md) · [JSON](data/parts.json)

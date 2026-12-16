@@ -1,0 +1,2470 @@
+{
+  "reviewed": "2026-12-16",
+  "labels": {
+    "book": {
+      "en": "Carbon fibre encyclopaedia",
+      "de": "Carbon-Enzyklopädie",
+      "ru": "Энциклопедия карбона"
+    },
+    "intro": {
+      "en": "Follow a part from the mould to the vehicle. Start with a question or look up a build. Each chapter pairs a technical explanation with a comparison, first-party reports and a practical check.",
+      "de": "Vom Werkzeug zum Fahrzeug. Wählen Sie eine Frage oder einen Umbau. Jedes Kapitel verbindet Technik, Vergleich, Originalberichte und einen konkreten Prüfpunkt.",
+      "ru": "Проследите путь детали от матрицы до автомобиля. Можно начать с технического вопроса или выбрать реальный проект. В каждой главе есть сравнение, разбор отчётов производителя и практическая проверка."
+    },
+    "rule": {
+      "en": "Project reports describe individual vehicles. Catalogue links show related products for comparison. Check the exact variant and installation sheet with the supplier. Technical references explain terminology and do not establish RNG suppliers or test results.",
+      "de": "Projektberichte beschreiben einzelne Fahrzeuge. Kataloglinks führen zu passenden Vergleichsteilen. Variante und Montageblatt beim Anbieter bestätigen lassen. Fachquellen erklären Begriffe und belegen keine Lieferanten oder Prüfergebnisse von RNG.",
+      "ru": "Отчёты описывают конкретные автомобили. Карточки каталога приведены для сравнения. Исполнение и монтажную карту сверьте с поставщиком. Технические источники объясняют термины и не подтверждают поставщиков или результаты испытаний RNG."
+    },
+    "chapters": {
+      "en": "Chapters",
+      "de": "Kapitel",
+      "ru": "Главы"
+    },
+    "parts": {
+      "en": "Related catalogue entries",
+      "de": "Passende Katalogeinträge",
+      "ru": "Детали для сравнения"
+    },
+    "projects": {
+      "en": "Project index",
+      "de": "Projektverzeichnis",
+      "ru": "Указатель проектов"
+    },
+    "examples": {
+      "en": "Documented examples",
+      "de": "Dokumentierte Beispiele",
+      "ru": "Примеры из проектов"
+    },
+    "sources": {
+      "en": "Technical sources",
+      "de": "Fachquellen",
+      "ru": "Технические источники"
+    },
+    "tip": {
+      "en": "Before ordering",
+      "de": "Vor der Bestellung",
+      "ru": "Перед заказом"
+    },
+    "local": {
+      "en": "Part sheet",
+      "de": "Teileblatt",
+      "ru": "Справочник"
+    },
+    "next": {
+      "en": "Related chapters",
+      "de": "Weitere Kapitel",
+      "ru": "Связанные главы"
+    },
+    "process": {
+      "en": "RNG · Carbon production",
+      "de": "RNG · Carbonfertigung",
+      "ru": "RNG · Производство карбона"
+    },
+    "care": {
+      "en": "RNG · Care",
+      "de": "RNG · Pflege",
+      "ru": "RNG · Уход"
+    },
+    "tow": {
+      "en": "Toray · Tow size",
+      "de": "Toray · Filamentzahl",
+      "ru": "Toray · Число волокон"
+    },
+    "prepreg": {
+      "en": "Easy Composites · Prepreg",
+      "de": "Easy Composites · Prepreg",
+      "ru": "Easy Composites · Препрег"
+    },
+    "forged": {
+      "en": "Easy Composites · Moulded test samples",
+      "de": "Easy Composites · Geformte Probekörper",
+      "ru": "Easy Composites · Испытания формованных образцов"
+    },
+    "weave": {
+      "en": "Carbon Reference · Weave structures",
+      "de": "Carbon Reference · Bindungsarten",
+      "ru": "Carbon Reference · Типы плетения"
+    },
+    "twill": {
+      "en": "Easy Composites · Fabric example",
+      "de": "Easy Composites · Gewebebeispiel",
+      "ru": "Easy Composites · Пример ткани"
+    },
+    "matte": {
+      "en": "PPG · Matte finish care",
+      "de": "PPG · Mattlackpflege",
+      "ru": "PPG · Уход за матовым покрытием"
+    },
+    "offline": {
+      "en": "Download carbon.html and open locally for diagrams, search and an order worksheet. Source links require internet.",
+      "de": "Für Schaubilder, Suche und Bestellblatt carbon.html herunterladen und lokal öffnen. Quellenlinks benötigen Internet.",
+      "ru": "Чтобы увидеть схемы, искать по главам и заполнить бланк заказа, скачайте carbon.html и откройте на устройстве. Интернет нужен для перехода к источникам."
+    },
+    "search": {
+      "en": "Topic, vehicle or city",
+      "de": "Thema, Fahrzeug oder Stadt",
+      "ru": "Тема, автомобиль или город"
+    },
+    "empty": {
+      "en": "No match. Try 6K, XM or Seoul.",
+      "de": "Kein Treffer. Versuchen Sie 6K, XM oder Seoul.",
+      "ru": "Нет совпадений. Попробуйте 6K, XM или Seoul."
+    },
+    "diagram": {
+      "en": "Weave diagrams",
+      "de": "Bindungsbilder",
+      "ru": "Схемы плетений"
+    },
+    "draw": {
+      "en": "Each cell shows the upper bundle at a crossing. Trace a light bundle vertically. The third diagram illustrates irregular patches. These are schematic views, without scale.",
+      "de": "Jedes Feld zeigt das oben liegende Bündel. Ein helles Bündel senkrecht verfolgen. Die dritte Skizze zeigt unregelmäßige Bereiche. Schematisch, ohne Maßstab.",
+      "ru": "В каждой ячейке виден верхний жгут в месте пересечения. Проследите светлый жгут по вертикали. Третья схема показывает неравномерный рисунок. Схемы условные, без масштаба."
+    },
+    "plain": {
+      "en": "Plain weave",
+      "de": "Leinwand",
+      "ru": "Полотняное"
+    },
+    "diagonal": {
+      "en": "Twill",
+      "de": "Köper",
+      "ru": "Саржа"
+    },
+    "random": {
+      "en": "Forged carbon",
+      "de": "Forged Carbon",
+      "ru": "Кованый карбон"
+    },
+    "brief": {
+      "en": "Order worksheet",
+      "de": "Bestellblatt",
+      "ru": "Бланк заказа"
+    },
+    "vehicle": {
+      "en": "Vehicle, year and trim",
+      "de": "Fahrzeug, Baujahr und Ausstattung",
+      "ru": "Автомобиль, год и комплектация"
+    },
+    "part": {
+      "en": "Part and position",
+      "de": "Teil und Einbauort",
+      "ru": "Деталь и положение"
+    },
+    "material": {
+      "en": "Material and sample",
+      "de": "Material und Muster",
+      "ru": "Материал и образец"
+    },
+    "pattern": {
+      "en": "Pattern, scale and direction",
+      "de": "Struktur, Größe und Richtung",
+      "ru": "Рисунок, масштаб и направление"
+    },
+    "finish": {
+      "en": "Clear coat, paint and film",
+      "de": "Klarlack, Farbe und Folie",
+      "ru": "Лак, окраска и плёнка"
+    },
+    "mount": {
+      "en": "Mounting and original hardware",
+      "de": "Montage und Serienteile",
+      "ru": "Крепление и штатные элементы"
+    },
+    "open": {
+      "en": "Open questions",
+      "de": "Offene Fragen",
+      "ru": "Открытые вопросы"
+    },
+    "add": {
+      "en": "Add part",
+      "de": "Teil hinzufügen",
+      "ru": "Добавить деталь"
+    },
+    "save": {
+      "en": "Download text",
+      "de": "Text herunterladen",
+      "ru": "Скачать текст"
+    },
+    "print": {
+      "en": "Print worksheet",
+      "de": "Bestellblatt drucken",
+      "ru": "Распечатать бланк"
+    },
+    "privacy": {
+      "en": "Local draft for a quotation. Download before closing or reloading. The form sends no data and places no order.",
+      "de": "Lokaler Entwurf für eine Anfrage. Vor dem Schließen oder Neuladen herunterladen. Das Formular sendet keine Daten und löst keine Bestellung aus.",
+      "ru": "Локальный черновик для запроса цены. Скачайте до закрытия или обновления окна. Форма ничего не отправляет и не оформляет заказ."
+    },
+    "pending": {
+      "en": "To confirm",
+      "de": "Zu klären",
+      "ru": "Уточнить"
+    }
+  },
+  "chapters": {
+    "geometry": {
+      "related": [
+        "mounting",
+        "lights"
+      ],
+      "parts": [
+        "rd-402b00cde853",
+        "rd-c4a452891abc",
+        "rd-ae33512e6ac9"
+      ],
+      "sources": [
+        "process"
+      ],
+      "reports": {
+        "carbon-kit-for-emerald-bmw-x5m-lci-in-latvia": {
+          "en": "The X5 M LCI report lists a grille among the classic carbon components. Two grille positions appear in the catalogue. The report alone cannot choose between them.",
+          "de": "Der Bericht zum X5 M LCI nennt einen Grill in klassischem Carbon. Im Katalog gibt es zwei Einbauorte. Die Angabe im Bericht lässt die Zuordnung offen.",
+          "ru": "В отчёте о X5 M LCI среди деталей из классического карбона есть решётка. Каталог различает две позиции. По одному слову в отчёте выбрать между ними нельзя."
+        },
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "This G63 W465 has a lit front lip. The project list provides context for the front end. For the bonnet use its own listing, which explicitly excludes model year 2027 due to relocated hinges.",
+          "de": "Der G63 W465 trägt eine beleuchtete Frontlippe. Der Bericht beschreibt die Front. Für die Haube gilt die eigene Produktseite. Sie schließt Modelljahr 2027 wegen versetzter Scharniere aus.",
+          "ru": "У этого G63 W465 установлена передняя губа с подсветкой. Отчёт показывает исполнение передка. Для капота важна его собственная карточка. Из-за переноса петель она исключает 2027 модельный год."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Interface",
+            "Evidence to request",
+            "Why it matters"
+          ],
+          "de": [
+            "Anschluss",
+            "Benötigter Nachweis",
+            "Zweck"
+          ],
+          "ru": [
+            "Сопряжение",
+            "Что запросить",
+            "Зачем"
+          ]
+        },
+        {
+          "en": [
+            "Grille",
+            "Front view with camera and emblem",
+            "Distinguish main and lower openings"
+          ],
+          "de": [
+            "Grill",
+            "Frontansicht mit Kamera und Emblem",
+            "Hauptgrill und unteren Einsatz trennen"
+          ],
+          "ru": [
+            "Решётка",
+            "Вид спереди с камерой и эмблемой",
+            "Различить основной и нижний проёмы"
+          ]
+        },
+        {
+          "en": [
+            "Bonnet",
+            "Model year and hinge position",
+            "Check the attachment geometry"
+          ],
+          "de": [
+            "Motorhaube",
+            "Modelljahr und Scharnierposition",
+            "Anbindung prüfen"
+          ],
+          "ru": [
+            "Капот",
+            "Модельный год и положение петель",
+            "Проверить геометрию креплений"
+          ]
+        },
+        {
+          "en": [
+            "Adjacent trim",
+            "Oblique view across the joint",
+            "Locate the transition to the original panel"
+          ],
+          "de": [
+            "Zierleiste",
+            "Schrägansicht der Fuge",
+            "Übergang zum Serienteil bestimmen"
+          ],
+          "ru": [
+            "Накладка",
+            "Снимок стыка под углом",
+            "Увидеть переход к штатной панели"
+          ]
+        }
+      ],
+      "title": {
+        "en": "From scan to mould: where fit starts",
+        "de": "Vom Scan zur Form – wie Passung entsteht",
+        "ru": "От скана до матрицы. От чего зависит посадка"
+      },
+      "lead": {
+        "en": "Two cars can share a model name and have different interfaces. Start a carbon enquiry with the piece of the car that will touch the new part.",
+        "de": "Zwei Fahrzeuge mit gleichem Modellnamen können unterschiedliche Anschlüsse haben. Ausgangspunkt für die Anfrage ist die Stelle, an der das Carbonteil am Fahrzeug anliegt.",
+        "ru": "У двух машин одной модели могут отличаться точки крепления. Начните подбор с той части кузова, с которой будет сопрягаться новая деталь."
+      },
+      "heading": {
+        "en": "What the tooling captures",
+        "de": "Was die Form vorgibt",
+        "ru": "Что задаёт оснастка"
+      },
+      "first": {
+        "en": "Renegade Design describes scanning a specific generation in 3D. The designer uses the body contours and factory attachment points to define the part. A machined master represents the intended shape. The mould provides the surface against which the carbon is formed.",
+        "de": "Renegade Design beschreibt einen 3D-Scan der jeweiligen Fahrzeuggeneration. Karosserielinien und Serienaufnahmen bestimmen die Konstruktion. Das gefräste Urmodell bildet die gewünschte Geometrie ab. Die Form gibt der Carbonoberfläche beim Ablegen ihre Kontur.",
+        "ru": "Renegade Design описывает 3D-сканирование конкретного поколения автомобиля. Конструктор привязывает деталь к линиям кузова и заводским креплениям. При фрезеровке мастер-модели получают образец нужной формы. В матрице углеволокно принимает заданный контур."
+      },
+      "second": {
+        "en": "A pre-series trial fit checks the design against a car. An installer still needs to identify the bumper, original trim and any previous conversion on the customer's car. A good photograph shows both the opening and the surrounding edges.",
+        "de": "Die Anprobe vor Serienbeginn prüft die Konstruktion am Fahrzeug. Für das konkrete Auto bleiben Stoßfängerversion, Zierleisten und frühere Umbauten zu klären. Ein brauchbares Foto zeigt die Öffnung samt angrenzenden Kanten.",
+        "ru": "Примерка перед запуском серии позволяет проверить геометрию на автомобиле. Для конкретного заказа всё равно нужно уточнить бампер, заводские накладки и прежние переделки. На фотографии покажите проём вместе с соседними кромками."
+      },
+      "tip": {
+        "en": "Mark the mounting location on a photo and ask the seller to identify the part on that same image.",
+        "de": "Einbaustelle auf einem Foto markieren und das passende Teil auf demselben Bild bestätigen lassen.",
+        "ru": "Отметьте место на фото и попросите подтвердить нужную деталь прямо на этом снимке."
+      }
+    },
+    "production": {
+      "related": [
+        "geometry",
+        "forged"
+      ],
+      "parts": [
+        "rd-931a0370f317",
+        "rd-a0e8d9e9b609",
+        "rd-2103f76a4007"
+      ],
+      "sources": [
+        "process",
+        "prepreg"
+      ],
+      "reports": {
+        "croatias-bmw-xm-with-limited-3-10-body-kit": {
+          "en": "The XM report identifies classic 6K carbon including the bonnet. A layer count and cure cycle cannot be recovered from that description.",
+          "de": "Beim XM ist klassisches 6K-Carbon einschließlich Motorhaube dokumentiert. Lagenzahl und Härtezyklus bleiben offen.",
+          "ru": "Для XM указан классический карбон 6K, включая капот. Число слоёв и режим отверждения из этой записи определить нельзя."
+        },
+        "forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green": {
+          "en": "The M5 G90 report confirms manufacture and delivery of a forged carbon kit with a bonnet. The report stops at delivery. It supplies no installation record or moulding parameters.",
+          "de": "Für den M5 G90 sind Fertigung und Lieferung eines Forged-Carbon-Pakets mit Haube belegt. Der Bericht endet bei der Lieferung. Montage und Formparameter bleiben offen.",
+          "ru": "Для M5 G90 подтверждены производство и поставка обвеса из кованого карбона с капотом. На поставке отчёт заканчивается. Монтаж и параметры формования в нём не описаны."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Term",
+            "What it tells you",
+            "Still open"
+          ],
+          "de": [
+            "Begriff",
+            "Aussage",
+            "Offene Frage"
+          ],
+          "ru": [
+            "Термин",
+            "Что он описывает",
+            "Что ещё выяснить"
+          ]
+        },
+        {
+          "en": [
+            "Hand lay-up",
+            "How layers are placed",
+            "When resin is added"
+          ],
+          "de": [
+            "Handablage",
+            "Wie Lagen eingelegt werden",
+            "Wann das Harz eingebracht wird"
+          ],
+          "ru": [
+            "Ручная укладка",
+            "Как располагают слои",
+            "Когда вводят смолу"
+          ]
+        },
+        {
+          "en": [
+            "Prepreg",
+            "Pre-impregnated reinforcement",
+            "Specified cure route"
+          ],
+          "de": [
+            "Prepreg",
+            "Vorimprägnierte Verstärkung",
+            "Vorgesehenes Härteverfahren"
+          ],
+          "ru": [
+            "Препрег",
+            "Заранее пропитанное армирование",
+            "Режим отверждения"
+          ]
+        },
+        {
+          "en": [
+            "Autoclave",
+            "Equipment for heat and pressure",
+            "Actual lay-up for the part"
+          ],
+          "de": [
+            "Autoklav",
+            "Anlage für Wärme und Druck",
+            "Lagenaufbau des konkreten Teils"
+          ],
+          "ru": [
+            "Автоклав",
+            "Оборудование для нагрева под давлением",
+            "Состав слоёв конкретной детали"
+          ]
+        }
+      ],
+      "title": {
+        "en": "How a carbon panel takes shape",
+        "de": "Wie ein Carbonbauteil entsteht",
+        "ru": "Как производят карбоновую панель"
+      },
+      "lead": {
+        "en": "A carbon composite combines fibres with a resin matrix. The fabric pattern describes what can be seen at the surface. The sequence of layers and curing process determine how the panel is made.",
+        "de": "Ein Carbonverbund besteht aus Fasern und einer Harzmatrix. Das Gewebebild beschreibt die sichtbare Oberfläche. Lagenfolge und Aushärtung gehören zur Fertigung des Bauteils.",
+        "ru": "Углепластик состоит из волокон и связующей их полимерной матрицы. На поверхности виден рисунок ткани. Чтобы описать производство панели, нужны ещё схема укладки слоёв и способ отверждения."
+      },
+      "heading": {
+        "en": "Three questions about the workshop",
+        "de": "Drei Fragen zur Fertigung",
+        "ru": "Три вопроса к производству"
+      },
+      "first": {
+        "en": "For a woven panel, RNG describes placing several layers by hand and aligning the visible fabric. With a prepreg the resin is already in the reinforcement. In a wet lay-up the workshop adds resin to dry fabric. A technician can place either material by hand.",
+        "de": "Für Gewebeteile beschreibt RNG eine manuelle Ablage mehrerer Lagen mit ausgerichtetem Sichtgewebe. Beim Prepreg ist das Harz schon in der Verstärkung enthalten. Beim Nasslaminieren wird trockenes Gewebe mit Harz getränkt. Beides lässt sich von Hand ablegen.",
+        "ru": "Для тканой панели RNG описывает ручную укладку нескольких слоёв с выравниванием лицевого рисунка. В препреге волокна уже пропитаны связующим. При мокрой выклейке смолу наносят на сухую ткань. Оба материала можно укладывать вручную."
+      },
+      "second": {
+        "en": "Curing hardens the resin. RNG describes an autoclave route using heat and pressure. Prepreg systems also exist for curing outside an autoclave. After cure, RNG describes edge trimming, clear coating, wet sanding and polishing, followed by a trial fit before series production. Confirm the finishing sequence separately for matte work.",
+        "de": "Beim Aushärten verfestigt sich das Harz. RNG beschreibt ein Autoklavverfahren mit Wärme und Druck. Es gibt auch Prepreg-Systeme für die Aushärtung außerhalb des Autoklaven. RNG nennt danach Besäumen, Klarlack, Nassschliff, Politur und die Anprobe vor Serienbeginn. Bei Mattlack die Oberflächenbehandlung gesondert klären.",
+        "ru": "В ходе отверждения связующее твердеет. RNG описывает автоклавный процесс с нагревом и давлением. Существуют и препреги для отверждения вне автоклава. Далее RNG перечисляет обрезку кромок, нанесение лака, мокрую шлифовку, полировку и примерку до запуска серии. Для матового покрытия порядок финишных операций уточняют отдельно."
+      },
+      "tip": {
+        "en": "For a technical purchase, request a part-specific description of the reinforcement, cure route and delivered assembly. Compare weights only for equivalent assemblies.",
+        "de": "Bei technischen Vorgaben Verstärkung, Härteverfahren und Lieferumfang je Bauteil abfragen. Gewichte nur bei gleichem Lieferumfang vergleichen.",
+        "ru": "Если технология принципиальна, запросите для конкретной позиции тип армирования, способ отверждения и комплектность. Массу сравнивайте при одинаковом составе узлов."
+      }
+    },
+    "weave": {
+      "related": [
+        "tow",
+        "finishes"
+      ],
+      "parts": [
+        "rd-4f6fd8dffe62",
+        "rd-558caaa8d2ab",
+        "rd-250eefffe3ea",
+        "rd-49a954524ce5",
+        "rd-68470bd76751"
+      ],
+      "sources": [
+        "process",
+        "weave"
+      ],
+      "reports": {
+        "carbon-kit-for-mercedes-benz-s63-e-in-south-africa": {
+          "en": "RNG specifies classic 2×2 carbon on the S63. The lower spoiler belongs to that list. The upper spoiler was painted in body colour.",
+          "de": "RNG nennt klassisches 2×2-Carbon beim S63. Der untere Spoiler gehört zu dieser Liste. Der obere wurde in Wagenfarbe lackiert.",
+          "ru": "Для S63 прямо указано классическое плетение 2×2. В перечень входит нижний спойлер. Верхний окрасили в цвет кузова."
+        },
+        "carbon-kit-for-emerald-bmw-x5m-lci-in-latvia": {
+          "en": "The X5 M report specifies classic carbon across the kit. It leaves the repeat unspecified, so use a physical sample if the new splitter must match existing skirts.",
+          "de": "Beim X5 M nennt der Bericht klassisches Carbon ohne genauen Rapport. Soll ein neuer Splitter zu vorhandenen Schwellern passen, hilft ein Originalmuster.",
+          "ru": "Для X5 M указан классический карбон без уточнения переплетения. Если новый сплиттер должен совпасть с установленными порогами, понадобится образец."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "View",
+            "What to compare",
+            "Reference"
+          ],
+          "de": [
+            "Ansicht",
+            "Vergleich",
+            "Bezug"
+          ],
+          "ru": [
+            "Ракурс",
+            "Что сравнить",
+            "Ориентир"
+          ]
+        },
+        {
+          "en": [
+            "Close-up",
+            "Repeat and apparent scale",
+            "Ruler beside the sample"
+          ],
+          "de": [
+            "Nahaufnahme",
+            "Rapport und sichtbare Größe",
+            "Maßstab am Muster"
+          ],
+          "ru": [
+            "Крупный план",
+            "Повтор и видимый масштаб",
+            "Линейка рядом с образцом"
+          ]
+        },
+        {
+          "en": [
+            "Front view",
+            "Left and right direction",
+            "Centreline of the car"
+          ],
+          "de": [
+            "Frontansicht",
+            "Verlauf links und rechts",
+            "Fahrzeugmitte"
+          ],
+          "ru": [
+            "Вид спереди",
+            "Направление слева и справа",
+            "Ось автомобиля"
+          ]
+        },
+        {
+          "en": [
+            "Oblique view",
+            "Change at the radius",
+            "Edge and adjacent panel"
+          ],
+          "de": [
+            "Schrägansicht",
+            "Verlauf am Radius",
+            "Kante und Nachbarteil"
+          ],
+          "ru": [
+            "Вид под углом",
+            "Переход на изгибе",
+            "Кромка и соседняя панель"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Classic carbon: reading the weave",
+        "de": "Klassisches Carbon – das Gewebe lesen",
+        "ru": "Классический карбон. Как читать плетение"
+      },
+      "lead": {
+        "en": "Follow one bundle through a crossing, then look at the bundle beside it. In a 2×2 twill the repeated offset creates a diagonal that the eye follows across the car.",
+        "de": "Ein Bündel an den Kreuzungen verfolgen und dann das benachbarte betrachten. Beim 2×2-Köper erzeugt der wiederkehrende Versatz die sichtbare Diagonale.",
+        "ru": "Проследите за одним жгутом в точках пересечения, затем посмотрите на соседний. В сарже 2×2 повторяющийся сдвиг создаёт заметную диагональ."
+      },
+      "heading": {
+        "en": "How to approve a pair of panels",
+        "de": "Zwei Teile gemeinsam freigeben",
+        "ru": "Как согласовать пару деталей"
+      },
+      "first": {
+        "en": "In a plain weave, a bundle passes over one crossing bundle and under the next. In 2×2 twill it travels over two and under two. Neighbouring rows shift by one. A curved panel can make that diagonal change direction in a photograph.",
+        "de": "Bei Leinwandbindung läuft ein Bündel abwechselnd über und unter jeweils einem Querbündel. Beim 2×2-Köper verläuft es über zwei und unter zwei. Die nächste Reihe ist um eins versetzt. Auf gewölbten Flächen kann sich die Diagonale im Foto optisch drehen.",
+        "ru": "В полотняном плетении жгут проходит над одним поперечным жгутом и под следующим. В сарже 2×2 он идёт над двумя и под двумя. Соседний ряд смещён на один жгут. На выпуклой поверхности диагональ на фотографии может визуально менять направление."
+      },
+      "second": {
+        "en": "Two mirror caps can share the same fabric and still look different as a pair. Decide whether both diagonals should lean the same way when viewed from the front or mirror one another about the vehicle centreline. Mark the preferred direction with arrows.",
+        "de": "Zwei Spiegelkappen aus demselben Gewebe können am Fahrzeug unterschiedlich wirken. Sollen beide Diagonalen von vorn in dieselbe Richtung laufen oder sich an der Fahrzeugmitte spiegeln? Die gewünschte Richtung mit Pfeilen einzeichnen.",
+        "ru": "Две крышки зеркал из одной ткани могут по-разному смотреться на машине. Решите, должны ли диагонали при взгляде спереди идти в одну сторону или зеркально расходиться от оси автомобиля. Покажите выбор стрелками."
+      },
+      "tip": {
+        "en": "Agree the viewing direction before approving a weave photograph. Reversing the camera view can reverse the apparent diagonal.",
+        "de": "Blickrichtung vor der Freigabe festlegen. Ein gespiegeltes Foto kehrt die Diagonale um.",
+        "ru": "Укажите точку съёмки до согласования рисунка. Зеркально отражённый снимок меняет наклон диагонали."
+      }
+    },
+    "forged": {
+      "related": [
+        "weave",
+        "finishes"
+      ],
+      "parts": [
+        "rd-21c14dc4d853",
+        "rd-499c0a2d3fa2",
+        "rd-cb3bd39b85fa",
+        "rd-f65de4ca341d",
+        "rd-5a39b55d4c43",
+        "rd-931a0370f317"
+      ],
+      "sources": [
+        "process",
+        "forged"
+      ],
+      "reports": {
+        "south-korean-cybertruck-transformed-by-rng-design": {
+          "en": "For the Cybertruck, RNG selected an especially large pattern. The build includes both wide arches and mirror caps. The report gives a visual description without a fragment length in millimetres.",
+          "de": "Beim Cybertruck wählte RNG eine besonders große Struktur. Verbreiterungen und Spiegelkappen gehören zum Umbau. Der Bericht nennt keine Fragmentlänge in Millimetern.",
+          "ru": "Для Cybertruck выбрали особенно крупный рисунок. В проект входят расширители арок и крышки зеркал. В отчёте масштаб описан визуально, длина фрагментов в миллиметрах не приведена."
+        },
+        "chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles": {
+          "en": "The M5 G90 installation includes the bonnet, front lip, diffuser, spoiler and grille details in forged carbon. The Seoul pattern size cannot be assumed for this BMW.",
+          "de": "Beim M5 G90 sind Haube, Frontlippe, Diffusor, Spoiler und Grilldetails in Forged Carbon dokumentiert. Die Strukturgröße des Fahrzeugs aus Seoul bleibt eine eigene Spezifikation.",
+          "ru": "На M5 G90 установлены капот, передняя губа, диффузор, спойлер и элементы решётки из кованого карбона. Размер рисунка с машины из Сеула для этого BMW не подтверждён."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Decision",
+            "Woven carbon",
+            "Forged carbon"
+          ],
+          "de": [
+            "Entscheidung",
+            "Gewebecarbon",
+            "Forged Carbon"
+          ],
+          "ru": [
+            "Критерий",
+            "Тканый карбон",
+            "Кованый карбон"
+          ]
+        },
+        {
+          "en": [
+            "Visual reference",
+            "Repeat and direction",
+            "Patch scale and contrast"
+          ],
+          "de": [
+            "Optische Referenz",
+            "Rapport und Richtung",
+            "Feldgröße und Kontrast"
+          ],
+          "ru": [
+            "Визуальный ориентир",
+            "Раппорт и направление",
+            "Размер и контраст фрагментов"
+          ]
+        },
+        {
+          "en": [
+            "Across a joint",
+            "Compare diagonals",
+            "Compare the overall distribution"
+          ],
+          "de": [
+            "An der Fuge",
+            "Diagonalen vergleichen",
+            "Verteilung insgesamt vergleichen"
+          ],
+          "ru": [
+            "На стыке",
+            "Сравнить диагонали",
+            "Оценить общую равномерность рисунка"
+          ]
+        },
+        {
+          "en": [
+            "Replacement",
+            "Retain the weave sample",
+            "Retain a sample of the accepted variation"
+          ],
+          "de": [
+            "Ersatz",
+            "Gewebemuster aufheben",
+            "Muster der akzeptierten Streuung aufheben"
+          ],
+          "ru": [
+            "При замене",
+            "Сохранить образец ткани",
+            "Сохранить образец допустимого разброса"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Forged carbon and the scale of the pattern",
+        "de": "Forged Carbon und die Größe der Struktur",
+        "ru": "Кованый карбон и масштаб рисунка"
+      },
+      "lead": {
+        "en": "Forged carbon has a field of irregular fibre bundles. The practical choice is how large and contrasted those regions should look on each component.",
+        "de": "Forged Carbon zeigt unregelmäßig verteilte Faserbündel. Entscheidend für die Optik sind Größe und Kontrast dieser Bereiche auf dem jeweiligen Teil.",
+        "ru": "У кованого карбона видны участки с разным направлением рубленых жгутов. При заказе стоит согласовать размер и контраст этих участков на каждой детали."
+      },
+      "heading": {
+        "en": "Why the sample matters",
+        "de": "Warum das Muster zählt",
+        "ru": "Зачем нужен образец"
+      },
+      "first": {
+        "en": "RNG describes chopped reinforcement and resin consolidated under pressure in a heated mould. Adjacent bundles reflect light in different directions. The resulting mottled field has no regular over-under repeat. A continuous diagonal is therefore the wrong acceptance criterion for this finish.",
+        "de": "RNG beschreibt geschnittene Faserbündel und Harz, die in einer beheizten Form unter Druck verdichtet werden. Benachbarte Bündel reflektieren Licht unterschiedlich. Die marmorierte Fläche hat keinen regelmäßigen Bindungsrapport. Eine durchlaufende Diagonale eignet sich hier nicht als Abnahmekriterium.",
+        "ru": "RNG описывает прессование рубленого волокна со смолой в нагретой форме. Соседние жгуты отражают свет в разных направлениях. Мраморный рисунок не имеет регулярного переплетения. Проверять такую поверхность по непрерывности диагонали бессмысленно."
+      },
+      "second": {
+        "en": "A small insert can show only a handful of patches where a wide arch shows many. Ask for a representative sample against both outlines. Mechanical test results for a particular moulded specimen depend on geometry and loading. They do not give a strength ranking for a finished bonnet and a woven alternative.",
+        "de": "Auf einem kleinen Einsatz sind womöglich nur wenige Felder sichtbar, auf einer breiten Radlaufverbreiterung viele. Ein Muster an beide Umrisse halten. Prüfergebnisse eines Formteils hängen von Geometrie und Belastung ab. Daraus folgt keine Festigkeitsrangfolge für zwei fertige Hauben.",
+        "ru": "На небольшой вставке могут поместиться всего несколько фрагментов, на расширителе арки их будет много. Приложите образец к контурам обеих деталей. Результат испытания формованного образца зависит от геометрии и нагрузки. По нему нельзя ранжировать прочность двух готовых капотов."
+      },
+      "tip": {
+        "en": "Photograph the approved sample beside the smallest and largest visible areas under the same lighting.",
+        "de": "Freigegebenes Muster an der kleinsten und größten Sichtfläche bei gleichem Licht fotografieren.",
+        "ru": "Снимите утверждённый образец рядом с самой узкой и самой широкой видимой поверхностью при одинаковом освещении."
+      }
+    },
+    "tow": {
+      "related": [
+        "weave",
+        "production"
+      ],
+      "parts": [
+        "rd-2103f76a4007",
+        "rd-ce77947274fc",
+        "rd-f26bf847537d",
+        "rd-4f6fd8dffe62"
+      ],
+      "sources": [
+        "tow",
+        "weave",
+        "twill"
+      ],
+      "reports": {
+        "mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials": {
+          "en": "Berlin’s GLE V167 has a classic 6K package. The matte khaki vinyl is a separate body treatment. The report does not assign a clear-coat sheen to the carbon.",
+          "de": "Der GLE V167 in Berlin hat ein klassisches 6K-Paket. Die matt-khakifarbene Folie gehört zur Karosserie. Der Glanzgrad des Carbonklarlacks bleibt offen.",
+          "ru": "На GLE V167 в Берлине установлен обвес из классического карбона 6K. Матовая плёнка хаки относится к кузову. Степень блеска лака на карбоне в отчёте не указана."
+        },
+        "croatias-bmw-xm-with-limited-3-10-body-kit": {
+          "en": "The XM bonnet in Split is another documented 6K example. Satin Grey refers to the wheels. Keep that colour out of the bonnet specification.",
+          "de": "Die XM-Haube in Split ist ein weiteres 6K-Beispiel. Satin Grey bezieht sich auf die Räder. Für die Haube ist diese Farbangabe nicht belegt.",
+          "ru": "Ещё один пример 6K — капот XM в Сплите. Оттенок Satin Grey относится к дискам. В спецификацию капота его переносить нельзя."
+        },
+        "carbon-kit-for-mercedes-benz-s63-e-in-south-africa": {
+          "en": "The S63 report identifies 2×2 without a tow count. A comparison with Berlin requires the missing field on both sides.",
+          "de": "Beim S63 ist 2×2 ohne Filamentzahl angegeben. Für den Vergleich mit Berlin fehlen auf beiden Seiten unterschiedliche Angaben.",
+          "ru": "Для S63 известно плетение 2×2 без размера жгута. Для точного сравнения с Берлином в каждом отчёте не хватает своего параметра."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Label",
+            "Describes",
+            "Does not determine"
+          ],
+          "de": [
+            "Angabe",
+            "Beschreibt",
+            "Lässt offen"
+          ],
+          "ru": [
+            "Маркировка",
+            "Что обозначает",
+            "Чего не определяет"
+          ]
+        },
+        {
+          "en": [
+            "3K / 6K",
+            "About 3,000 / 6,000 filaments per tow",
+            "Number of plies"
+          ],
+          "de": [
+            "3K / 6K",
+            "Etwa 3.000 / 6.000 Filamente je Bündel",
+            "Lagenzahl"
+          ],
+          "ru": [
+            "3K / 6K",
+            "Около 3 000 / 6 000 волокон в жгуте",
+            "Количество слоёв"
+          ]
+        },
+        {
+          "en": [
+            "2×2",
+            "Twill repeat",
+            "Tow size"
+          ],
+          "de": [
+            "2×2",
+            "Köperbindung",
+            "Bündelgröße"
+          ],
+          "ru": [
+            "2×2",
+            "Переплетение саржи",
+            "Размер жгута"
+          ]
+        },
+        {
+          "en": [
+            "240 g/m²",
+            "Fabric mass per area in this example",
+            "Finished part weight"
+          ],
+          "de": [
+            "240 g/m²",
+            "Flächengewicht dieses Beispielgewebes",
+            "Gewicht des Bauteils"
+          ],
+          "ru": [
+            "240 г/м²",
+            "Поверхностная плотность ткани в примере",
+            "Массу детали"
+          ]
+        }
+      ],
+      "title": {
+        "en": "What do 3K, 6K and 2×2 actually specify?",
+        "de": "Was bedeuten 3K, 6K und 2×2?",
+        "ru": "Что означают 3K, 6K и 2×2"
+      },
+      "lead": {
+        "en": "A 6K tow contains about 6,000 individual filaments. A 2×2 twill describes how bundles cross. Both terms can appear on one fabric specification.",
+        "de": "Ein 6K-Roving enthält rund 6.000 Einzelfilamente. 2×2-Köper beschreibt die Bindung der Bündel. Beide Angaben können im selben Datenblatt stehen.",
+        "ru": "В жгуте 6K около 6 000 элементарных волокон. Саржа 2×2 описывает порядок пересечения жгутов. Оба обозначения могут стоять в спецификации одной ткани."
+      },
+      "heading": {
+        "en": "Read the fabric description one field at a time",
+        "de": "Gewebeangaben einzeln lesen",
+        "ru": "Как прочитать обозначение ткани"
+      },
+      "first": {
+        "en": "A filament is a single fibre. A tow is a bundle of filaments. Toray uses the number of filaments to distinguish tow sizes. A supplier can spread a tow over a different width, so counting apparent squares in a photograph is a poor way to identify it.",
+        "de": "Ein Filament ist eine einzelne Faser. Ein Roving bündelt viele Filamente. Toray unterscheidet die Bündel nach der Filamentzahl. Je nach Spreizung variiert die sichtbare Breite. Kästchen auf einem Foto zu zählen ist deshalb unzuverlässig.",
+        "ru": "Филамент — отдельное волокно. Множество таких волокон образует жгут. Toray различает жгуты по числу филаментов. Один и тот же жгут можно расправить на разную ширину, поэтому подсчёт видимых клеток на фото даёт ненадёжный результат."
+      },
+      "second": {
+        "en": "A useful reference outside the RNG catalogue is a cloth listed by Easy Composites as 3K, 2×2 twill and 240 g/m². These are three independent descriptors. The last measures the mass of one square metre of that fabric before the rest of the panel is built.",
+        "de": "Ein Beispiel außerhalb des RNG-Katalogs ist das Gewebe von Easy Composites mit 3K, 2×2-Köper und 240 g/m². Die letzte Angabe ist die Masse eines Quadratmeters dieses Gewebes vor dem Aufbau des Bauteils.",
+        "ru": "Для примера вне каталога RNG у Easy Composites есть ткань с маркировкой 3K, саржа 2×2, 240 г/м². Последнее число показывает массу квадратного метра этой ткани до изготовления панели. Для готовой детали этого числа недостаточно."
+      },
+      "tip": {
+        "en": "Ask for a fabric code or approved swatch if the tow size and weave must both match an existing part.",
+        "de": "Bei genauer Übereinstimmung von Bündelgröße und Bindung Gewebecode oder freigegebenes Muster anfordern.",
+        "ru": "Для точного совпадения размера жгута и плетения запросите код ткани или согласованный образец."
+      }
+    },
+    "finishes": {
+      "related": [
+        "paint",
+        "care"
+      ],
+      "parts": [
+        "rd-f1738376427e",
+        "rd-931a0370f317",
+        "rd-a9873729b61b"
+      ],
+      "sources": [
+        "process",
+        "matte"
+      ],
+      "reports": {
+        "mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior": {
+          "en": "The G63 W463 project uses matte forged carbon inside and out. Matte names the appearance, forged identifies the carbon pattern. The report does not identify a lacquer brand.",
+          "de": "Der G63 W463 kombiniert innen und außen mattes Forged Carbon. Matt beschreibt die Oberfläche, Forged die Carbonstruktur. Eine Lackmarke ist nicht genannt.",
+          "ru": "У G63 W463 снаружи и в салоне применён матовый кованый карбон. Матовый описывает поверхность, кованый — структуру материала. Бренд лака в отчёте не указан."
+        },
+        "chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles": {
+          "en": "The Los Angeles M5 is also forged carbon. Matching its pattern to Brussels still leaves the sheen to be specified. On the Taycan lip listed below, carbon and gloss black appear in separate fields. Request a photo of the actual finish.",
+          "de": "Auch der M5 in Los Angeles trägt Forged Carbon. Der Glanzgrad ist separat zu klären. Bei der unten verlinkten Taycan-Lippe stehen Carbon und Schwarz glänzend in verschiedenen Feldern. Ein Foto der tatsächlichen Ausführung anfordern.",
+          "ru": "M5 в Лос-Анджелесе тоже выполнен в кованом карбоне. Блеск нужно согласовать отдельно. Для губы Taycan ниже в разных полях указаны карбон и чёрный глянец. Запросите фото выбранного исполнения."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Finish",
+            "Check on the sample",
+            "Keep on file"
+          ],
+          "de": [
+            "Oberfläche",
+            "Am Muster prüfen",
+            "Dokumentieren"
+          ],
+          "ru": [
+            "Отделка",
+            "Что проверить на образце",
+            "Что сохранить"
+          ]
+        },
+        {
+          "en": [
+            "Clear gloss",
+            "Reflection across a curved edge",
+            "Approved gloss reference"
+          ],
+          "de": [
+            "Klarlack glänzend",
+            "Spiegelung am Radius",
+            "Glanzmuster"
+          ],
+          "ru": [
+            "Прозрачный глянец",
+            "Отражение на изгибе",
+            "Эталон блеска"
+          ]
+        },
+        {
+          "en": [
+            "Clear matte",
+            "Even sheen in grazing light",
+            "Matte care instructions"
+          ],
+          "de": [
+            "Klarlack matt",
+            "Gleichmäßigkeit im Streiflicht",
+            "Pflegehinweise für Mattlack"
+          ],
+          "ru": [
+            "Прозрачный матовый лак",
+            "Однородность в скользящем свете",
+            "Правила ухода за матовым покрытием"
+          ]
+        },
+        {
+          "en": [
+            "Colour coat",
+            "Where the pattern disappears",
+            "Marked paint boundary"
+          ],
+          "de": [
+            "Farblack",
+            "Wo das Gewebe verdeckt wird",
+            "Markierte Lackgrenze"
+          ],
+          "ru": [
+            "Цветная окраска",
+            "Где скрывается рисунок",
+            "Разметку границы окраски"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Clear coats: gloss, matte and visible carbon",
+        "de": "Klarlack – Glanz, Matt und Sichtcarbon",
+        "ru": "Лаки. Глянец, матовая поверхность и видимый карбон"
+      },
+      "lead": {
+        "en": "A dark panel can show a strong reflection while hiding its fibres. Specify the visibility of the carbon, the colour and the sheen as separate fields.",
+        "de": "Eine dunkle Fläche kann stark spiegeln und dabei die Fasern verdecken. Sichtbarkeit des Carbons, Farbe und Glanzgrad getrennt festlegen.",
+        "ru": "Тёмная панель может ярко отражать свет и при этом скрывать волокна. Запишите отдельно видимость рисунка, цвет и степень блеска."
+      },
+      "heading": {
+        "en": "What the clear coat does",
+        "de": "Aufgabe des Klarlacks",
+        "ru": "Задача прозрачного лака"
+      },
+      "first": {
+        "en": "RNG describes a UV-stable clear coat on exposed carbon. The outer coating takes the first contact with washing tools and the environment. A glossy surface gives sharp reflections. A matte finish softens them. Either can leave the reinforcement visible.",
+        "de": "RNG beschreibt UV-beständigen Klarlack auf Sichtcarbon. Diese äußere Schicht kommt zuerst mit Waschutensilien und Umwelteinflüssen in Kontakt. Glanz erzeugt scharfe Spiegelungen, Matt streut sie. Bei beiden kann die Faserstruktur sichtbar bleiben.",
+        "ru": "Для открытого рисунка RNG описывает УФ-стойкий прозрачный лак. При мойке именно наружный слой первым контактирует с инвентарём. На глянце видны чёткие отражения, на матовой поверхности они рассеяны. В обоих случаях рисунок может оставаться видимым."
+      },
+      "second": {
+        "en": "Compare two samples in diffuse daylight and again at a low angle to the light. The first view shows colour and coverage. The second makes differences in sheen easier to see. If the order requires a measured gloss level, agree on the measurement method and acceptance range with the finisher.",
+        "de": "Zwei Muster erst bei diffusem Tageslicht und dann im Streiflicht vergleichen. So werden zunächst Farbe und Deckung, danach Unterschiede im Glanz sichtbar. Bei messbaren Glanzvorgaben Verfahren und Toleranz mit dem Lackierbetrieb festlegen.",
+        "ru": "Сравните образцы при рассеянном дневном свете, затем в скользящем свете. Первый ракурс помогает оценить цвет и укрывистость, второй выявляет разницу в блеске. Если нужен числовой показатель, согласуйте с маляром метод измерения и допуск."
+      },
+      "tip": {
+        "en": "Keep a labelled sample for future replacement parts. A phone photograph with automatic exposure is a useful record but a weak gloss standard.",
+        "de": "Beschriftetes Muster für Ersatzteile aufbewahren. Automatisch belichtete Handyfotos eignen sich nur bedingt als Glanzreferenz.",
+        "ru": "Сохраните подписанный образец для будущих замен. Фото с автоматической экспозицией помогает вспомнить деталь, но плохо передаёт точную степень блеска."
+      }
+    },
+    "paint": {
+      "related": [
+        "finishes",
+        "specification"
+      ],
+      "parts": [
+        "rd-558caaa8d2ab",
+        "rd-250eefffe3ea",
+        "rd-a0e8d9e9b609",
+        "rd-68470bd76751",
+        "rd-b81bdcad5789"
+      ],
+      "sources": [
+        "process",
+        "care"
+      ],
+      "reports": {
+        "carbon-kit-for-mercedes-benz-s63-e-in-south-africa": {
+          "en": "The upper S63 spoiler was painted in body colour. The report lists the lower spoiler in the classic carbon package. It does not give the substrate of the painted upper piece.",
+          "de": "Der obere S63-Spoiler wurde in Wagenfarbe lackiert. Der untere steht im klassischen Carbonpaket. Der Werkstoff des lackierten oberen Teils bleibt offen.",
+          "ru": "Верхний спойлер S63 окрасили в цвет кузова. Нижний указан в составе классического карбонового комплекта. Материал окрашенного верхнего элемента отдельно не раскрыт."
+        },
+        "combined-body-kit-for-bmw-x5m-lci-in-chicago": {
+          "en": "On the X5 M, the bonnet and mirror covers are carbon. The front splitter and side skirts are gloss black. Keep separate lines for each when ordering a replacement.",
+          "de": "Beim X5 M sind Haube und Spiegelkappen aus Carbon, Frontsplitter und Schweller schwarz glänzend. Für Ersatzteile je eine eigene Position führen.",
+          "ru": "У X5 M капот и накладки зеркал карбоновые. Сплиттер и пороги выполнены в чёрном глянце. Для замены запишите каждую позицию отдельной строкой."
+        },
+        "matt-blue-bmw-xm-with-gloss-black-kit-from-dubai": {
+          "en": "The XM report pairs a gloss black kit with matte PPF on the vehicle. It does not map film coverage by component or prove a matte clear coat on the kit.",
+          "de": "Beim XM stehen ein schwarz glänzendes Kit und matte PPF im Bericht. Die Folienflächen je Teil und ein matter Klarlack auf dem Kit sind nicht belegt.",
+          "ru": "В отчёте XM вместе упомянуты чёрный глянцевый обвес и матовая PPF. Карты оклейки по деталям и подтверждения матового лака на обвесе нет."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Drawing layer",
+            "Record",
+            "Example of a missing detail"
+          ],
+          "de": [
+            "Zeichnungsebene",
+            "Eintragen",
+            "Beispiel für eine offene Frage"
+          ],
+          "ru": [
+            "Слой разметки",
+            "Что записать",
+            "Пример уточнения"
+          ]
+        },
+        {
+          "en": [
+            "Base part",
+            "Component and material",
+            "Which spoiler position?"
+          ],
+          "de": [
+            "Grundteil",
+            "Bauteil und Werkstoff",
+            "Welcher Spoiler?"
+          ],
+          "ru": [
+            "Основа",
+            "Деталь и материал",
+            "Какой именно спойлер?"
+          ]
+        },
+        {
+          "en": [
+            "Paint",
+            "Code and exposed areas",
+            "Where does the line turn?"
+          ],
+          "de": [
+            "Lack",
+            "Code und Sichtbereiche",
+            "Wo verläuft die Linie am Radius?"
+          ],
+          "ru": [
+            "Краска",
+            "Код и видимые зоны",
+            "Где поворот линии?"
+          ]
+        },
+        {
+          "en": [
+            "Film",
+            "Product and coverage",
+            "Which faces are wrapped?"
+          ],
+          "de": [
+            "Folie",
+            "Produkt und Abdeckung",
+            "Welche Flächen werden foliert?"
+          ],
+          "ru": [
+            "Плёнка",
+            "Продукт и площадь покрытия",
+            "Какие стороны оклеить?"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Paint, exposed edges and protective film",
+        "de": "Lack, sichtbare Kanten und Schutzfolie",
+        "ru": "Окраска, открытые кромки и защитная плёнка"
+      },
+      "lead": {
+        "en": "Plan each visible zone separately. A vehicle can combine clear-coated carbon, body-colour parts, gloss black trim and matte paint protection film (PPF).",
+        "de": "Jede Sichtfläche einzeln planen. Sichtcarbon unter Klarlack, Teile in Wagenfarbe, schwarz glänzende Blenden und matte Lackschutzfolie (PPF) können an einem Fahrzeug zusammentreffen.",
+        "ru": "Разметьте каждую видимую зону. На одной машине могут сочетаться карбон под прозрачным лаком, элементы в цвет кузова, чёрный глянец и матовая защитная плёнка PPF."
+      },
+      "heading": {
+        "en": "Describe the boundary in a way a painter can use",
+        "de": "Die Lackgrenze für den Betrieb festlegen",
+        "ru": "Как передать маляру границу окраски"
+      },
+      "first": {
+        "en": "RNG offers body-colour paint with an exposed carbon edge. On a curved lip, an instruction such as “leave a thin line” admits several interpretations. Mark the start, the return around the corner and the end on a photograph of the actual part.",
+        "de": "RNG bietet Wagenfarbe mit sichtbarer Carbonkante an. Bei einer gewölbten Lippe ist „einen schmalen Streifen lassen“ mehrdeutig. Anfang, Verlauf um die Ecke und Ende am Foto des konkreten Teils markieren.",
+        "ru": "RNG предлагает окраску в цвет кузова с открытой карбоновой кромкой. На изогнутой губе просьбу оставить узкую полосу можно понять по-разному. Отметьте начало, огибание угла и конец линии на фотографии самой детали."
+      },
+      "second": {
+        "en": "Specify the colour code and approve the transition beside the car. If film is planned, ask for a second sample with the proposed film applied. The final reflection can change. Mark which edges the film specialist should inspect before accepting the job.",
+        "de": "Farbcode angeben und Übergang am Auto freigeben. Bei geplanter Folierung ein zweites Muster mit der vorgesehenen Folie anfordern. Die Spiegelung kann sich ändern. Zu prüfende Kanten für den Folierbetrieb kennzeichnen.",
+        "ru": "Укажите код цвета и согласуйте переход у автомобиля. Если предусмотрена оклейка, запросите второй образец с выбранной плёнкой. Характер отражения может измениться. Отметьте кромки, которые оклейщик должен осмотреть до начала работ."
+      },
+      "tip": {
+        "en": "Approve a marked photograph and keep separate unwrapped and wrapped samples where film affects the decision.",
+        "de": "Markiertes Foto freigeben und bei relevanter Folierung Muster mit und ohne Folie aufbewahren.",
+        "ru": "Согласуйте фото с разметкой. Если плёнка влияет на выбор, сохраните образцы с ней и без неё."
+      }
+    },
+    "panels": {
+      "related": [
+        "mounting",
+        "geometry"
+      ],
+      "parts": [
+        "rd-eca60dd67514",
+        "rd-07736a7a788c",
+        "rd-2103f76a4007",
+        "rd-7f047bf58ba6"
+      ],
+      "sources": [
+        "process"
+      ],
+      "reports": {
+        "ferrari-purosangue-with-full-carbon-body-kit-in-miami": {
+          "en": "The Miami Purosangue report lists a bonnet with the carbon kit. It gives no component weight or list of items transferred from the factory panel.",
+          "de": "Beim Purosangue in Miami wird eine Haube mit dem Carbonkit genannt. Einzelgewicht und zu übernehmende Teile bleiben offen.",
+          "ru": "В отчёте о Purosangue в Майами вместе с карбоновым комплектом указан капот. Его масса и перечень переносимых элементов не приведены."
+        },
+        "1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design": {
+          "en": "The Riyadh installation lists bonnet side inserts. A bonnet is offered separately in the text. Counting it as installed would turn an option into a documented component.",
+          "de": "In Riad sind seitliche Haubeneinsätze montiert. Eine Haube wird separat angeboten. Im Einbauumfang zählen daher nur die Einsätze.",
+          "ru": "В Эр-Рияде установлены боковые вставки капота. Сам капот в тексте предлагается как дополнительная опция. В перечень установленных элементов входят вставки."
+        },
+        "bmw-xm-gloss-black-kit-for-hollywood-hills-boys": {
+          "en": "The gloss black XM build lists a bonnet cover. Use it to compare coverage, then specify the material independently.",
+          "de": "Beim schwarz glänzenden XM ist ein Haubenaufsatz genannt. Er dient als Beispiel für die abgedeckte Fläche. Das Material separat festlegen.",
+          "ru": "У глянцевого чёрного XM указана накладка капота. По проекту можно сравнить площадь покрытия. Материал согласуйте отдельно."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Order line",
+            "First question",
+            "Evidence before fitting"
+          ],
+          "de": [
+            "Position",
+            "Erste Frage",
+            "Nachweis vor Montage"
+          ],
+          "ru": [
+            "Позиция",
+            "Первый вопрос",
+            "Что сверить до установки"
+          ]
+        },
+        {
+          "en": [
+            "Bonnet",
+            "Which fittings transfer?",
+            "Underside drawing"
+          ],
+          "de": [
+            "Haube",
+            "Welche Anbauteile werden übernommen?",
+            "Zeichnung der Unterseite"
+          ],
+          "ru": [
+            "Капот",
+            "Что переносится?",
+            "Схема обратной стороны"
+          ]
+        },
+        {
+          "en": [
+            "Cover",
+            "Does the original stay?",
+            "Perimeter and fixing specification"
+          ],
+          "de": [
+            "Aufsatz",
+            "Bleibt die Originalhaube?",
+            "Kontur und Befestigungsvorgabe"
+          ],
+          "ru": [
+            "Накладка",
+            "Остаётся ли оригинал?",
+            "Контур и схема фиксации"
+          ]
+        },
+        {
+          "en": [
+            "Side inserts",
+            "Which sides are included?",
+            "Marked pair and location"
+          ],
+          "de": [
+            "Seiteneinsätze",
+            "Welche Seiten sind enthalten?",
+            "Markierung von Paar und Einbauort"
+          ],
+          "ru": [
+            "Боковые вставки",
+            "Какие стороны входят?",
+            "Разметка пары и места установки"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Bonnet, cover or side inserts?",
+        "de": "Motorhaube, Aufsatz oder seitliche Einsätze?",
+        "ru": "Капот, накладка или боковые вставки?"
+      },
+      "lead": {
+        "en": "Decide whether the factory bonnet should remain before choosing the carbon pattern. Similar photographs can show three different orders.",
+        "de": "Vor der Wahl der Carbonstruktur klären, ob die Serienhaube bleiben soll. Ähnliche Fotos können drei verschiedene Bestellungen zeigen.",
+        "ru": "До выбора рисунка решите, должен ли остаться штатный капот. За похожими фотографиями могут стоять три разных заказа."
+      },
+      "heading": {
+        "en": "Read the noun in the parts list",
+        "de": "Die genaue Teilebezeichnung lesen",
+        "ru": "Как читать состав комплекта"
+      },
+      "first": {
+        "en": "A replacement bonnet becomes the opening panel. Its hinges, latch and ancillary fittings need a transfer plan. A cover sits over an existing panel. The installer must check its perimeter and opening clearance. Local inserts address a smaller area and may be supplied independently.",
+        "de": "Eine Austauschhaube wird selbst zum beweglichen Karosserieteil. Scharniere, Schloss und Anbauteile erfordern einen Übernahmeplan. Ein Aufsatz sitzt auf der vorhandenen Haube. Umfang und Freigang sind zu prüfen. Lokale Einsätze decken einen kleineren Bereich ab und können separat angeboten werden.",
+        "ru": "При замене капота новая панель открывается на петлях. Нужно уточнить перенос петель, замка и навесных элементов. Накладка располагается на существующей панели. Важны её периметр и зазоры при открывании. Отдельные вставки занимают меньшую зону и могут поставляться самостоятельно."
+      },
+      "second": {
+        "en": "BMW XM has separate listings for a carbon bonnet and a carbon cover. On the Zeekr 8X cover page, RNG explicitly says that the original bonnet stays in place. Apply that statement to the listed 8X cover. Request the corresponding drawing for the XM.",
+        "de": "Beim BMW XM sind Carbonhaube und Carbonaufsatz separat gelistet. Für den Zeekr 8X bestätigt RNG ausdrücklich den Verbleib der Originalhaube. Diese Aussage gehört zur 8X-Abdeckung. Für den XM die zugehörige Zeichnung anfordern.",
+        "ru": "У BMW XM отдельные карточки для карбонового капота и накладки. На странице накладки Zeekr 8X прямо сказано, что исходный капот остаётся на месте. Это подтверждение относится к 8X. Для XM запросите схему своей позиции."
+      },
+      "tip": {
+        "en": "Write “original bonnet retained” or “bonnet replaced” in the quotation and list the hardware supplied.",
+        "de": "Im Angebot „Serienhaube bleibt“ oder „Haube wird ersetzt“ vermerken und mitgelieferte Beschläge auflisten.",
+        "ru": "Внесите в предложение «штатный капот остаётся» или «капот заменяется» и перечислите комплект креплений."
+      }
+    },
+    "mounting": {
+      "related": [
+        "panels",
+        "lights"
+      ],
+      "parts": [
+        "rd-16f85f90c610",
+        "rd-17a220e9fe36",
+        "rd-7f047bf58ba6",
+        "rd-bd9cea1fcce4",
+        "rd-cb1e2e41477c",
+        "rd-9f8148e2cf04"
+      ],
+      "sources": [
+        "process"
+      ],
+      "reports": {
+        "first-zeekr-9x-by-rng-design": {
+          "en": "The Warsaw car is a Zeekr 9X in gloss black. Door panels there accommodate retractable steps. That example shows why movement matters. The 8X mounting descriptions above come exclusively from 8X listings.",
+          "de": "In Warschau steht ein schwarz glänzender Zeekr 9X. Die Türaufsätze berücksichtigen ausfahrbare Trittbretter. Das erklärt die Bewegungsprüfung. Die Montageangaben für den 8X stammen ausschließlich aus den Produktseiten des 8X.",
+          "ru": "В Варшаве показан чёрный глянцевый Zeekr 9X. Дверные накладки учитывают выдвижные подножки. Пример объясняет важность проверки подвижных узлов. Сведения о креплениях 8X выше взяты исключительно из карточек 8X."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "8X part",
+            "RNG description",
+            "Workshop check"
+          ],
+          "de": [
+            "8X-Teil",
+            "Angabe von RNG",
+            "Werkstattprüfung"
+          ],
+          "ru": [
+            "Деталь 8X",
+            "Описание RNG",
+            "Проверка в мастерской"
+          ]
+        },
+        {
+          "en": [
+            "Mirror caps",
+            "Pair replaces the originals on existing clips",
+            "Housing and indicator clearance"
+          ],
+          "de": [
+            "Spiegelkappen",
+            "Paar ersetzt die Originale an Serienclips",
+            "Gehäuse und Blinkerfreigang"
+          ],
+          "ru": [
+            "Крышки зеркал",
+            "Пара заменяет штатные на заводских защёлках",
+            "Корпус и зазор до повторителя"
+          ]
+        },
+        {
+          "en": [
+            "Roof spoiler",
+            "Extension on the factory spoiler",
+            "Full tailgate travel"
+          ],
+          "de": [
+            "Dachspoiler",
+            "Aufsatz auf dem Serienspoiler",
+            "Öffnungsweg der Heckklappe"
+          ],
+          "ru": [
+            "Верхний спойлер",
+            "Надстройка над штатным спойлером",
+            "Полный ход пятой двери"
+          ]
+        },
+        {
+          "en": [
+            "Bonnet cover",
+            "Original bonnet stays",
+            "Opening and edge gaps"
+          ],
+          "de": [
+            "Haubenaufsatz",
+            "Originalhaube bleibt",
+            "Öffnung und Randspalte"
+          ],
+          "ru": [
+            "Накладка капота",
+            "Штатный капот остаётся",
+            "Открывание и зазоры по краям"
+          ]
+        },
+        {
+          "en": [
+            "Arch extensions",
+            "Four mouldings replaced, 20 mm per side",
+            "Bumper joints and wheel clearance"
+          ],
+          "de": [
+            "Verbreiterungen",
+            "Vier Leisten ersetzt, 20 mm je Seite",
+            "Stoßfängeranschlüsse und Radfreigang"
+          ],
+          "ru": [
+            "Расширители",
+            "Замена четырёх молдингов, по 20 мм на сторону",
+            "Стыки с бамперами и зазоры у колёс"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Mounting a carbon part: four Zeekr 8X interfaces",
+        "de": "Carbon montieren – vier Anschlüsse am Zeekr 8X",
+        "ru": "Монтаж карбона. Четыре варианта на Zeekr 8X"
+      },
+      "lead": {
+        "en": "A factory mounting point tells you where the connection is. The exact product page tells you which original part stays, which is removed and what has to move freely afterwards.",
+        "de": "Ein Serienbefestigungspunkt beschreibt den Ort. Erst die konkrete Teilebeschreibung zeigt, was bleibt, was entfällt und welche Bewegungen danach frei sein müssen.",
+        "ru": "Штатная точка определяет место крепления. По описанию конкретной позиции выясняют, что останется, что снимут и каким узлам потребуется свободный ход."
+      },
+      "heading": {
+        "en": "Dry fit before final attachment",
+        "de": "Anprobe vor der Endmontage",
+        "ru": "Примерка до окончательной фиксации"
+      },
+      "first": {
+        "en": "Have the workshop record existing gaps and photograph the mating surface before removing trim. At trial fit, compare both sides with the original photographs. Resolve any mismatch against the part drawing before painting, bonding or modifying a panel.",
+        "de": "Vor dem Ausbau der Verkleidung Spaltmaße dokumentieren und Anschlussflächen fotografieren lassen. Bei der Anprobe beide Seiten mit den Ausgangsfotos vergleichen. Abweichungen vor Lackierung, Verklebung oder Bearbeitung mit der Teilezeichnung klären.",
+        "ru": "Попросите мастерскую зафиксировать исходные зазоры и снять зоны сопряжения до демонтажа. При примерке сравните обе стороны с исходными снимками. Расхождения со схемой детали выясните до покраски, приклеивания и доработки панели."
+      },
+      "second": {
+        "en": "The four rows below come from the individual 8X listings. The bonnet cover is listed for every version. The arch extension page names Max, Ultra and Ultra+ and directs Shadow Edition owners to another set. Confirm each item even if another component on the same car fits.",
+        "de": "Die vier Zeilen stammen aus den jeweiligen 8X-Einträgen. Der Haubenaufsatz gilt laut Anbieter für alle Versionen. Bei den Verbreiterungen sind Max, Ultra und Ultra+ genannt. Für die Shadow Edition gibt es einen eigenen Satz. Jede Position separat abgleichen.",
+        "ru": "В таблице приведены данные отдельных карточек 8X. Накладка капота заявлена для всех версий. Для расширителей перечислены Max, Ultra и Ultra+, а для Shadow Edition предусмотрен другой комплект. Совместимость проверяют по каждой строке."
+      },
+      "tip": {
+        "en": "Ask the workshop for the current mounting sheet. Use its specified fasteners and adhesive system where applicable. Arch width alone cannot set wheel offset.",
+        "de": "Aktuelles Montageblatt und die dort vorgesehenen Befestigungsmittel anfordern. Die Verbreiterung allein bestimmt keine Einpresstiefe.",
+        "ru": "Запросите актуальную монтажную карту с указанием крепежа и применяемой клеевой системы. По одной ширине арок нельзя определить вылет колёс."
+      }
+    },
+    "lights": {
+      "related": [
+        "geometry",
+        "mounting"
+      ],
+      "parts": [
+        "rd-5a39b55d4c43",
+        "rd-c93bc2aa8cde",
+        "rd-ce77947274fc",
+        "rd-bd9cea1fcce4",
+        "rd-356f3967e884"
+      ],
+      "sources": [
+        "process"
+      ],
+      "reports": {
+        "forged-carbon-m5-in-dubai": {
+          "en": "Dubai’s forged carbon M5 lists a grille supporting the original LEDs and a lower grille separately. The grille trim below is a catalogue reference. Its name alone cannot identify the complete assembly.",
+          "de": "Beim M5 in Dubai sind ein Grill für Serien-LEDs und ein unterer Grill getrennt gelistet. Die verlinkte Grillblende ist ein Katalogbeispiel. Ihre Bezeichnung allein identifiziert keine komplette Baugruppe.",
+          "ru": "У M5 в Дубае с обвесом из кованого карбона отдельно перечислены решётка под штатную подсветку и нижняя решётка. Накладка из каталога ниже приведена для сравнения. Её название не подтверждает поставку узла в сборе."
+        },
+        "mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials": {
+          "en": "The Berlin GLE diffuser combines exhaust tips and a brake light. A rear view should show both interfaces before the workshop confirms the order.",
+          "de": "Beim GLE in Berlin kombiniert der Diffusor Endrohrblenden und Bremsleuchte. Für die Bestellung beide Anschlüsse am Heck zeigen.",
+          "ru": "Диффузор GLE в Берлине объединяет насадки выхлопа и стоп-сигнал. Для подтверждения заказа покажите мастерской обе зоны на снимке сзади."
+        },
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "The Prague G63 has lighting in its front lip. The project does not define the electrical scope for a separate order.",
+          "de": "Der G63 in Prag hat eine beleuchtete Frontlippe. Den elektrischen Lieferumfang einer Einzelbestellung legt der Bericht nicht fest.",
+          "ru": "На G63 в Праге подсветка встроена в переднюю губу. Электрическая комплектность при отдельном заказе в отчёте не раскрыта."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Project wording",
+            "Known",
+            "Confirm separately"
+          ],
+          "de": [
+            "Formulierung",
+            "Belegt",
+            "Separat klären"
+          ],
+          "ru": [
+            "Формулировка",
+            "Что известно",
+            "Что уточнить"
+          ]
+        },
+        {
+          "en": [
+            "Supports factory LEDs",
+            "Existing lighting is considered",
+            "Parts to transfer"
+          ],
+          "de": [
+            "Für Serien-LEDs",
+            "Serienbeleuchtung berücksichtigt",
+            "Zu übernehmende Teile"
+          ],
+          "ru": [
+            "Под штатные светодиоды",
+            "Учтена заводская подсветка",
+            "Состав переноса"
+          ]
+        },
+        {
+          "en": [
+            "Integrated brake light",
+            "Lamp position in the diffuser",
+            "Module and loom supplied"
+          ],
+          "de": [
+            "Integrierte Bremsleuchte",
+            "Position im Diffusor",
+            "Modul und Kabelsatz"
+          ],
+          "ru": [
+            "Встроенный стоп-сигнал",
+            "Место фонаря в диффузоре",
+            "Наличие модуля и жгута"
+          ]
+        },
+        {
+          "en": [
+            "Lit lip",
+            "Light visible in the assembly",
+            "Function and applicable specification"
+          ],
+          "de": [
+            "Beleuchtete Lippe",
+            "Licht im Bauteil",
+            "Funktion und Spezifikation"
+          ],
+          "ru": [
+            "Губа с подсветкой",
+            "Подсветка в составе узла",
+            "Назначение и спецификацию"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Lighting and grilles: three different supply scopes",
+        "de": "Leuchten und Grills – drei Lieferumfänge",
+        "ru": "Светотехника и решётки. Три варианта комплектации"
+      },
+      "lead": {
+        "en": "“Supports existing LEDs”, “integrated light” and “illuminated lip” answer different purchasing questions. Identify the light source before agreeing a parts list.",
+        "de": "„Für vorhandene LEDs geeignet“, „integrierte Leuchte“ und „beleuchtete Lippe“ beantworten unterschiedliche Fragen. Vor der Bestellung die Lichtquelle zuordnen.",
+        "ru": "«Поддерживает штатные светодиоды», «встроенный фонарь» и «губа с подсветкой» означают разный объём сведений о поставке. До заказа определите источник света."
+      },
+      "heading": {
+        "en": "Separate the housing from the electrical scope",
+        "de": "Gehäuse und Elektrik getrennt erfassen",
+        "ru": "Разделите корпус и электрическую часть"
+      },
+      "first": {
+        "en": "Ask which modules are reused and whether brackets, connectors and wiring are included. A grille surround and a full grille can look similar in a front photograph. Request a rear view of the interface and a line for every part supplied.",
+        "de": "Klären, welche Module übernommen werden und ob Halter, Stecker und Leitungen beiliegen. Grillrahmen und kompletter Grill wirken von vorn mitunter ähnlich. Eine Rückansicht der Anschlüsse und einzelne Lieferpositionen anfordern.",
+        "ru": "Уточните, какие модули переносятся и входят ли кронштейны, разъёмы и проводка. Рамка и решётка в сборе на фото спереди могут выглядеть почти одинаково. Запросите фото обратной стороны и построчную комплектацию."
+      },
+      "second": {
+        "en": "The 8X carbon splitter page specifies integrated LED daytime running lights and retention of the uncut bumper on the listed trims. The 9X listing is separate. A description of lighting on one vehicle supplies no wiring diagram for the other.",
+        "de": "Die Seite des 8X-Carbon-Splitters nennt integriertes LED-Tagfahrlicht und Montage ohne Zuschnitt des Stoßfängers bei den gelisteten Varianten. Für den 9X gilt ein eigener Eintrag. Aus dem einen folgt kein Anschlussplan für den anderen.",
+        "ru": "Карточка карбонового сплиттера 8X указывает встроенные светодиодные ДХО и монтаж без подрезки бампера для перечисленных версий. Для 9X существует отдельная карточка. Из описания одной машины нельзя вывести схему подключения другой."
+      },
+      "tip": {
+        "en": "Have a qualified workshop document lighting, camera and sensor operation before and after fitting, following the vehicle and part instructions.",
+        "de": "Licht-, Kamera- und Sensorfunktion vor und nach dem Einbau nach Fahrzeug- und Teilevorgaben in der Fachwerkstatt dokumentieren lassen.",
+        "ru": "Поручите профильной мастерской проверить и зафиксировать работу света, камер и датчиков до и после монтажа по документации автомобиля и детали."
+      }
+    },
+    "care": {
+      "related": [
+        "finishes",
+        "paint"
+      ],
+      "parts": [
+        "rd-f1738376427e",
+        "rd-720c000dae69",
+        "rd-f26bf847537d",
+        "rd-0853db3c343b"
+      ],
+      "sources": [
+        "care",
+        "matte"
+      ],
+      "reports": {
+        "mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior": {
+          "en": "The Brussels G63 is a matte forged carbon reference. Get the finish specification for each interior and exterior piece before selecting care products.",
+          "de": "Der G63 in Brüssel zeigt mattes Forged Carbon. Pflegeprodukte erst nach Klärung der Oberflächen innen und außen auswählen.",
+          "ru": "G63 в Брюсселе показывает матовый кованый карбон. Перед выбором средств уточните покрытия салонных и наружных элементов по отдельности."
+        },
+        "matt-blue-bmw-xm-with-gloss-black-kit-from-dubai": {
+          "en": "The Dubai XM report mentions matte PPF. Check the coverage map before deciding whether a visible mark sits on film or on lacquer.",
+          "de": "Beim XM in Dubai ist matte PPF erwähnt. Erst anhand des Folienplans klären, ob sich eine Spur auf Folie oder Lack befindet.",
+          "ru": "В отчёте о дубайском XM упомянута матовая PPF. По схеме оклейки определите, где искать след — на плёнке или на лаке."
+        },
+        "carbon-body-kit": {
+          "en": "The X6 M LCI in Dubai includes a classic carbon lip and diffuser. These low points make useful locations for delivery and follow-up photographs.",
+          "de": "Beim X6 M LCI in Dubai sind Frontlippe und Diffusor in klassischem Carbon genannt. Diese tiefen Stellen eignen sich für Vergleichsfotos bei Übergabe und Nachkontrolle.",
+          "ru": "Среди элементов X6 M LCI в Дубае есть губа и диффузор из классического карбона. Эти низко расположенные детали удобно фотографировать при выдаче и повторном осмотре."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Observation",
+            "Record first",
+            "Next decision"
+          ],
+          "de": [
+            "Beobachtung",
+            "Zuerst festhalten",
+            "Nächster Schritt"
+          ],
+          "ru": [
+            "Наблюдение",
+            "Что зафиксировать",
+            "Что делать дальше"
+          ]
+        },
+        {
+          "en": [
+            "Haze on gloss",
+            "Clean, dry surface in daylight",
+            "Ask which layer is affected"
+          ],
+          "de": [
+            "Schleier auf Glanz",
+            "Saubere, trockene Fläche bei Tageslicht",
+            "Betroffene Schicht bestimmen lassen"
+          ],
+          "ru": [
+            "Помутнение глянца",
+            "Чистую сухую поверхность днём",
+            "Выяснить, какой слой затронут"
+          ]
+        },
+        {
+          "en": [
+            "Shiny patch on matte",
+            "Outline in side light",
+            "Consult the finisher before correction"
+          ],
+          "de": [
+            "Glanzstelle auf Mattlack",
+            "Umriss im Seitenlicht",
+            "Vor Korrektur Lackierbetrieb fragen"
+          ],
+          "ru": [
+            "Блестящий участок на мате",
+            "Границы при боковом свете",
+            "Обратиться к маляру до коррекции"
+          ]
+        },
+        {
+          "en": [
+            "Lifted film edge",
+            "Film name and affected edge",
+            "Ask the film installer to inspect it"
+          ],
+          "de": [
+            "Abgehobene Folienkante",
+            "Folientyp und betroffene Kante",
+            "Folierbetrieb prüfen lassen"
+          ],
+          "ru": [
+            "Отходящий край плёнки",
+            "Тип плёнки и проблемную кромку",
+            "Показать мастеру по оклейке"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Care after fitting: identify the outer layer",
+        "de": "Pflege nach der Montage – die oberste Schicht erkennen",
+        "ru": "Уход после монтажа. Как определить наружный слой"
+      },
+      "lead": {
+        "en": "First find out what the wash mitt touches. Gloss clear coat, matte clear coat and protective film can cover visually similar carbon and require different care.",
+        "de": "Zuerst klären, welche Oberfläche der Waschhandschuh berührt. Glänzender Klarlack, matter Klarlack und Schutzfolie können ähnliches Carbon bedecken und unterschiedliche Pflege erfordern.",
+        "ru": "Сначала выясните, с чем соприкасается моечная рукавица. Похожий рисунок карбона может находиться под глянцевым лаком, матовым лаком или плёнкой. Для каждого покрытия нужен свой уход."
+      },
+      "heading": {
+        "en": "A handover note for the owner",
+        "de": "Pflegehinweise bei der Übergabe",
+        "ru": "Что записать при выдаче автомобиля"
+      },
+      "first": {
+        "en": "RNG recommends a soft wash mitt, pH-neutral shampoo and soft microfibre for drying lacquered carbon. Avoid aggressive solvents. After winter use, check lower edges and recesses where road dirt collects. Photograph chips and cracks before asking the workshop to assess them.",
+        "de": "RNG empfiehlt für lackiertes Carbon einen weichen Waschhandschuh, pH-neutrales Shampoo und ein weiches Mikrofasertuch zum Trocknen. Aggressive Lösemittel vermeiden. Nach dem Winter Unterkanten und Vertiefungen kontrollieren. Steinschläge und Risse für die Werkstatt fotografieren.",
+        "ru": "Для карбона под лаком RNG рекомендует мягкую рукавицу, pH-нейтральный шампунь и мягкую микрофибру для сушки. Избегайте агрессивных растворителей. После зимы осмотрите нижние кромки и углубления, где собирается грязь. Сколы и трещины сфотографируйте для оценки в мастерской."
+      },
+      "second": {
+        "en": "PPG advises against polishing matte automotive paint or using conventional gloss products on it. Local polishing can leave a shiny spot. For a filmed surface, identify the film and obtain its care sheet. A photo of a chip alone cannot establish the depth of damage.",
+        "de": "PPG rät bei matten Fahrzeuglacken von Politur und üblichen Glanzprodukten ab. Lokales Polieren kann eine glänzende Stelle erzeugen. Bei Folie das Produkt bestimmen und dessen Pflegeblatt anfordern. Die Tiefe eines Schadens lässt sich allein am Foto nicht sicher beurteilen.",
+        "ru": "PPG рекомендует исключить полировку матовой автомобильной окраски и средства для обычного глянца. После локальной полировки может остаться блестящее пятно. Для плёнки уточните продукт и запросите его памятку по уходу. По одному фото скола нельзя надёжно оценить глубину повреждения."
+      },
+      "tip": {
+        "en": "Keep a one-line record per panel with the coating, film product where fitted, care instructions and delivery photograph.",
+        "de": "Je Teil Beschichtung, gegebenenfalls Folienprodukt, Pflegehinweise und Übergabefoto festhalten.",
+        "ru": "Для каждой панели сохраните название покрытия, при наличии тип плёнки, правила ухода и фотографию при выдаче."
+      }
+    },
+    "specification": {
+      "related": [
+        "tow",
+        "panels",
+        "paint"
+      ],
+      "parts": [
+        "rd-185683ea5adf",
+        "rd-49a954524ce5",
+        "rd-68470bd76751",
+        "rd-a0e8d9e9b609",
+        "rd-cd377a1a31ff"
+      ],
+      "sources": [
+        "process"
+      ],
+      "reports": {
+        "carbon-kit-for-emerald-bmw-x5m-lci-in-latvia": {
+          "en": "The Riga installation uses classic carbon. The grille position remains unspecified. Keep that line open if grille geometry matters.",
+          "de": "In Riga wurde klassisches Carbon verbaut. Die genaue Grillposition bleibt offen. Bei relevanter Geometrie die Position vor Bestellung klären.",
+          "ru": "В Риге установлен классический карбон. Положение решётки не уточнено. Если геометрия проёма важна, оставьте строку на согласовании."
+        },
+        "combined-body-kit-for-bmw-x5m-lci-in-chicago": {
+          "en": "Chicago documents the colour split component by component. Use its list to mark the gloss black zones. Obtain a fresh sample for the exposed carbon on a new order.",
+          "de": "Chicago dokumentiert die Verteilung je Bauteil. Damit lassen sich die schwarz glänzenden Flächen markieren. Für das Sichtcarbon einer Neubestellung ein aktuelles Muster anfordern.",
+          "ru": "Чикагский отчёт распределяет отделку по деталям. По этому списку можно разметить зоны чёрного глянца. Для видимого карбона в новом заказе запросите свежий образец."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Position",
+            "Riga",
+            "Chicago"
+          ],
+          "de": [
+            "Position",
+            "Riga",
+            "Chicago"
+          ],
+          "ru": [
+            "Позиция",
+            "Рига",
+            "Чикаго"
+          ]
+        },
+        {
+          "en": [
+            "Splitter",
+            "Classic carbon",
+            "Gloss black"
+          ],
+          "de": [
+            "Splitter",
+            "Klassisches Carbon",
+            "Schwarz glänzend"
+          ],
+          "ru": [
+            "Сплиттер",
+            "Классический карбон",
+            "Чёрный глянец"
+          ]
+        },
+        {
+          "en": [
+            "Side skirts",
+            "Classic carbon",
+            "Gloss black"
+          ],
+          "de": [
+            "Schweller",
+            "Klassisches Carbon",
+            "Schwarz glänzend"
+          ],
+          "ru": [
+            "Пороги",
+            "Классический карбон",
+            "Чёрный глянец"
+          ]
+        },
+        {
+          "en": [
+            "Bonnet",
+            "Unlisted",
+            "Carbon"
+          ],
+          "de": [
+            "Motorhaube",
+            "Offen",
+            "Carbon"
+          ],
+          "ru": [
+            "Капот",
+            "Нет данных",
+            "Карбон"
+          ]
+        },
+        {
+          "en": [
+            "Mirror covers",
+            "Unlisted",
+            "Carbon"
+          ],
+          "de": [
+            "Spiegelkappen",
+            "Offen",
+            "Carbon"
+          ],
+          "ru": [
+            "Крышки зеркал",
+            "Нет данных",
+            "Карбон"
+          ]
+        },
+        {
+          "en": [
+            "Roof spoiler",
+            "Classic carbon",
+            "Carbon"
+          ],
+          "de": [
+            "Dachspoiler",
+            "Klassisches Carbon",
+            "Carbon"
+          ],
+          "ru": [
+            "Верхний спойлер",
+            "Классический карбон",
+            "Карбон"
+          ]
+        }
+      ],
+      "title": {
+        "en": "A purchase specification for a mixed carbon build",
+        "de": "Bestellangaben für einen Umbau mit mehreren Oberflächen",
+        "ru": "Спецификация заказа с разными вариантами отделки"
+      },
+      "lead": {
+        "en": "“Like the car in the photo” becomes useful once every position has a material, finish, mounting scope and reference. Two BMW X5 M LCI projects show why a single kit name leaves too much open.",
+        "de": "„Wie auf dem Foto“ wird konkret, sobald jeder Position Material, Oberfläche, Montageumfang und Referenz zugeordnet sind. Zwei BMW X5 M LCI zeigen, was ein Paketname offenlässt.",
+        "ru": "Просьба «как на фото» становится точной, когда для каждой позиции записаны материал, отделка, объём монтажа и образец. Два BMW X5 M LCI показывают, сколько вопросов оставляет одно название обвеса."
+      },
+      "heading": {
+        "en": "How to combine two references without mixing their claims",
+        "de": "Zwei Vorbilder sauber kombinieren",
+        "ru": "Как использовать два проекта в одном заказе"
+      },
+      "first": {
+        "en": "Begin with the model year, market, bumper variant and any previous modifications. Give every component a separate row. For each row mark whether the reference shows the shape, colour or material you want. Keep dimensions, stock and price open until the seller confirms them.",
+        "de": "Modelljahr, Markt, Stoßfängerversion und bisherige Umbauten erfassen. Jedes Teil erhält eine Zeile. Angeben, ob die Referenz Form, Farbe oder Material zeigt. Maße, Verfügbarkeit und Preis vom Anbieter bestätigen lassen.",
+        "ru": "Укажите модельный год, рынок, версию бампера и прежние переделки. Отведите каждой детали отдельную строку. Отметьте, что берёте из примера — форму, цвет или материал. Размеры, наличие и цену оставьте открытыми до подтверждения поставщиком."
+      },
+      "second": {
+        "en": "The comparison covers selected positions. “Unlisted” means the report gives no entry for that position. For gloss black request the substrate. For visible carbon request the pattern and clear coat. Record an explicit choice if the new order departs from both cars.",
+        "de": "Die Tabelle zeigt ausgewählte Positionen. „Offen“ bedeutet, dass der Bericht die Position nicht aufführt. Bei Schwarz glänzend den Werkstoff, bei Sichtcarbon Struktur und Klarlack erfragen. Abweichungen von beiden Vorbildern ausdrücklich festhalten.",
+        "ru": "В таблице выбраны отдельные позиции. «Нет данных» означает, что отчёт об этой детали молчит. Для чёрного глянца запросите материал основы, для видимого карбона — рисунок и лак. Если вариант отличается от обеих машин, запишите это прямо."
+      },
+      "tip": {
+        "en": "Give the workshop one approved revision with dated photos, part references, the finish map and unresolved items visibly marked.",
+        "de": "Der Werkstatt einen freigegebenen Stand mit datierten Fotos, Teilenachweisen, Oberflächenplan und markierten offenen Punkten geben.",
+        "ru": "Передайте мастерской одну согласованную редакцию с датированными фото, ссылками на детали, картой отделки и явно отмеченными открытыми вопросами."
+      }
+    }
+  },
+  "products": {
+    "rd-402b00cde853": {
+      "title": {
+        "en": "Carbon grille for BMW X5M Competition LCI",
+        "de": "Carbon-Kühlergrill für BMW X5M Competition LCI",
+        "ru": "Карбоновая решетка радиатора для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-grille-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-c4a452891abc": {
+      "title": {
+        "en": "Carbon lower grille for BMW X5M Competition LCI",
+        "de": "Carbonunterer Kühlergrill für BMW X5M Competition LCI",
+        "ru": "Карбоновая нижняя решетка радиатора для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-lower-grille-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-ae33512e6ac9": {
+      "title": {
+        "en": "Carbon hood for Mercedes-Benz G63 W465",
+        "de": "Carbon Motorhaube für Mercedes-Benz G63 W465",
+        "ru": "Карбоновый капот для Mercedes-Benz G63 W465"
+      },
+      "slug": "mercedes-g63-w465-carbon-hood",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/mercedes-g63-w465-carbon-hood/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/mercedes-g63-w465-carbon-hood/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/mercedes-g63-w465-carbon-hood/"
+      }
+    },
+    "rd-931a0370f317": {
+      "title": {
+        "en": "Carbon hood for BMW M5 G90",
+        "de": "Carbonhaube für BMW M5 G90",
+        "ru": "Карбоновый капот для BMW M5 G90"
+      },
+      "slug": "carbon-hood-for-bmw-m5-g90",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+      }
+    },
+    "rd-a0e8d9e9b609": {
+      "title": {
+        "en": "Carbon hood for BMW X5M Competition LCI",
+        "de": "Carbon-Haube für BMW X5M Competition LCI",
+        "ru": "Карбоновый капот для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-hood-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-2103f76a4007": {
+      "title": {
+        "en": "Carbon hood for BMW XM",
+        "de": "Carbonhaube für BMW XM",
+        "ru": "Карбоновый капот для BMW XM"
+      },
+      "slug": "carbon-hood-for-bmw-xm-2",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-xm-2/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-xm-2/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-xm-2/"
+      }
+    },
+    "rd-4f6fd8dffe62": {
+      "title": {
+        "en": "Carbon front bumper splitter for Mercedes-Benz S63 W223",
+        "de": "Carbon-Splitter für die Frontstoßstange für Mercedes-Benz S63 W223",
+        "ru": "Карбоновый сплиттер переднего бампера для Mercedes-Benz S63 W223"
+      },
+      "slug": "carbon-front-bumper-splitter-for-mercedes-benz-s63",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-s63/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-s63/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-s63/"
+      }
+    },
+    "rd-558caaa8d2ab": {
+      "title": {
+        "en": "Carbon rear mid spoiler for Mercedes-Benz S63 W223",
+        "de": "Carbon-Heckmittelspoiler für Mercedes-Benz S63 W223",
+        "ru": "Карбоновый нижний спойлер для Mercedes-Benz S63 W223"
+      },
+      "slug": "carbon-rear-mid-spoiler-for-mercedes-benz-s63",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/",
+        "de": "https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/",
+        "ru": "https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/"
+      }
+    },
+    "rd-250eefffe3ea": {
+      "title": {
+        "en": "Carbon roof spoiler for Mercedes-Benz S63 W223",
+        "de": "Carbon-Dachspoiler für Mercedes-Benz S63 W223",
+        "ru": "Карбоновый верхний спойлер для Mercedes-Benz S63 W223"
+      },
+      "slug": "carbon-roof-spoiler-for-mercedes-benz-s63-w223",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/",
+        "de": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/",
+        "ru": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/"
+      }
+    },
+    "rd-49a954524ce5": {
+      "title": {
+        "en": "Carbon side skirts for BMW X5M Competition LCI",
+        "de": "Carbon-Seitenschweller für BMW X5M Competition LCI",
+        "ru": "Карбоновые пороги для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-side-skirts-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-68470bd76751": {
+      "title": {
+        "en": "Carbon splitter for BMW X5M Competition LCI",
+        "de": "Carbon-Splitter für BMW X5M Competition LCI",
+        "ru": "Карбоновая губа для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-splitter-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-21c14dc4d853": {
+      "title": {
+        "en": "Carbon mirror covers for Tesla Cybertruck",
+        "de": "Carbon-Spiegelabdeckungen für Tesla Cybertruck",
+        "ru": "Карбоновые накладки на зеркала для Tesla Cybertruck"
+      },
+      "slug": "carbon-mirror-covers-for-tesla-cybertruck",
+      "sources": {
+        "en": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/"
+      }
+    },
+    "rd-499c0a2d3fa2": {
+      "title": {
+        "en": "Carbon spoiler for Tesla Cybertruck",
+        "de": "Carbon-Spoiler für Tesla Cybertruck",
+        "ru": "Карбоновый спойлер для Tesla Cybertruck"
+      },
+      "slug": "carbon-spoiler-for-tesla-cybertruck",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+      }
+    },
+    "rd-cb3bd39b85fa": {
+      "title": {
+        "en": "Carbon front bumper splitter for Tesla Cybertruck",
+        "de": "Carbon-Splitter für die vordere Stoßstange des Tesla Cybertruck",
+        "ru": "Карбоновая губа переднего бампера для Tesla Cybertruck"
+      },
+      "slug": "carbon-front-bumper-splitter-for-tesla-cybertruck",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/"
+      }
+    },
+    "rd-f65de4ca341d": {
+      "title": {
+        "en": "Carbon wide body extensions for Tesla Cybertruck",
+        "de": "Carbonverbreiterungen für Tesla Cybertruck",
+        "ru": "Карбоновые расширения кузова для Tesla Cybertruck"
+      },
+      "slug": "carbon-wide-body-extensions-for-tesla-cybertruck",
+      "sources": {
+        "en": "https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/"
+      }
+    },
+    "rd-5a39b55d4c43": {
+      "title": {
+        "en": "Carbon front bumper splitter for BMW M5 G90",
+        "de": "Carbon-Splitter für die Frontstoßstange des BMW M5 G90",
+        "ru": "Карбоновый сплиттер переднего бампера для BMW M5 G90"
+      },
+      "slug": "carbon-front-bumper-splitter-for-bmw-m5-g90",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-bmw-m5-g90/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-bmw-m5-g90/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-bmw-m5-g90/"
+      }
+    },
+    "rd-ce77947274fc": {
+      "title": {
+        "en": "Carbon diffuser for Mercedes-Benz GLE V167",
+        "de": "Carbon heckdiffusor für Mercedes-Benz GLE V167",
+        "ru": "Карбоновый диффузор для Mercedes-Benz GLE V167"
+      },
+      "slug": "carbon-diffuser-for-mercedes-benz-gle-v167",
+      "sources": {
+        "en": "https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/",
+        "de": "https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/",
+        "ru": "https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+      }
+    },
+    "rd-f26bf847537d": {
+      "title": {
+        "en": "Carbon mirror covers for Mercedes-Benz GLE V167",
+        "de": "Carbon-Spiegelabdeckungen für Mercedes-Benz GLE V167",
+        "ru": "Карбоновые накладки на зеркала для Mercedes-Benz GLE V167"
+      },
+      "slug": "carbon-mirror-covers-for-mercedes-benz-gle-v167",
+      "sources": {
+        "en": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/",
+        "de": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/",
+        "ru": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+      }
+    },
+    "rd-f1738376427e": {
+      "title": {
+        "en": "Carbon hood for Mercedes-Benz G-Class W463",
+        "de": "Carbon Motorhaube für Mercedes-Benz G-Class W463",
+        "ru": "Карбоновый капот для Mercedes-Benz G-Class W463"
+      },
+      "slug": "carbon-hood-for-mercedes-benz-g-class-w463",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/"
+      }
+    },
+    "rd-a9873729b61b": {
+      "title": {
+        "en": "Carbon front lip for Porsche Taycan",
+        "de": "Carbon Frontlippe für Porsche Taycan",
+        "ru": "Карбоновая губа для Porsche Taycan"
+      },
+      "slug": "carbon-front-lip-for-porsche-taycan",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-front-lip-for-porsche-taycan/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-front-lip-for-porsche-taycan/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-front-lip-for-porsche-taycan/"
+      }
+    },
+    "rd-b81bdcad5789": {
+      "title": {
+        "en": "Hood cover for BMW XM",
+        "de": "Motorhaubenabdeckung für BMW XM",
+        "ru": "Накладка на капот для BMW XM"
+      },
+      "slug": "hood-cover-for-bmw-xm",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/hood-cover-for-bmw-xm/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/hood-cover-for-bmw-xm/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/hood-cover-for-bmw-xm/"
+      }
+    },
+    "rd-eca60dd67514": {
+      "title": {
+        "en": "Carbon hood for Ferrari Purosangue",
+        "de": "Carbonhaube für Ferrari Purosangue",
+        "ru": "Карбоновый капот для Ferrari Purosangue"
+      },
+      "slug": "carbon-hood-for-ferrari-purosangue",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+      }
+    },
+    "rd-07736a7a788c": {
+      "title": {
+        "en": "Carbon hood cover for BMW XM",
+        "de": "Carbon-Haubenabdeckung für BMW XM",
+        "ru": "Карбоновая накладка капота для BMW XM"
+      },
+      "slug": "carbon-hood-cover-for-bmw-xm",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/"
+      }
+    },
+    "rd-7f047bf58ba6": {
+      "title": {
+        "en": "Carbon hood cover for Zeekr 8X",
+        "de": "Carbon Motorhauben-Abdeckung für Zeekr 8X",
+        "ru": "Карбоновая накладка на капот для Zeekr 8X"
+      },
+      "slug": "zeekr-8x-carbon-hood-cover",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/zeekr-8x-carbon-hood-cover/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/zeekr-8x-carbon-hood-cover/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/zeekr-8x-carbon-hood-cover/"
+      }
+    },
+    "rd-16f85f90c610": {
+      "title": {
+        "en": "Carbon roof spoiler for Zeekr 8X",
+        "de": "Zeekr 8X Carbon Dachspoiler von RNG Design",
+        "ru": "Карбоновый спойлер на крышу для Zeekr 8X"
+      },
+      "slug": "zeekr-8x-carbon-roof-spoiler",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/",
+        "de": "https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/",
+        "ru": "https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/"
+      }
+    },
+    "rd-17a220e9fe36": {
+      "title": {
+        "en": "Carbon mirror covers for Zeekr 8X",
+        "de": "Carbon Spiegelkappen für Zeekr 8X",
+        "ru": "Карбоновые накладки на зеркала для Zeekr 8X"
+      },
+      "slug": "zeekr-8x-carbon-mirror-covers",
+      "sources": {
+        "en": "https://rng-t.com/accesories/other/zeekr-8x-carbon-mirror-covers/",
+        "de": "https://rng-t.com/de/accesories/other/zeekr-8x-carbon-mirror-covers/",
+        "ru": "https://rng-t.ru/accesories/other/zeekr-8x-carbon-mirror-covers/"
+      }
+    },
+    "rd-bd9cea1fcce4": {
+      "title": {
+        "en": "Carbon front splitter with DRLs for Zeekr 8X",
+        "de": "Carbon-Frontlippe mit Tagfahrlicht für Zeekr 8X",
+        "ru": "Карбоновый сплиттер переднего бампера с ДХО для Zeekr 8X"
+      },
+      "slug": "zeekr-8x-carbon-front-lip-drl",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/zeekr-8x-carbon-front-lip-drl/",
+        "de": "https://rng-t.com/de/accesories/splitters/zeekr-8x-carbon-front-lip-drl/",
+        "ru": "https://rng-t.ru/accesories/splitters/zeekr-8x-carbon-front-lip-drl/"
+      }
+    },
+    "rd-cb1e2e41477c": {
+      "title": {
+        "en": "Carbon wide body extensions for Zeekr 8X",
+        "de": "Carbon Kotflügelverbreiterungen für Zeekr 8X",
+        "ru": "Карбоновые расширители арок для Zeekr 8X"
+      },
+      "slug": "zeekr-8x-carbon-wide-body-extensions",
+      "sources": {
+        "en": "https://rng-t.com/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/",
+        "de": "https://rng-t.com/de/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/",
+        "ru": "https://rng-t.ru/accesories/wide-body-elements/rasshiriteli-arok-zeekr-8x-karbon/"
+      }
+    },
+    "rd-9f8148e2cf04": {
+      "title": {
+        "en": "Hood Cover for Zeekr 9X",
+        "de": "Hood Cover für Zeekr 9X",
+        "ru": "Накладка на капот для Zeekr 9X"
+      },
+      "slug": "hood-cover-for-zeekr-9x",
+      "sources": {
+        "en": "https://rng-t.com/accesories/hood-covers/hood-cover-for-zeekr-9x/",
+        "de": "https://rng-t.com/de/accesories/hood-covers/hood-cover-for-zeekr-9x/",
+        "ru": "https://rng-t.ru/accesories/hood-covers/hood-cover-for-zeekr-9x/"
+      }
+    },
+    "rd-c93bc2aa8cde": {
+      "title": {
+        "en": "Carbon grille trim for BMW M5 G90",
+        "de": "Kühlergrillblende aus Carbon für BMW M5 G90",
+        "ru": "Карбоновая окантовка решётки радиатора для BMW M5 G90"
+      },
+      "slug": "carbon-grille-trim-for-bmw-m5-g90-2",
+      "sources": {
+        "en": "https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/",
+        "de": "https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/",
+        "ru": "https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/"
+      }
+    },
+    "rd-356f3967e884": {
+      "title": {
+        "en": "Carbon Front Splitter with DRLs for Zeekr 9X",
+        "de": "Carbon-Front Splitter mit DRLs für Zeekr 9X",
+        "ru": "Карбоновый передний сплиттер с ДХО для Zeekr 9X"
+      },
+      "slug": "carbon-front-splitter-with-drls-for-zeekr-9x",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/"
+      }
+    },
+    "rd-720c000dae69": {
+      "title": {
+        "en": "Carbon roof spoiler for Mercedes-Benz GLE V167",
+        "de": "Carbon dachspoiler für Mercedes-Benz GLE V167",
+        "ru": "Карбоновый спойлер для Mercedes-Benz GLE V167 верхний"
+      },
+      "slug": "carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/",
+        "de": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/",
+        "ru": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/"
+      }
+    },
+    "rd-0853db3c343b": {
+      "title": {
+        "en": "Carbon splitter for BMW X6M Competition LCI",
+        "de": "Carbon-Splitter für BMW X6M Competition LCI",
+        "ru": "Карбоновая губа для BMW X6M Competition LCI"
+      },
+      "slug": "carbon-splitter-for-bmw-x6m-competiton-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/",
+        "de": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/",
+        "ru": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/"
+      }
+    },
+    "rd-185683ea5adf": {
+      "title": {
+        "en": "Carbon mirror covers for BMW X5M Competition LCI",
+        "de": "Carbon-Spiegelkappen für BMW X5M Competition LCI",
+        "ru": "Карбоновые накладки на зеркала для BMW X5M Competition LCI"
+      },
+      "slug": "carbon-mirror-covers-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+      }
+    },
+    "rd-cd377a1a31ff": {
+      "title": {
+        "en": "Carbon roof spoiler for BMW X5M Competition LCI",
+        "de": "Carbon Dachspoiler für BMW X5M Competition LCI",
+        "ru": "Карбоновый спойлер на крышу BMW X5M Competition LCI"
+      },
+      "slug": "carbon-roof-spoiler-for-bmw-x5m-competition-lci",
+      "sources": {
+        "en": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/",
+        "de": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/",
+        "ru": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/"
+      }
+    }
+  },
+  "projects": {
+    "carbon-kit-for-emerald-bmw-x5m-lci-in-latvia": {
+      "name": "BMW X5 M Competition F95 LCI · Riga",
+      "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/",
+      "location": {
+        "en": "BMW X5 M Competition F95 LCI · Riga",
+        "de": "BMW X5 M Competition F95 LCI · Riga",
+        "ru": "BMW X5 M Competition F95 LCI · Рига"
+      }
+    },
+    "g63-w465-2025-carbon-23-forged-wheels": {
+      "name": "Mercedes-AMG G63 W465 · Prague",
+      "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/",
+      "location": {
+        "en": "Mercedes-AMG G63 W465 · Prague",
+        "de": "Mercedes-AMG G63 W465 · Prag",
+        "ru": "Mercedes-AMG G63 W465 · Прага"
+      }
+    },
+    "croatias-bmw-xm-with-limited-3-10-body-kit": {
+      "name": "BMW XM G09 · Split",
+      "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/",
+      "location": {
+        "en": "BMW XM G09 · Split",
+        "de": "BMW XM G09 · Split",
+        "ru": "BMW XM G09 · Сплит"
+      }
+    },
+    "forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green": {
+      "name": "BMW M5 G90 · Dubai · Isle of Man Green",
+      "url": "https://rng-t.com/our-clients/forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green/",
+      "location": {
+        "en": "BMW M5 G90 · Dubai · Isle of Man Green",
+        "de": "BMW M5 G90 · Dubai · Isle of Man Green",
+        "ru": "BMW M5 G90 · Дубай · Isle of Man Green"
+      }
+    },
+    "carbon-kit-for-mercedes-benz-s63-e-in-south-africa": {
+      "name": "Mercedes-AMG S63 W223 · Atholl",
+      "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/",
+      "location": {
+        "en": "Mercedes-AMG S63 W223 · Atholl",
+        "de": "Mercedes-AMG S63 W223 · Atholl",
+        "ru": "Mercedes-AMG S63 W223 · Атолл"
+      }
+    },
+    "south-korean-cybertruck-transformed-by-rng-design": {
+      "name": "Tesla Cybertruck · Seoul",
+      "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/",
+      "location": {
+        "en": "Tesla Cybertruck · Seoul",
+        "de": "Tesla Cybertruck · Seoul",
+        "ru": "Tesla Cybertruck · Сеул"
+      }
+    },
+    "chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles": {
+      "name": "BMW M5 G90 · Los Angeles",
+      "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/",
+      "location": {
+        "en": "BMW M5 G90 · Los Angeles",
+        "de": "BMW M5 G90 · Los Angeles",
+        "ru": "BMW M5 G90 · Лос-Анджелес"
+      }
+    },
+    "mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials": {
+      "name": "Mercedes-Benz GLE V167 · Berlin",
+      "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/",
+      "location": {
+        "en": "Mercedes-Benz GLE V167 · Berlin",
+        "de": "Mercedes-Benz GLE V167 · Berlin",
+        "ru": "Mercedes-Benz GLE V167 · Берлин"
+      }
+    },
+    "mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior": {
+      "name": "Mercedes-AMG G63 W463 · Brussels",
+      "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/",
+      "location": {
+        "en": "Mercedes-AMG G63 W463 · Brussels",
+        "de": "Mercedes-AMG G63 W463 · Brüssel",
+        "ru": "Mercedes-AMG G63 W463 · Брюссель"
+      }
+    },
+    "combined-body-kit-for-bmw-x5m-lci-in-chicago": {
+      "name": "BMW X5 M Competition F95 LCI · Chicago",
+      "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/",
+      "location": {
+        "en": "BMW X5 M Competition F95 LCI · Chicago",
+        "de": "BMW X5 M Competition F95 LCI · Chicago",
+        "ru": "BMW X5 M Competition F95 LCI · Чикаго"
+      }
+    },
+    "matt-blue-bmw-xm-with-gloss-black-kit-from-dubai": {
+      "name": "BMW XM G09 · Dubai",
+      "url": "https://rng-t.com/our-clients/matt-blue-bmw-xm-with-gloss-black-kit-from-dubai/",
+      "location": {
+        "en": "BMW XM G09 · Dubai",
+        "de": "BMW XM G09 · Dubai",
+        "ru": "BMW XM G09 · Дубай"
+      }
+    },
+    "ferrari-purosangue-with-full-carbon-body-kit-in-miami": {
+      "name": "Ferrari Purosangue · Miami",
+      "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/",
+      "location": {
+        "en": "Ferrari Purosangue · Miami",
+        "de": "Ferrari Purosangue · Miami",
+        "ru": "Ferrari Purosangue · Майами"
+      }
+    },
+    "1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design": {
+      "name": "Ferrari Purosangue · Riyadh",
+      "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/",
+      "location": {
+        "en": "Ferrari Purosangue · Riyadh",
+        "de": "Ferrari Purosangue · Riad",
+        "ru": "Ferrari Purosangue · Эр-Рияд"
+      }
+    },
+    "bmw-xm-gloss-black-kit-for-hollywood-hills-boys": {
+      "name": "BMW XM G09 · Miami · Widebody",
+      "url": "https://rng-t.com/our-clients/bmw-xm-gloss-black-kit-for-hollywood-hills-boys/",
+      "location": {
+        "en": "BMW XM G09 · Miami · Widebody",
+        "de": "BMW XM G09 · Miami · Verbreiterung",
+        "ru": "BMW XM G09 · Майами · расширенный кузов"
+      }
+    },
+    "first-zeekr-9x-by-rng-design": {
+      "name": "Zeekr 9X · Warsaw",
+      "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/",
+      "location": {
+        "en": "Zeekr 9X · Warsaw",
+        "de": "Zeekr 9X · Warschau",
+        "ru": "Zeekr 9X · Варшава"
+      }
+    },
+    "forged-carbon-m5-in-dubai": {
+      "name": "BMW M5 G90 · Dubai · Daikin",
+      "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/",
+      "location": {
+        "en": "BMW M5 G90 · Dubai · Daikin",
+        "de": "BMW M5 G90 · Dubai · Daikin",
+        "ru": "BMW M5 G90 · Дубай · Daikin"
+      }
+    },
+    "carbon-body-kit": {
+      "name": "BMW X6 M Competition F96 LCI · Dubai",
+      "url": "https://rng-t.com/our-clients/carbon-body-kit/",
+      "location": {
+        "en": "BMW X6 M Competition F96 LCI · Dubai",
+        "de": "BMW X6 M Competition F96 LCI · Dubai",
+        "ru": "BMW X6 M Competition F96 LCI · Дубай"
+      }
+    }
+  },
+  "sources": {
+    "process": {
+      "en": "https://rng-t.com/carbon-fiber-parts/",
+      "de": "https://rng-t.com/de/carbon-fiber-parts/",
+      "ru": "https://rng-t.ru/carbon-fiber-parts/"
+    },
+    "prepreg": {
+      "en": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre",
+      "de": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre",
+      "ru": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre"
+    },
+    "weave": {
+      "en": "https://www.carbonreference.com/articles/carbon-fiber-weaves",
+      "de": "https://www.carbonreference.com/articles/carbon-fiber-weaves",
+      "ru": "https://www.carbonreference.com/articles/carbon-fiber-weaves"
+    },
+    "forged": {
+      "en": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre",
+      "de": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre",
+      "ru": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre"
+    },
+    "tow": {
+      "en": "https://www.toraycma.com/products/carbon-fiber/",
+      "de": "https://www.toraycma.com/products/carbon-fiber/",
+      "ru": "https://www.toraycma.com/products/carbon-fiber/"
+    },
+    "twill": {
+      "en": "https://www.easycomposites.co.uk/240g-22-twill-3k-carbon-fibre-cloth",
+      "de": "https://www.easycomposites.co.uk/240g-22-twill-3k-carbon-fibre-cloth",
+      "ru": "https://www.easycomposites.co.uk/240g-22-twill-3k-carbon-fibre-cloth"
+    },
+    "matte": {
+      "en": "https://www.ppg.com/en-US/refinish/support/user-guides-and-manuals/matte-finish-care-guide",
+      "de": "https://www.ppg.com/en-US/refinish/support/user-guides-and-manuals/matte-finish-care-guide",
+      "ru": "https://www.ppg.com/en-US/refinish/support/user-guides-and-manuals/matte-finish-care-guide"
+    },
+    "care": {
+      "en": "https://rng-t.com/news/carbon-care/",
+      "de": "https://rng-t.com/de/news/carbon-care/",
+      "ru": "https://rng-t.ru/news/carbon-care/"
+    }
+  }
+}

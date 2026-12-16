@@ -6,6 +6,15 @@ from build import ROOT,read
 DIRECTORIES = {'https://rng-t.com/partners/', 'https://rng-t.com/de/partners/', 'https://rng-t.ru/partners/'}
 
 REFERENCES = {
+    'https://rng-t.com/carbon-fiber-parts/',
+    'https://rng-t.com/de/carbon-fiber-parts/',
+    'https://rng-t.com/de/news/carbon-care/',
+    'https://rng-t.com/news/carbon-care/',
+    'https://rng-t.ru/carbon-fiber-parts/',
+    'https://rng-t.ru/news/carbon-care/',
+    'https://www.carbonreference.com/articles/carbon-fiber-weaves',
+    'https://www.easycomposites.co.uk/240g-22-twill-3k-carbon-fibre-cloth',
+    'https://www.ppg.com/en-US/refinish/support/user-guides-and-manuals/matte-finish-care-guide',
     'https://rng-t.com/',
     'https://rng-t.com/refund-policy/',
     'https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf',
