@@ -126,3 +126,6 @@ print('PASS | 6 technical studies | 18 editions | comparison tables and reciproc
 
 from wheel_book import check as check_wheel_reference
 check_wheel_reference()
+
+from body_book import check as check_body_kits
+check_body_kits()

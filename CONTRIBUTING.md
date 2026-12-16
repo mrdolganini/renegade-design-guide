@@ -52,3 +52,7 @@ For a new technical reference, verify the publisher and exact URL and add only t
 ## Wheel reference
 
 Run `python3 tools/wheel_book.py` before the offline checks when editing the [wheel data](data/wheel-reference.json). Review the fitment section and variant labels in all three manufacturer listings. Keep partial rows partial. Check each report separately for the wheel supplier, installation status and diameter. The offline checks verify source identity, dimensions, completeness and generated files. They cannot verify a physical car or detect subsequent source edits.
+
+## Body kits
+
+Review the three official pages and the individual report before updating [body-kits.json](data/body-kits.json). Check each selector total against named lines, inherited items, grouped entries and extras. Use the parts table when no detailed selector exists. Keep conflicting regional labels visible. Run `python3 tools/body_book.py` to regenerate the sheets and the standalone file. Run the full release checks, including `python3 tools/check_fieldbook.py`.

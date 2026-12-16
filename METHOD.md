@@ -43,3 +43,17 @@ Each programme points to the original listing ID and three regional URLs. The re
 Each factory row represents one selected factory configuration or one partial entry in the RNG reference. Axle fields contain rim diameter and width in inches, ET in millimetres and the tyre marking where given. A tyre-only row uses its R size for diameter. Shared sizes are repeated for each axle. Alternatives are split into rows and retained under their published variant. Rear-only and front-only entries are never completed by analogy. PCD and bore are transcribed from the table only. Null indicates unverified data. These are first-party catalogue references, without independent vehicle manufacturer approval.
 
 A project row describes the supplier report at its publication date. Programme links indicate the vehicle family and are not proof that the car used a particular factory row. See the [evidence index](wheels/en/projects.md) for all statuses. The WK2 build has no programme assignment because its exact trim is unclear. The G70 cases are labelled G70 without inferring the facelift. The `fitted` category requires a report of forged wheels fitted to the car. It does not assign a wheel manufacturer by default.
+
+## Body kit reference
+
+[English](body-kits/en/README.md) · [Deutsch](body-kits/de/README.md) · [Русский](body-kits/ru/README.md) · [Dataset](data/body-kits.json)
+
+The 53 listing IDs match the kit records in the catalogue. The reference uses 39 detailed selectors, 13 component tables and one written package description. Each edition keeps its own source URL. Package entries preserve the published grouping. Labels may be normalised for readability. A line can cover two sides, an assembly or a choice of versions.
+
+- **count** records the group total, including the package named in **includes**. **listed** contains only named additions where a preceding package is specified. **unnamed** counts further items grouped by the selector.
+- **catalogue_list** supplies context for a shortened selector or a base set with further parts. It does not assign those items to an individual order. Durango and WK2 Ultimate list R22 wheels outside the ten body kit groups.
+- **options** labels rows explicitly marked optional. A missing package figure is not a zero. The W223 facelift description gives Ultimate separately and does not specify a numerical total.
+- **materials** and **installation** summarise selected manufacturer statements. Agree the substrate, surface and scope per part. These pages do not replace installation instructions.
+- Each project links to the original report. Links group examples by vehicle family, without identifying a package from a photograph or assigning a report to an unspecified facelift. The GLE project in Berlin remains separate because the report does not identify a facelift. The German and Russian M5 pages supply the mounting information.
+
+The HTML comparison operates locally. Source links open the public manufacturer pages. The 53 reports are an evidence archive, not one installation per programme.

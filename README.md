@@ -10,6 +10,12 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## Body kit reference · 53 vehicle programmes
+
+[English](body-kits/en/README.md) · [Deutsch](body-kits/de/README.md) · [Русский](body-kits/ru/README.md) · [Offline comparison](body-kits.html) · [Project reports](body-kits/en/projects.md)
+
+Compare [BMW X5 G05 replacement bumpers](body-kits/en/bmw-x5-g05.md) with the [M Sport add-ons](body-kits/en/bmw-x5-g05-m.md), or check which [Land Cruiser 300](body-kits/en/toyota-lc300.md) package adds arch extensions. Each sheet separates package contents, materials, mounting notes and reported builds.
+
 ## Forged wheel reference · 80 vehicle programmes
 
 [English](wheels/en/README.md) · [Deutsch](wheels/de/README.md) · [Русский](wheels/ru/README.md) · [Compare two cars offline](wheel-reference.html) · [53 project reports](wheels/en/projects.md)

@@ -1,0 +1,41 @@
+# Range Rover L460 · 2022+ · Handbuch für Bodykits
+
+[Renegade Design](../../README.md) · [English](../en/range-rover-l460.md) · Deutsch · [Русский](../ru/range-rover-l460.md) · 2026-12-16
+
+[Handbuch für Bodykits](README.md) · [53 · Projektberichte](projects.md)
+
+L460 und L494 haben eigene Programme. Beim L460 steht eine Frontlippe, beim L494 ein Stoßfänger.
+
+## Teiletabelle
+
+[RNG-Katalog](https://rng-t.com/de/body_kit/land-rover/range-rover-vogue/) · [English](https://rng-t.com/body_kit/land-rover/range-rover-vogue/) · [Deutsch](https://rng-t.com/de/body_kit/land-rover/range-rover-vogue/) · [Русский](https://rng-t.ru/body_kit/land-rover/range-rover-vogue/)
+
+| Paket | Anzahl | Aufgeführte Teile |
+| --- | --- | --- |
+| Essential | 3 | Frontlippe · Heckdiffusor · Seitenschweller |
+| Optionen | 2 | Kühlergrillverkleidung · Dachspoiler |
+
+Grundpakete und Ergänzungen vergleichen. Gezählt werden Katalogpositionen. Ein Strich bedeutet, dass eine gesonderte Anzahl fehlt.
+
+Bei reinen Tabelleneinträgen ergeben Optionen kein festes höheres Paket. Das Material hängt vom Bauteil ab.
+
+## Materialien und Oberflächen
+
+Verbundwerkstoff in Schwarz glänzend oder Sichtcarbon. Auch eine Lackierung in Wagenfarbe ist beschrieben.
+
+## Montage
+
+RNG nennt Serienbefestigungen ohne Bohren.
+
+Stoßfänger, Ausstattung, Oberfläche und Montageumfang mit RNG klären. Ein Projekt belegt ein einzelnes Fahrzeug und keine Paketstufe.
+
+## Projektberichte
+
+Kein zugeordnetes Beispiel in den 53 geprüften Berichten.
+
+## Vergleichen
+
+| Programm | Essential | Signature | Ultimate |
+| --- | --- | --- | --- |
+| [Range Rover L460 · 2022+](range-rover-l460.md) | 3 | — | — |
+| [Range Rover Sport L494 · 2013–2020](range-rover-sport-l494.md) | 5 | — | — |

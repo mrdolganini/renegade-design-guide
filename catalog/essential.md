@@ -2,6 +2,8 @@
 
 [Guide](../README.md) · 2026-12-16
 
+[All 53 programmes](../body-kits/en/README.md) · [Alle 53 Programme](../body-kits/de/README.md) · [Все 53 программы](../body-kits/ru/README.md)
+
 Only selectors with an explicit item list are included. The denominator is the selector total. Confirm the final bill of materials with RNG.
 
 | Vehicle | Selections | Local pages |

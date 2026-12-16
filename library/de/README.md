@@ -4,6 +4,8 @@
 
 Die 130 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
 
+**[Handbuch für Bodykits · 53 Programme](../../body-kits/de/README.md)**
+
 **[Handbuch für Schmiedefelgen · 80 Programme](../../wheels/de/README.md)**
 
 ## Sechs technische Studien
