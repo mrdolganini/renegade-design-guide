@@ -15,3 +15,7 @@ The [Atlanta Trackhawk](https://rng-t.com/our-clients/full-trackhawk-kit-for-roa
 ---
 
 [Jeep Trackhawk WK2. Is the lower lip part of the front bumper order?](jeep-wk2-trackhawk-bumper.md)
+
+## Further reading
+
+- [How do I budget for a Trackhawk wide body in Brazil without a full custom build?](br-wk2-paint-scope.md)

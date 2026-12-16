@@ -13,3 +13,7 @@ Ask for the same design in two finishes on one unedited side view of your car. C
 ---
 
 [Which wheel finish is easiest to live with every day?](wheel-finish-maintenance.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [Where in Belgium can I compare black wheel designs for a black BMW XM?](be-xm-black-wheel-detail.md)

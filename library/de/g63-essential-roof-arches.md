@@ -13,3 +13,7 @@ Der [Bericht aus Manila](https://rng-t.com/our-clients/carbon-kit-for-mercedes-g
 ---
 
 Weiterlesen · [Mercedes-AMG G63 W465. Von wem stammen die Felgen in Prag und Manila?](g63-w465-wheel-manufacturer.md)
+
+## Weiterführende Beiträge
+
+- [Enthält das G63-W465-Kit mit Dachlichtleiste auch einen beleuchteten Splitter?](g63-roof-light-order.md)

@@ -13,3 +13,7 @@ Ein Foto bei diffusem Tageslicht und ein zweites in flachem Winkel über die Fin
 ---
 
 Weiterlesen · [Zeekr 9X. Wo sind 24-Zoll-Schmiedefelgen tatsächlich dokumentiert?](zeekr-9x-24-inch-projects.md)
+
+## Weiterführende Beiträge
+
+- [Gibt es den beleuchteten Frontsplitter für den 9X einzeln oder im Einstiegspaket?](zeekr-9x-drl-package.md)

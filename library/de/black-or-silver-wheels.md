@@ -13,3 +13,7 @@ Dasselbe Design in zwei Farben auf derselben Seitenaufnahme des eigenen Autos da
 ---
 
 [Welche Felgenoberfläche ist im Alltag am pflegeleichtesten?](wheel-finish-maintenance.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Wo kann ich in Belgien schwarze Felgendesigns für einen schwarzen BMW XM vergleichen?](be-xm-black-wheel-detail.md)

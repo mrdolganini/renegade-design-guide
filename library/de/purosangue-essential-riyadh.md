@@ -13,3 +13,7 @@ Das Angebot nach Baugruppen gliedern. Klären, ob der Diffusor die Leuchte enth�
 ---
 
 Weiterlesen · [Ferrari Purosangue. Was unterscheidet Haubeneinsätze von einer Carbonhaube?](purosangue-carbon-hood-inserts.md)
+
+## Weiterführende Beiträge
+
+- [Wie bestelle ich die komplette Purosangue-Front aus dem Projekt in Riad?](sa-purosangue-front-inserts.md)

@@ -13,3 +13,8 @@ Für die Carbonpositionen die [Motorhaube](https://rng-t.com/de/accesories/hood-
 ---
 
 Weiterlesen · [BMW X5 G05 LCI. Wie gelingt der Umbau aus Toruń ohne neue Motorhaube?](bmw-x5-lci-torun-spoilers.md)
+
+## Weiterführende Beiträge
+
+- [BMW X5 M Competition LCI · Neun Anbauteile in Riga und Chicago](study-x5m-carbon-map.md)
+- [Welchen Carbon-Grill bestelle ich in Lettland nach dem Vorbild des X5 M in Riga?](lv-x5m-grille-pair.md)

@@ -13,3 +13,8 @@ Compare uncovered material, gloss film and matte film under the same lighting. C
 ---
 
 [Should carbon parts get paint protection film before or after installation?](ppf-before-or-after-installation.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [How do I reduce the risk of yellowing when buying exterior carbon parts?](carbon-yellowing-warranty.md)
+- [G63 W463. How do you specify matte forged carbon inside and out?](g63-w463-matte-forged-carbon.md)

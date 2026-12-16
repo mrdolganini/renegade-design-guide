@@ -12,3 +12,8 @@ Renegade Design documents both sizes. The BMW XM in Chicago received 23-inch for
 ## What should I ask for?
 
 Use the [BMW XM forged wheel page](https://rng-t.com/wheels/forged-wheels-for-bmw-xm/) with the city of the reference car. Include your model year, variant, brakes, suspension changes, fitted arches and tyre markings for each axle. Request a front and rear specification with widths, offsets, tyres, load ratings and clearance checks. The photographs alone cannot establish those values.
+
+## Further reading
+
+- [BMW XM · 23 and 24-inch forged wheels in five project reports](study-xm-23-24.md)
+- [Can I order the satin grey XM wheels seen in Split through a partner in Croatia?](hr-xm-satin-grey.md)

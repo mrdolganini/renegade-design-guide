@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlparse
 from build import ROOT,build,read
-from editions import make_index,REFERENCES,DIRECTORIES
+from editions import make_index,study_index,REFERENCES,DIRECTORIES
 from compare import DATA,compare,geometry
 
 if not __debug__:
@@ -71,7 +71,7 @@ print('PASS | EN DE RU articles, language links, consistent listing IDs, source 
 
 # Every language must be discoverable through the root and language index.
 library=json.loads(read('data/library.json'))
-assert len(library)==124
+assert len(library)==130
 markets = [t['market'] for t in library if 'market' in t]
 assert len(markets)==len({m['country'] for m in markets})==30
 assert Counter(m['category'] for m in markets)=={'wheels':10,'kits':10,'carbon':10}
@@ -92,4 +92,15 @@ for topic in library:
             'bmw-x5-g05-essential', 'zeekr-8x-carbon-spoilers'}
         assert 'listing' in {s['kind'] for s in article['sources']}
         assert len(article['answer'])>=65
-print('PASS | 124 topics in three languages | 372 indexed articles | 30 countries | 90 sample enquiries | 30 discussion sources')
+print('PASS | 130 topics in three languages | 390 indexed articles | 30 countries | 90 sample enquiries | 30 discussion sources')
+
+assert read('data/studies.json') == study_index(library)
+studies = json.loads(read('data/studies.json'))
+assert len(studies) == 6
+for lang in ('en','de','ru'):
+    incoming = Counter()
+    for item in library:
+        doc = read(item['editions'][lang]['path'])
+        incoming.update(re.findall(r'\]\(([a-z0-9-]+)\.md\)',doc))
+    assert all(incoming[key] >= 2 for key in studies)
+print('PASS | 6 technical studies | 18 editions | comparison tables and reciprocal links')

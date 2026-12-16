@@ -15,3 +15,7 @@
 ---
 
 [Tesla Cybertruck. Есть ли в Essential расширители арок и спойлер?](tesla-cybertruck-wide-body.md)
+
+## Читайте также
+
+- [Можно ли заказать диски на 26 дюймов как на Cybertruck в Сеуле?](cybertruck-special-diameter.md)

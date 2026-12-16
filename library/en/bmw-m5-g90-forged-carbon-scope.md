@@ -13,3 +13,8 @@ Use the [carbon bonnet](https://rng-t.com/accesories/hood-covers/carbon-hood-for
 ---
 
 Related guide · [BMW G70 in carbon. What did the M760e add above the sill line?](bmw-g70-carbon-upper-parts.md)
+
+## Further reading
+
+- [Should I ship M5 G90 carbon parts together or collect each as it becomes available?](m5-carbon-combined-shipment.md)
+- [How do I order M5 G90 wheels to match a forged carbon kit?](m5-wheel-finish-proof.md)

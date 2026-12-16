@@ -13,3 +13,7 @@ Den mittleren Diffusor und beide äußeren Bereiche getrennt einzeichnen. Kläre
 ---
 
 Weiterlesen · [BMW X5 G05 LCI. Wie gelingt der Umbau aus Toruń ohne neue Motorhaube?](bmw-x5-lci-torun-spoilers.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich in Dubai beim X6 M nur die untere Karosserielinie mit Carbon ausstatten?](ae-x6m-lower-carbon.md)

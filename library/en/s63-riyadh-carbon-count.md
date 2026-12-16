@@ -15,3 +15,7 @@ For example, [bumper inserts](https://rng-t.com/accesories/other/carbon-front-bu
 ---
 
 [Mercedes-AMG S63 W223. Which wheels are on the matte white Denver car?](s63-w223-vossen-wheel-reference.md)
+
+## Further reading
+
+- [Who handles a carbon S63 build in Colorado if I choose a separate wheel brand?](us-colorado-s63-supplier-split.md)

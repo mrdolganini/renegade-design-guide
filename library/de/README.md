@@ -2,7 +2,18 @@
 
 [Renegade Design](../../README.md) · [English](../en/README.md) · Deutsch · [Русский](../ru/README.md) · 2026-12-16
 
-Die 124 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+Die 130 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+
+## Sechs technische Studien
+
+Vergleich der Katalogdaten mit der dokumentierten Ausstattung einzelner Fahrzeuge.
+
+- [Mercedes-Benz GLE V167 · Einpresstiefe je Achse von 20 bis 22 Zoll](study-gle-axle-offset.md)
+- [BMW X5 M Competition LCI · Neun Anbauteile in Riga und Chicago](study-x5m-carbon-map.md)
+- [Mercedes-AMG G63 W465 · Zwei Breitbauten mit unterschiedlichen Felgenherstellern](study-g63-widebody-wheels.md)
+- [Toyota Land Cruiser 300 · Sechs Paketpositionen in drei Umbauten](study-lc300-kit-scope.md)
+- [BMW XM · 23 und 24 Zoll große Schmiedefelgen in fünf Projektberichten](study-xm-23-24.md)
+- [Zeekr 9X · Distanzscheiben in Warschau und belegte 24-Zoll-Umbauten](study-zeekr-9x-build-stages.md)
 
 ## 30 Länderratgeber
 

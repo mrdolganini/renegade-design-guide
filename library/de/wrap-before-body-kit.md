@@ -13,3 +13,7 @@ Nähte, sichtbare Umschläge und Klebeflächen gemeinsam kennzeichnen. Klären, 
 ---
 
 [Passt ein vorlackierter Stoßfänger bei richtigem Farbcode zum Auto?](paint-code-bumper-match.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Wo kann ich in Moskau ein Cybertruck-Kit passend zu den Stoßfängern bei kontrastierender Folie bestellen?](ru-cybertruck-bumper-sample.md)

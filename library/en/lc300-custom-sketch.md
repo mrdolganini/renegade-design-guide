@@ -15,3 +15,7 @@ Mark the features you want to keep, such as the number of split spokes or a cont
 ---
 
 [Toyota Land Cruiser 300 on 23-inch forged wheels. What do Brno and Austin have in common?](lc300-23-inch-brno-austin.md)
+
+## Further reading
+
+- [Should I include a fifth wheel in an Australian LC300 custom order?](au-lc300-spare.md)

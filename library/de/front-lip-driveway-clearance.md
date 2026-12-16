@@ -13,3 +13,7 @@ Das unbeladene Fahrzeug auf ebener Fläche seitlich mit einem Maßstab am Stoßf
 ---
 
 [Kann ich an einem Leasingauto eine Frontlippe ohne Bohren montieren lassen?](no-drill-lip-leased-car.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Wirken Seitenschweller ohne Frontlippe unvollständig?](side-skirts-without-a-front-lip.md)

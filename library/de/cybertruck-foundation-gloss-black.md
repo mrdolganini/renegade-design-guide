@@ -15,3 +15,7 @@ Prüfen Sie, welche der letzten beiden Positionen im gewählten Paket enthalten 
 ---
 
 [Tesla Cybertruck Breitbau. Gehören Radlaufverbreiterungen und Spoiler zu Essential?](tesla-cybertruck-wide-body.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich die 26-Zoll-Felgen des Cybertrucks aus Seoul bestellen?](cybertruck-special-diameter.md)

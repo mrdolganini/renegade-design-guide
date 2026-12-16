@@ -15,3 +15,7 @@ A sample cropped from a wheel arch can look quite different on a small curved mi
 ---
 
 [Forged carbon or woven carbon for exterior trim? How should I choose?](forged-or-woven-carbon.md)
+
+## Further reading
+
+- [Does a Cybertruck carbon spoiler order in South Korea include the tailgate inserts?](kr-cybertruck-tailgate-trim.md)

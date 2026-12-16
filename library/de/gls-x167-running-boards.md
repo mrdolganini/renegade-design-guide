@@ -13,3 +13,7 @@ Eine Seitenansicht mit sichtbarem Trittbrett und eine Frontansicht mit Stoßfän
 ---
 
 Weiterlesen · [GLS X167 auf 22 Zoll. Warum braucht das Angebot zwei Achsangaben?](gls-x167-22-inch-axles.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich in Großbritannien einen Chromgrill mit dem schwarz glänzenden GLS-Kit kombinieren?](gb-gls-chrome-grille.md)

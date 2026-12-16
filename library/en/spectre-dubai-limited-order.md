@@ -15,3 +15,7 @@ If you want the lower body line, request a second estimate using the [splitter](
 ---
 
 [Rolls-Royce Spectre. How do you identify the two carbon spoilers?](spectre-carbon-spoiler-positions.md)
+
+## Further reading
+
+- [Can I check the finish of Spectre carbon side skirts before ordering in Italy?](it-spectre-sill-sample.md)

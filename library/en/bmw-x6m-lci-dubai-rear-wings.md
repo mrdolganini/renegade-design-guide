@@ -13,3 +13,7 @@ Outline the centre diffuser and the two outer areas separately. Ask whether both
 ---
 
 Related guide · [BMW X5 G05 LCI. Can you reproduce the Toruń build without a new bonnet?](bmw-x5-lci-torun-spoilers.md)
+
+## Further reading
+
+- [Can I order a lower carbon package for an X6 M in Dubai and leave the roofline alone?](ae-x6m-lower-carbon.md)

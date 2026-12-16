@@ -13,3 +13,7 @@ The [Manila report](https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-20
 ---
 
 Related guide · [Mercedes-AMG G63 W465. Who made the wheels in Prague and Manila?](g63-w465-wheel-manufacturer.md)
+
+## Further reading
+
+- [Does a G63 W465 kit with a roof light bar also include a lit splitter?](g63-roof-light-order.md)

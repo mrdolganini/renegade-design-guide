@@ -13,3 +13,8 @@ Ask for two rows giving diameter, width, offset, tyre designation and wheel rati
 ---
 
 [How much tyre sidewall do I gain by choosing smaller wheels?](smaller-rims-sidewall.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [Why should a German GLE buyer request axle labels on a forged wheel delivery?](de-gle-axle-labels.md)
+- [Can I reuse my original tyre pressure sensors on forged wheels?](reuse-tpms-on-forged-wheels.md)

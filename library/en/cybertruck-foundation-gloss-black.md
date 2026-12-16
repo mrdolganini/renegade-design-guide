@@ -15,3 +15,7 @@ Mark the last two items against the package you choose. Adding both individual l
 ---
 
 [Tesla Cybertruck wide body kit. Are the arches and spoiler in Essential?](tesla-cybertruck-wide-body.md)
+
+## Further reading
+
+- [Can I order the 26-inch Cybertruck wheels shown on the Seoul build?](cybertruck-special-diameter.md)

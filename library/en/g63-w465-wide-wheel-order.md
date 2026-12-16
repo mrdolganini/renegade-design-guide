@@ -15,3 +15,8 @@ Two kits sold as wide body can end at different distances from the hub. Supply t
 ---
 
 [Mercedes-AMG G63 W465. Who made the wheels in Prague and Manila?](g63-w465-wheel-manufacturer.md)
+
+## Further reading
+
+- [Mercedes-AMG G63 W465 · Two widebody builds, two wheel suppliers](study-g63-widebody-wheels.md)
+- [Can a Canadian G63 owner order a summer set and keep the winter wheels after widening the arches?](ca-g63-seasonal-sets.md)

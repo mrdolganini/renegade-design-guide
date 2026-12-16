@@ -13,3 +13,7 @@ Group the estimate by assembly. Ask whether the light comes with the diffuser an
 ---
 
 Related guide · [Ferrari Purosangue. How do bonnet inserts differ from a full carbon bonnet?](purosangue-carbon-hood-inserts.md)
+
+## Further reading
+
+- [How do I order the complete Purosangue front treatment seen in Riyadh?](sa-purosangue-front-inserts.md)

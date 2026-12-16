@@ -15,3 +15,9 @@ Use the photo to mark which parts of the spokes should contrast. A second colour
 ---
 
 [BMW XM forged wheels in 23 and 24 inches. What was actually fitted?](bmw-xm-forged-wheels.md)
+
+## Further reading
+
+- [BMW XM · 23 and 24-inch forged wheels in five project reports](study-xm-23-24.md)
+- [How should I match custom XM wheels to a wrap in Sofia, Bulgaria?](bg-xm-wrap-palette.md)
+- [Where can I get 23-inch XM wheels and a wide body installed together in Chicago?](xm-chicago-installed-set.md)

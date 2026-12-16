@@ -13,3 +13,8 @@ Durchmesser, Breite, Einpresstiefe, Reifengröße und Traglast getrennt für bei
 ---
 
 [Wie viel Reifenflanke gewinne ich mit kleineren Felgen?](smaller-rims-sidewall.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Warum sollte ich beim GLE in Deutschland die Achszuordnung auf den Felgenkartons verlangen?](de-gle-axle-labels.md)
+- [Kann ich meine Reifendrucksensoren für neue Schmiedefelgen weiterverwenden?](reuse-tpms-on-forged-wheels.md)

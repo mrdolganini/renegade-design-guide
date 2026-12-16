@@ -13,3 +13,7 @@ Bleibt die Originalhaube am Fahrzeug und welche Baugruppe wird geliefert? Fotos 
 ---
 
 Weiterlesen · [BMW XM. Was unterscheidet die Bodykits aus Xi’an und Miami?](bmw-xm-standard-width-vs-wide.md)
+
+## Weiterführende Beiträge
+
+- [Kann ein niederländischer BMW-Händler einen neuen XM bereits mit Bodykit ausliefern?](nl-xm-dealer-handover.md)

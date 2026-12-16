@@ -13,3 +13,7 @@ On a side photograph, outline the area that should match the body and leave the 
 ---
 
 Related guide · [Lexus LX600. How do you plan forged wheels after fitting a body kit?](lexus-lx600-original-wheels.md)
+
+## Further reading
+
+- [Which LX500d body kit should I order with a diesel exhaust and matching tips?](lx500d-diesel-exhaust-kit.md)

@@ -13,3 +13,7 @@ Define the [XM bodywork](https://rng-t.com/body_kit/bmw/bmw-xm/) first. For the 
 ---
 
 Related guide · [BMW XM. Which parts distinguish the Xi’an and Miami body kits?](bmw-xm-standard-width-vs-wide.md)
+
+## Further reading
+
+- [Can an XM Label Red wide body project in Romania be split across two appointments?](ro-xm-two-workshop-visits.md)

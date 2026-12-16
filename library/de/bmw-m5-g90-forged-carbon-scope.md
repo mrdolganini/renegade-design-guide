@@ -13,3 +13,8 @@ Die [Carbonhaube](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bm
 ---
 
 Weiterlesen · [BMW G70 in Carbon. Welche zusätzlichen Teile trägt der M760e oberhalb der Schweller?](bmw-g70-carbon-upper-parts.md)
+
+## Weiterführende Beiträge
+
+- [Soll ich Carbonteile für den M5 G90 gemeinsam oder nach Verfügbarkeit versenden lassen?](m5-carbon-combined-shipment.md)
+- [Wie bestelle ich Felgen für den M5 G90 passend zum Forged-Carbon-Kit?](m5-wheel-finish-proof.md)

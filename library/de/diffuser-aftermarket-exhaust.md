@@ -13,3 +13,7 @@ Eine gerade Heckaufnahme und eine Seitenansicht mit Maßstab senden. Außenmaße
 ---
 
 [Bleibt die serienmäßige Anhängerkupplung mit einem Heckdiffusor zugänglich?](rear-diffuser-tow-hitch-access.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Was gehört in Baku außer dem Diffusor ins Angebot für einen GLE-Heckumbau?](az-gle-diffuser-assembly.md)

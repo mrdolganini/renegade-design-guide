@@ -13,3 +13,7 @@ Auf der Heckansicht eine Markierung am Dach und eine zweite weiter unten setzen.
 ---
 
 Weiterlesen · [BMW X5 M LCI. Welche Teile waren in Chicago aus Carbon?](bmw-x5m-lci-mixed-carbon.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich nach einem Schaden eine einzelne Frontlippe für den X5 LCI nachbestellen?](x5-lci-replacement-lip.md)

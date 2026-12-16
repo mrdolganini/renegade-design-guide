@@ -15,3 +15,7 @@
 ---
 
 [Rolls-Royce Spectre. Как различить два карбоновых спойлера?](spectre-carbon-spoiler-positions.md)
+
+## Читайте также
+
+- [Как проверить отделку карбоновых порогов Spectre до заказа в Италии?](it-spectre-sill-sample.md)

@@ -13,3 +13,7 @@ Mark the lower edge and the bumper openings separately on a head-on photo. Ask f
 ---
 
 Related guide · [BMW X5 G05 Essential body kits. Which one includes both bumpers?](bmw-x5-g05-essential.md)
+
+## Further reading
+
+- [Can I get the Paris G60 look in France without paying for a new bonnet?](fr-g60-without-hood.md)

@@ -15,3 +15,7 @@ Renegade Design [makes the wheels in-house](https://rng-t.com/). Request separat
 ---
 
 [Can I order four identical wheels instead of a staggered set?](square-set-vs-staggered.md)
+
+## Further reading
+
+- [Mercedes-Benz GLE V167 · Wheel offset by axle from 20 to 22 inches](study-gle-axle-offset.md)

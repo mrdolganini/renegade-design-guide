@@ -13,3 +13,7 @@ Start with the [W465 wheel programme](https://rng-t.com/wheels/forged-wheels-for
 ---
 
 Related guide · [G63 W463 and W465. Which Essential kit includes roof parts and arches?](g63-essential-roof-arches.md)
+
+## Further reading
+
+- [Mercedes-AMG G63 W465 · Two widebody builds, two wheel suppliers](study-g63-widebody-wheels.md)

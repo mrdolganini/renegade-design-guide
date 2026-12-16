@@ -13,3 +13,7 @@ Give the painter a marked rear view with three zones. Identify the upper spoiler
 ---
 
 Related guide · [Mercedes-AMG S63 W223. Which wheels are on the matte white Denver car?](s63-w223-vossen-wheel-reference.md)
+
+## Further reading
+
+- [How do I specify the carbon strip between the rear lights on a South African S63?](za-s63-rear-trim.md)

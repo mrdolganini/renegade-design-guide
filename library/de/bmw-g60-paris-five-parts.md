@@ -13,3 +13,7 @@ Auf einem Foto von vorn die Unterkante und die Öffnungen des Stoßfängers getr
 ---
 
 Weiterlesen · [BMW X5 G05 Essential. Welches Bodykit enthält beide Stoßfänger?](bmw-x5-g05-essential.md)
+
+## Weiterführende Beiträge
+
+- [Bekomme ich in Frankreich den Pariser G60-Look ohne neue Motorhaube?](fr-g60-without-hood.md)

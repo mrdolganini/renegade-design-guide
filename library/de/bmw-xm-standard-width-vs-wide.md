@@ -13,3 +13,7 @@ Eine Schrägansicht wählen, die den hinteren Radlauf und den gesamten Schweller
 ---
 
 Weiterlesen · [BMW XM mit Radlaufverbreiterungen. Können die Serienräder bleiben?](bmw-xm-stock-wheels-arches.md)
+
+## Weiterführende Beiträge
+
+- [Wo bestelle ich in China zwei XM-Spoiler mit unterschiedlichen Oberflächen?](cn-xm-two-spoiler-finishes.md)

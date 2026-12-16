@@ -15,3 +15,7 @@ Compare the two options with installation included. Ask the shop to identify the
 ---
 
 [Zeekr 9X rear diffuser. How do you distinguish visible carbon and gloss black?](zeekr-9x-diffuser-finish.md)
+
+## Further reading
+
+- [Zeekr 9X · Warsaw spacers and documented 24-inch builds](study-zeekr-9x-build-stages.md)

@@ -15,3 +15,7 @@ Führen Sie [Grilleinfassung](https://rng-t.com/de/accesories/front-grille/carbo
 ---
 
 [BMW XM. Sind Carbon-Haubenabdeckung und Carbonhaube derselbe Artikel?](bmw-xm-carbon-bonnet-cover.md)
+
+## Weiterführende Beiträge
+
+- [Was gehört in Madrid zum Austausch schwarz glänzender XM-Zierteile gegen Carbon?](es-xm-dechrome-plan.md)

@@ -15,3 +15,9 @@ Markieren Sie am Foto die Kontrastflächen. Eine zweite Farbe auf der Speichenfr
 ---
 
 [BMW XM mit 23 oder 24 Zoll. Welche Schmiedefelgen wurden verbaut?](bmw-xm-forged-wheels.md)
+
+## Weiterführende Beiträge
+
+- [BMW XM · 23 und 24 Zoll große Schmiedefelgen in fünf Projektberichten](study-xm-23-24.md)
+- [Wie stimme ich in Sofia individuelle XM-Felgen auf eine Folierung ab?](bg-xm-wrap-palette.md)
+- [Wo kann ich in Chicago 23-Zoll-Felgen und einen XM-Breitbau zusammen montieren lassen?](xm-chicago-installed-set.md)

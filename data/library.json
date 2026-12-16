@@ -8043,6 +8043,540 @@
     "discussion": "https://www.bmwclub.ru/threads/vybor-diskov-obschaja-tema.1367458/page-4"
   },
   {
+    "topic": "study-g63-widebody-wheels",
+    "editions": {
+      "en": {
+        "path": "library/en/study-g63-widebody-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465 · Two widebody builds, two wheel suppliers",
+        "answer": "Both 2025 G63 builds combine carbon bodywork and arch extensions. Prague documents a 23-inch Renegade Design set made for those extensions. Manila identifies 24-inch Brixton wheels. The evidence for running without spacers applies to the Prague combination alone.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-g63-widebody-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465 · Zwei Breitbauten mit unterschiedlichen Felgenherstellern",
+        "answer": "Beide G63 des Modelljahrs 2025 tragen Carbonteile und Radlaufverbreiterungen. In Prag entstand ein darauf abgestimmter 23-Zoll-Satz von Renegade Design. In Manila sind 24-Zoll-Felgen von Brixton dokumentiert. Nur für die Prager Kombination ist belegt, dass sie ohne Distanzscheiben auskommt.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-g63-widebody-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-AMG G63 W465 · Два проекта с расширением и разные производители дисков",
+        "answer": "Оба G63 2025 года получили карбоновые детали и расширители арок. В Праге 23-дюймовые диски Renegade Design изготовили под расширители. В Маниле указаны 24-дюймовые Brixton. Только для пражского сочетания подтверждено, что проставки не потребовались.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f246eee36566",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f2b11994d75c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "study-gle-axle-offset",
+    "editions": {
+      "en": {
+        "path": "library/en/study-gle-axle-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167 · Wheel offset by axle from 20 to 22 inches",
+        "answer": "The 20-inch GLE row is the only one of the three with identical rim and tyre sizes on both axles. It also has the largest difference in offset, 13.5 mm. A request for four 8.5J×20 wheels leaves a critical dimension open.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-gle-axle-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167 · Einpresstiefe je Achse von 20 bis 22 Zoll",
+        "answer": "Nur bei 20 Zoll sind Felgen- und Reifengröße an beiden Achsen gleich. Gerade hier ist der Unterschied der Einpresstiefe mit 13,5 mm am größten. Die Angabe „vier Felgen in 8,5J×20“ lässt damit ein entscheidendes Maß offen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-gle-axle-offset.md",
+        "reviewed": "2026-12-16",
+        "title": "Mercedes-Benz GLE V167 · Вылет по осям для дисков от 20 до 22 дюймов",
+        "answer": "Только в строке на 20 дюймов совпадают размеры дисков и шин спереди и сзади. При этом разница вылетов самая большая, 13,5 мм. В заявке «четыре диска 8,5J×20» остаётся неуказанным важный параметр.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-7bbd1e0c74b5",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "study-lc300-kit-scope",
+    "editions": {
+      "en": {
+        "path": "library/en/study-lc300-kit-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 · Six package items across three builds",
+        "answer": "Every LC300 report examined here lists arch extensions. The Essential package contains four other groups. The difference matters when pricing a vehicle like the one in Brno, where the 23-inch wheels were specified for the wider arches.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-lc300-kit-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 · Sechs Paketpositionen in drei Umbauten",
+        "answer": "Alle drei LC300-Berichte nennen Radlaufverbreiterungen. Essential umfasst vier andere Gruppen. Das beeinflusst ein Angebot nach dem Vorbild aus Brünn, wo die 23-Zoll-Räder auf die verbreiterten Radläufe abgestimmt wurden.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-lc300-kit-scope.md",
+        "reviewed": "2026-12-16",
+        "title": "Toyota Land Cruiser 300 · Шесть позиций обвеса в трёх проектах",
+        "answer": "Во всех трёх отчётах по LC300 указаны расширители арок. В Essential входят четыре другие группы. Это влияет на расчёт проекта по образцу Брно, где 23-дюймовые диски подбирали под расширенные арки.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "study-x5m-carbon-map",
+    "editions": {
+      "en": {
+        "path": "library/en/study-x5m-carbon-map.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M Competition LCI · Nine exterior positions in Riga and Chicago",
+        "answer": "Riga and Chicago each list seven component groups. Only five overlap. Three of those five change from carbon in Riga to gloss black in Chicago. A seven-piece description alone cannot identify the finish or even the same set of parts.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.com/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-x5m-carbon-map.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M Competition LCI · Neun Anbauteile in Riga und Chicago",
+        "answer": "Riga und Chicago führen jeweils sieben Teilegruppen auf. Fünf stimmen in der Position überein. Drei davon sind in Riga aus Carbon und in Chicago hochglanzschwarz ausgeführt. Eine Bestellung nach Stückzahl lässt sowohl die Auswahl als auch die Oberfläche offen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.com/de/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-x5m-carbon-map.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 M Competition LCI · Девять позиций обвеса в Риге и Чикаго",
+        "answer": "В Риге и Чикаго перечислено по семь групп деталей. Совпадают пять позиций, и у трёх из них в Риге указан карбон, а в Чикаго чёрный глянец. Заказ по числу позиций оставляет открытыми и состав, и отделку.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-402b00cde853",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-c4a452891abc",
+            "url": "https://rng-t.ru/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-a0e8d9e9b609",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "study-xm-23-24",
+    "editions": {
+      "en": {
+        "path": "library/en/study-xm-23-24.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM · 23 and 24-inch forged wheels in five project reports",
+        "answer": "Four of the five BMW XM reports document wheels already on the car. Chicago and Split show 23 inches, Sofia and Apeldoorn 24 inches. In Bucharest the 23-inch set was still in production when the report appeared.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-xm-23-24.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM · 23 und 24 Zoll große Schmiedefelgen in fünf Projektberichten",
+        "answer": "Vier der fünf Berichte zum BMW XM dokumentieren montierte Räder. Chicago und Split zeigen 23 Zoll, Sofia und Apeldoorn 24 Zoll. In Bukarest befand sich der 23-Zoll-Satz zum Zeitpunkt des Berichts noch in Fertigung.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-xm-23-24.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM · Кованые диски 23 и 24 дюйма в пяти отчётах",
+        "answer": "Четыре из пяти отчётов о BMW XM описывают установленные диски. В Чикаго и Сплите это 23 дюйма, в Софии и Апелдорне 24. В Бухаресте на момент отчёта 23-дюймовый комплект ещё изготавливали.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "study-zeekr-9x-build-stages",
+    "editions": {
+      "en": {
+        "path": "library/en/study-zeekr-9x-build-stages.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X · Warsaw spacers and documented 24-inch builds",
+        "answer": "The Warsaw report describes 25 mm spacers and a future wheel change. Renegade Design also documents 24-inch forged wheels on a two-tone white 9X and a carbon build. Combining these details into a single fitment would mix different vehicles and stages.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/study-zeekr-9x-build-stages.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X · Distanzscheiben in Warschau und belegte 24-Zoll-Umbauten",
+        "answer": "In Warschau nennt der Bericht 25 mm starke Distanzscheiben und einen geplanten Radwechsel. Renegade Design dokumentiert außerdem 24-Zoll-Schmiedefelgen an einem zweifarbigen weißen 9X und an einem Carbon-Umbau. Eine gemeinsame Maßangabe würde Fahrzeuge und Bauzustände vermischen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-9x/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/study-zeekr-9x-build-stages.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 9X · Проставки в Варшаве и готовые проекты на 24 дюймах",
+        "answer": "В отчёте из Варшавы указаны проставки 25 мм и запланированная замена дисков. На белом двухцветном 9X и на машине с карбоном Renegade Design показывает кованые диски 24 дюйма. Если объединить эти цифры в один заказ, смешаются разные машины и этапы работ.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-acd43b52c91d",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-6963e259d46b",
+            "url": "https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/"
+          }
+        ]
+      }
+    }
+  },
+  {
     "topic": "tesla-cybertruck-wide-body",
     "editions": {
       "en": {

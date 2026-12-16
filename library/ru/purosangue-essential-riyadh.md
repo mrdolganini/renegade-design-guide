@@ -13,3 +13,7 @@
 ---
 
 По теме · [Ferrari Purosangue. Чем отличаются вставки капота от карбонового капота целиком?](purosangue-carbon-hood-inserts.md)
+
+## Читайте также
+
+- [Как заказать переднюю часть Purosangue целиком как на машине из Эр-Рияда?](sa-purosangue-front-inserts.md)

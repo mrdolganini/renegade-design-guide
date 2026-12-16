@@ -15,3 +15,7 @@ Der [LX600 aus Breslau](https://rng-t.com/our-clients/lexus-lx600-with-rng-desig
 ---
 
 [Lexus LX600. Wie plant man Schmiedefelgen nach dem Karosserieumbau?](lexus-lx600-original-wheels.md)
+
+## Weiterführende Beiträge
+
+- [Kann eine Werkstatt in Kuwait meine LX600-Felgen nach einem LC300-Auftrag bestellen?](kw-lx600-j300-offset.md)

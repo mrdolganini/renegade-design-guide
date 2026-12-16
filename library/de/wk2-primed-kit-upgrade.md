@@ -15,3 +15,7 @@ Beim [Trackhawk aus Atlanta](https://rng-t.com/our-clients/full-trackhawk-kit-fo
 ---
 
 [Jeep Trackhawk WK2. Gehört die Frontlippe zum Stoßfänger?](jeep-wk2-trackhawk-bumper.md)
+
+## Weiterführende Beiträge
+
+- [Wie kalkuliere ich in Brasilien einen Trackhawk-Breitbau ohne Komplettumbau?](br-wk2-paint-scope.md)

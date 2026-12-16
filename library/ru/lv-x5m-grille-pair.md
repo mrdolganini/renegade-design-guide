@@ -15,3 +15,7 @@ Renegade Design [выполняет выкладку и отделку карб�
 ---
 
 [BMW X5 M LCI. Какие детали сделали из карбона в Чикаго?](bmw-x5m-lci-mixed-carbon.md)
+
+## Читайте также
+
+- [BMW X5 M Competition LCI · Девять позиций обвеса в Риге и Чикаго](study-x5m-carbon-map.md)

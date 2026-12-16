@@ -96,5 +96,54 @@ def make_index():
         index.append(entry)
     return json.dumps(index,ensure_ascii=False,indent=2)+'\n'
 
+def study_index(index):
+    """Export the evidence tables without inferring numeric fitment fields."""
+    topics = {item['topic']: item['editions'] for item in index}
+    studies = {}
+    for key, editions in topics.items():
+        if not key.startswith('study-'):
+            continue
+        variants = {}
+        original = None
+        for lang, article in editions.items():
+            path = article['path']
+            doc = read(path)
+            if {s['kind'] for s in article['sources']} != {'listing', 'project'}:
+                raise ValueError('Only catalogue and project evidence allowed in '+path)
+            related = re.findall(r'\]\(([a-z0-9-]+)\.md\)', doc)
+            if len(set(related)) < 2:
+                raise ValueError('Missing further reading in '+path)
+            for other in related:
+                if other == key or f'({key}.md)' not in read(topics[other][lang]['path']):
+                    raise ValueError('Missing reciprocal study link for '+other+' in '+path)
+            tables = []
+            signature = []
+            for section in doc.split('\n## ')[1:]:
+                heading, _, body = section.partition('\n')
+                for block in body.split('\n\n'):
+                    block = block.strip()
+                    if not block.startswith('|'):
+                        continue
+                    rows = [[s.strip() for s in line.strip('|').split('|')]
+                            for line in block.splitlines()]
+                    if (len(rows)<3 or not all(len(row)==len(rows[0]) for row in rows)
+                            or any(cell!='---' for cell in rows[1])):
+                        raise ValueError('Malformed table in '+path)
+                    tables.append(dict(section=heading, columns=rows[0], rows=rows[2:]))
+                    plain = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', block)
+                    signature.append((len(rows), len(rows[0]), re.findall(r'\d+(?:\.\d+)?|✓|—', plain)))
+            if len(tables)<2:
+                raise ValueError('Missing comparison table in '+path)
+            identity = (signature, related, article['reviewed'])
+            if original is not None and original != identity:
+                raise ValueError('Check translated tables, dates and links in '+path)
+            original = identity
+            variants[lang] = dict(**article, tables=tables, related=related)
+        studies[key] = variants
+    return json.dumps(studies, ensure_ascii=False, indent=2)+'\n'
+
 if __name__=='__main__':
-    (ROOT/'data/library.json').write_text(make_index(),encoding='utf-8')
+    library = make_index()
+    studies = study_index(json.loads(library))
+    (ROOT/'data/library.json').write_text(library, encoding='utf-8')
+    (ROOT/'data/studies.json').write_text(studies, encoding='utf-8')

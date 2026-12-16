@@ -11,3 +11,7 @@ Beim [Umbau der Foundation Edition in Polen](https://rng-t.com/our-clients/full-
 ## So lässt sich die Bestellung präzisieren
 
 Vergleichen Sie die [Verbreiterungen in Schwarz glänzend](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/) mit der [Variante in Sichtcarbon](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/). Geben Sie das Finish an und ergänzen Sie bei Bedarf den [Spoiler](https://rng-t.com/de/accesories/spoilers/spoiler-for-tesla-cybertruck/). Für die [Anfrage zu Schmiedefelgen](https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/) die endgültige Radlaufkonfiguration angeben. Die Einpresstiefe ergibt sich nicht aus der Teileliste.
+
+## Weiterführende Beiträge
+
+- [Wie bestelle ich ein schwarz glänzendes Kit mit Verbreiterungen und Spoiler für den Cybertruck Foundation?](cybertruck-foundation-gloss-black.md)

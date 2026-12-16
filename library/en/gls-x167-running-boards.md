@@ -13,3 +13,7 @@ Send a side view with the step visible and a front view showing the bumper and g
 ---
 
 Related guide · [GLS X167 on 22-inch wheels. Why does the quote need two axle lines?](gls-x167-22-inch-axles.md)
+
+## Further reading
+
+- [Can I keep a chrome grille with a gloss black GLS kit in the UK?](gb-gls-chrome-grille.md)

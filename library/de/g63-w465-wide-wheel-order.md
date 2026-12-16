@@ -15,3 +15,8 @@ Die Außenkante sitzt je nach Breitbau unterschiedlich weit von der Nabe entfern
 ---
 
 [Mercedes-AMG G63 W465. Von wem stammen die Felgen in Prag und Manila?](g63-w465-wheel-manufacturer.md)
+
+## Weiterführende Beiträge
+
+- [Mercedes-AMG G63 W465 · Zwei Breitbauten mit unterschiedlichen Felgenherstellern](study-g63-widebody-wheels.md)
+- [Kann ich in Kanada nach dem G63-Breitbau die Winterräder behalten und einen Sommersatz bestellen?](ca-g63-seasonal-sets.md)

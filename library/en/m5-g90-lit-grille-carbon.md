@@ -15,3 +15,7 @@ Send a daylight photograph and another with the factory lights on. Mark the surr
 ---
 
 [BMW M5 G90 in forged carbon. Does the order include a complete bonnet?](bmw-m5-g90-forged-carbon-scope.md)
+
+## Further reading
+
+- [How do I plan a colour wrap around a forged carbon M5 bonnet in Bangkok?](th-m5-wrap-boundaries.md)

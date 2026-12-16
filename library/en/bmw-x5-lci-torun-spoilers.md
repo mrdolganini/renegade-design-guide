@@ -13,3 +13,7 @@ Use two marks on the rear image, one at the roof and another lower down. Ask for
 ---
 
 Related guide · [BMW X5 M LCI. Which parts were carbon on the Chicago build?](bmw-x5m-lci-mixed-carbon.md)
+
+## Further reading
+
+- [Can I order one replacement front lip for an X5 LCI after damage?](x5-lci-replacement-lip.md)

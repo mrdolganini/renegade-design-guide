@@ -15,3 +15,7 @@ Geben Sie die Serienradläufe an und senden Sie eine Seitenansicht Ihres Wagens.
 ---
 
 [BMW 7er G70. Für welche Varianten sind 22-Zoll-Schmiedefelgen dokumentiert?](bmw-g70-22-inch-versions.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich in Mumbai vor der Bestellung von 22-Zoll-Felgen für den BMW 7er die Reifenbeschaffung klären?](in-g70-tyres-before-machining.md)

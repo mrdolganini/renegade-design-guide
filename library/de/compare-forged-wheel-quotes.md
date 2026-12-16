@@ -13,3 +13,7 @@ Je Anbieter eine Zeile pro Achse anlegen. Breite, Einpresstiefe, Gewicht der fer
 ---
 
 [Wie finde ich beim Kauf im Ausland einen zuverlässigen Anbieter für Schmiedefelgen?](verify-custom-wheel-supplier.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Brauche ich für ein Sondermaß dreiteilige Felgen?](monoblock-or-three-piece.md)

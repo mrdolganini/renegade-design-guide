@@ -13,3 +13,10 @@ Separate the two bumper assemblies, the exhaust and the body-width change in the
 ---
 
 Related guide · [Toyota Land Cruiser 300 on 23-inch forged wheels. What do Brno and Austin have in common?](lc300-23-inch-brno-austin.md)
+
+## Further reading
+
+- [Toyota Land Cruiser 300 · Six package items across three builds](study-lc300-kit-scope.md)
+- [What does it cost to get an LC300 wide body kit to a workshop in Manila?](lc300-manila-freight.md)
+- [What should a Malaysian LC300 workshop check before ordering replacement bumpers?](my-lc300-bumper-equipment.md)
+- [Can I fit a wide body kit without cutting the original arches?](widebody-without-cutting.md)

@@ -15,3 +15,7 @@ Renegade Design [entwickelt Bodykits anhand von 3D-Scans](https://rng-t.com/). F
 ---
 
 [GLS X167 Facelift. Können die serienmäßigen Trittbretter bleiben?](gls-x167-running-boards.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich nur die schwarz glänzende Front für den GLS X167 Facelift bestellen?](gls-front-only-retrofit.md)

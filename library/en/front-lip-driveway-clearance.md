@@ -13,3 +13,7 @@ Photograph the unloaded vehicle from the side on level ground with a scale besid
 ---
 
 [Can I add a front lip to a leased car without drilling holes?](no-drill-lip-leased-car.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [Will side skirts look out of place without a front lip?](side-skirts-without-a-front-lip.md)

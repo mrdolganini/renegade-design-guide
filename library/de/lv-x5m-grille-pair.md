@@ -15,3 +15,7 @@ Renegade Design [laminiert und veredelt Carbon im eigenen Werk](https://rng-t.co
 ---
 
 [BMW X5 M LCI. Welche Teile waren in Chicago aus Carbon?](bmw-x5m-lci-mixed-carbon.md)
+
+## Weiterführende Beiträge
+
+- [BMW X5 M Competition LCI · Neun Anbauteile in Riga und Chicago](study-x5m-carbon-map.md)

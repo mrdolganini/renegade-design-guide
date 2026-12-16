@@ -13,3 +13,7 @@ Send a straight rear view and a side view with a scale. Identify the outer dimen
 ---
 
 [Can I keep access to the factory tow hitch with a rear diffuser?](rear-diffuser-tow-hitch-access.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [What should a GLE rear conversion quote in Baku include besides the diffuser?](az-gle-diffuser-assembly.md)

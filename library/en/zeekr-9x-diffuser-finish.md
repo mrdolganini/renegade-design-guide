@@ -13,3 +13,7 @@ Ask for an image in diffuse daylight and a second one at a shallow angle across 
 ---
 
 Related guide · [Zeekr 9X. Which source actually documents 24-inch forged wheels?](zeekr-9x-24-inch-projects.md)
+
+## Further reading
+
+- [Can I buy the illuminated 9X front splitter separately or in a starter kit?](zeekr-9x-drl-package.md)

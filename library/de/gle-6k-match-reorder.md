@@ -15,3 +15,7 @@ Senden Sie die frühere Auftragsnummer und ein Foto des Gewebes mit Maßstab. Bi
 ---
 
 [Mercedes-Benz GLE V167. Was sagt 6K-Carbon beim Berliner Umbau aus?](gle-v167-6k-carbon.md)
+
+## Weiterführende Beiträge
+
+- [Ersetzen Carbon-Spiegelkappen die Originalteile oder werden sie darübergesetzt?](mirror-caps-overlay-or-replacement.md)

@@ -11,3 +11,7 @@ The [Foundation Edition project in Poland](https://rng-t.com/our-clients/full-ki
 ## How to specify the details
 
 Compare the listings for [gloss black extensions](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/) and [visible carbon extensions](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/). State which finish you want for each arch and add the [spoiler reference](https://rng-t.com/accesories/spoilers/spoiler-for-tesla-cybertruck/) if required. For a wheel change, send the final arch configuration with the [Cybertruck forged wheel enquiry](https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/). The body kit list does not determine wheel offset.
+
+## Further reading
+
+- [How do I order a gloss black Cybertruck Foundation kit with arches and a spoiler?](cybertruck-foundation-gloss-black.md)

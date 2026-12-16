@@ -13,3 +13,7 @@ Zuerst die [Karosserieteile für den XM](https://rng-t.com/de/body_kit/bmw/bmw-x
 ---
 
 Weiterlesen · [BMW XM. Was unterscheidet die Bodykits aus Xi’an und Miami?](bmw-xm-standard-width-vs-wide.md)
+
+## Weiterführende Beiträge
+
+- [Lässt sich ein XM Label Red in Rumänien in zwei Werkstattterminen verbreitern?](ro-xm-two-workshop-visits.md)

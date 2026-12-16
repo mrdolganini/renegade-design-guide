@@ -11,3 +11,7 @@
 ## Как уточнить заказ
 
 Сравните [расширители в чёрном глянце](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/) с [версией из видового карбона](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/). Укажите отделку и при необходимости добавьте [спойлер](https://rng-t.ru/accesories/spoilers/spoiler-for-tesla-cybertruck/). При [подборе кованых дисков](https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/) сообщите, какие расширители будут стоять на машине. Одного списка кузовных деталей для определения вылета недостаточно.
+
+## Читайте также
+
+- [Как заказать чёрный глянцевый обвес с расширителями и спойлером для Cybertruck Foundation?](cybertruck-foundation-gloss-black.md)

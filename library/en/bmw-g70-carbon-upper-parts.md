@@ -13,3 +13,8 @@ Ask for separate images of the roof edge, boot edge and mirror caps. Mark each p
 ---
 
 Related guide · [BMW 7 Series G70. Which versions have documented 22-inch forged wheels?](bmw-g70-22-inch-versions.md)
+
+## Further reading
+
+- [Can I start a G70 carbon conversion in Texas with just the splitter and diffuser?](g70-dallas-first-pair.md)
+- [Can I buy 22-inch BMW 7 Series wheels in the US without buying the body kit?](g70-wheels-only-usa.md)

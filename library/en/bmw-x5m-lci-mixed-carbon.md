@@ -13,3 +13,8 @@ Use the [bonnet](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5
 ---
 
 Related guide · [BMW X5 G05 LCI. Can you reproduce the Toruń build without a new bonnet?](bmw-x5-lci-torun-spoilers.md)
+
+## Further reading
+
+- [BMW X5 M Competition LCI · Nine exterior positions in Riga and Chicago](study-x5m-carbon-map.md)
+- [Which X5 M carbon grille should I request in Latvia if the reference car is in Riga?](lv-x5m-grille-pair.md)

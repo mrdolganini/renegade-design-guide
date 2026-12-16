@@ -13,3 +13,9 @@ Mark the edge of the arch you want to reproduce. On the [LC300 wheel enquiry](ht
 ---
 
 Related guide · [Land Cruiser 300. Does a wide body quotation include the arch extensions?](lc300-bumper-package.md)
+
+## Further reading
+
+- [Toyota Land Cruiser 300 · Six package items across three builds](study-lc300-kit-scope.md)
+- [How do I order LC300 wheels in Czechia if my arches differ from the Brno car?](cz-lc300-offset.md)
+- [Can I commission LC300 forged wheels from my own sketch?](lc300-custom-sketch.md)

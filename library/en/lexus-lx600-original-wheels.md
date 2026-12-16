@@ -13,3 +13,7 @@ For an illustrative move from 8J to 9J at unchanged offset, nominal width grows 
 ---
 
 Related guide · [Lexus LX600. How was the two-tone arch treatment in Lisbon created?](lexus-lx600-lisbon-arch-finish.md)
+
+## Further reading
+
+- [How long should I book a Polish workshop for an LX600 kit on a car with protective film?](pl-lx600-ppf-slot.md)

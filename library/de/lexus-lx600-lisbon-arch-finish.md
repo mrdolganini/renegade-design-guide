@@ -13,3 +13,7 @@ Auf einer Seitenaufnahme die Fläche markieren, die zur Karosserie passen soll. 
 ---
 
 Weiterlesen · [Lexus LX600. Wie plant man Schmiedefelgen nach dem Karosserieumbau?](lexus-lx600-original-wheels.md)
+
+## Weiterführende Beiträge
+
+- [Welches Bodykit für den LX500d kann ich mit Dieselabgasanlage und passenden Endrohren bestellen?](lx500d-diesel-exhaust-kit.md)

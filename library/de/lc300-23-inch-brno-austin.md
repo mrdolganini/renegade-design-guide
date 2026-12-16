@@ -13,3 +13,9 @@ Die gewünschte Radlaufkante markieren. Für die [Felgenanfrage zum LC300](https
 ---
 
 Weiterlesen · [Land Cruiser 300. Sind die Radlaufverbreiterungen im Breitbauangebot enthalten?](lc300-bumper-package.md)
+
+## Weiterführende Beiträge
+
+- [Toyota Land Cruiser 300 · Sechs Paketpositionen in drei Umbauten](study-lc300-kit-scope.md)
+- [Wie bestelle ich in Tschechien LC300-Felgen für andere Radläufe als beim Brünner Fahrzeug?](cz-lc300-offset.md)
+- [Kann ich Schmiedefelgen für den LC300 nach eigener Skizze anfertigen lassen?](lc300-custom-sketch.md)

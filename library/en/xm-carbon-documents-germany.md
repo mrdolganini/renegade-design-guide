@@ -15,3 +15,7 @@ Treat the [grille surround](https://rng-t.com/accesories/front-grille/carbon-gri
 ---
 
 [BMW XM. Is the carbon bonnet cover the same item as the carbon bonnet?](bmw-xm-carbon-bonnet-cover.md)
+
+## Further reading
+
+- [What should I ask a Madrid shop to include when replacing gloss black XM trim with carbon?](es-xm-dechrome-plan.md)

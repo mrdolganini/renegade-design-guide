@@ -15,3 +15,7 @@ Specify the original arches and share a side view of your own car. Ask the selle
 ---
 
 [BMW 7 Series G70. Which versions have documented 22-inch forged wheels?](bmw-g70-22-inch-versions.md)
+
+## Further reading
+
+- [Can I source tyres in Mumbai before ordering 22-inch BMW 7 Series wheels?](in-g70-tyres-before-machining.md)

@@ -13,3 +13,8 @@ Das unbedeckte Material, glänzende Folie und matte Folie unter gleichem Licht v
 ---
 
 [Steinschlagschutzfolie auf Carbonteilen vor oder nach dem Einbau?](ppf-before-or-after-installation.md) · [Diskussionsquellen](../../QUESTIONS.md)
+
+## Weiterführende Beiträge
+
+- [Wie lässt sich beim Kauf von Carbonteilen für außen das Risiko einer Vergilbung einschätzen?](carbon-yellowing-warranty.md)
+- [G63 W463. Wie stimmt man mattes Forged Carbon innen und außen ab?](g63-w463-matte-forged-carbon.md)

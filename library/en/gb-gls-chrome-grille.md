@@ -15,3 +15,7 @@ Renegade Design [develops kits from 3D scans](https://rng-t.com/). Ask which bum
 ---
 
 [GLS X167 facelift. Can the factory running boards stay?](gls-x167-running-boards.md)
+
+## Further reading
+
+- [Can I order just the gloss black front end for a facelift GLS X167?](gls-front-only-retrofit.md)

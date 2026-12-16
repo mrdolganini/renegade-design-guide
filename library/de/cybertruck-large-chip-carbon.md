@@ -15,3 +15,7 @@ Ein Ausschnitt vom Radlauf wirkt auf einer kleinen gewölbten Spiegelkappe ander
 ---
 
 [Forged Carbon oder gewebtes Carbon für außen? Wie entscheide ich mich?](forged-or-woven-carbon.md)
+
+## Weiterführende Beiträge
+
+- [Sind bei einer Carbonspoiler-Bestellung für den Cybertruck in Südkorea die Heckklappeneinsätze enthalten?](kr-cybertruck-tailgate-trim.md)

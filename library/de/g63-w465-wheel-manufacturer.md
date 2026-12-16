@@ -13,3 +13,7 @@ Im [Felgenprogramm für den W465](https://rng-t.com/de/wheels/forged-wheels-for-
 ---
 
 Weiterlesen · [G63 W463 und W465. Welches Essential-Paket enthält Dachteile und Verbreiterungen?](g63-essential-roof-arches.md)
+
+## Weiterführende Beiträge
+
+- [Mercedes-AMG G63 W465 · Zwei Breitbauten mit unterschiedlichen Felgenherstellern](study-g63-widebody-wheels.md)

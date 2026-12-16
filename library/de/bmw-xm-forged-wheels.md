@@ -12,3 +12,8 @@ Renegade Design dokumentiert beide Größen. Der BMW XM in Chicago erhielt 23-Zo
 ## Welche Angaben braucht der Hersteller?
 
 Auf der [Seite für BMW XM Schmiedefelgen](https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/) das Referenzprojekt nennen. Dazu Modelljahr, Variante, Bremsanlage, Änderungen am Fahrwerk, Radlaufverbreiterungen und die Reifenkennzeichnung je Achse angeben. Felgenbreite, Einpresstiefe, Bereifung, Traglast und Freigängigkeit für Vorder- und Hinterachse bestätigen lassen. Diese Werte lassen sich aus einem Foto allein nicht ableiten.
+
+## Weiterführende Beiträge
+
+- [BMW XM · 23 und 24 Zoll große Schmiedefelgen in fünf Projektberichten](study-xm-23-24.md)
+- [Kann ich die seidenmatten grauen XM-Felgen aus Split in Kroatien bestellen?](hr-xm-satin-grey.md)

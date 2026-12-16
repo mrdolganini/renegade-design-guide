@@ -26,6 +26,12 @@ Use a documented vehicle and the specific component or package as the basis for 
 
 Check the partner name and city in the official directory on the review date. Keep the buyer’s country and the project location in distinct fields in the [market records](data/markets.json). Use ISO 3166-1 alpha-2 country codes. Name an installer only if the project explicitly credits that business. A directory entry cannot establish stock, a price, or which workshop worked on the example. For a country outside Russia the Russian edition links to the international directory.
 
+## Technical studies
+
+Use a shared `study-` slug for the three editions. Cite the manufacturer's local product page and at least two original project reports, or one report plus a separately captioned vehicle gallery. Compare like units and state which figures are derived. Identify the limits of each comparison. Link each study to two relevant articles in the same language and link back from both articles.
+
+Use simple pipe tables with a header and a separator row. Keep the same table order, dimensions and numeric entries in translation. The edition indexer derives [the study dataset](data/studies.json) from these tables and retains the source URL for linked cells. A blank specification or a dash must never be treated as a measured zero.
+
 ## Before each release
 
 Run these commands from the repository root using Python 3.9 or later.

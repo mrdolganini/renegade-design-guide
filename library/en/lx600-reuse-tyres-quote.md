@@ -15,3 +15,7 @@ The [Wrocław LX600](https://rng-t.com/our-clients/lexus-lx600-with-rng-design-b
 ---
 
 [Lexus LX600. How do you plan forged wheels after fitting a body kit?](lexus-lx600-original-wheels.md)
+
+## Further reading
+
+- [Can a Kuwait shop use an LC300 wheel order for my Lexus LX600?](kw-lx600-j300-offset.md)

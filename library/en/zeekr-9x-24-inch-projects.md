@@ -13,3 +13,9 @@ Choose a project image from the wheel page and list the [9X body parts](https://
 ---
 
 Related guide · [Zeekr 9X rear diffuser. How do you distinguish visible carbon and gloss black?](zeekr-9x-diffuser-finish.md)
+
+## Further reading
+
+- [Zeekr 9X · Warsaw spacers and documented 24-inch builds](study-zeekr-9x-build-stages.md)
+- [What should a shop in Almaty measure before ordering Zeekr 9X wheels?](kz-9x-arch-measurements.md)
+- [How far ahead should I order 24-inch Zeekr 9X wheels for an event in Poland?](zeekr-9x-wheel-deadline.md)

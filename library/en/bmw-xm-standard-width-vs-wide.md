@@ -13,3 +13,7 @@ Use a three-quarter view showing the rear wheel opening and the entire sill. Mar
 ---
 
 Related guide · [Can a BMW XM wide body project retain the factory wheels?](bmw-xm-stock-wheels-arches.md)
+
+## Further reading
+
+- [Where can I order different finishes for the two XM spoilers in China?](cn-xm-two-spoiler-finishes.md)

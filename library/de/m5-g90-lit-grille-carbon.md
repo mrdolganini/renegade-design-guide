@@ -15,3 +15,7 @@ Senden Sie ein Tageslichtfoto und eine Aufnahme mit Beleuchtung. Markieren Sie R
 ---
 
 [BMW M5 G90 in Forged Carbon. Ist die komplette Motorhaube enthalten?](bmw-m5-g90-forged-carbon-scope.md)
+
+## Weiterführende Beiträge
+
+- [Wie plane ich in Bangkok eine Farbfolierung um die Forged-Carbon-Haube des M5?](th-m5-wrap-boundaries.md)

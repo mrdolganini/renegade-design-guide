@@ -15,3 +15,7 @@ Für die untere Karosserielinie können Sie [Splitter](https://rng-t.com/de/acce
 ---
 
 [Rolls-Royce Spectre. Wie lassen sich die beiden Carbonspoiler zuordnen?](spectre-carbon-spoiler-positions.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich in Italien vor der Bestellung die Oberfläche der Carbon-Seitenschweller für den Spectre prüfen?](it-spectre-sill-sample.md)

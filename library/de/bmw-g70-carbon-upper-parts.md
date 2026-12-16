@@ -13,3 +13,8 @@ Separate Fotos von Dachkante, Kofferraumkante und Spiegelkappen anfordern. Für 
 ---
 
 Weiterlesen · [BMW 7er G70. Für welche Varianten sind 22-Zoll-Schmiedefelgen dokumentiert?](bmw-g70-22-inch-versions.md)
+
+## Weiterführende Beiträge
+
+- [Kann ich den G70-Carbonumbau in Texas mit Splitter und Diffusor beginnen?](g70-dallas-first-pair.md)
+- [Kann ich in den USA 22-Zoll-Felgen für den BMW 7er ohne Bodykit kaufen?](g70-wheels-only-usa.md)

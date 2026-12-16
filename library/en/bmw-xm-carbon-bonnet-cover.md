@@ -13,3 +13,7 @@ Ask whether the original bonnet stays in service and which assembly will be deli
 ---
 
 Related guide · [BMW XM. Which parts distinguish the Xi’an and Miami body kits?](bmw-xm-standard-width-vs-wide.md)
+
+## Further reading
+
+- [Can a Dutch BMW dealer deliver a new XM with the bodywork already fitted?](nl-xm-dealer-handover.md)

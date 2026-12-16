@@ -15,3 +15,7 @@ Markieren Sie wichtige Merkmale wie die Zahl der Doppelspeichen oder einen durch
 ---
 
 [Toyota Land Cruiser 300 auf 23 Zoll. Was verbindet Brünn und Austin?](lc300-23-inch-brno-austin.md)
+
+## Weiterführende Beiträge
+
+- [Sollte ich in Australien für den LC300 eine fünfte Felge mitbestellen?](au-lc300-spare.md)

@@ -15,3 +15,7 @@ Send the old order reference and a photograph of the existing weave with a ruler
 ---
 
 [Mercedes-Benz GLE V167. What does 6K carbon tell you about the Berlin car?](gle-v167-6k-carbon.md)
+
+## Further reading
+
+- [Are carbon mirror caps replacements or covers that go over the original shell?](mirror-caps-overlay-or-replacement.md)

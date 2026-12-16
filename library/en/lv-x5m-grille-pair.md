@@ -15,3 +15,7 @@ Renegade Design [lays up and finishes carbon in-house](https://rng-t.com/). Ask 
 ---
 
 [BMW X5 M LCI. Which parts were carbon on the Chicago build?](bmw-x5m-lci-mixed-carbon.md)
+
+## Further reading
+
+- [BMW X5 M Competition LCI · Nine exterior positions in Riga and Chicago](study-x5m-carbon-map.md)

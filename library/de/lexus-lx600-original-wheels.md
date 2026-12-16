@@ -13,3 +13,7 @@ Beim Rechenbeispiel von 8J auf 9J mit gleicher Einpresstiefe nimmt die Maulweite
 ---
 
 Weiterlesen · [Lexus LX600. Wie entstanden die zweifarbigen Radläufe in Lissabon?](lexus-lx600-lisbon-arch-finish.md)
+
+## Weiterführende Beiträge
+
+- [Wie lange sollte ich in Polen für den Umbau eines LX600 mit Lackschutzfolie einplanen?](pl-lx600-ppf-slot.md)

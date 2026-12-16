@@ -2,7 +2,18 @@
 
 [Renegade Design](../../README.md) · English · [Deutsch](../de/README.md) · [Русский](../ru/README.md) · 2026-12-16
 
-The 124 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+The 130 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+
+## Six technical studies
+
+Compare catalogue specifications with the equipment documented on individual vehicles.
+
+- [Mercedes-Benz GLE V167 · Wheel offset by axle from 20 to 22 inches](study-gle-axle-offset.md)
+- [BMW X5 M Competition LCI · Nine exterior positions in Riga and Chicago](study-x5m-carbon-map.md)
+- [Mercedes-AMG G63 W465 · Two widebody builds, two wheel suppliers](study-g63-widebody-wheels.md)
+- [Toyota Land Cruiser 300 · Six package items across three builds](study-lc300-kit-scope.md)
+- [BMW XM · 23 and 24-inch forged wheels in five project reports](study-xm-23-24.md)
+- [Zeekr 9X · Warsaw spacers and documented 24-inch builds](study-zeekr-9x-build-stages.md)
 
 ## 30 country guides
 

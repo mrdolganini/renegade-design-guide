@@ -13,3 +13,7 @@ Für die Lackiererei drei Bereiche in einer Heckansicht markieren. Oben den Farb
 ---
 
 Weiterlesen · [Mercedes-AMG S63 W223. Welche Räder trägt der mattweiße Wagen aus Denver?](s63-w223-vossen-wheel-reference.md)
+
+## Weiterführende Beiträge
+
+- [Wie bestelle ich beim S63 in Südafrika die Carbonleiste zwischen den Rückleuchten?](za-s63-rear-trim.md)

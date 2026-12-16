@@ -13,3 +13,7 @@ Have both shops mark seams, visible returns and areas reserved for bonding. Reco
 ---
 
 [Will a pre-painted bumper match my car if the paint code is correct?](paint-code-bumper-match.md) · [Discussion sources](../../QUESTIONS.md)
+
+## Further reading
+
+- [Where in Moscow can I specify a Cybertruck kit to match the bumpers under a contrasting wrap?](ru-cybertruck-bumper-sample.md)

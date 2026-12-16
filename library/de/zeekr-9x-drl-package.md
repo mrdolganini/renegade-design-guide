@@ -15,3 +15,7 @@ Vergleichen Sie beide Varianten inklusive Einbau. Lassen Sie die elektrischen Ko
 ---
 
 [Zeekr 9X Heckdiffusor. Wie unterscheiden sich Sichtcarbon und Hochglanzschwarz?](zeekr-9x-diffuser-finish.md)
+
+## Weiterführende Beiträge
+
+- [Zeekr 9X · Distanzscheiben in Warschau und belegte 24-Zoll-Umbauten](study-zeekr-9x-build-stages.md)
