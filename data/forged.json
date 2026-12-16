@@ -1,0 +1,3659 @@
+{
+  "reviewed": "2026-12-16",
+  "labels": {
+    "book": {
+      "en": "Forged wheel encyclopaedia",
+      "de": "Enzyklopädie der Schmiedefelgen",
+      "ru": "Энциклопедия кованых дисков"
+    },
+    "intro": {
+      "en": "Follow a wheel from aluminium blank to vehicle fitment. Compare real builds, calculate a change in rim position and prepare a specification for both axles.",
+      "de": "Vom Aluminiumrohling bis zur Montage. Reale Umbauten vergleichen, die Veränderung der Felgenposition berechnen und die Angaben für beide Achsen vorbereiten.",
+      "ru": "От алюминиевой заготовки до примерки. Сравните реальные проекты, рассчитайте изменение положения обода и подготовьте спецификацию на обе оси."
+    },
+    "rule": {
+      "en": "Project reports describe individual vehicles. The related listings illustrate options. Calculations use nominal dimensions. Obtain written confirmation for the exact vehicle, wheel revision, axle loads, tyres and brakes before ordering.",
+      "de": "Berichte dokumentieren einzelne Fahrzeuge. Die Katalogseiten zeigen Optionen. Die Rechnung nutzt Nennmaße. Vor Bestellung Fahrzeug, Radausführung, Achslasten, Reifen und Bremsen schriftlich bestätigen lassen.",
+      "ru": "Отчёты описывают конкретные автомобили. Связанные карточки показывают варианты. В расчётах используются номинальные размеры. До заказа получите подтверждение для своей машины, версии диска, осевых нагрузок, шин и тормозов."
+    },
+    "range": {
+      "en": "RNG · Wheel selection",
+      "de": "RNG · Felgenauswahl",
+      "ru": "RNG · Подбор дисков"
+    },
+    "bmw": {
+      "en": "RNG · BMW M",
+      "de": "RNG · BMW M",
+      "ru": "RNG · BMW M"
+    },
+    "amg": {
+      "en": "RNG · Mercedes-AMG",
+      "de": "RNG · Mercedes-AMG",
+      "ru": "RNG · Mercedes-AMG"
+    },
+    "construction": {
+      "en": "Tire Rack · Construction",
+      "de": "Tire Rack · Fertigung",
+      "ru": "Tire Rack · Производство"
+    },
+    "al": {
+      "en": "Hydro · 6061 and T6",
+      "de": "Hydro · 6061 und T6",
+      "ru": "Hydro · 6061 и T6"
+    },
+    "load": {
+      "en": "Wheel Pros · Axle loads",
+      "de": "Wheel Pros · Achslasten",
+      "ru": "Wheel Pros · Нагрузки на оси"
+    },
+    "tyre": {
+      "en": "Michelin · Tyre markings",
+      "de": "Michelin · Reifenkennzeichnung",
+      "ru": "Michelin · Маркировка шин"
+    },
+    "fit": {
+      "en": "Tire Rack · Fitment",
+      "de": "Tire Rack · Passung",
+      "ru": "Tire Rack · Совместимость"
+    },
+    "brakes": {
+      "en": "Tire Rack · Brake clearance",
+      "de": "Tire Rack · Bremsenfreigang",
+      "ru": "Tire Rack · Зазоры до тормозов"
+    },
+    "offset": {
+      "en": "Tire Rack · Offset",
+      "de": "Tire Rack · Einpresstiefe",
+      "ru": "Tire Rack · Вылет"
+    },
+    "local": {
+      "en": "Reference",
+      "de": "Handbuch",
+      "ru": "Справочник"
+    },
+    "parts": {
+      "en": "Related catalogue entries",
+      "de": "Passende Katalogeinträge",
+      "ru": "Карточки для сравнения"
+    },
+    "offline": {
+      "en": "Download forged.html and open locally for search, ET comparison and an axle worksheet. Source links need internet.",
+      "de": "Für Suche, ET-Vergleich und Achsdatenblatt die Datei forged.html herunterladen und lokal öffnen. Quellenlinks benötigen Internet.",
+      "ru": "Скачайте forged.html и откройте на устройстве для поиска, сравнения вылетов и заполнения бланка по осям. Интернет нужен для перехода к источникам."
+    },
+    "empty": {
+      "en": "No matches. Try ET, G70 or Seoul.",
+      "de": "Keine Treffer. Versuchen Sie ET, G70 oder Seoul.",
+      "ru": "Нет совпадений. Попробуйте ET, G70 или Сеул."
+    },
+    "mass": {
+      "en": "Mass data by vehicle",
+      "de": "Gewichtsangaben nach Fahrzeug",
+      "ru": "Масса по моделям"
+    },
+    "scope": {
+      "en": "All 80 manufacturer programmes were checked in three languages. The same row occurs in 67 programmes. The other 13 lack this row. An empty field says nothing about actual mass or availability. Each link opens the local catalogue page.",
+      "de": "Alle 80 Programme wurden in drei Sprachen geprüft. Bei 67 erscheint die gleiche Gewichtsreihe. Bei 13 fehlt sie. Ein leeres Feld erlaubt keine Aussage über Gewicht oder Lieferbarkeit. Die Links führen zum jeweiligen Katalogeintrag.",
+      "ru": "Проверены все 80 программ на трёх языках. Одинаковый ряд массы найден в 67 программах. В 13 программах такой строки нет. Пропуски не показывают массу или доступность размера. Ссылки ведут в каталог на выбранном языке."
+    },
+    "ref": {
+      "en": "Catalogue values per wheel in kg. Check the diameter range and axle specification separately.",
+      "de": "Katalogwerte je Felge in kg. Durchmesserbereich und Achsdaten separat prüfen.",
+      "ru": "Значения каталога на один диск в кг. Сверяйте диапазон диаметров и спецификацию каждой оси отдельно."
+    },
+    "model": {
+      "en": "Vehicle",
+      "de": "Fahrzeug",
+      "ru": "Автомобиль"
+    },
+    "part": {
+      "en": "Axle",
+      "de": "Achse",
+      "ru": "Ось"
+    },
+    "material": {
+      "en": "Design, alloy, construction",
+      "de": "Design, Legierung, Bauart",
+      "ru": "Дизайн, сплав, конструкция"
+    },
+    "pattern": {
+      "en": "Diameter, width, ET, PCD, centre bore",
+      "de": "Durchmesser, Breite, ET, Lochkreis, Mittenbohrung",
+      "ru": "Диаметр, ширина, ET, сверловка, центральное отверстие"
+    },
+    "finish": {
+      "en": "Spoke profile, finish and mass",
+      "de": "Speichenprofil, Oberfläche und Gewicht",
+      "ru": "Профиль спиц, отделка и масса"
+    },
+    "mount": {
+      "en": "Brake option, template and clearance",
+      "de": "Bremsanlage, Schablone und Freigang",
+      "ru": "Тормоза, шаблон и зазоры"
+    },
+    "limits": {
+      "en": "Axle limit, rated wheel load and tyres",
+      "de": "Achslast, Radtraglast und Reifen",
+      "ru": "Нагрузка на ось, рейтинг диска и шины"
+    },
+    "front": {
+      "en": "Front",
+      "de": "Vorderachse",
+      "ru": "Передняя ось"
+    },
+    "rear": {
+      "en": "Rear",
+      "de": "Hinterachse",
+      "ru": "Задняя ось"
+    },
+    "calc": {
+      "en": "Offset calculator",
+      "de": "ET-Rechner",
+      "ru": "Расчёт вылета"
+    },
+    "width": {
+      "en": "Width, inches",
+      "de": "Breite, Zoll",
+      "ru": "Ширина, дюймы"
+    },
+    "mm": {
+      "en": "mm",
+      "de": "mm",
+      "ru": "мм"
+    },
+    "outer": {
+      "en": "Outer change",
+      "de": "Außen",
+      "ru": "Снаружи"
+    },
+    "inner": {
+      "en": "Inner change",
+      "de": "Innen",
+      "ru": "Изнутри"
+    },
+    "presets": {
+      "en": "Published examples",
+      "de": "Katalogbeispiele",
+      "ru": "Примеры из каталога"
+    },
+    "origin": {
+      "en": "Hub plane",
+      "de": "Anlagefläche",
+      "ru": "Ступица"
+    },
+    "meaning": {
+      "en": "Positive outer change means more projection towards the arch. Positive inner change means less room on the suspension side. The diagram shows nominal width relative to a fixed hub. Tyre shape, flanges, spacers, spokes and brakes are excluded.",
+      "de": "Außen positiv bedeutet mehr Überstand zum Radlauf, innen positiv weniger Platz zur Federung. Die Skizze zeigt die Nennbreite zur festen Nabenfläche. Reifenform, Felgenhörner, Distanzscheiben, Speichen und Bremsen bleiben unberücksichtigt.",
+      "ru": "Плюс снаружи означает больший выступ к арке, плюс изнутри — меньше места до подвески. Схема показывает номинальную ширину относительно плоскости ступицы. Форма шин, закраины, проставки, спицы и тормоза в расчёт не входят."
+    },
+    "invalid": {
+      "en": "Enter widths from 1 to 30 inches and ET from −200 to 200 mm. These are input limits only.",
+      "de": "Breite von 1 bis 30 Zoll und ET von −200 bis 200 mm eingeben. Dies sind reine Eingabegrenzen.",
+      "ru": "Введите ширину от 1 до 30 дюймов и ET от −200 до 200 мм. Это только границы ввода."
+    },
+    "hint": {
+      "en": "Load an example or enter your own A and B dimensions. Inputs can be changed independently.",
+      "de": "Beispiel laden oder eigene Maße für A und B eintragen. Alle Felder sind einzeln änderbar.",
+      "ru": "Выберите пример или укажите свои параметры для A и B. Любое значение можно изменить."
+    },
+    "chapters": {
+      "en": "Chapters",
+      "de": "Kapitel",
+      "ru": "Главы"
+    },
+    "projects": {
+      "en": "Project index",
+      "de": "Projektverzeichnis",
+      "ru": "Указатель проектов"
+    },
+    "examples": {
+      "en": "Documented examples",
+      "de": "Dokumentierte Beispiele",
+      "ru": "Примеры из проектов"
+    },
+    "sources": {
+      "en": "Technical sources",
+      "de": "Fachquellen",
+      "ru": "Технические источники"
+    },
+    "tip": {
+      "en": "Before ordering",
+      "de": "Vor der Bestellung",
+      "ru": "Перед заказом"
+    },
+    "next": {
+      "en": "Related chapters",
+      "de": "Weitere Kapitel",
+      "ru": "Связанные главы"
+    },
+    "search": {
+      "en": "Topic, vehicle or city",
+      "de": "Thema, Fahrzeug oder Stadt",
+      "ru": "Тема, автомобиль или город"
+    },
+    "brief": {
+      "en": "Order worksheet",
+      "de": "Bestellblatt",
+      "ru": "Бланк заказа"
+    },
+    "vehicle": {
+      "en": "Vehicle, year and trim",
+      "de": "Fahrzeug, Baujahr und Ausstattung",
+      "ru": "Автомобиль, год и комплектация"
+    },
+    "open": {
+      "en": "Open questions",
+      "de": "Offene Fragen",
+      "ru": "Открытые вопросы"
+    },
+    "save": {
+      "en": "Download text",
+      "de": "Text herunterladen",
+      "ru": "Скачать текст"
+    },
+    "print": {
+      "en": "Print worksheet",
+      "de": "Bestellblatt drucken",
+      "ru": "Распечатать бланк"
+    },
+    "privacy": {
+      "en": "Local draft for a quotation. Download before closing or reloading. The form sends no data and places no order.",
+      "de": "Lokaler Entwurf für eine Anfrage. Vor dem Schließen oder Neuladen herunterladen. Das Formular sendet keine Daten und löst keine Bestellung aus.",
+      "ru": "Локальный черновик для запроса цены. Скачайте до закрытия или обновления окна. Форма ничего не отправляет и не оформляет заказ."
+    },
+    "pending": {
+      "en": "To confirm",
+      "de": "Zu klären",
+      "ru": "Уточнить"
+    }
+  },
+  "chapters": {
+    "production": {
+      "related": [
+        "alloy",
+        "concavity"
+      ],
+      "parts": [
+        "rd-626e10c2b0d3",
+        "rd-f2b11994d75c",
+        "rd-74dec3ce2d8d"
+      ],
+      "sources": [
+        "bmw",
+        "amg",
+        "construction"
+      ],
+      "reports": {
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "The Prague G63 received 23″ wheels in Satin Black built around its arch extensions. The report says this combination needed no spacers. It leaves the press settings and machining sequence open.",
+          "de": "Der G63 in Prag erhielt 23″ in Satin Black passend zu den Verbreiterungen. Laut Bericht kam diese Kombination ohne Distanzscheiben aus. Pressparameter und Bearbeitungsfolge bleiben offen.",
+          "ru": "На G63 в Праге установили диски 23″ в цвете Satin Black под расширенные арки. По отчёту, эта конфигурация обошлась без проставок. Параметры пресса и последовательность обработки не опубликованы."
+        },
+        "full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria": {
+          "en": "The Sofia XM uses 24″ two-tone wheels. The finish is documented. To reproduce the set, also request the construction and the drawing for each axle.",
+          "de": "Der XM in Sofia trägt zweifarbige 24″-Räder. Zur Reproduktion neben der dokumentierten Oberfläche auch Bauart und Achszeichnungen anfordern.",
+          "ru": "На XM в Софии установлены двухцветные диски 24″. Отделка известна. Чтобы повторить комплект, запросите также конструкцию и чертежи для обеих осей."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Stage",
+            "Design decision",
+            "Record to request"
+          ],
+          "de": [
+            "Schritt",
+            "Entscheidung",
+            "Unterlage"
+          ],
+          "ru": [
+            "Этап",
+            "Что определяют",
+            "Что запросить"
+          ]
+        },
+        {
+          "en": [
+            "Blank",
+            "Alloy and forming route",
+            "Material designation"
+          ],
+          "de": [
+            "Rohling",
+            "Legierung und Umformung",
+            "Werkstoffangabe"
+          ],
+          "ru": [
+            "Заготовка",
+            "Сплав и способ формования",
+            "Обозначение материала"
+          ]
+        },
+        {
+          "en": [
+            "Machining",
+            "Spoke section and mounting pad",
+            "Axle-specific drawing"
+          ],
+          "de": [
+            "Bearbeitung",
+            "Speichenquerschnitt und Anlagefläche",
+            "Zeichnung je Achse"
+          ],
+          "ru": [
+            "Обработка",
+            "Сечение спиц и привалочная плоскость",
+            "Чертёж по каждой оси"
+          ]
+        },
+        {
+          "en": [
+            "Finish",
+            "Colour and surface texture",
+            "Approved sample"
+          ],
+          "de": [
+            "Oberfläche",
+            "Farbe und Struktur",
+            "Freigabemuster"
+          ],
+          "ru": [
+            "Отделка",
+            "Цвет и фактура",
+            "Утверждённый образец"
+          ]
+        },
+        {
+          "en": [
+            "Acceptance",
+            "Dimensions, mass and rating",
+            "Final specification and inspection record"
+          ],
+          "de": [
+            "Abnahme",
+            "Maße, Masse und Traglast",
+            "Endgültige Spezifikation und Prüfprotokoll"
+          ],
+          "ru": [
+            "Приёмка",
+            "Размеры, масса и нагрузка",
+            "Итоговую спецификацию и протокол контроля"
+          ]
+        }
+      ],
+      "title": {
+        "en": "How a forged wheel is made",
+        "de": "Wie eine Schmiedefelge entsteht",
+        "ru": "Как производят кованый диск"
+      },
+      "lead": {
+        "en": "Forging gives the aluminium blank its form under pressure. Machining defines the spoke openings, hub interface and other features of the finished wheel. A photograph of the face shows only the final shape.",
+        "de": "Beim Schmieden erhält der Aluminiumrohling unter Druck seine Form. Die Bearbeitung legt Speichenöffnungen, Nabenanschluss und weitere Merkmale fest. Ein Foto der Vorderseite zeigt nur die fertige Form.",
+        "ru": "При ковке алюминиевой заготовке придают форму под давлением. Механическая обработка задаёт окна между спицами, посадку на ступице и другие элементы диска. Фото лицевой стороны показывает лишь результат."
+      },
+      "heading": {
+        "en": "From vehicle data to a finished set",
+        "de": "Von den Fahrzeugdaten zum fertigen Satz",
+        "ru": "От параметров автомобиля до готового комплекта"
+      },
+      "first": {
+        "en": "Start with the exact vehicle, axle loads, brake package and arches. These define the available space for the barrel and spokes. In the BMW M range, Renegade Design describes a monoblock route using a forged aluminium blank followed by CNC milling. The cutter removes material to form the design.",
+        "de": "Fahrzeugvariante, Achslasten, Bremsanlage und Radläufe bestimmen den Bauraum für Felgenbett und Speichen. Für BMW M beschreibt Renegade Design eine Monoblockfertigung aus einem geschmiedeten Aluminiumrohling mit anschließender CNC-Bearbeitung. Der Fräser trägt Material für das gewünschte Design ab.",
+        "ru": "Вначале уточняют модификацию машины, нагрузки на оси, тормозную систему и форму арок. Они ограничивают пространство для обода и спиц. Для линейки BMW M Renegade Design описывает моноблочную конструкцию из кованой алюминиевой заготовки с последующей фрезеровкой на станке с ЧПУ. Фреза снимает материал, формируя рисунок диска."
+      },
+      "second": {
+        "en": "Two questions separate the main manufacturing choices. How was the blank formed? How many pieces make up the wheel? Flow forming can start with a casting whose rim is shaped by rollers. A multi-piece wheel can combine components made by different routes. Specify the centre and barrel separately in that case.",
+        "de": "Zwei Fragen trennen die Fertigungsvarianten. Wie entstand der Rohling? Aus wie vielen Teilen besteht das Rad? Beim Flowforming kann ein gegossener Rohling am Felgenbett ausgewalzt werden. Bei mehrteiligen Rädern können Stern und Felgenbett aus unterschiedlichen Verfahren stammen. Beide separat angeben lassen.",
+        "ru": "Разделите два вопроса. Как получена заготовка? Из скольких частей состоит диск? При раскатке обода исходной заготовкой может быть отливка, которую обрабатывают роликами. У составного диска центр и обод могут быть изготовлены по разным технологиям. Запросите описание каждой части."
+      },
+      "tip": {
+        "en": "Ask which operations apply to the quoted set. Neither the tonnage of a press nor a picture of a CNC machine establishes the finished wheel rating.",
+        "de": "Fertigungsschritte des angebotenen Satzes erfragen. Presskraft und Maschinenfoto belegen keine Traglast des fertigen Rads.",
+        "ru": "Уточните операции именно для заказанного комплекта. По усилию пресса или фотографии станка нельзя определить допустимую нагрузку готового диска."
+      }
+    },
+    "alloy": {
+      "related": [
+        "production",
+        "loads"
+      ],
+      "parts": [
+        "rd-626e10c2b0d3",
+        "rd-f2b11994d75c",
+        "rd-db721d27f96c"
+      ],
+      "sources": [
+        "bmw",
+        "amg",
+        "al"
+      ],
+      "reports": {
+        "croatias-bmw-xm-with-limited-3-10-body-kit": {
+          "en": "Split documents Satin Grey 23″ forged wheels on a BMW XM. The report’s 6K description belongs to the carbon body kit. The wheel alloy needs its own record.",
+          "de": "In Split sind 23″-Schmiederäder in Satin Grey am BMW XM dokumentiert. Die Angabe 6K betrifft das Carbonkit. Für die Felgenlegierung ist ein eigener Nachweis nötig.",
+          "ru": "В Сплите на BMW XM установили кованые диски 23″ в цвете Satin Grey. Упомянутая в отчёте маркировка 6K относится к карбоновому обвесу. Для сплава диска нужен отдельный документ."
+        },
+        "mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior": {
+          "en": "The Brussels G63 combines a matte forged carbon package and 23″ forged wheels. Those two uses of “forged” describe different materials and processes.",
+          "de": "Beim G63 in Brüssel treffen mattes Forged Carbon und 23″-Schmiederäder aufeinander. Die Begriffe bezeichnen unterschiedliche Werkstoffe und Fertigungsverfahren.",
+          "ru": "На G63 в Брюсселе сочетаются матовый кованый карбон и кованые диски 23″. Слово «кованый» здесь относится к разным материалам и технологиям."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Evidence",
+            "Can establish",
+            "Still required"
+          ],
+          "de": [
+            "Nachweis",
+            "Belegt",
+            "Noch erforderlich"
+          ],
+          "ru": [
+            "Документ",
+            "Что подтверждает",
+            "Чего не хватает"
+          ]
+        },
+        {
+          "en": [
+            "Range page",
+            "Material advertised for a family",
+            "Order-specific confirmation"
+          ],
+          "de": [
+            "Serienübersicht",
+            "Beworbener Werkstoff",
+            "Auftragsbestätigung"
+          ],
+          "ru": [
+            "Описание линейки",
+            "Заявленный материал серии",
+            "Подтверждения для заказа"
+          ]
+        },
+        {
+          "en": [
+            "Material record",
+            "Alloy and temper of a traceable batch",
+            "Link to the finished part"
+          ],
+          "de": [
+            "Werkstoffnachweis",
+            "Legierung und Zustand der Charge",
+            "Zuordnung zum fertigen Teil"
+          ],
+          "ru": [
+            "Документ на материал",
+            "Сплав и состояние партии",
+            "Связи с конкретным изделием"
+          ]
+        },
+        {
+          "en": [
+            "Wheel specification",
+            "Size, design revision and rated load when stated",
+            "Vehicle and brake checks"
+          ],
+          "de": [
+            "Radspezifikation",
+            "Maße, Zeichnungsstand und ausgewiesene Traglast",
+            "Fahrzeug- und Bremsenprüfung"
+          ],
+          "ru": [
+            "Спецификация диска",
+            "Размер, редакция чертежа и указанная нагрузка",
+            "Проверки автомобиля и тормозов"
+          ]
+        }
+      ],
+      "title": {
+        "en": "6061-T6 and the limits of an alloy label",
+        "de": "6061-T6 und die Aussagekraft der Werkstoffangabe",
+        "ru": "Сплав 6061-T6. Что известно по маркировке"
+      },
+      "lead": {
+        "en": "6061 identifies an aluminium alloy containing magnesium and silicon. T6 describes its heat-treated condition. The wheel rating is a separate engineering value.",
+        "de": "6061 bezeichnet eine Aluminiumlegierung mit Magnesium und Silizium. T6 beschreibt den Wärmebehandlungszustand. Die Traglast wird für das Rad gesondert festgelegt.",
+        "ru": "6061 — алюминиевый сплав с магнием и кремнием. T6 обозначает состояние после термообработки. Допустимая нагрузка устанавливается отдельно для готового диска."
+      },
+      "heading": {
+        "en": "Read the material and the drawing together",
+        "de": "Werkstoff und Zeichnung zusammen lesen",
+        "ru": "Как сопоставить материал и чертёж"
+      },
+      "first": {
+        "en": "In T6 treatment the alloy is solution heat-treated and artificially aged. Dissolved constituents subsequently form fine precipitates that contribute to strengthening. Hydro describes the alloy designation and temper. Its reference data describe material products and cannot supply a load certificate for a machined wheel.",
+        "de": "Für T6 wird die Legierung lösungsgeglüht und künstlich gealtert. Feine Ausscheidungen tragen zur Festigkeitssteigerung bei. Hydro erläutert Legierung und Zustand. Die Werkstoffangaben ersetzen keinen Traglastnachweis für das bearbeitete Rad.",
+        "ru": "Для состояния T6 применяют термообработку на твёрдый раствор с последующим искусственным старением. При старении образуются мелкие упрочняющие выделения. Hydro разъясняет маркировку материала. По справочным свойствам сплава нельзя установить нагрузку обработанного диска."
+      },
+      "second": {
+        "en": "RNG explicitly names 6061-T6 in its BMW M and Mercedes-AMG range descriptions. A model page may say only “forged aluminium”. Keep the range claim attached to its source. For a particular order request the alloy and temper on the manufacturing specification, especially if the wheel has several components.",
+        "de": "RNG nennt 6061-T6 ausdrücklich in den Übersichten für BMW M und Mercedes-AMG. Auf Modellseiten steht teils nur „geschmiedetes Aluminium“. Für den Auftrag Legierung und Zustand in der Fertigungsspezifikation festhalten, besonders bei mehrteiligen Rädern.",
+        "ru": "В описаниях линеек BMW M и Mercedes-AMG компания RNG прямо указывает 6061-T6. В карточке модели может быть указано только кованое алюминиевое исполнение. Для заказа запросите сплав и состояние в производственной спецификации, особенно у составного диска."
+      },
+      "tip": {
+        "en": "Keep the alloy, temper, construction, size and supplier drawing revision on the same order line.",
+        "de": "Legierung, Zustand, Bauart, Größe und Zeichnungsstand gemeinsam in einer Bestellposition führen.",
+        "ru": "В одной строке заказа укажите сплав, состояние, конструкцию, размер и редакцию чертежа изготовителя."
+      }
+    },
+    "loads": {
+      "related": [
+        "mass",
+        "approval"
+      ],
+      "parts": [
+        "rd-db721d27f96c",
+        "rd-626e10c2b0d3",
+        "rd-e56a8ed375dc"
+      ],
+      "sources": [
+        "load",
+        "tyre",
+        "range"
+      ],
+      "reports": {
+        "carbon-m760e-for-mr-fox-luxury-automotive-center": {
+          "en": "The 22″ M760e build is a G70 reference. The G70 listing calls for a rating specific to the powertrain. Obtain the axle limits of an i7 before quoting the same look.",
+          "de": "Der M760e mit 22″ ist ein G70-Beispiel. Laut G70-Eintrag ist die Traglast antriebsabhängig. Für einen i7 zuerst dessen Achslasten anfordern.",
+          "ru": "M760e на дисках 22″ — пример G70. Карточка G70 указывает на различия по силовой установке. Чтобы повторить дизайн на i7, сначала запросите осевые нагрузки именно этого автомобиля."
+        },
+        "gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago": {
+          "en": "Chicago documents 23″ wheels on an XM. RNG’s XM page gives approximately 2.7 tonnes as vehicle mass and points to a separate fitment sheet for the wheel rating. The 2.7 tonnes cannot be assigned to one wheel.",
+          "de": "In Chicago sind 23″ am XM dokumentiert. Die XM-Seite nennt rund 2,7 Tonnen Fahrzeugmasse und verweist für die Radtraglast auf ein eigenes Datenblatt. Die 2,7 Tonnen gelten nicht für ein einzelnes Rad.",
+          "ru": "В Чикаго на XM установлены диски 23″. Страница XM называет около 2,7 т массой машины, а за рейтингом диска отсылает к спецификации комплекта. Отнести 2,7 т к одному диску нельзя."
+        },
+        "1st-rolls-royce-spectre-by-rng-design-in-the-world": {
+          "en": "The Spectre report confirms forged wheels. Its project description supplies no axle ratings. The vehicle and wheel records must be obtained independently.",
+          "de": "Der Spectre-Bericht bestätigt Schmiederäder. Achslasten fehlen im Projekttext. Fahrzeug- und Radunterlagen separat einholen.",
+          "ru": "В отчёте о Spectre подтверждены кованые диски. Осевых нагрузок там нет. Документы на машину и на диски нужно получить отдельно."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Example only",
+            "Axle limit",
+            "First comparison per wheel"
+          ],
+          "de": [
+            "Rechenbeispiel",
+            "Achslastgrenze",
+            "Erster Vergleich je Rad"
+          ],
+          "ru": [
+            "Условный пример",
+            "Допуск на ось",
+            "Ориентир на диск"
+          ]
+        },
+        {
+          "en": [
+            "Front",
+            "1 600 kg",
+            "800 kg"
+          ],
+          "de": [
+            "Vorne",
+            "1 600 kg",
+            "800 kg"
+          ],
+          "ru": [
+            "Передняя ось",
+            "1 600 кг",
+            "800 кг"
+          ]
+        },
+        {
+          "en": [
+            "Rear",
+            "1 900 kg",
+            "950 kg"
+          ],
+          "de": [
+            "Hinten",
+            "1 900 kg",
+            "950 kg"
+          ],
+          "ru": [
+            "Задняя ось",
+            "1 900 кг",
+            "950 кг"
+          ]
+        },
+        {
+          "en": [
+            "One specification for both",
+            "Higher limit 1 900 kg",
+            "950 kg before approval checks"
+          ],
+          "de": [
+            "Eine Ausführung für beide",
+            "Höherer Wert 1 900 kg",
+            "950 kg vor Freigabeprüfung"
+          ],
+          "ru": [
+            "Один тип диска для обеих осей",
+            "Больший предел 1 900 кг",
+            "950 кг до проверки допуска"
+          ]
+        }
+      ],
+      "title": {
+        "en": "How much load must each wheel carry?",
+        "de": "Welche Traglast braucht jedes Rad?",
+        "ru": "Какую нагрузку должен выдерживать каждый диск?"
+      },
+      "lead": {
+        "en": "Use the maximum permitted load on each axle from the vehicle documentation. The vehicle’s own mass divided by four can conceal a higher requirement on one axle.",
+        "de": "Maßgeblich sind die zulässigen Achslasten in den Fahrzeugunterlagen. Ein Viertel der Fahrzeugmasse kann den höheren Bedarf einer Achse verdecken.",
+        "ru": "Возьмите из документов автомобиля допустимую нагрузку на каждую ось. Деление массы машины на четыре может скрыть повышенную нагрузку на одну из осей."
+      },
+      "heading": {
+        "en": "A preliminary load calculation",
+        "de": "Eine erste Traglastrechnung",
+        "ru": "Предварительный расчёт"
+      },
+      "first": {
+        "en": "For a vehicle with two single wheels on each axle, divide the relevant maximum axle load by two for a first comparison. For one wheel specification used on both axles, start with the higher axle figure. Request the rated load for the exact size, offset and version and the applicable vehicle approval.",
+        "de": "Bei zwei einzeln bereiften Rädern pro Achse die zulässige Achslast für eine erste Prüfung durch zwei teilen. Für eine gemeinsame Radausführung die höhere Achslast verwenden. Traglast für genaue Größe, Einpresstiefe und Ausführung sowie die passende Fahrzeugfreigabe anfordern.",
+        "ru": "Если на каждой оси по два одинарных колеса, для первичной сверки разделите допустимую осевую нагрузку на два. Для одинаковых дисков на обеих осях ориентируйтесь на большее значение. Запросите рейтинг для точного размера, вылета и исполнения, а также применимый допуск на автомобиль."
+      },
+      "second": {
+        "en": "The numbers below are an arithmetic example unrelated to a customer car. The tyre load index is checked separately against the tyre specification. Dividing a gross vehicle limit by four and adding an arbitrary margin cannot replace axle data.",
+        "de": "Die Zahlen unten sind ein Rechenbeispiel ohne Bezug zu einem Kundenfahrzeug. Den Lastindex der Reifen separat prüfen. Ein pauschaler Zuschlag auf ein Viertel der zulässigen Gesamtmasse ersetzt die Achslasten nicht.",
+        "ru": "Ниже приведён условный пример без привязки к клиентскому автомобилю. Индекс нагрузки шины сверяют отдельно по её спецификации. Произвольный запас к четверти допустимой полной массы не заменяет данные по осям."
+      },
+      "tip": {
+        "en": "Treat the result as a screening value. Final acceptance also depends on the supplier documentation, fitting conditions and local approval requirements.",
+        "de": "Der Wert dient zur Vorauswahl. Für die Freigabe zählen außerdem Herstellerunterlagen, Einbaubedingungen und örtliche Vorgaben.",
+        "ru": "Результат служит для предварительного отбора. Для окончательного решения учитывают документацию изготовителя, условия установки и местные требования."
+      }
+    },
+    "mass": {
+      "related": [
+        "loads",
+        "diameter"
+      ],
+      "parts": [
+        "rd-626e10c2b0d3",
+        "rd-2a1137ad12f8",
+        "rd-f2b11994d75c",
+        "rd-df289554f21c"
+      ],
+      "sources": [
+        "range"
+      ],
+      "reports": {
+        "croatias-bmw-xm-with-limited-3-10-body-kit": {
+          "en": "The XM in Split is a 23″ build. The catalogue calculation of 56 kg for four wheels remains an estimate. The build report contains no weighing record.",
+          "de": "Der XM in Split trägt 23″. Die aus dem Katalog errechneten 56 kg für vier Felgen bleiben eine Schätzung. Im Bericht fehlt ein Wiegeprotokoll.",
+          "ru": "На XM в Сплите стоят диски 23″. Полученные по каталогу 56 кг за четыре диска остаются оценкой. Протокола взвешивания в отчёте нет."
+        },
+        "lc300-reimagined-full-widebody-kit-23-forged-stance": {
+          "en": "Brno’s 23″ LC300 wheels were made for extended arches. Confirm the width, mounting pad and finished weight of that design before comparing with the XM.",
+          "de": "Die 23″-Räder des LC300 in Brünn wurden für Verbreiterungen ausgelegt. Vor dem Vergleich mit dem XM Breite, Anlagefläche und fertige Masse bestätigen.",
+          "ru": "На LC300 в Брно диски 23″ изготовлены под расширенные арки. Для сравнения с XM уточните ширину, параметры привалочной части и массу готового исполнения."
+        },
+        "south-korean-cybertruck-transformed-by-rng-design": {
+          "en": "The Seoul Cybertruck has a documented 26″ set. Extrapolating the last two rows to 26″ would invent a mass for a different wheel.",
+          "de": "Beim Cybertruck in Seoul ist ein 26″-Satz belegt. Eine Fortschreibung der Tabelle auf 26″ ergäbe keinen belegten Wert.",
+          "ru": "На Cybertruck в Сеуле подтверждены диски 26″. Продолжение ряда до 26″ дало бы вымышленную массу для другого диска."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Diameter",
+            "Catalogue per wheel",
+            "Arithmetic × 4"
+          ],
+          "de": [
+            "Durchmesser",
+            "Katalog je Felge",
+            "Rechnung × 4"
+          ],
+          "ru": [
+            "Диаметр",
+            "По каталогу на диск",
+            "Расчёт × 4"
+          ]
+        },
+        {
+          "en": [
+            "21″",
+            "12 kg",
+            "48 kg"
+          ],
+          "de": [
+            "21″",
+            "12 kg",
+            "48 kg"
+          ],
+          "ru": [
+            "21″",
+            "12 кг",
+            "48 кг"
+          ]
+        },
+        {
+          "en": [
+            "22″",
+            "13 kg",
+            "52 kg"
+          ],
+          "de": [
+            "22″",
+            "13 kg",
+            "52 kg"
+          ],
+          "ru": [
+            "22″",
+            "13 кг",
+            "52 кг"
+          ]
+        },
+        {
+          "en": [
+            "23″",
+            "14 kg",
+            "56 kg"
+          ],
+          "de": [
+            "23″",
+            "14 kg",
+            "56 kg"
+          ],
+          "ru": [
+            "23″",
+            "14 кг",
+            "56 кг"
+          ]
+        },
+        {
+          "en": [
+            "24″",
+            "16 kg",
+            "64 kg"
+          ],
+          "de": [
+            "24″",
+            "16 kg",
+            "64 kg"
+          ],
+          "ru": [
+            "24″",
+            "16 кг",
+            "64 кг"
+          ]
+        }
+      ],
+      "title": {
+        "en": "What does a 23″ forged wheel weigh?",
+        "de": "Wie viel wiegt eine 23″-Schmiedefelge?",
+        "ru": "Сколько весит кованый диск 23″?"
+      },
+      "lead": {
+        "en": "The BMW XM and Land Cruiser 300 pages list 14 kg for a 23″ wheel. A scale reading for a particular front or rear wheel requires the exact design and delivered configuration.",
+        "de": "Die Seiten für BMW XM und Land Cruiser 300 nennen 14 kg für eine 23″-Felge. Für das tatsächliche Gewicht vorne oder hinten braucht man die genaue Ausführung und eine Wägung.",
+        "ru": "На страницах BMW XM и Land Cruiser 300 указаны 14 кг для диска 23″. Фактическую массу переднего или заднего диска определяют взвешиванием конкретного исполнения."
+      },
+      "heading": {
+        "en": "How to compare like with like",
+        "de": "Vergleichbare Messungen",
+        "ru": "Как получить сопоставимые измерения"
+      },
+      "first": {
+        "en": "The table reproduces the diameter-based references on both pages. The final column is four times the published figure. It assumes equal mass at all corners and excludes any allowance for tyres, sensors or hardware. Check which accessories were present when a supplier weighed a sample.",
+        "de": "Die Tabelle zeigt die Richtwerte beider Seiten nach Durchmesser. Die letzte Spalte multipliziert den Einzelwert mit vier. Sie setzt vier gleiche Massen voraus und enthält keinen Zuschlag für Reifen, Sensoren oder Befestigungsteile. Bei einer Musterwägung den Lieferumfang klären.",
+        "ru": "В таблице приведены справочные значения с обеих страниц. Последняя колонка получена умножением на четыре при условии одинаковой массы дисков. Шины, датчики и крепёж к результату не прибавляли. Для образца уточните, что именно было на весах."
+      },
+      "second": {
+        "en": "For a staggered set, record two front masses and two rear masses. Weigh the original and new wheels on the same scale in equivalent condition. Report the difference in kilograms per axle. Predicting acceleration from that figure alone would also require the distribution of mass around the axis and other vehicle data.",
+        "de": "Bei Mischbereifung beide Vorder- und beide Hinterräder einzeln erfassen. Serien- und Ersatzfelgen im gleichen Zustand auf derselben Waage messen. Die Differenz achsweise ausweisen. Zur Berechnung der Beschleunigung wären auch die radiale Massenverteilung und weitere Fahrzeugdaten nötig.",
+        "ru": "У разноширокого комплекта взвесьте оба передних и оба задних диска. Используйте одни весы и одинаковую комплектность для штатных и новых дисков. Приведите разницу в килограммах по осям. Для прогноза разгона дополнительно нужны распределение массы относительно оси вращения и другие параметры машины."
+      },
+      "tip": {
+        "en": "Request a photograph of each bare wheel on the scale with its axle, size and revision visible. Check available diameters independently of the mass table.",
+        "de": "Für jede Felge ein Waagenfoto mit Achse, Größe und Ausführungsstand anfordern. Lieferbare Durchmesser unabhängig von der Gewichtstabelle prüfen.",
+        "ru": "Запросите фото каждого диска без шины на весах с обозначением оси, размера и версии. Доступность диаметра проверяйте отдельно от таблицы массы."
+      }
+    },
+    "diameter": {
+      "related": [
+        "offset",
+        "mass"
+      ],
+      "parts": [
+        "rd-db721d27f96c",
+        "rd-46055e6c4768",
+        "rd-df289554f21c"
+      ],
+      "sources": [
+        "tyre",
+        "range"
+      ],
+      "reports": {
+        "ferrari-purosangue-with-full-carbon-body-kit-in-miami": {
+          "en": "Miami confirms forged wheels on the Purosangue without an installed diameter in the report. Record both sizes as open until a build-specific document is available.",
+          "de": "In Miami sind Schmiederäder am Purosangue bestätigt. Der Bericht lässt die Durchmesser offen. Beide Größen erst nach fahrzeugbezogenem Nachweis eintragen.",
+          "ru": "Для Purosangue в Майами подтверждены кованые диски. В отчёте нет установленных диаметров. Размеры обеих осей оставьте открытыми до получения документа на машину."
+        },
+        "bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports": {
+          "en": "The G70 in Roxboro has a 22″ RNG set. The 20″ example is useful for understanding the factory stagger. It supplies no offsets for the 22″ order.",
+          "de": "Der G70 in Roxboro hat einen 22″-Satz von RNG. Die 20″-Zeile erläutert die Serienabstufung. Die Einpresstiefen für 22″ bleiben offen.",
+          "ru": "На G70 в Роксборо установлен комплект RNG 22″. Строка 20″ помогает понять заводскую разноширокую схему. Из неё нельзя брать вылеты для заказа 22″."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Factory reference",
+            "Front",
+            "Rear"
+          ],
+          "de": [
+            "Serienbeispiel",
+            "Vorne",
+            "Hinten"
+          ],
+          "ru": [
+            "Заводской пример",
+            "Передняя ось",
+            "Задняя ось"
+          ]
+        },
+        {
+          "en": [
+            "BMW G70",
+            "8.5J×19 ET26",
+            "8.5J×19 ET26"
+          ],
+          "de": [
+            "BMW G70",
+            "8,5J×19 ET26",
+            "8,5J×19 ET26"
+          ],
+          "ru": [
+            "BMW G70",
+            "8,5J×19 ET26",
+            "8,5J×19 ET26"
+          ]
+        },
+        {
+          "en": [
+            "BMW G70",
+            "9J×20 ET24",
+            "10.5J×20 ET44"
+          ],
+          "de": [
+            "BMW G70",
+            "9J×20 ET24",
+            "10,5J×20 ET44"
+          ],
+          "ru": [
+            "BMW G70",
+            "9J×20 ET24",
+            "10,5J×20 ET44"
+          ]
+        },
+        {
+          "en": [
+            "Ferrari Purosangue",
+            "9J×22 ET43",
+            "11J×23 ET34"
+          ],
+          "de": [
+            "Ferrari Purosangue",
+            "9J×22 ET43",
+            "11J×23 ET34"
+          ],
+          "ru": [
+            "Ferrari Purosangue",
+            "9J×22 ET43",
+            "11J×23 ET34"
+          ]
+        },
+        {
+          "en": [
+            "Purosangue tyres",
+            "255/35 R22",
+            "315/30 R23"
+          ],
+          "de": [
+            "Purosangue Reifen",
+            "255/35 R22",
+            "315/30 R23"
+          ],
+          "ru": [
+            "Шины Purosangue",
+            "255/35 R22",
+            "315/30 R23"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Diameter, width and staggered sets",
+        "de": "Durchmesser, Breite und Mischbereifung",
+        "ru": "Диаметр, ширина и разноширокие комплекты"
+      },
+      "lead": {
+        "en": "A wheel order needs a front line and a rear line. A vehicle can use the same diameter on both axles and still have different rim widths and offsets.",
+        "de": "Ein Radauftrag braucht eine Zeile je Achse. Bei gleichem Durchmesser können Felgenbreite und Einpresstiefe vorne und hinten unterschiedlich sein.",
+        "ru": "Для заказа нужны две строки, передняя и задняя ось. При одинаковом диаметре ширина обода и вылет могут различаться."
+      },
+      "heading": {
+        "en": "Decode a factory reference",
+        "de": "Eine Serienangabe entschlüsseln",
+        "ru": "Как прочитать заводской размер"
+      },
+      "first": {
+        "en": "In 9J×22 ET43, the nominal width is 9 inches between bead seats, J identifies the flange contour, the rim diameter is 22 inches and the offset is positive 43 mm. In 255/35 R22, 255 is nominal tyre section width in millimetres, 35 is the aspect ratio in percent and R identifies radial construction.",
+        "de": "Bei 9J×22 ET43 steht 9 für die Maulweite in Zoll, J für die Hornkontur, 22 für den Felgendurchmesser in Zoll und 43 für die positive Einpresstiefe in mm. In 255/35 R22 bezeichnet 255 die Nennbreite des Reifens in mm, 35 das Querschnittsverhältnis in Prozent und R die Radialbauart.",
+        "ru": "В записи 9J×22 ET43 число 9 обозначает номинальную ширину обода между посадочными поверхностями в дюймах, J — профиль закраины, 22 — посадочный диаметр в дюймах, 43 — положительный вылет в миллиметрах. В обозначении шины 255/35 R22 указаны ширина профиля 255 мм, отношение высоты профиля к ширине 35 процентов и радиальная конструкция R."
+      },
+      "second": {
+        "en": "The Purosangue example changes diameter as well as width. On the G70 a 20″ factory pair changes width and offset at a common diameter. The published factory examples below come from RNG model pages. Use the actual car’s data to select the applicable variant.",
+        "de": "Beim Purosangue ändern sich Breite und Durchmesser. Beim G70 unterscheiden sich beim 20″-Seriensatz Breite und Einpresstiefe. Die folgenden Serienbeispiele stammen von RNG. Die passende Variante anhand der Fahrzeugdaten auswählen.",
+        "ru": "У Purosangue меняются и ширина, и диаметр. На G70 в заводском комплекте 20″ различаются ширина и вылет. Ниже приведены заводские примеры со страниц RNG. Применимость варианта сверяют с данными автомобиля."
+      },
+      "tip": {
+        "en": "Confirm tyre size, permitted rim-width range and rolling compatibility for each axle with the relevant vehicle and tyre documentation.",
+        "de": "Reifengröße, zulässige Maulweite und Abrollumfang je Achse anhand der Fahrzeug- und Reifenunterlagen klären.",
+        "ru": "Сверьте размеры шин, допустимый диапазон ширины обода и совместимость по окружности качения для каждой оси с документацией на автомобиль и шины."
+      }
+    },
+    "offset": {
+      "related": [
+        "diameter",
+        "widebody"
+      ],
+      "parts": [
+        "rd-db721d27f96c",
+        "rd-f2b11994d75c"
+      ],
+      "sources": [
+        "offset",
+        "fit"
+      ],
+      "reports": {
+        "carbon-m760e-for-mr-fox-luxury-automotive-center": {
+          "en": "The 22″ M760e project is a useful reminder to ask for both offsets. The calculations use G70 catalogue rows for 19″ and 20″. They cannot establish this project’s clearances.",
+          "de": "Beim 22″-M760e beide Einpresstiefen anfordern. Die Rechnung nutzt die G70-Katalogzeilen für 19″ und 20″. Am Projektfahrzeug sind die Abstände gesondert zu prüfen.",
+          "ru": "Для M760e на 22″ запросите оба вылета. Вычисления опираются на строки каталога G70 для 19″ и 20″. Зазоры на проектной машине требуют отдельной проверки."
+        },
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "The 23″ Prague set was made to suit the wide arches. The W465 calculation isolates the effect of ET by comparing two factory options of equal width.",
+          "de": "Der 23″-Satz in Prag wurde für die breiten Radläufe gefertigt. Das W465-Beispiel zeigt die Wirkung der ET anhand zweier gleich breiter Serienoptionen.",
+          "ru": "Комплект 23″ из Праги изготовлен под расширенные арки. Расчёт W465 изолирует влияние ET на примере двух заводских вариантов одинаковой ширины."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Published references A → B",
+            "Outer change",
+            "Inner change"
+          ],
+          "de": [
+            "Serienwerte A → B",
+            "Änderung außen",
+            "Änderung innen"
+          ],
+          "ru": [
+            "Размеры из каталога A → B",
+            "Снаружи",
+            "Изнутри"
+          ]
+        },
+        {
+          "en": [
+            "G70 front · 8.5 ET26 → 9 ET24",
+            "+8.35 mm",
+            "+4.35 mm"
+          ],
+          "de": [
+            "G70 vorn · 8,5 ET26 → 9 ET24",
+            "+8,35 mm",
+            "+4,35 mm"
+          ],
+          "ru": [
+            "G70 спереди · 8,5 ET26 → 9 ET24",
+            "+8,35 мм",
+            "+4,35 мм"
+          ]
+        },
+        {
+          "en": [
+            "G70 rear · 8.5 ET26 → 10.5 ET44",
+            "+7.40 mm",
+            "+43.40 mm"
+          ],
+          "de": [
+            "G70 hinten · 8,5 ET26 → 10,5 ET44",
+            "+7,40 mm",
+            "+43,40 mm"
+          ],
+          "ru": [
+            "G70 сзади · 8,5 ET26 → 10,5 ET44",
+            "+7,40 мм",
+            "+43,40 мм"
+          ]
+        },
+        {
+          "en": [
+            "W465 · 10 ET33 → 10 ET36",
+            "−3.00 mm",
+            "+3.00 mm"
+          ],
+          "de": [
+            "W465 · 10 ET33 → 10 ET36",
+            "−3,00 mm",
+            "+3,00 mm"
+          ],
+          "ru": [
+            "W465 · 10 ET33 → 10 ET36",
+            "−3,00 мм",
+            "+3,00 мм"
+          ]
+        }
+      ],
+      "title": {
+        "en": "ET and rim position in millimetres",
+        "de": "ET und Felgenposition in Millimetern",
+        "ru": "Вылет ET и положение обода в миллиметрах"
+      },
+      "lead": {
+        "en": "Offset measures the distance from the wheel centre plane to the mounting face. Increasing positive ET moves a wheel of unchanged width inward. A width change also moves both nominal edges.",
+        "de": "Die Einpresstiefe ist der Abstand zwischen Felgenmitte und Anlagefläche. Eine größere positive ET verschiebt die gleich breite Felge nach innen. Eine Breitenänderung bewegt beide Nennkanten.",
+        "ru": "Вылет — расстояние от средней плоскости обода до привалочной плоскости. При неизменной ширине увеличение положительного ET смещает диск внутрь. Изменение ширины влияет сразу на обе стороны."
+      },
+      "heading": {
+        "en": "Calculate each side independently",
+        "de": "Beide Seiten getrennt berechnen",
+        "ru": "Как посчитать смещение с каждой стороны"
+      },
+      "first": {
+        "en": "For reference A and comparison B, set h = (width B − width A) × 12.7 mm using inch widths. Set d = ET B − ET A in mm. The outer change is h − d and the inner change is h + d. Both positions use the same hub plane without spacers.",
+        "de": "Für Referenz A und Vergleich B gilt h = (Breite B − Breite A) × 12,7 mm bei Breiten in Zoll. Dazu kommt d = ET B − ET A in mm. Außen ergibt sich h − d, innen h + d. Bezug ist dieselbe Nabenfläche ohne Distanzscheiben.",
+        "ru": "Для исходного варианта A и сравниваемого B вычислите h = (ширина B − ширина A) × 12,7 мм, подставляя ширину в дюймах. Затем d = ET B − ET A в миллиметрах. Смещение снаружи равно h − d, изнутри — h + d. Плоскость ступицы одна и та же, без проставок."
+      },
+      "second": {
+        "en": "A positive outer result means more projection towards the arch. A positive inner result means more intrusion towards the suspension. These are nominal bead-seat positions in cross-section. Actual flange shape, tyre bulge and the barrel can change the closest point.",
+        "de": "Außen bedeutet ein positiver Wert mehr Überstand zum Radlauf. Innen bedeutet er mehr Platzbedarf zur Radaufhängung. Gerechnet wird an den Nennpositionen der Reifensitze. Felgenhorn, Reifenflanke und Felgenbett können den engsten Punkt verändern.",
+        "ru": "Положительный результат снаружи означает больший выступ к арке, изнутри — большее занятие пространства со стороны подвески. Расчёт относится к номинальным посадочным поверхностям обода. Форма закраины, боковины шины и внутреннего профиля меняет положение ближайшей точки."
+      },
+      "tip": {
+        "en": "Mark which axle and reference row you used. A lateral change of zero leaves radial and brake clearances unresolved.",
+        "de": "Achse und Ausgangszeile festhalten. Selbst bei seitlicher Änderung null bleiben radiale Abstände und Bremsenfreigang zu prüfen.",
+        "ru": "Запишите ось и исходную строку. Даже при нулевом боковом смещении остаётся проверить радиальные зазоры и совместимость с тормозами."
+      }
+    },
+    "concavity": {
+      "related": [
+        "brakes",
+        "offset"
+      ],
+      "parts": [
+        "rd-5990af4354f3",
+        "rd-74dec3ce2d8d",
+        "rd-22973152707d",
+        "rd-a67e4a5bf3e7",
+        "rd-aee09d4c6dba",
+        "rd-626e10c2b0d3"
+      ],
+      "sources": [
+        "range",
+        "bmw",
+        "brakes"
+      ],
+      "reports": {
+        "andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build": {
+          "en": "The XM in Apeldoorn carries 24″ wheels. The report describes a wider visual stance. It provides no measured dish depth or code linking the set to one of the five designs.",
+          "de": "Der XM in Apeldoorn trägt 24″. Der Bericht beschreibt die breitere Wirkung. Eine gemessene Tiefe oder Zuordnung zu den fünf Designs fehlt.",
+          "ru": "На XM в Апелдорне установлены диски 24″. Отчёт описывает визуально более широкую посадку. Глубина профиля и связь с одним из пяти дизайнов не указаны."
+        },
+        "south-korean-cybertruck-transformed-by-rng-design": {
+          "en": "The Seoul build pairs 26″ wheels and wider arches. Both affect visual proportions. Use a section drawing to isolate the spoke profile.",
+          "de": "In Seoul kommen 26″ und breite Radläufe zusammen. Beides beeinflusst die Proportionen. Das Speichenprofil im Schnitt beurteilen.",
+          "ru": "В Сеуле сочетаются диски 26″ и расширенные арки. На восприятие пропорций влияет и то и другое. Для оценки профиля спиц нужен разрез."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "RNG design",
+            "Visible feature",
+            "Check on the drawing"
+          ],
+          "de": [
+            "RNG-Design",
+            "Sichtbares Merkmal",
+            "In der Zeichnung prüfen"
+          ],
+          "ru": [
+            "Дизайн RNG",
+            "Видимая особенность",
+            "Что проверить на чертеже"
+          ]
+        },
+        {
+          "en": [
+            "RNG A01",
+            "Broad centre with peripheral openings",
+            "Centre surface and cap"
+          ],
+          "de": [
+            "RNG A01",
+            "Breite Mitte mit Öffnungen am Rand",
+            "Mittelfläche und Kappe"
+          ],
+          "ru": [
+            "RNG A01",
+            "Широкий центр с окнами по краю",
+            "Центральную поверхность и колпачок"
+          ]
+        },
+        {
+          "en": [
+            "RNG C02",
+            "Split spokes and open windows",
+            "Inner side at the split"
+          ],
+          "de": [
+            "RNG C02",
+            "Geteilte Speichen und große Öffnungen",
+            "Rückseite an der Teilung"
+          ],
+          "ru": [
+            "RNG C02",
+            "Раздвоенные спицы и крупные окна",
+            "Тыльную сторону в зоне раздвоения"
+          ]
+        },
+        {
+          "en": [
+            "RNG M01",
+            "Fine branching spokes",
+            "Section through the junction"
+          ],
+          "de": [
+            "RNG M01",
+            "Fein verzweigte Speichen",
+            "Schnitt durch den Knoten"
+          ],
+          "ru": [
+            "RNG M01",
+            "Тонкие разветвлённые спицы",
+            "Сечение в узле разветвления"
+          ]
+        },
+        {
+          "en": [
+            "RNG R01",
+            "Groups of radial lines",
+            "Profile of the closest spoke"
+          ],
+          "de": [
+            "RNG R01",
+            "Radiale Speichengruppen",
+            "Profil der nächsten Speiche"
+          ],
+          "ru": [
+            "RNG R01",
+            "Группы радиальных линий",
+            "Профиль ближайшей спицы"
+          ]
+        },
+        {
+          "en": [
+            "RNG S06",
+            "Five broad directions",
+            "Transition to the rim"
+          ],
+          "de": [
+            "RNG S06",
+            "Fünf breite Richtungen",
+            "Übergang zum Rand"
+          ],
+          "ru": [
+            "RNG S06",
+            "Пять широких лучей",
+            "Переход к ободу"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Concavity: why the side view matters",
+        "de": "Konkavität – warum das Profil zählt",
+        "ru": "Конкейв. Зачем нужен вид сбоку"
+      },
+      "lead": {
+        "en": "Concavity describes how the spoke face falls inward from the rim towards the centre. Two wheels with identical width and ET can use different spoke curves and mounting pad thicknesses.",
+        "de": "Konkavität beschreibt, wie die Speichen vom Felgenrand zur Mitte hin zurückweichen. Bei gleicher Breite und ET sind unterschiedliche Speichenverläufe und Stärken der Anlagepartie möglich.",
+        "ru": "Конкейв описывает, как лицевая поверхность спиц уходит вглубь от края обода к центру. При одинаковых ширине и ET могут различаться изгиб спиц и толщина ступичной части."
+      },
+      "heading": {
+        "en": "How to specify a profile without guessing depth",
+        "de": "Ein Profil ohne geschätzte Tiefe bestellen",
+        "ru": "Как согласовать профиль без оценки глубины на глаз"
+      },
+      "first": {
+        "en": "Compare a front view, a three-quarter view and a section through the closest spoke. The front view identifies the spoke layout. The section shows where the outer surface and back of the spoke sit relative to the hub and caliper. A rendering alone leaves the inner clearance open.",
+        "de": "Frontansicht, Schrägansicht und Schnitt durch die nächstliegende Speiche vergleichen. Von vorn erkennt man die Anordnung. Der Schnitt zeigt Vorder- und Rückseite der Speiche relativ zu Nabe und Bremssattel. Ein Rendering allein lässt den Innenabstand offen.",
+        "ru": "Сопоставьте вид спереди, ракурс в три четверти и сечение через ближайшую к суппорту спицу. Спереди виден рисунок. Сечение показывает обе стороны спицы относительно ступицы и суппорта. По рендеру внутренний зазор не определяется."
+      },
+      "second": {
+        "en": "For a depth quoted in millimetres, mark the reference plane at the rim and the point near the centre on the same drawing. Agree whether a projecting centre cap is included. Ask for separate front and rear profiles even if both use the same design name.",
+        "de": "Bei einer Tiefenangabe in Millimetern Bezugsebene am Rand und Messpunkt nahe der Mitte in derselben Zeichnung markieren. Überstand der Nabenkappe klären. Vorder- und Hinterachsprofil auch bei gleichem Design getrennt anfordern.",
+        "ru": "Если глубина указана в миллиметрах, отметьте плоскость отсчёта у обода и точку около центра на одном чертеже. Согласуйте, учитывается ли выступ центрального колпачка. Запросите оба профиля даже при одинаковом названии дизайна."
+      },
+      "tip": {
+        "en": "Have the supplier mark the approved depth and closest caliper point on the same revision of the drawing.",
+        "de": "Freigegebene Tiefe und engste Stelle zum Bremssattel in derselben Zeichnungsversion kennzeichnen lassen.",
+        "ru": "Попросите отметить согласованную глубину и ближайшую к суппорту точку на одной версии чертежа."
+      }
+    },
+    "brakes": {
+      "related": [
+        "template",
+        "concavity"
+      ],
+      "parts": [
+        "rd-46055e6c4768",
+        "rd-a9f2fa36e160",
+        "rd-f2b11994d75c",
+        "rd-74dec3ce2d8d"
+      ],
+      "sources": [
+        "brakes",
+        "fit",
+        "bmw"
+      ],
+      "reports": {
+        "ferrari-purosangue-with-full-carbon-body-kit-in-miami": {
+          "en": "The Miami Purosangue report lists forged wheels. RNG’s model page separately calls for a carbon-ceramic brake check. A photograph of the Miami car cannot provide a clearance value for a second car.",
+          "de": "Für den Purosangue in Miami sind Schmiederäder dokumentiert. Die Modellseite nennt die Prüfung der Carbon-Keramik-Bremse. Das Foto liefert keinen Abstandswert für ein zweites Fahrzeug.",
+          "ru": "В Майами на Purosangue указаны кованые диски. Страница модели отдельно предусматривает проверку карбон-керамических тормозов. По фотографии машины в Майами нельзя получить величину зазора для другого автомобиля."
+        },
+        "forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green": {
+          "en": "The Dubai M5 report documents a delivered body kit. Its forged carbon description concerns bodywork. Ask for the actual BMW brake option and wheel drawing separately.",
+          "de": "Der Bericht aus Dubai belegt die Lieferung eines M5-Bodykits. Forged Carbon beschreibt die Karosserieteile. Bremsoption und Radzeichnung separat anfordern.",
+          "ru": "Отчёт о M5 в Дубае подтверждает поставку обвеса. Упоминание кованого карбона относится к кузовным деталям. Тормозную опцию BMW и чертёж диска запросите отдельно."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Area",
+            "Compare",
+            "Evidence to retain"
+          ],
+          "de": [
+            "Bereich",
+            "Vergleich",
+            "Dokumentation"
+          ],
+          "ru": [
+            "Зона",
+            "Что сопоставить",
+            "Что сохранить"
+          ]
+        },
+        {
+          "en": [
+            "Radial",
+            "Caliper crown and inner barrel",
+            "Section at the tightest radius"
+          ],
+          "de": [
+            "Radial",
+            "Satteloberkante und Felgenbett",
+            "Schnitt am engsten Radius"
+          ],
+          "ru": [
+            "Радиальная",
+            "Верх суппорта и внутренний профиль обода",
+            "Сечение в узком месте"
+          ]
+        },
+        {
+          "en": [
+            "Axial",
+            "Caliper face and spoke back",
+            "Profile of the closest spoke"
+          ],
+          "de": [
+            "Axial",
+            "Sattelaußenseite und Speichenrückseite",
+            "Profil der nächsten Speiche"
+          ],
+          "ru": [
+            "Осевая",
+            "Лицевую сторону суппорта и тыл спицы",
+            "Профиль ближайшей спицы"
+          ]
+        },
+        {
+          "en": [
+            "Local",
+            "Weights and steps in the barrel",
+            "Workshop fit check"
+          ],
+          "de": [
+            "Lokal",
+            "Gewichte und Stufen im Bett",
+            "Montageprüfung"
+          ],
+          "ru": [
+            "Локальная",
+            "Грузы и ступени обода",
+            "Результат примерки"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Will the wheel clear the brake caliper?",
+        "de": "Passt das Rad über den Bremssattel?",
+        "ru": "Пройдёт ли диск над суппортом?"
+      },
+      "lead": {
+        "en": "Check two directions. Radial space separates the caliper from the barrel. Axial space separates the outer face of the caliper from the back of the spokes. A large diameter can still leave insufficient spoke clearance.",
+        "de": "Zwei Richtungen prüfen. Radial zählt der Abstand zwischen Sattel und Felgenbett. Axial zählt der Abstand von der Sattelaußenseite zur Speichenrückseite. Auch bei großem Durchmesser kann es hinter den Speichen eng werden.",
+        "ru": "Проверяют два направления. Радиальный зазор — между суппортом и внутренней поверхностью обода. Осевой — между наружной стороной суппорта и тыльной поверхностью спиц. Даже при большом диаметре места за спицами может не хватить."
+      },
+      "heading": {
+        "en": "Which documents should meet on the same drawing?",
+        "de": "Welche Unterlagen gehören zusammen?",
+        "ru": "Какие данные совмещают на чертеже"
+      },
+      "first": {
+        "en": "Identify the brake option on the actual car. Obtain an outline or template for that kit and axle. Ask the wheel maker to compare it with the internal profile of the proposed wheel using the hub centre and contact plane as common references.",
+        "de": "Bremsoption am Fahrzeug bestimmen. Kontur oder Schablone für genau diese Anlage und Achse anfordern. Der Felgenhersteller gleicht sie mit dem Innenprofil des geplanten Rads ab. Gemeinsame Bezugspunkte sind Nabenmitte und Anlagefläche.",
+        "ru": "Определите тормозную систему конкретной машины. Запросите контур или шаблон именно для этого комплекта и оси. Изготовитель диска сопоставляет его с внутренним профилем будущего колеса, совмещая ось ступицы и привалочную плоскость."
+      },
+      "second": {
+        "en": "Use the clearance criteria specified by the manufacturers. Have the workshop verify the physical fit through a full rotation, including balancing weights. Repeat the check after any change to the spoke section, offset, barrel or brake hardware.",
+        "de": "Die vorgeschriebenen Mindestabstände der Hersteller für die konkrete Kombination anwenden. In der Werkstatt den Freigang über eine volle Umdrehung einschließlich Auswuchtgewichten prüfen lassen. Nach Änderungen an Speichen, ET, Bett oder Bremsanlage erneut prüfen.",
+        "ru": "Используйте требования изготовителей к зазорам для конкретной комбинации. Попросите мастерскую проверить фактический зазор за полный оборот с учётом балансировочных грузов. После изменения сечения спиц, вылета, обода или тормозов проверку повторяют."
+      },
+      "tip": {
+        "en": "Do not approve from diameter, ET or a universal gap alone. Request a signed-off combination of brake reference, wheel drawing and axle.",
+        "de": "Keine Freigabe allein nach Durchmesser, ET oder pauschalem Abstand. Bestätigte Zuordnung von Bremsenreferenz, Radzeichnung und Achse anfordern.",
+        "ru": "Для приёмки одного диаметра, вылета или универсального зазора недостаточно. Получите подтверждение связки из тормозного комплекта, чертежа диска и оси."
+      }
+    },
+    "template": {
+      "related": [
+        "brakes",
+        "approval"
+      ],
+      "parts": [
+        "rd-ff6f318610a8",
+        "rd-65eab0ce4fa7",
+        "rd-bb7709851ed3",
+        "rd-2a1137ad12f8"
+      ],
+      "sources": [
+        "brakes",
+        "fit"
+      ],
+      "reports": {
+        "toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels": {
+          "en": "The Austin LC300 report confirms 23″ wheels. It gives no evidence that the pictured vehicle has this Brembo kit. The wheel diameter cannot clear the combination on paper.",
+          "de": "Am LC300 in Austin sind 23″ dokumentiert. Der Bericht bestätigt den Einbau dieses Brembo-Satzes nicht. Aus dem Durchmesser allein folgt keine Freigabe.",
+          "ru": "Для LC300 в Остине подтверждены колёса 23″. Установка этого комплекта Brembo в отчёте не подтверждена. Одного диаметра для вывода о совместимости недостаточно."
+        },
+        "lexus-lx600-with-rng-design-body-kit-in-wroclaw": {
+          "en": "The Wrocław LX600 retained its original wheels. The owner discussed a future wheel order. The brake kit is a catalogue example for that model.",
+          "de": "Der LX600 in Breslau behielt die Serienräder. Neue Räder waren ein Zukunftswunsch. Die Bremsanlage ist ein Katalogbeispiel für dieses Modell.",
+          "ru": "У LX600 во Вроцлаве оставили штатные колёса. Владелец обсуждал будущий заказ. Тормозной комплект здесь приведён как пример из каталога модели."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Catalogue kit",
+            "Front",
+            "Rear"
+          ],
+          "de": [
+            "Katalogsatz",
+            "Vorne",
+            "Hinten"
+          ],
+          "ru": [
+            "Комплект по каталогу",
+            "Спереди",
+            "Сзади"
+          ]
+        },
+        {
+          "en": [
+            "Lexus LX600",
+            "M6 · 6 pistons · 405 × 34 mm",
+            "M4 · 4 pistons · 380 × 28 mm"
+          ],
+          "de": [
+            "Lexus LX600",
+            "M6 · 6 Kolben · 405 × 34 mm",
+            "M4 · 4 Kolben · 380 × 28 mm"
+          ],
+          "ru": [
+            "Lexus LX600",
+            "M6 · 6 поршней · 405 × 34 мм",
+            "M4 · 4 поршня · 380 × 28 мм"
+          ]
+        },
+        {
+          "en": [
+            "Toyota LC300",
+            "M6 · 6 pistons · 405 × 34 mm",
+            "M4 · 4 pistons · 380 × 28 mm"
+          ],
+          "de": [
+            "Toyota LC300",
+            "M6 · 6 Kolben · 405 × 34 mm",
+            "M4 · 4 Kolben · 380 × 28 mm"
+          ],
+          "ru": [
+            "Toyota LC300",
+            "M6 · 6 поршней · 405 × 34 мм",
+            "M4 · 4 поршня · 380 × 28 мм"
+          ]
+        },
+        {
+          "en": [
+            "Rotor radius only",
+            "202.5 mm",
+            "190 mm"
+          ],
+          "de": [
+            "Nur Scheibenradius",
+            "202,5 mm",
+            "190 mm"
+          ],
+          "ru": [
+            "Только радиус ротора",
+            "202,5 мм",
+            "190 мм"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Brembo on LX600 and LC300: what the dimensions prove",
+        "de": "Brembo an LX600 und LC300 – was die Maße belegen",
+        "ru": "Brembo на LX600 и LC300. Что подтверждают размеры"
+      },
+      "lead": {
+        "en": "RNG lists the same nominal disc dimensions in two Brembo kit descriptions. The figures describe brake rotors. The rotating wheel needs an additional clearance check against the assembled caliper.",
+        "de": "RNG nennt in zwei Brembo-Angeboten gleiche Nennmaße der Bremsscheiben. Für das rotierende Rad ist zusätzlich der Freigang am montierten Bremssattel zu prüfen.",
+        "ru": "В двух карточках Brembo у RNG приведены одинаковые номинальные размеры тормозных дисков. Для колёсного диска нужно дополнительно проверить зазор до суппорта в сборе."
+      },
+      "heading": {
+        "en": "Read diameter and thickness separately",
+        "de": "Durchmesser und Dicke getrennt lesen",
+        "ru": "Как различить диаметр и толщину"
+      },
+      "first": {
+        "en": "In 405 × 34 mm the first number is the nominal rotor diameter. The second is the rotor thickness. Half the diameter is 202.5 mm. This radius ends at the rotor edge. The caliper bridges that edge and its body occupies additional space.",
+        "de": "Bei 405 × 34 mm ist die erste Zahl der Nenndurchmesser und die zweite die Scheibendicke. Der Radius von 202,5 mm endet am Scheibenrand. Der Sattel umfasst diesen Rand und benötigt zusätzlichen Raum.",
+        "ru": "В записи 405 × 34 мм первое число — номинальный диаметр тормозного диска, второе — его толщина. Радиус 202,5 мм заканчивается на кромке ротора. Суппорт охватывает эту кромку и занимает дополнительное пространство."
+      },
+      "second": {
+        "en": "The table combines the component descriptions for comparison only. Request separate kit references for Lexus and Toyota, including the exact mounting bracket. A printed template must retain its specified scale. Check the reference dimension before using a printout.",
+        "de": "Die Tabelle vergleicht die Teilebeschreibungen. Für Lexus und Toyota jeweils die eigene Satznummer samt Halter anfordern. Bei einer gedruckten Schablone den vorgeschriebenen Maßstab anhand des Kontrollmaßes prüfen.",
+        "ru": "Таблица сопоставляет описания компонентов. Для Lexus и Toyota запросите отдельные номера комплектов с учётом конкретного кронштейна. Если шаблон распечатан, до примерки проверьте масштаб по контрольному размеру."
+      },
+      "tip": {
+        "en": "Record both brake and wheel drawing revisions. Confirm the combination for each vehicle even when both product pages give the same rotor dimensions.",
+        "de": "Zeichnungsstände von Bremse und Rad festhalten. Die Kombination trotz identischer Scheibenmaße für jedes Fahrzeug bestätigen lassen.",
+        "ru": "Запишите версии чертежей тормозов и колёс. Подтвердите сочетание для каждой машины, даже если размеры роторов в карточках совпадают."
+      }
+    },
+    "widebody": {
+      "related": [
+        "offset",
+        "concavity"
+      ],
+      "parts": [
+        "rd-f2b11994d75c",
+        "rd-df289554f21c",
+        "rd-acd43b52c91d",
+        "rd-626e10c2b0d3",
+        "rd-52a430ad84e6"
+      ],
+      "sources": [
+        "range",
+        "offset"
+      ],
+      "reports": {
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "The Prague report explicitly says spacers were unnecessary with its custom Satin Black set. Reuse that conclusion only for the documented configuration.",
+          "de": "Laut Prager Bericht kam der individuelle Satz in Satin Black ohne Distanzscheiben aus. Die Aussage gilt für die beschriebene Kombination.",
+          "ru": "В пражском отчёте прямо указано, что индивидуальный комплект Satin Black обошёлся без проставок. Это относится к описанной конфигурации."
+        },
+        "first-zeekr-9x-by-rng-design": {
+          "en": "Warsaw documents 25 mm spacers and a future forged set. The spacer measurement is a description of the existing installation. It is not a target ET.",
+          "de": "In Warschau sind 25 mm Distanzscheiben und geplante Schmiederäder dokumentiert. Das Maß beschreibt den damaligen Einbau. Die Ziel-ET bleibt offen.",
+          "ru": "В Варшаве на момент публикации стояли проставки 25 мм, кованый комплект планировался. Толщина проставки характеризует исходную установку. Целевой вылет остаётся открытым."
+        },
+        "military-green-xm-with-full-kit-for-frijns-unlimited-bv": {
+          "en": "The XM in Lanaken combines a body kit and stock wheels. Obtain a dated side view and the original size markings before specifying a different stance.",
+          "de": "Der XM in Lanaken kombiniert Bodykit und Serienräder. Vor einer Änderung datierte Seitenansicht und Größenkennzeichnung anfordern.",
+          "ru": "На XM в Ланакене обвес сочетается со штатными колёсами. Для изменения посадки запросите актуальное фото сбоку и маркировку исходных дисков."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Vehicle",
+            "Report at the time",
+            "What remains open"
+          ],
+          "de": [
+            "Fahrzeug",
+            "Stand im Bericht",
+            "Offene Angabe"
+          ],
+          "ru": [
+            "Автомобиль",
+            "Состояние на дату отчёта",
+            "Что ещё выяснить"
+          ]
+        },
+        {
+          "en": [
+            "G63 W465 · Prague",
+            "23″ made for wider arches",
+            "Exact ET"
+          ],
+          "de": [
+            "G63 W465 · Prag",
+            "23″ für breite Radläufe",
+            "Genaue ET"
+          ],
+          "ru": [
+            "G63 W465 · Прага",
+            "23″ под расширенные арки",
+            "Точный ET"
+          ]
+        },
+        {
+          "en": [
+            "Zeekr 9X · Warsaw",
+            "25 mm spacers",
+            "Final forged wheel specification"
+          ],
+          "de": [
+            "Zeekr 9X · Warschau",
+            "25 mm Distanzscheiben",
+            "Endgültige Felgendaten"
+          ],
+          "ru": [
+            "Zeekr 9X · Варшава",
+            "Проставки 25 мм",
+            "Параметры будущего комплекта"
+          ]
+        },
+        {
+          "en": [
+            "BMW XM · Lanaken",
+            "Stock wheels retained",
+            "Geometry of a future set"
+          ],
+          "de": [
+            "BMW XM · Lanaken",
+            "Serienräder beibehalten",
+            "Geometrie eines späteren Satzes"
+          ],
+          "ru": [
+            "BMW XM · Ланакен",
+            "Сохранены штатные колёса",
+            "Геометрия нового комплекта"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Wheel position under wide arches",
+        "de": "Radposition bei verbreiterten Radläufen",
+        "ru": "Положение колеса в расширенной арке"
+      },
+      "lead": {
+        "en": "An arch extension moves the visible body edge. The wheel position still depends on the original track, hub plane, tyre shape, rim width and offset. A wider arch alone leaves all of those open.",
+        "de": "Eine Verbreiterung versetzt die sichtbare Karosseriekante. Die Radposition hängt weiterhin von Spurweite, Nabenfläche, Reifenform, Felgenbreite und ET ab. Die neue Außenkante allein legt diese Werte nicht fest.",
+        "ru": "Расширитель переносит видимую кромку кузова. Положение колеса зависит от исходной колеи, плоскости ступицы, формы шины, ширины обода и вылета. По ширине расширителя эти величины не определить."
+      },
+      "heading": {
+        "en": "Measure the car in its actual configuration",
+        "de": "Das Fahrzeug im aktuellen Zustand vermessen",
+        "ru": "Как снять исходные данные с автомобиля"
+      },
+      "first": {
+        "en": "Have the workshop record the installed tyres, wheel markings, existing spacers and ride height. Compare the tyre shoulder and the rim edge separately to the arch. Steering and suspension travel can move the closest point away from the top of the wheel.",
+        "de": "Montierte Reifen, Felgenmarkierungen, vorhandene Distanzscheiben und Fahrzeughöhe dokumentieren lassen. Reifenschulter und Felgenrand getrennt zum Radlauf messen. Beim Lenken und Einfedern kann die engste Stelle außerhalb des oberen Bereichs liegen.",
+        "ru": "Поручите мастерской записать размеры шин, маркировку дисков, имеющиеся проставки и высоту подвески. Отдельно измерьте положение плеча шины и края обода относительно арки. При повороте руля и ходе подвески самое узкое место может смещаться."
+      },
+      "second": {
+        "en": "Identify the starting plane before applying any offset calculation. If an existing spacer is included in the observed stance, a drawing based on the original hub alone describes a different starting point. Ask the engineer to reconcile the two references before machining.",
+        "de": "Vor jeder ET-Rechnung die Ausgangsebene bestimmen. Enthält die gemessene Radstellung eine Distanzscheibe, beschreibt die Zeichnung ab Seriennabe einen anderen Ausgangspunkt. Beide Bezüge vor der Bearbeitung abstimmen.",
+        "ru": "Уточните исходную плоскость до расчётов. Если при замере уже стоит проставка, чертёж относительно штатной ступицы описывает другую исходную точку. До обработки попросите инженера согласовать обе системы отсчёта."
+      },
+      "tip": {
+        "en": "Request a separate clearance check for each axle through steering and suspension travel. Confirm the final mounting arrangement in writing.",
+        "de": "Freigang je Achse bei Lenkeinschlag und Federweg prüfen lassen. Endgültige Montagekonfiguration schriftlich festhalten.",
+        "ru": "Запросите проверку зазоров по осям во всём рабочем диапазоне рулевого управления и подвески. Зафиксируйте итоговую схему установки письменно."
+      }
+    },
+    "evidence": {
+      "related": [
+        "approval",
+        "mass"
+      ],
+      "parts": [
+        "rd-f2b11994d75c",
+        "rd-df289554f21c",
+        "rd-626e10c2b0d3",
+        "rd-46055e6c4768"
+      ],
+      "sources": [
+        "range"
+      ],
+      "reports": {
+        "g63-w465-2025-carbon-23-forged-wheels": {
+          "en": "The Prague report attributes the 23″ wheel design to RNG and identifies the finish and arch configuration.",
+          "de": "Prag ordnet das 23″-Design RNG zu und nennt Oberfläche und Verbreiterungen.",
+          "ru": "Для Праги отчёт подтверждает дизайн RNG 23″, отделку и конфигурацию арок."
+        },
+        "carbon-kit-for-mercedes-g63-2025": {
+          "en": "The Manila G63 combines an RNG kit and Brixton wheels. The report names Import Hookup as installer.",
+          "de": "Der G63 in Manila kombiniert RNG-Kit und Brixton-Räder. Der Bericht nennt Import Hookup als Einbaubetrieb.",
+          "ru": "В Маниле G63 получил обвес RNG и диски Brixton. В отчёте установщиком указан Import Hookup."
+        },
+        "south-korean-cybertruck-transformed-by-rng-design": {
+          "en": "The Seoul build pairs its 26″ wheels with the wider body. Width and ET remain open.",
+          "de": "In Seoul wurden die 26″ auf die breite Karosserie abgestimmt. Breite und ET bleiben offen.",
+          "ru": "В Сеуле комплект 26″ адаптирован к расширенному кузову. Ширина и вылет не указаны."
+        },
+        "matte-pink-cybertruck-in-poland-built-to-be-unmissable": {
+          "en": "The Polish Cybertruck still had factory wheels and spacers when photographed. The report describes 24″ forged wheels as forthcoming.",
+          "de": "Der polnische Cybertruck stand zum Berichtszeitpunkt auf Serienrädern mit Distanzscheiben. 24″-Schmiederäder waren angekündigt.",
+          "ru": "На дату отчёта польский Cybertruck оставался на заводских колёсах с проставками. Кованые диски 24″ ожидались."
+        },
+        "bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro": {
+          "en": "Bucharest documents 23″ wheels in production for the XM Label Red. Installation remains unconfirmed in this source.",
+          "de": "Bukarest nennt 23″ in Fertigung für den XM Label Red. Der Einbau bleibt in dieser Quelle offen.",
+          "ru": "Для XM Label Red в Бухаресте комплект 23″ находился в производстве. Установка в этом источнике не подтверждена."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Project",
+            "Wheel evidence",
+            "Use in a quotation"
+          ],
+          "de": [
+            "Projekt",
+            "Radnachweis",
+            "Verwendung im Angebot"
+          ],
+          "ru": [
+            "Проект",
+            "Что известно о дисках",
+            "Как использовать"
+          ]
+        },
+        {
+          "en": [
+            "G63 · Prague",
+            "23″ RNG installed",
+            "Reference for a custom set"
+          ],
+          "de": [
+            "G63 · Prag",
+            "23″ RNG montiert",
+            "Beispiel für Sonderanfertigung"
+          ],
+          "ru": [
+            "G63 · Прага",
+            "Установлены RNG 23″",
+            "Пример индивидуального заказа"
+          ]
+        },
+        {
+          "en": [
+            "G63 · Manila",
+            "24″ Brixton installed",
+            "Separate supplier"
+          ],
+          "de": [
+            "G63 · Manila",
+            "24″ Brixton montiert",
+            "Anderer Lieferant"
+          ],
+          "ru": [
+            "G63 · Манила",
+            "Установлены Brixton 24″",
+            "Отдельный производитель"
+          ]
+        },
+        {
+          "en": [
+            "Cybertruck · Seoul",
+            "26″ fitted",
+            "Special build"
+          ],
+          "de": [
+            "Cybertruck · Seoul",
+            "26″ montiert",
+            "Sonderprojekt"
+          ],
+          "ru": [
+            "Cybertruck · Сеул",
+            "Установлены 26″",
+            "Особый проект"
+          ]
+        },
+        {
+          "en": [
+            "Cybertruck · Gręboszów",
+            "24″ planned",
+            "Await installation evidence"
+          ],
+          "de": [
+            "Cybertruck · Gręboszów",
+            "24″ geplant",
+            "Einbaunachweis abwarten"
+          ],
+          "ru": [
+            "Cybertruck · Грембошув",
+            "Запланированы 24″",
+            "Нужно подтверждение монтажа"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Which wheels were actually fitted?",
+        "de": "Welche Räder wurden tatsächlich montiert?",
+        "ru": "Какие диски действительно установили?"
+      },
+      "lead": {
+        "en": "A body kit credit, an offer for wheels and a documented installation carry different information. Read the report for the wheel supplier, installation status and diameter separately.",
+        "de": "Ein Bodykit, ein Angebot für Räder und ein dokumentierter Einbau haben unterschiedliche Aussagekraft. Lieferant, Einbaustand und Durchmesser jeweils separat im Bericht prüfen.",
+        "ru": "В отчёте о проекте отдельно ищите изготовителя дисков, факт монтажа и диаметр. Авторство обвеса, предложение дополнительных колёс и описание установленного комплекта отвечают на разные вопросы."
+      },
+      "heading": {
+        "en": "Why the date matters",
+        "de": "Warum der Zeitpunkt zählt",
+        "ru": "Почему важна дата отчёта"
+      },
+      "first": {
+        "en": "An order can move from production to installation after a report is published. Preserve the wording of that report until a dated update is available. Suggested products beneath a story are catalogue links. They do not prove a particular purchase.",
+        "de": "Eine Bestellung kann nach Veröffentlichung vom Produktions- in den Einbaustatus wechseln. Den dokumentierten Stand bis zu einem datierten Nachtrag beibehalten. Produktempfehlungen unter dem Bericht belegen keinen Kauf.",
+        "ru": "После публикации комплект может выйти из производства и попасть на автомобиль. До появления нового датированного подтверждения сохраняйте статус из отчёта. Рекомендации товаров под текстом проекта не доказывают покупку."
+      },
+      "second": {
+        "en": "The Cybertruck model table lists 21–24″. The Seoul report documents a separate 26″ configuration. Both records are useful when their scope stays visible. Obtain a fresh engineering review for a new build even when it uses similar extensions.",
+        "de": "Die Cybertruck-Modelltabelle nennt 21–24″. Der Bericht aus Seoul dokumentiert eine eigene 26″-Konfiguration. Beide Angaben haben einen klaren Geltungsbereich. Auch bei ähnlichen Verbreiterungen ist ein neuer Umbau gesondert zu prüfen.",
+        "ru": "В модельной таблице Cybertruck указан диапазон 21–24″. В Сеуле подтверждена отдельная конфигурация 26″. Обе записи полезны, если сохранять контекст. Для новой машины даже с похожими расширителями потребуется отдельная проверка."
+      },
+      "tip": {
+        "en": "Keep a link to the report beside each specification. If the wheel supplier or status is missing, leave the field open.",
+        "de": "Den Bericht an der jeweiligen Angabe verlinken. Fehlende Hersteller- oder Statusangaben offenlassen.",
+        "ru": "Сохраните ссылку на отчёт рядом со спецификацией. Если производитель или статус не указаны, оставьте поле открытым."
+      }
+    },
+    "approval": {
+      "related": [
+        "evidence",
+        "production"
+      ],
+      "parts": [
+        "rd-db721d27f96c",
+        "rd-626e10c2b0d3",
+        "rd-2a1137ad12f8",
+        "rd-f2b11994d75c"
+      ],
+      "sources": [
+        "fit",
+        "load",
+        "brakes"
+      ],
+      "reports": {
+        "carbon-bmw-760i-from-dallas-tx": {
+          "en": "Dallas confirms RNG forged wheels on a BMW 760i. Its report leaves the diameter open. The 22″ size in the M760e report belongs to a different G70.",
+          "de": "Dallas bestätigt RNG-Schmiederäder am BMW 760i. Der Durchmesser bleibt offen. Die 22″ des M760e gehören zu einem anderen G70.",
+          "ru": "В Далласе подтверждены кованые диски RNG на BMW 760i. Диаметр не указан. Размер 22″ из отчёта о M760e относится к другому G70."
+        },
+        "carbon-m760e-for-mr-fox-luxury-automotive-center": {
+          "en": "The M760e report confirms the 22″ size. Ask for front and rear widths and offset before reproducing it.",
+          "de": "Beim M760e sind 22″ bestätigt. Für eine Nachbestellung Breite und ET je Achse anfordern.",
+          "ru": "Для M760e подтверждены 22″. Чтобы повторить комплект, запросите ширину и ET по каждой оси."
+        },
+        "lc300-reimagined-full-widebody-kit-23-forged-stance": {
+          "en": "Brno describes a custom offset for the extended LC300. Keep that design intent in the brief and leave the numerical ET for the supplier to confirm.",
+          "de": "In Brünn wurde die ET für den verbreiterten LC300 ausgelegt. Dieses Ziel übernehmen und den Zahlenwert vom Hersteller bestätigen lassen.",
+          "ru": "В Брно вылет подбирали под расширенный LC300. Внесите это условие в задание, а числовое значение ET оставьте на подтверждение изготовителю."
+        }
+      },
+      "table": [
+        {
+          "en": [
+            "Order line",
+            "Record",
+            "Acceptance evidence"
+          ],
+          "de": [
+            "Position",
+            "Eintragen",
+            "Nachweis"
+          ],
+          "ru": [
+            "Строка заказа",
+            "Что записать",
+            "Что получить"
+          ]
+        },
+        {
+          "en": [
+            "Vehicle",
+            "Model year, trim and modifications",
+            "Vehicle documents and photographs"
+          ],
+          "de": [
+            "Fahrzeug",
+            "Modelljahr, Ausstattung und Umbauten",
+            "Unterlagen und Fotos"
+          ],
+          "ru": [
+            "Машина",
+            "Модельный год, версия и изменения",
+            "Документы и фотографии"
+          ]
+        },
+        {
+          "en": [
+            "Front and rear",
+            "Width, diameter, ET, PCD and bore",
+            "Separate drawings"
+          ],
+          "de": [
+            "Vorne und hinten",
+            "Breite, Durchmesser, ET, Lochkreis und Bohrung",
+            "Getrennte Zeichnungen"
+          ],
+          "ru": [
+            "Оси",
+            "Ширина, диаметр, ET, PCD и центральное отверстие",
+            "Отдельные чертежи"
+          ]
+        },
+        {
+          "en": [
+            "Limits",
+            "Axle loads, wheel rating and tyre indices",
+            "Vehicle-specific approval"
+          ],
+          "de": [
+            "Grenzen",
+            "Achslasten, Radtraglast und Reifenindizes",
+            "Fahrzeugspezifische Freigabe"
+          ],
+          "ru": [
+            "Ограничения",
+            "Осевые нагрузки, рейтинг диска и индексы шин",
+            "Допуск для автомобиля"
+          ]
+        },
+        {
+          "en": [
+            "Brakes",
+            "Option, caliper and template revision",
+            "Profile and workshop check"
+          ],
+          "de": [
+            "Bremsen",
+            "Option, Sattel und Schablonenstand",
+            "Profil und Werkstattprüfung"
+          ],
+          "ru": [
+            "Тормоза",
+            "Опция, суппорт и версия шаблона",
+            "Профиль и проверку в мастерской"
+          ]
+        },
+        {
+          "en": [
+            "Appearance",
+            "Spoke section, colour and finish",
+            "Sample and side view"
+          ],
+          "de": [
+            "Optik",
+            "Speichenquerschnitt, Farbe und Oberfläche",
+            "Muster und Seitenansicht"
+          ],
+          "ru": [
+            "Внешний вид",
+            "Сечение спиц, цвет и отделка",
+            "Образец и вид сбоку"
+          ]
+        }
+      ],
+      "title": {
+        "en": "From a reference car to a wheel order",
+        "de": "Vom Referenzfahrzeug zum Radauftrag",
+        "ru": "От автомобиля-примера к заказу дисков"
+      },
+      "lead": {
+        "en": "Use a project to express the look you want. Use the actual car to define the engineering requirements. Join those records with a drawing revision for each axle.",
+        "de": "Ein Projekt zeigt die gewünschte Optik. Das konkrete Auto liefert die technischen Anforderungen. Beides über einen Zeichnungsstand je Achse verbinden.",
+        "ru": "На примере проекта объясните желаемый вид. Технические требования определите по своей машине. Свяжите эти данные с конкретной редакцией чертежа для каждой оси."
+      },
+      "heading": {
+        "en": "What to put on the approval sheet",
+        "de": "Was auf das Freigabeblatt gehört",
+        "ru": "Что включить в лист согласования"
+      },
+      "first": {
+        "en": "Identify the vehicle version, original wheel markings, tyres, brakes and body changes. List the bolt pattern, centre bore, fastener seat and any mounting accessories. A shared bolt pattern confirms only the bolt arrangement. Centre location, fasteners and other interfaces still need review.",
+        "de": "Fahrzeugvariante, Serienräder, Reifen, Bremsen und Karosserieänderungen erfassen. Lochkreis, Mittenbohrung, Schrauben- oder Mutternsitz und Zubehör dokumentieren. Ein gleicher Lochkreis bestätigt nur die Anordnung der Bohrungen. Zentrierung und Befestigung bleiben zu prüfen.",
+        "ru": "Запишите версию автомобиля, маркировку штатных дисков, шины, тормоза и изменения кузова. Укажите сверловку, центральное отверстие, форму посадки крепежа и монтажные принадлежности. Совпадение сверловки подтверждает только расположение отверстий. Центровку и крепёж проверяют отдельно."
+      },
+      "second": {
+        "en": "Mark every figure as a catalogue reference, customer measurement, calculation or supplier confirmation. Ask the workshop to verify tyre and brake clearance, pressure sensor compatibility and the specified mounting hardware before handover. Record changes against the drawing revision.",
+        "de": "Jeden Wert als Katalogangabe, Messung, Rechnung oder Herstellerbestätigung kennzeichnen. Reifen- und Bremsenfreigang, Drucksensoren und Befestigungsteile vor Übergabe in der Werkstatt prüfen lassen. Änderungen dem Zeichnungsstand zuordnen.",
+        "ru": "Каждую цифру пометьте как справочную, измеренную, расчётную или подтверждённую изготовителем. До выдачи автомобиля мастерская проверяет зазоры шин и тормозов, совместимость датчиков давления и комплект крепежа. Изменения привяжите к версии чертежа."
+      },
+      "tip": {
+        "en": "Use the offline worksheet to keep the two axles separate. Save it before closing the file and obtain the supplier’s approved revision independently.",
+        "de": "Im Offline-Blatt die Achsen getrennt führen. Vor dem Schließen speichern und die Freigabe des Herstellers separat einholen.",
+        "ru": "Заполните бланк в офлайн-версии отдельно по осям. Сохраните его до закрытия файла и отдельно получите согласованную редакцию изготовителя."
+      }
+    }
+  },
+  "products": {
+    "rd-626e10c2b0d3": {
+      "path": "wheels/bmw-xm",
+      "title": {
+        "en": "Forged Wheels for BMW XM",
+        "de": "Schmiedefelgen für den BMW XM",
+        "ru": "Кованые диски для BMW XM"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+      }
+    },
+    "rd-f2b11994d75c": {
+      "path": "wheels/mercedes-benz-g63-w465",
+      "title": {
+        "en": "Forged Wheels for Mercedes-AMG G63 W465",
+        "de": "Schmiedefelgen für den Mercedes-AMG G63 W465",
+        "ru": "Кованые диски для Mercedes-AMG G63 W465"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w465/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+      }
+    },
+    "rd-74dec3ce2d8d": {
+      "path": "catalog/rng",
+      "title": {
+        "en": "RNG C02",
+        "de": "RNG C02",
+        "ru": "RNG C02"
+      },
+      "sources": {
+        "en": "https://rng-t.com/forged-wheels/rng-c02/",
+        "de": "https://rng-t.com/de/forged-wheels/rng-c02/",
+        "ru": "https://rng-t.ru/forged-wheels/rng-c02/"
+      }
+    },
+    "rd-db721d27f96c": {
+      "path": "wheels/bmw-7-series-g70",
+      "title": {
+        "en": "Forged Wheels for BMW 7 Series G70",
+        "de": "Schmiedefelgen für den BMW 7 Series G70",
+        "ru": "Кованые диски для BMW 7 Series G70"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/"
+      }
+    },
+    "rd-e56a8ed375dc": {
+      "path": "wheels/rolls-royce-spectre",
+      "title": {
+        "en": "Forged Wheels for Rolls-Royce Spectre",
+        "de": "Schmiedefelgen für den Rolls-Royce Spectre",
+        "ru": "Кованые диски для Rolls-Royce Spectre"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-rolls-royce-spectre/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-rolls-royce-spectre/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-spectre/"
+      }
+    },
+    "rd-2a1137ad12f8": {
+      "path": "wheels/toyota-land-cruiser-300",
+      "title": {
+        "en": "Forged Wheels for Toyota Land Cruiser 300",
+        "de": "Schmiedefelgen für den Toyota Land Cruiser 300",
+        "ru": "Кованые диски для Toyota Land Cruiser 300"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+      }
+    },
+    "rd-df289554f21c": {
+      "path": "wheels/tesla-cybertruck",
+      "title": {
+        "en": "Forged Wheels for Tesla Cybertruck",
+        "de": "Schmiedefelgen für den Tesla Cybertruck",
+        "ru": "Кованые диски для Tesla Cybertruck"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/"
+      }
+    },
+    "rd-46055e6c4768": {
+      "path": "wheels/ferrari-purosangue",
+      "title": {
+        "en": "Forged Wheels for Ferrari Purosangue",
+        "de": "Schmiedefelgen für den Ferrari Purosangue",
+        "ru": "Кованые диски для Ferrari Purosangue"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-ferrari-purosangue/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-ferrari-purosangue/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-ferrari-purosangue/"
+      }
+    },
+    "rd-5990af4354f3": {
+      "path": "catalog/rng",
+      "title": {
+        "en": "RNG A01",
+        "de": "RNG A01",
+        "ru": "RNG A01"
+      },
+      "sources": {
+        "en": "https://rng-t.com/forged-wheels/rng-a01/",
+        "de": "https://rng-t.com/de/forged-wheels/rng-a01/",
+        "ru": "https://rng-t.ru/forged-wheels/rng-a01/"
+      }
+    },
+    "rd-22973152707d": {
+      "path": "catalog/rng",
+      "title": {
+        "en": "RNG M01",
+        "de": "RNG M01",
+        "ru": "RNG M01"
+      },
+      "sources": {
+        "en": "https://rng-t.com/forged-wheels/rng-m01/",
+        "de": "https://rng-t.com/de/forged-wheels/rng-m01/",
+        "ru": "https://rng-t.ru/forged-wheels/rng-m01/"
+      }
+    },
+    "rd-a67e4a5bf3e7": {
+      "path": "catalog/rng",
+      "title": {
+        "en": "RNG R01",
+        "de": "RNG R01",
+        "ru": "RNG R01"
+      },
+      "sources": {
+        "en": "https://rng-t.com/forged-wheels/rng-r01/",
+        "de": "https://rng-t.com/de/forged-wheels/rng-r01/",
+        "ru": "https://rng-t.ru/forged-wheels/rng-r01/"
+      }
+    },
+    "rd-aee09d4c6dba": {
+      "path": "catalog/rng",
+      "title": {
+        "en": "RNG S06",
+        "de": "RNG S06",
+        "ru": "RNG S06"
+      },
+      "sources": {
+        "en": "https://rng-t.com/forged-wheels/rng-s06/",
+        "de": "https://rng-t.com/de/forged-wheels/rng-s06/",
+        "ru": "https://rng-t.ru/forged-wheels/rng-s06/"
+      }
+    },
+    "rd-a9f2fa36e160": {
+      "path": "wheels/bmw-m5-g90",
+      "title": {
+        "en": "Forged Wheels for BMW M5 G90",
+        "de": "Schmiedefelgen für den BMW M5 G90",
+        "ru": "Кованые диски для BMW M5 G90"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m5-g90/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m5-g90/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m5-g90/"
+      }
+    },
+    "rd-ff6f318610a8": {
+      "path": "parts/brembo-brake-kit-for-lexus-lx600",
+      "title": {
+        "en": "Brembo brake kit for Lexus LX600",
+        "de": "Brembo Bremsensatz für Lexus LX600",
+        "ru": "Тормозная система Brembo для Lexus LX600"
+      },
+      "sources": {
+        "en": "https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/",
+        "de": "https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/",
+        "ru": "https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/"
+      }
+    },
+    "rd-65eab0ce4fa7": {
+      "path": "parts/brembo-brake-kit-for-toyota-land-cruiser-300",
+      "title": {
+        "en": "Brembo brake kit for Toyota Land Cruiser 300",
+        "de": "Brembo Bremsensatz für Toyota Land Cruiser 300",
+        "ru": "Тормозная система Brembo для Toyota Land Cruiser 300"
+      },
+      "sources": {
+        "en": "https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/",
+        "de": "https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/",
+        "ru": "https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/"
+      }
+    },
+    "rd-bb7709851ed3": {
+      "path": "wheels/lexus-lx600",
+      "title": {
+        "en": "Forged Wheels for Lexus LX600",
+        "de": "Schmiedefelgen für den Lexus LX600",
+        "ru": "Кованые диски для Lexus LX600"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-lexus-lx600/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-lexus-lx600/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-lexus-lx600/"
+      }
+    },
+    "rd-acd43b52c91d": {
+      "path": "wheels/zeekr-9x",
+      "title": {
+        "en": "Forged Wheels for Zeekr 9X",
+        "de": "Schmiedefelgen für den Zeekr 9X",
+        "ru": "Кованые диски для Zeekr 9X"
+      },
+      "sources": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-9x/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/"
+      }
+    },
+    "rd-52a430ad84e6": {
+      "path": "parts/carbon-wide-body-extensions-for-bmw-xm",
+      "title": {
+        "en": "Carbon wide body extensions for BMW XM",
+        "de": "Karosserieverbreiterungen aus Carbon für BMW XM",
+        "ru": "Карбоновые расширения кузова для BMW XM"
+      },
+      "sources": {
+        "en": "https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-xm/",
+        "de": "https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-xm/",
+        "ru": "https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-xm/"
+      }
+    }
+  },
+  "projects": {
+    "g63-w465-2025-carbon-23-forged-wheels": {
+      "name": "Mercedes-AMG G63 W465 · Prague",
+      "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/",
+      "photo": "prague-g63",
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "Mercedes-AMG G63 W465 · Prague",
+        "de": "Mercedes-AMG G63 W465 · Prag",
+        "ru": "Mercedes-AMG G63 W465 · Прага"
+      }
+    },
+    "full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria": {
+      "name": "BMW XM G09 · Sofia",
+      "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 24,
+      "location": {
+        "en": "BMW XM G09 · Sofia",
+        "de": "BMW XM G09 · Sofia",
+        "ru": "BMW XM G09 · София"
+      }
+    },
+    "croatias-bmw-xm-with-limited-3-10-body-kit": {
+      "name": "BMW XM G09 · Split",
+      "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "BMW XM G09 · Split",
+        "de": "BMW XM G09 · Split",
+        "ru": "BMW XM G09 · Сплит"
+      }
+    },
+    "mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior": {
+      "name": "Mercedes-AMG G63 W463 / W463A · Brussels",
+      "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "Mercedes-AMG G63 W463 / W463A · Brussels",
+        "de": "Mercedes-AMG G63 W463 / W463A · Brüssel",
+        "ru": "Mercedes-AMG G63 W463 / W463A · Брюссель"
+      }
+    },
+    "carbon-m760e-for-mr-fox-luxury-automotive-center": {
+      "name": "BMW 7 Series G70 · Tłokinia Kościelna",
+      "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 22,
+      "location": {
+        "en": "BMW 7 Series G70 · Tłokinia Kościelna",
+        "de": "BMW 7 Series G70 · Tłokinia Kościelna",
+        "ru": "BMW 7 Series G70 · Тлокиня-Косцельна"
+      }
+    },
+    "gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago": {
+      "name": "BMW XM G09 · Chicago",
+      "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "BMW XM G09 · Chicago",
+        "de": "BMW XM G09 · Chicago",
+        "ru": "BMW XM G09 · Чикаго"
+      }
+    },
+    "1st-rolls-royce-spectre-by-rng-design-in-the-world": {
+      "name": "Rolls-Royce Spectre · Dubai",
+      "url": "https://rng-t.com/our-clients/1st-rolls-royce-spectre-by-rng-design-in-the-world/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": null,
+      "location": {
+        "en": "Rolls-Royce Spectre · Dubai",
+        "de": "Rolls-Royce Spectre · Dubai",
+        "ru": "Rolls-Royce Spectre · Дубай"
+      }
+    },
+    "lc300-reimagined-full-widebody-kit-23-forged-stance": {
+      "name": "Toyota Land Cruiser 300 · Brno",
+      "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "Toyota Land Cruiser 300 · Brno",
+        "de": "Toyota Land Cruiser 300 · Brünn",
+        "ru": "Toyota Land Cruiser 300 · Брно"
+      }
+    },
+    "south-korean-cybertruck-transformed-by-rng-design": {
+      "name": "Tesla Cybertruck · Seoul",
+      "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/",
+      "photo": "seoul-cybertruck",
+      "wheel_status": "fitted",
+      "diameter_in": 26,
+      "location": {
+        "en": "Tesla Cybertruck · Seoul",
+        "de": "Tesla Cybertruck · Seoul",
+        "ru": "Tesla Cybertruck · Сеул"
+      }
+    },
+    "ferrari-purosangue-with-full-carbon-body-kit-in-miami": {
+      "name": "Ferrari Purosangue · Miami",
+      "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/",
+      "photo": "miami-purosangue",
+      "wheel_status": "fitted",
+      "diameter_in": null,
+      "location": {
+        "en": "Ferrari Purosangue · Miami",
+        "de": "Ferrari Purosangue · Miami",
+        "ru": "Ferrari Purosangue · Майами"
+      }
+    },
+    "bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports": {
+      "name": "BMW 7 Series G70 · Roxboro",
+      "url": "https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 22,
+      "location": {
+        "en": "BMW 7 Series G70 · Roxboro",
+        "de": "BMW 7 Series G70 · Roxboro",
+        "ru": "BMW 7 Series G70 · Роксборо"
+      }
+    },
+    "andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build": {
+      "name": "BMW XM G09 · Apeldoorn",
+      "url": "https://rng-t.com/our-clients/andy-van-der-meijdes-bmw-xm-an-exclusive-renegade-design-build/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 24,
+      "location": {
+        "en": "BMW XM G09 · Apeldoorn",
+        "de": "BMW XM G09 · Apeldoorn",
+        "ru": "BMW XM G09 · Апелдорн"
+      }
+    },
+    "forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green": {
+      "name": "BMW M5 G90 · Dubai · Isle of Man Green",
+      "url": "https://rng-t.com/our-clients/forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green/",
+      "photo": null,
+      "wheel_status": "body",
+      "diameter_in": null,
+      "location": {
+        "en": "BMW M5 G90 · Dubai · Isle of Man Green",
+        "de": "BMW M5 G90 · Dubai · Isle of Man Green",
+        "ru": "BMW M5 G90 · Дубай · Isle of Man Green"
+      }
+    },
+    "toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels": {
+      "name": "Toyota Land Cruiser 300 · Austin",
+      "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": 23,
+      "location": {
+        "en": "Toyota Land Cruiser 300 · Austin",
+        "de": "Toyota Land Cruiser 300 · Austin",
+        "ru": "Toyota Land Cruiser 300 · Остин"
+      }
+    },
+    "lexus-lx600-with-rng-design-body-kit-in-wroclaw": {
+      "name": "Lexus LX600 · Wrocław",
+      "url": "https://rng-t.com/our-clients/lexus-lx600-with-rng-design-body-kit-in-wroclaw/",
+      "photo": null,
+      "wheel_status": "stock",
+      "diameter_in": null,
+      "location": {
+        "en": "Lexus LX600 · Wrocław",
+        "de": "Lexus LX600 · Breslau",
+        "ru": "Lexus LX600 · Вроцлав"
+      }
+    },
+    "first-zeekr-9x-by-rng-design": {
+      "name": "Zeekr 9X · Warsaw",
+      "url": "https://rng-t.com/our-clients/first-zeekr-9x-by-rng-design/",
+      "photo": null,
+      "wheel_status": "planned",
+      "diameter_in": null,
+      "location": {
+        "en": "Zeekr 9X · Warsaw",
+        "de": "Zeekr 9X · Warschau",
+        "ru": "Zeekr 9X · Варшава"
+      }
+    },
+    "military-green-xm-with-full-kit-for-frijns-unlimited-bv": {
+      "name": "BMW XM G09 · Lanaken",
+      "url": "https://rng-t.com/our-clients/military-green-xm-with-full-kit-for-frijns-unlimited-bv/",
+      "photo": null,
+      "wheel_status": "stock",
+      "diameter_in": null,
+      "location": {
+        "en": "BMW XM G09 · Lanaken",
+        "de": "BMW XM G09 · Lanaken",
+        "ru": "BMW XM G09 · Ланакен"
+      }
+    },
+    "carbon-kit-for-mercedes-g63-2025": {
+      "name": "Mercedes-AMG G63 W465 · Manila",
+      "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-g63-2025/",
+      "photo": null,
+      "wheel_status": "other",
+      "diameter_in": 24,
+      "location": {
+        "en": "Mercedes-AMG G63 W465 · Manila",
+        "de": "Mercedes-AMG G63 W465 · Manila",
+        "ru": "Mercedes-AMG G63 W465 · Манила"
+      }
+    },
+    "matte-pink-cybertruck-in-poland-built-to-be-unmissable": {
+      "name": "Tesla Cybertruck · Gręboszów",
+      "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/",
+      "photo": "greboszow-cybertruck",
+      "wheel_status": "planned",
+      "diameter_in": 24,
+      "location": {
+        "en": "Tesla Cybertruck · Gręboszów",
+        "de": "Tesla Cybertruck · Gręboszów",
+        "ru": "Tesla Cybertruck · Грембошув"
+      }
+    },
+    "bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro": {
+      "name": "BMW XM G09 · Bucharest",
+      "url": "https://rng-t.com/our-clients/bmw-xm-label-red-in-bucharest-rng-design-widebody-install-by-designhaus-ro/",
+      "photo": "bucharest-xm",
+      "wheel_status": "planned",
+      "diameter_in": 23,
+      "location": {
+        "en": "BMW XM G09 · Bucharest",
+        "de": "BMW XM G09 · Bukarest",
+        "ru": "BMW XM G09 · Бухарест"
+      }
+    },
+    "carbon-bmw-760i-from-dallas-tx": {
+      "name": "BMW 7 Series G70 · Dallas",
+      "url": "https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/",
+      "photo": null,
+      "wheel_status": "fitted",
+      "diameter_in": null,
+      "location": {
+        "en": "BMW 7 Series G70 · Dallas",
+        "de": "BMW 7 Series G70 · Dallas",
+        "ru": "BMW 7 Series G70 · Даллас"
+      }
+    }
+  },
+  "sources": {
+    "bmw": {
+      "en": "https://rng-t.com/category/wheels/bmw-m/",
+      "de": "https://rng-t.com/de/category/wheels/bmw-m/",
+      "ru": "https://rng-t.ru/category/wheels/bmw-m/"
+    },
+    "amg": {
+      "en": "https://rng-t.com/category/wheels/mercedes-amg/",
+      "de": "https://rng-t.com/de/category/wheels/mercedes-amg/",
+      "ru": "https://rng-t.ru/category/wheels/mercedes-amg/"
+    },
+    "construction": {
+      "en": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed",
+      "de": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed",
+      "ru": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+    },
+    "al": {
+      "en": "https://www.hydro.com/us/us/aluminum/products/extruded-profiles/north-america-resources/extruded-aluminum-products/aluminum-extrusion-alloys/6061-aluminum/",
+      "de": "https://www.hydro.com/us/us/aluminum/products/extruded-profiles/north-america-resources/extruded-aluminum-products/aluminum-extrusion-alloys/6061-aluminum/",
+      "ru": "https://www.hydro.com/us/us/aluminum/products/extruded-profiles/north-america-resources/extruded-aluminum-products/aluminum-extrusion-alloys/6061-aluminum/"
+    },
+    "load": {
+      "en": "https://helpcenter.wheelpros.com/hc/en-us/articles/43488512135181-What-is-Load-Rating",
+      "de": "https://helpcenter.wheelpros.com/hc/en-us/articles/43488512135181-What-is-Load-Rating",
+      "ru": "https://helpcenter.wheelpros.com/hc/en-us/articles/43488512135181-What-is-Load-Rating"
+    },
+    "tyre": {
+      "en": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/",
+      "de": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/",
+      "ru": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/"
+    },
+    "range": {
+      "en": "https://rng-t.com/category/wheels/",
+      "de": "https://rng-t.com/de/category/wheels/",
+      "ru": "https://rng-t.ru/category/wheels/"
+    },
+    "offset": {
+      "en": "https://www.tirerack.com/upgrade-garage/what-is-wheel-offset",
+      "de": "https://www.tirerack.com/upgrade-garage/what-is-wheel-offset",
+      "ru": "https://www.tirerack.com/upgrade-garage/what-is-wheel-offset"
+    },
+    "fit": {
+      "en": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2",
+      "de": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2",
+      "ru": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+    },
+    "brakes": {
+      "en": "https://www.tirerack.com/upgrade-garage/will-my-wheels-fit-over-my-brakes",
+      "de": "https://www.tirerack.com/upgrade-garage/will-my-wheels-fit-over-my-brakes",
+      "ru": "https://www.tirerack.com/upgrade-garage/will-my-wheels-fit-over-my-brakes"
+    }
+  },
+  "mass_index": [
+    {
+      "id": "rd-a380af94b434",
+      "vehicle": "Audi A5 F5 · 2019–2024",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-a5/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-a5/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-a5/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-b1f57e0d9f20",
+      "vehicle": "Audi A6 C8",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-a6/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-a6/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-a6/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-208fba49ad96",
+      "vehicle": "Audi A7 4K",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-a7/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-a7/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-a7/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-603d25e6659c",
+      "vehicle": "Audi A8 D5 / A8 L D5",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-a8-d5/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-a8-d5/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-a8-d5/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-abfddc68a306",
+      "vehicle": "Audi Q5 GU · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-q5/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-q5/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-q5/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-c99152370464",
+      "vehicle": "Audi Q7 4M · 2015+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-q7/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-q7/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-q7/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-833796650e79",
+      "vehicle": "Audi Q8 4M · 2018+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-q8-4m/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-q8-4m/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-q8-4m/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-df71735d091d",
+      "vehicle": "Audi R8 4S · 2015–2024",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-r8/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-r8/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-r8/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-fc385eb84b81",
+      "vehicle": "Audi R8 Coupé V10 GT RWD · 2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-r8-gt/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-r8-gt/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-r8-gt/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-165dfa0a773e",
+      "vehicle": "Audi RS4 Avant B9",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-rs4-b9/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-rs4-b9/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-rs4-b9/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-65cfe089736f",
+      "vehicle": "Audi RS6 Avant C8",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-rs6-c8/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-rs6-c8/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-rs6-c8/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-a3c3655fb989",
+      "vehicle": "Audi RS7 Sportback 4K",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-rs7-4k/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-rs7-4k/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-rs7-4k/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-24cff19de348",
+      "vehicle": "Audi RS Q8 · 2020+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-rsq8/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-rsq8/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-rsq8/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-0fae0c70aa57",
+      "vehicle": "Audi SQ7 4M · 2016+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-sq7/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-sq7/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-sq7/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-09985acc60e2",
+      "vehicle": "Audi TT 8S · 2014–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-tt-8s/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-tt-8s/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-tt-8s/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-d4974130c1f9",
+      "vehicle": "Audi TT RS 8S · 2016–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-audi-tt-rs/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-audi-tt-rs/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-audi-tt-rs/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-2e5c30b1e345",
+      "vehicle": "BMW 5 Series G60 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-5-series-g60/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-5-series-g60/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-5-series-g60/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-db721d27f96c",
+      "vehicle": "BMW 7 Series G70 · 2022–LCI",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-7a7389f6ac11",
+      "vehicle": "BMW 7 Series G70 LCI · 07/2026+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70-lci/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70-lci/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70-lci/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-cdd531dc77dc",
+      "vehicle": "BMW M2 G87 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m2-g87/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m2-g87/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m2-g87/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-a5d66cfdc3eb",
+      "vehicle": "BMW M3 G80",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m3-g80/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m3-g80/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m3-g80/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-5f95e2fe9cac",
+      "vehicle": "BMW M4 G82 · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m3-g82/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m3-g82/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m3-g82/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-2a45cceb29a1",
+      "vehicle": "BMW M4 G83 Competition xDrive · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m4-g83/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m4-g83/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m4-g83/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-d0e5917c93ef",
+      "vehicle": "BMW M5 F90 · 2017–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m5-f90/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m5-f90/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m5-f90/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-a9f2fa36e160",
+      "vehicle": "BMW M5 G90 · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m5-g90/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m5-g90/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m5-g90/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-98ba018da8f4",
+      "vehicle": "BMW M8 F91 / F92 / F93 · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-m8/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-m8/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-m8/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-0fd4a8733d6c",
+      "vehicle": "BMW X5 G05 · 2018–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5-g05/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5-g05/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5-g05/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-3c401e33d2ca",
+      "vehicle": "BMW X5 G05 LCI · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5-lci/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5-lci/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5-lci/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-f5c3b286b853",
+      "vehicle": "BMW X5 M F95 · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5m-f95/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5m-f95/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5m-f95/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-32643fda4db3",
+      "vehicle": "BMW X6 G06 · 2019–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x6-g06/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x6-g06/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-g06/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-35ec2c972c25",
+      "vehicle": "BMW X6 G06 LCI · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x6-lci/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x6-lci/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-lci/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-2dccd2adad17",
+      "vehicle": "BMW X6 M F96 · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x6m-f96/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x6m-f96/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x6m-f96/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-5eef0662bd16",
+      "vehicle": "BMW X7 G07 · 2018–2022",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x7-g07/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x7-g07/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-g07/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-3b101054998f",
+      "vehicle": "BMW X7 G07 LCI · 2022+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-x7-lci/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x7-lci/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-lci/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-626e10c2b0d3",
+      "vehicle": "BMW XM G09 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-779c96001676",
+      "vehicle": "BMW iX I20 · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bmw-ix/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-ix/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bmw-ix/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-19ec91fa71bc",
+      "vehicle": "Bentley Bentayga · 2020+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-bentley-bentayga/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-bentley-bentayga/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-bentley-bentayga/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-f3badb7899f6",
+      "vehicle": "Cadillac Escalade / ESV · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-cadillac-escalade/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-cadillac-escalade/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-cadillac-escalade/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-52e98606de41",
+      "vehicle": "Dodge Durango SRT 392 / SRT Hellcat · 2018+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-dodge-durango/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-dodge-durango/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-dodge-durango/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-46055e6c4768",
+      "vehicle": "Ferrari Purosangue · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-ferrari-purosangue/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-ferrari-purosangue/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-ferrari-purosangue/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-e7a14480bf88",
+      "vehicle": "Ferrari SF90 Stradale · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-ferrari-sf90-stradale/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-ferrari-sf90-stradale/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-ferrari-sf90-stradale/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-5c881d3ad56f",
+      "vehicle": "GMC Yukon / Yukon XL · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-gmc-yukon/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-gmc-yukon/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-gmc-yukon/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-1b62f7e20805",
+      "vehicle": "Jeep Grand Cherokee WK2 SRT8 / SRT · 2012–2021",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-jeep-srt-wk2/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-jeep-srt-wk2/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-jeep-srt-wk2/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-72ed44e6a83f",
+      "vehicle": "Jeep Grand Cherokee WK2 Trackhawk · 2018–2021",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-jeep-trackhawk/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-jeep-trackhawk/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-jeep-trackhawk/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-22422ded075d",
+      "vehicle": "Lamborghini Revuelto LB744 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-lamborghini-revuelto/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-lamborghini-revuelto/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-lamborghini-revuelto/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-e0f00b8fa4a7",
+      "vehicle": "Lamborghini Temerario LB634 · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-lamborghini-temerario/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-lamborghini-temerario/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-lamborghini-temerario/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-11dcaa5ca3c0",
+      "vehicle": "Lamborghini Urus · 2018+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-lamborghini-urus/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-lamborghini-urus/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-lamborghini-urus/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-ccc225d5637f",
+      "vehicle": "Land Rover Defender",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-land-rover-defender/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-land-rover-defender/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-land-rover-defender/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-c45a20cbcb2f",
+      "vehicle": "Range Rover",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-range-rover/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-range-rover/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-range-rover/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-56a7217e715c",
+      "vehicle": "Range Rover Sport",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-range-rover-sport/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-range-rover-sport/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-range-rover-sport/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-bb7709851ed3",
+      "vehicle": "Lexus LX600 · 2022+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-lexus-lx600/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-lexus-lx600/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-lexus-lx600/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-8a526470cf00",
+      "vehicle": "Maserati Levante M161 · 2021–2024",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-maserati-levante/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-maserati-levante/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-maserati-levante/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-ddbc94598a09",
+      "vehicle": "Mercedes-AMG C63 S E Performance W206 / S206 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-c63-w206/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-c63-w206/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-c63-w206/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-e59cef020c59",
+      "vehicle": "Mercedes-AMG G63 W463 / W463A · 2018–2024",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w463/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w463/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w463/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-f2b11994d75c",
+      "vehicle": "Mercedes-AMG G63 W465 · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-g63-w465/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-99b4db13aaac",
+      "vehicle": "Mercedes-AMG GT 4-Door X290 · 2018+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-amg-gt/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-amg-gt/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-amg-gt/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-88391f035762",
+      "vehicle": "Mercedes-AMG S63 E Performance W223 / V223 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-s63/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-s63/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-s63/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-c0a37772eabe",
+      "vehicle": "Mercedes-AMG E63 S 4MATIC+ W213 / S213 · 2017–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-e63-s/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-e63-s/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-e63-s/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-7bbd1e0c74b5",
+      "vehicle": "Mercedes-Benz GLE W167 / V167 · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gle-v167/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-34bc4fbca136",
+      "vehicle": "Mercedes-Benz GLS X167 · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gls-x167/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gls-x167/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gls-x167/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-e27957c22172",
+      "vehicle": "Mercedes-Benz S-Class W223 / V223 · 2020+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-s223/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-s223/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-s223/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-3d2ab9655465",
+      "vehicle": "Mercedes-Maybach GLS 600 4MATIC X167 · 2020+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-maybach-gls/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-maybach-gls/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-maybach-gls/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-7e061c4781f3",
+      "vehicle": "Porsche 911 (992, 5×130) · 2019+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-porsche-911-992/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-porsche-911-992/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-porsche-911-992/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-970ad02749ab",
+      "vehicle": "Porsche Cayenne E3 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-porsche-cayenne/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-porsche-cayenne/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-porsche-cayenne/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-cb4caad159ad",
+      "vehicle": "Porsche Cayenne Coupé E3 · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-porsche-cayenne-coupe/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-porsche-cayenne-coupe/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-porsche-cayenne-coupe/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-194ab0b5fcf2",
+      "vehicle": "Porsche Panamera G3 · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-porsche-panamera/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-porsche-panamera/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-porsche-panamera/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-d33c3a94f9cf",
+      "vehicle": "Porsche Taycan J1 · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-porsche-taycan/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-porsche-taycan/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-porsche-taycan/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-8cd2395f5935",
+      "vehicle": "Ram 1500 TRX · 2021–2024",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-dodge-ram-1500-trx/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-dodge-ram-1500-trx/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-dodge-ram-1500-trx/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-e4575370afc8",
+      "vehicle": "Rolls-Royce Cullinan RR31",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-rolls-royce-cullinan/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-rolls-royce-cullinan/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-cullinan/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-aef69d6eeddc",
+      "vehicle": "Rolls-Royce Ghost II · 2020+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-rolls-royce-ghost/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-rolls-royce-ghost/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-ghost/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-e56a8ed375dc",
+      "vehicle": "Rolls-Royce Spectre · 2023+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-rolls-royce-spectre/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-rolls-royce-spectre/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-spectre/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-1b112c0aa923",
+      "vehicle": "Rolls-Royce Wraith · 2013–2023",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-rolls-royce-wraith/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-rolls-royce-wraith/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-wraith/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-df289554f21c",
+      "vehicle": "Tesla Cybertruck · 2024+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-bdf366832f62",
+      "vehicle": "Tesla Model S Long Range / Dual Motor · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-tesla-model-s/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-model-s/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-tesla-model-s/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-36f988f72c29",
+      "vehicle": "Tesla Model S Plaid · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-tesla-model-s-plaid/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-model-s-plaid/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-tesla-model-s-plaid/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-e84ccdcdc6ff",
+      "vehicle": "Tesla Model X Long Range / Plaid · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-tesla-model-x/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-model-x/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-tesla-model-x/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-2a1137ad12f8",
+      "vehicle": "Toyota Land Cruiser 300 · 2021+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-6a730b52ac92",
+      "vehicle": "Toyota Tundra XK70 · 2022+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-toyota-tundra/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-tundra/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-toyota-tundra/"
+      },
+      "catalogue_kg": {
+        "21": 12,
+        "22": 13,
+        "23": 14,
+        "24": 16
+      }
+    },
+    {
+      "id": "rd-672765035476",
+      "vehicle": "Zeekr 8X",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-zeekr-8x/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-8x/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-8x/"
+      },
+      "catalogue_kg": null
+    },
+    {
+      "id": "rd-acd43b52c91d",
+      "vehicle": "Zeekr 9X · 2025+",
+      "links": {
+        "en": "https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/",
+        "de": "https://rng-t.com/de/wheels/forged-wheels-for-zeekr-9x/",
+        "ru": "https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/"
+      },
+      "catalogue_kg": null
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 [Guide](../README.md) · [Reading the data](../METHOD.md) · 2026-12-16
 
+[Forged wheel encyclopaedia](../forged/en/README.md) · [Enzyklopädie der Schmiedefelgen](../forged/de/README.md) · [Энциклопедия кованых дисков](../forged/ru/README.md)
+
 Open the product name for its primary listing. Match the exact body, trim and facelift before ordering. A project photo or wheel style alone cannot confirm fitment.
 
 ## Wheel designs

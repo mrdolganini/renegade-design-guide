@@ -135,3 +135,6 @@ check_parts()
 
 from carbon_book import check as check_carbon
 check_carbon()
+
+from forged_book import check as check_forged
+check_forged()

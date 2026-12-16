@@ -2,6 +2,8 @@
 
 [Guide](../README.md) · 2026-12-16
 
+[Forged wheel encyclopaedia](../forged/en/README.md) · [Enzyklopädie der Schmiedefelgen](../forged/de/README.md) · [Энциклопедия кованых дисков](../forged/ru/README.md)
+
 [Technical reference](../wheels/en/README.md) · [Schmiedefelgen](../wheels/de/README.md) · [Кованые диски](../wheels/ru/README.md)
 
 These are manufacturer enquiry pages. Use a separate [design reference](rng.md) and [request an axle specification](../guides/wheels.md).

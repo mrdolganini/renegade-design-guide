@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Renegade Design · Forged wheels</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f3;color:#151c22;font:16px/1.5 system-ui,sans-serif}
+header{background:#121c22;color:white;border-bottom:4px solid #ee522c}main,nav{max-width:1220px;margin:auto;padding:20px 4%}
+nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}nav b{letter-spacing:.13em;font-size:14px}nav select{width:auto;color:white;background:#202d35;border-color:#51606c}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;line-height:1.13}
+h2{font-size:23px;line-height:1.23}h3{margin-top:24px;font-size:16px}a{color:#145381;text-underline-offset:3px}
+small,.meta{color:#51616d;font-size:13px}.meta{font-weight:650;letter-spacing:.09em;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+article,.picker{padding:22px;border:1px solid #d5dadc;background:#fff;border-radius:10px;overflow-wrap:anywhere}
+.picker{padding:14px 18px}.picker b{color:#ad381b}.picker select{margin-top:5px;font-weight:600}
+select,button{width:100%;padding:11px 9px;border-radius:6px;border:1px solid #aeb8bf;background:white;font:inherit;color:inherit}
+button{color:white;background:#223746;text-align:left;cursor:pointer;margin-top:12px;border:0}button:hover{background:#34576b}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:10px 0 18px;table-layout:fixed}
+td,th{padding:9px 5px;text-align:left;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid #dce1e4}th{background:#edf1f3}
+.facts{display:flex;flex-wrap:wrap;gap:15px;margin:20px 0}.facts strong{display:block;font-size:21px}
+.warn{padding:12px;border-left:3px solid #d54b24;background:#fff4ea;font-size:14px}
+summary{cursor:pointer;font-weight:600;padding:12px 0}footer{margin:20px 0 35px;color:#42505b}article p{font-size:15px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:10px}main{padding:18px 12px}.picker,article{padding:14px}th,td{font-size:13px}nav b{font-size:12px}.facts{gap:12px}nav{padding:12px}article{min-width:0}h2{font-size:21px}}
+main,nav{max-width:1260px}main{padding-top:28px}
+#head{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;margin-bottom:20px}
+#head p{font-size:15px;max-width:57ch;margin:0}
+figure{margin:0}
+details small{display:block;max-width:60ch}
+#desk{display:grid;grid-template-columns:29% minmax(0,1fr);gap:22px}
+aside{min-width:0}input,textarea{width:100%;font:inherit;padding:12px;border:1px solid #aeb8bf;border-radius:6px;color:#152336;background:white;min-width:0}
+input[type=search]{margin:0 0 8px}#list{max-height:76vh;overflow-y:auto}
+#list button{display:flex;align-items:baseline;gap:10px;background:transparent;color:#263843;border-radius:0;border-bottom:1px solid #d5dadc;margin:0;font-size:15px;line-height:1.35;overflow-wrap:anywhere;min-height:44px}
+#list button span{flex:none;white-space:nowrap}#list button span,.meta b{font-variant-numeric:tabular-nums;color:#a93615;font-weight:bold}
+#list button:hover{background:#e5e9e9}
+#list button[aria-current=true]{background:#1b2b35;color:white;border-radius:6px}
+#list button[aria-current=true] span{color:#ff997a}
+#page{scroll-margin:12px;padding:clamp(16px,3vw,34px)}
+#page h2{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em}
+#page h3{font-size:19px;margin:26px 0 10px}
+#page p{font-size:16px;line-height:1.62}#page .lead{font-weight:550;font-size:18px}
+#page .warn{margin:20px 0;padding:16px}#page a{display:inline-block;max-width:100%}#page li{margin:8px 0}
+#page .foot{font-size:14px;color:#435360}#page ul{padding-left:20px}
+#page .small{width:auto;margin:4px 6px 6px 0;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button,#actions button{width:auto;margin:0;font-weight:600;padding:11px 16px}
+.tabs button{background:#e1e6e8;color:#182b35}
+.tabs button[aria-pressed=true]{background:#a73614;color:#fff}
+#brief,#archive{background:#fff;padding:22px;border-radius:9px}
+#brief label{display:block;font-weight:600;font-size:15px}#brief input,#brief textarea{font-weight:400;margin-top:5px;font-size:16px}
+fieldset{min-width:0;padding:16px;margin:18px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border:1px solid #cfd7db;border-radius:6px}
+legend{font-weight:700;color:#9e3616}#actions{display:flex;flex-wrap:wrap;gap:10px}
+#save{background:#a73614}#paper{display:none;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 system-ui}
+#archive a{overflow-wrap:anywhere}#archive section{padding:10px 0 24px;border-bottom:1px solid #d5dadc}#archive button{background:transparent;color:#145381;padding:0;text-decoration:underline;width:auto;display:block}
+[hidden]{display:none!important}
+@media(min-width:851px){aside{align-self:start;position:sticky;top:10px}}
+@media(max-width:850px){#desk,#head{grid-template-columns:1fr;gap:12px}#list{max-height:184px}#head{margin-bottom:10px}#head p,#page p{font-size:15px}fieldset{grid-template-columns:1fr;padding:12px}#brief,#archive{padding:14px}#page h3{font-size:17px}
+#page .lead{font-size:16px}#page table{font-size:13px}#page td,#page th{padding:8px 3px;hyphens:auto}
+nav select{max-width:124px}#head canvas{max-height:95px;object-fit:cover}
+.tabs button{padding:10px 12px;font-size:14px}#head details{font-size:14px}summary{padding:6px 0}main{padding-top:18px}}
+@media print{body{background:white}header,#head,.tabs,aside,button,footer,#brief{display:none!important}main{padding:0}#desk{display:block}#page{border:0}body.printing #paper{display:block}}
+#head figure{position:relative;overflow:hidden;border-radius:8px;background:#1a2b36}
+#head img{width:100%;display:block;max-height:255px;object-fit:cover;object-position:center 61%}
+#head figcaption{position:absolute;bottom:0;background:#121c22de;left:0;padding:7px 12px;color:white;font-size:12px;border-top-right-radius:6px}
+#page img,#archive img{display:block;width:100%;max-width:740px;height:auto;margin:12px 0;border-radius:5px}
+#archive section:has(img){display:flow-root}#archive img{max-width:365px}
+#massIndex,#calculator{padding:22px;background:#fff;border-radius:10px}
+#masslist th:first-child{width:48%}
+#masslist th{position:sticky;top:0}
+#preset{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#preset button,#calcRefs button{width:auto;margin:2px 0}
+.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#calculator fieldset{margin-bottom:14px}#calculator input{margin-top:5px}
+#result .side>div{background:#edf1f3;padding:12px;border-radius:5px;line-height:1.35}
+#result strong{display:block;font-size:clamp(17px,3vw,30px);color:#943415;font-variant-numeric:tabular-nums}
+#result .side>div:last-child{text-align:right}
+#plot{position:relative;height:160px;margin:6px 0;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(5% - 1px),#e2e7ec calc(5% - 1px),#e2e7ec 5%)}
+.baseline{position:absolute;height:100%;left:50%;border-left:2px dashed #192933;z-index:1}
+.baseline span{position:absolute;top:2px;white-space:nowrap;transform:translateX(-50%);background:white;padding:2px 6px;font-size:14px}
+#barA,#barB{position:absolute;top:45px;padding:5px 0;text-align:center;background:#284359;color:white;font-weight:700;line-height:26px;height:36px;border-radius:3px}
+#barB{background:#ab3818;top:99px}
+.baseline{z-index:0}#barA,#barB{font-size:13px}
+@media(max-width:850px){#head img{max-height:163px}#massIndex,#calculator{padding:12px}#masslist th,#masslist td{padding:8px 2px;font-size:13px}#calculator fieldset{padding:8px;grid-template-columns:1fr}#calculator label{font-size:14px}#preset b{width:100%}#preset button{font-size:14px}#result .side>div{padding:9px;font-size:14px;overflow-wrap:anywhere}#calculator input{padding:9px 5px}}
+</style>
+<header><nav><b>RENEGADE DESIGN</b><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="ru">Русский</option></select></nav></header>
+<main><div id="head"><div><div class="meta">RNG &nbsp; / &nbsp; FORGED &nbsp; / &nbsp; 2026-12-16</div>
+<h1 data-t="book"></h1><p data-t="intro"></p></div>
+<figure><img id="hero" alt="Mercedes-AMG G63 W465"><figcaption id="caption"></figcaption></figure></div>
+<div class="tabs"><button id="chaptersTab" data-t="chapters"></button><button id="projectsTab" data-t="projects"></button><button id="calcTab" data-t="calc"></button><button id="massTab" data-t="mass"></button><button id="briefTab" data-t="brief"></button></div>
+<div id="desk"><aside><input id="q" type="search" autocomplete="off"><div id="list"></div></aside>
+<article id="page" tabindex="-1"></article></div>
+<div id="archive" hidden></div>
+<section id="calculator" hidden><h2 data-t="calc"></h2><p data-t="hint"></p>
+<div id="preset"><b data-t="presets"></b>
+<button data-p="0">G70 · <span data-t="front"></span></button>
+<button data-p="1">G70 · <span data-t="rear"></span></button>
+<button data-p="2">G63 W465</button>
+</div>
+<div class="side"><fieldset><legend>A</legend>
+<label><span data-t="width"></span><input id="wa" inputmode="decimal" value="8.5"></label>
+<label>ET, <span data-t="mm"></span><input id="ea" value="26"></label></fieldset>
+<fieldset><legend>B</legend>
+<label><span data-t="width"></span><input id="wb" inputmode="decimal" value="9"></label>
+<label>ET, <span data-t="mm"></span><input id="eb" value="24"></label></fieldset></div>
+<p class="warn" id="err" role="alert" data-t="invalid" hidden></p>
+<div id="result">
+<div class="side" aria-live="polite">
+<div><span data-t="outer"></span><strong id="dx"></strong></div>
+<div><span data-t="inner"></span><strong id="dy"></strong></div>
+</div>
+<div id="plot" aria-hidden="true">
+<div class="baseline"><span data-t="origin"></span></div>
+<div id="barA">A</div><div id="barB">B</div></div></div>
+<p data-t="meaning"></p>
+<div id="calcRefs"></div></section>
+<section id="massIndex" hidden><h2 data-t="mass"></h2><p data-t="scope"></p><p data-t="ref"></p><table id="masslist"></table></section>
+<section id="brief" hidden><h2 data-t="brief"></h2><p data-t="privacy"></p>
+<label><span data-t="vehicle"></span><input id="vehicle" autocomplete="off"></label>
+<div id="rows"></div><div id="actions"><button id="save" data-t="save"></button><button id="print" data-t="print"></button></div></section>
+<pre id="paper"></pre><footer data-t="rule"></footer></main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {chapters,products,projects,sources,labels,images,mass_index}=JSON.parse($('data').textContent);
+const entries=Object.entries(chapters);
+const lang=()=>$('lang').value;
+const t=k=>labels[k][lang()];
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const href=(url,s)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(s)+'</a>';
+function plot(){
+ const raw=['wa','ea','wb','eb'].map(k=>$(k).value.trim().replace(',','.').replace('−','-'));
+ const [a,e,b,f]=raw.map(Number);
+ const valid=raw.every(v=>/^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(v))&&a>=1&&a<=30&&b>=1&&b<=30&&Math.abs(e)<=200&&Math.abs(f)<=200;
+ $('err').hidden=valid;$('result').hidden=!valid;
+ if(!valid){$('dx').textContent=$('dy').textContent='';return}
+ const leftA=12.7*a-e,rightA=12.7*a+e,leftB=12.7*b-f,rightB=12.7*b+f;
+ const extent=Math.max(leftA,rightA,leftB,rightB);
+ const scale=46/extent;
+ const fmt=v=>new Intl.NumberFormat(lang(),{minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'}).format(Math.abs(v)<1e-8?0:v)+' '+t('mm');
+ $('dx').textContent=fmt(leftB-leftA);$('dy').textContent=fmt(rightB-rightA);
+ for(const [id,left,right] of [['barA',leftA,rightA],['barB',leftB,rightB]]){
+  $(id).style.left=(50-left*scale)+'%';$(id).style.width=((left+right)*scale)+'%';
+ }
+}
+for(const input of document.querySelectorAll('#calculator input'))input.oninput=plot;
+for(const btn of document.querySelectorAll('[data-p]'))btn.onclick=()=>{
+ const preset=[[8.5,26,9,24],[8.5,26,10.5,44],[10,33,10,36]][btn.dataset.p];
+ ['wa','ea','wb','eb'].forEach((k,i)=>$(k).value=preset[i]);plot();
+};
+const pic=x=>x.photo?'<img loading="lazy" src="'+images[x.photo]+'" alt="'+esc(x.location[lang()])+'">':'';
+function massList(){
+ $('masslist').innerHTML='<thead><tr><th>'+t('model')+'</th><th>21″</th><th>22″</th><th>23″</th><th>24″</th></tr></thead><tbody>'+
+ mass_index.map(r=>'<tr><td>'+href(r.links[lang()],r.vehicle)+'</td>'+[21,22,23,24].map(d=>'<td>'+(r.catalogue_kg?.[d]??'—')+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ $('calcRefs').innerHTML=linkChapter('offset')+' · '+chapters.offset.parts.map(k=>href(products[k].sources[lang()],products[k].title[lang()])).join(' · ');
+}
+let current='production',tab='chapters';
+const number=k=>String(Object.keys(chapters).indexOf(k)+1).padStart(2,'0');
+const linkChapter=k=>'<button class="small" data-key="'+k+'">'+number(k)+' · '+esc(chapters[k].title[lang()])+'</button>';
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/×/g,'x').replace(/[^a-z0-9а-я]/g,'');
+function menu(){
+ const words=$('q').value.replace(/(\d)\s*[xх×]\s*(\d)/gi,'$1x$2').split(/\s+/).map(fold).filter(Boolean);
+ $('list').innerHTML=entries.filter(([k,c])=>{
+ const index=fold([k,...Object.values(c.title),c.lead[lang()],c.first[lang()],c.second[lang()],...Object.keys(c.reports).map(id=>Object.values(projects[id].location).join(' ')+' '+c.reports[id][lang()]),...c.parts.map(id=>products[id].title[lang()])].join(' '));
+ return words.every(w=>index.includes(w));
+ }).map(([k,c])=>'<button data-key="'+k+'" aria-current="'+(current===k)+'"><span>'+number(k)+'</span>'+esc(c.title[lang()])+'</button>').join('')||'<p>'+t('empty')+'</p>';
+}
+function page(){
+ const c=chapters[current],l=lang(),p=k=>'<p>'+esc(c[k][l])+'</p>',h=k=>'<h3>'+t(k)+'</h3>';
+ const row=(line,el)=>'<tr>'+line[l].map(v=>'<'+el+'>'+esc(v)+'</'+el+'>').join('')+'</tr>';
+ $('page').innerHTML='<div class="meta"><b>'+number(current)+'</b> / 12</div><h2>'+esc(c.title[l])+'</h2><p class="lead">'+esc(c.lead[l])+'</p><h3>'+esc(c.heading[l])+'</h3>'+p('first')+p('second')+
+  '<table><thead>'+row(c.table[0],'th')+'</thead><tbody>'+c.table.slice(1).map(r=>row(r,'td')).join('')+'</tbody></table>'+
+  h('examples')+Object.entries(c.reports).map(([k,note])=>'<p><b>'+href(projects[k].url,projects[k].location[l])+'</b> · '+esc(note[l])+'</p>'+pic(projects[k])).join('')+
+  '<div class="warn"><b>'+t('tip')+'</b><br>'+esc(c.tip[l])+'</div>'+
+  h('parts')+'<ul>'+c.parts.map(k=>'<li>'+href(products[k].sources[l],products[k].title[l])+'</li>').join('')+'</ul>'+
+  h('sources')+'<div class="foot">'+c.sources.map(k=>href(sources[k][l],t(k))).join(' · ')+'</div>'+h('next')+c.related.map(linkChapter).join('');
+}
+function archive(){
+ $('archive').innerHTML='<h2>'+t('projects')+'</h2>'+Object.entries(projects).sort((a,b)=>a[1].name.localeCompare(b[1].name)).map(([id,x])=>
+ '<section><b>'+href(x.url,x.location[lang()])+'</b>'+pic(x)+entries.filter(([k,c])=>id in c.reports).map(([k])=>linkChapter(k)).join('')+'</section>').join('');
+}
+function switchTab(k){
+ tab=k;
+ for(const [name,id] of Object.entries({chapters:'desk',projects:'archive',calc:'calculator',mass:'massIndex',brief:'brief'})){
+  $(id).hidden=k!==name;$(name+'Tab').setAttribute('aria-pressed',k===name);
+ }
+}
+for(const k of ['chapters','projects','calc','mass','brief'])$(k+'Tab').onclick=()=>switchTab(k);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-key]');if(!b)return;
+ current=b.dataset.key;
+ if(tab!=='chapters'||!b.closest('#list'))$('q').value='';
+ switchTab('chapters');menu();page();$('page').focus({preventScroll:true});$('page').scrollIntoView();
+});
+const fields=['material','pattern','finish','mount','limits','open'];
+function add(){
+ const fs=document.createElement('fieldset');
+ fs.innerHTML='<legend><span data-t="'+($('rows').children.length?"rear":"front")+'"></span></legend>'+
+ fields.map(k=>'<label><span data-t="'+k+'"></span><textarea rows="2" autocomplete="off"></textarea></label>').join('');
+ fs.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));
+ $('rows').append(fs);return fs;
+}
+function sheet(){
+ const line=(k,v)=>t(k)+' — '+(v.trim()||t('pending'));
+ return ['Renegade Design · '+t('brief'),line('vehicle',$('vehicle').value),
+ ...Array.from($('rows').children,(row,i)=>'\n'+t(i?'rear':'front')+'\n'+Array.from(row.querySelectorAll('textarea'),(x,j)=>line(fields[j],x.value)).join('\n')), '\n'+t('rule')].join('\n');
+}
+$('save').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([sheet()],{type:'text/plain;charset=utf-8'}));
+ a.download='forged-'+lang()+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+$('print').onclick=()=>window.print();
+window.onbeforeprint=()=>{if(tab==='brief'){$('paper').textContent=sheet();document.body.classList.add('printing')}};
+window.onafterprint=()=>{document.body.classList.remove('printing');$('paper').textContent=''};
+
+function language(){
+ document.documentElement.lang=lang();document.title='Renegade Design · '+t('book');
+ document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));
+ $('q').placeholder=t('search');$('q').setAttribute('aria-label',t('search'));
+ menu();page();archive();massList();plot();
+ const hero=Object.values(projects).find(v=>v.photo==='prague-g63');
+ $('hero').src=images[hero.photo];$('caption').textContent=hero.location[lang()]+' · 23″';
+}
+$('q').oninput=menu;$('lang').onchange=language;
+$('lang').value=({ru:'ru',de:'de'})[navigator.language.slice(0,2)]||'en';
+add();add();language();switchTab(tab);
+</script></html>

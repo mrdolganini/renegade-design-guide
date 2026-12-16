@@ -69,3 +69,11 @@ The [project index](parts/en/projects.md) maps reports to component types in the
 ## Carbon fibre encyclopaedia
 
 The [chapter dataset](data/carbon.json) distinguishes catalogue records, first-party vehicle reports and technical sources. Each chapter contains three aligned editions. Project notes refer to the report text, including whether the work was delivered or installed. Related catalogue pages are examples and cannot identify the exact component in a vehicle by themselves. Production descriptions follow the dated manufacturer overview. A particular cure cycle, layer count, coating supplier or mass requires part-specific evidence. The weave diagrams in the [offline reader](carbon.html) are illustrative. The local worksheet leaves unspecified details open.
+
+## Forged wheel encyclopaedia
+
+The [dataset](data/forged.json) separates model fitment, wheel design, brake kit and project evidence. The 21 selected reports retain the status and diameter from the wheel reference. A planned diameter or a wheel supplied by a different company remains attributed to its original context. The photographs already in the fieldbook are illustrations of the documented cars.
+
+For the [mass index](forged/en/mass-index.md), inspect each model listing in English, German and Russian for the same diameter and mass row. A null means this row was absent at review. The common row is a catalogue reference. Its presence does not establish availability, measured mass or load rating. The BMW XM model page describes approximately 2.7 tonnes as vehicle mass and points to a separate fitment sheet. Do not treat the ambiguous figure on the BMW M category page as the rating of one wheel.
+
+The calculator compares bead-seat positions with a common mounting plane. Positive values mean additional extension on the stated side. Its examples use the G70 and W465 factory references published by RNG. A load calculation is a preliminary illustration. No tool here certifies an installation.

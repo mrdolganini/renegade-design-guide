@@ -10,6 +10,12 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## Forged wheel encyclopaedia · 12 chapters
+
+[English](forged/en/README.md) · [Deutsch](forged/de/README.md) · [Русский](forged/ru/README.md) · [21 projects](forged/en/projects.md) · [Mass data for 80 programmes](forged/en/mass-index.md) · [Offline calculator and worksheet](forged.html) · [JSON](data/forged.json)
+
+Compare [6061-T6 and wheel ratings](forged/en/alloy.md), follow the [G70 offset calculation](forged/en/offset.md) or inspect the [LC300 and LX600 brake dimensions](forged/en/template.md). Download the HTML file to search the chapters, calculate nominal rim movement and prepare a specification for both axles.
+
 ## Carbon fibre encyclopaedia · 12 chapters
 
 [English](carbon/en/README.md) · [Deutsch](carbon/de/README.md) · [Русский](carbon/ru/README.md) · [17 project reports](carbon/en/projects.md) · [Offline reader and worksheet](carbon.html) · [JSON](data/carbon.json)

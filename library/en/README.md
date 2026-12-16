@@ -4,6 +4,8 @@
 
 The 130 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
 
+**[Forged wheel encyclopaedia](../../forged/en/README.md)**
+
 **[Carbon fibre encyclopaedia](../../carbon/en/README.md)**
 
 **[Individual parts reference · 391 listings](../../parts/en/README.md)**

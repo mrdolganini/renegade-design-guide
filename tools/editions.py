@@ -6,6 +6,19 @@ from build import ROOT,read
 DIRECTORIES = {'https://rng-t.com/partners/', 'https://rng-t.com/de/partners/', 'https://rng-t.ru/partners/'}
 
 REFERENCES = {
+    'https://helpcenter.wheelpros.com/hc/en-us/articles/43488512135181-What-is-Load-Rating',
+    'https://rng-t.com/category/wheels/',
+    'https://rng-t.com/category/wheels/bmw-m/',
+    'https://rng-t.com/category/wheels/mercedes-amg/',
+    'https://rng-t.com/de/category/wheels/',
+    'https://rng-t.com/de/category/wheels/bmw-m/',
+    'https://rng-t.com/de/category/wheels/mercedes-amg/',
+    'https://rng-t.ru/category/wheels/',
+    'https://rng-t.ru/category/wheels/bmw-m/',
+    'https://rng-t.ru/category/wheels/mercedes-amg/',
+    'https://www.hydro.com/us/us/aluminum/products/extruded-profiles/north-america-resources/extruded-aluminum-products/aluminum-extrusion-alloys/6061-aluminum/',
+    'https://www.tirerack.com/upgrade-garage/what-is-wheel-offset',
+    'https://www.tirerack.com/upgrade-garage/will-my-wheels-fit-over-my-brakes',
     'https://rng-t.com/carbon-fiber-parts/',
     'https://rng-t.com/de/carbon-fiber-parts/',
     'https://rng-t.com/de/news/carbon-care/',

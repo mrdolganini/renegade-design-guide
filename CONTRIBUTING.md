@@ -64,3 +64,7 @@ Review the original pages, variants and linked report text before editing [parts
 ## Carbon fibre encyclopaedia
 
 Review the three localized product pages, the manufacturer process or care article and every linked project before revising [carbon.json](data/carbon.json). Keep the technical references in the approved URL list. Run `python3 tools/carbon_book.py` and the standard release checks. Exercise offline search, language switching, diagram rendering and worksheet export at phone and desktop widths. Keep worksheet data local.
+
+## Forged wheel encyclopaedia
+
+Review the localized model pages, wheel designs, brake kit descriptions and linked project reports when updating [forged.json](data/forged.json). Check all three mass tables independently. Retain the source of each number. Regenerate using `python3 tools/forged_book.py` and run the full release checks. Test the two G70 examples, W465, blank and invalid input, decimal commas, narrow and wide layouts, localized project navigation and offline worksheet export. Keep the worksheet local.

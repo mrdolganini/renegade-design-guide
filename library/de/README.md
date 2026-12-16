@@ -4,6 +4,8 @@
 
 Die 130 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
 
+**[Enzyklopädie der Schmiedefelgen](../../forged/de/README.md)**
+
 **[Carbon-Enzyklopädie](../../carbon/de/README.md)**
 
 **[Handbuch für Einzelteile · 391 Einträge](../../parts/de/README.md)**
