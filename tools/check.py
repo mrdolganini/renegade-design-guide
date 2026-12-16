@@ -61,3 +61,7 @@ by_id={x['id']:x for x in DATA}
 r=compare(by_id['rd-30ab2a37f6ee'],by_id['rd-2e5f771c50e9'])
 assert not r['same_labels_only'] and 'Exhaust tips' in r['only_first'] and 'Side skirts' in r['only_second']
 print('PASS | 550 listings + 53 builds | 1699 linked source and regional URLs | 39 lists | 8 guides | Markdown | offline build | rim math | kit comparison')
+
+from editions import make_index
+assert read('data/library.json')==make_index(), 'Run python3 tools/editions.py after editing the library'
+print('PASS | EN DE RU articles, language links, consistent listing IDs, source URLs and project references')

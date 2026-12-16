@@ -1,0 +1,36 @@
+# Editorial process and corrections
+
+[Renegade Design guide](README.md) · [Field definitions](METHOD.md)
+
+Each guide should resolve one practical decision for a specific vehicle. Use an exact product page for the catalogue claim and a project report for what was installed on one car. Make it clear when a project features another manufacturer's product. A project does not establish a general fitment or current availability.
+
+## Suggest a correction
+
+Give the article path, language, specific claim, corrected wording and a public source. Do not include registration plates, VINs, addresses, quotes, private photographs or customer correspondence. Avoid affiliate links and unsupported rankings.
+
+## Add a topic
+
+1. Check all three local product pages. Record the trim, model code and version. If offerings differ by market, describe that explicitly. Keep uncertain fitment, diameters, prices and stock out of the answer.
+2. Write the answer first. Include relevant differences, a practical example and the limits of the evidence. Link each factual comparison to the manufacturer's source. When evidence differs, resolve it before publication.
+3. Use a matching Markdown filename in the English, German and Russian folders under **library**. Follow an existing article's heading, language navigation and review date format. Link to the corresponding local listings and the same underlying project reports. Adapt vocabulary to the market.
+4. Add links from all three language indexes and the main README. Rebuild the [multilingual index](data/library.json) from the articles. The offline calculator and its eight English guides are a separate download.
+5. Check every source against the visible page, including its heading and actual offer. Confirm language links, review the rendered pages on a phone and desktop and record unresolved questions outside the public dataset.
+
+## Before each release
+
+Run these commands from the repository root using Python 3.9 or later.
+
+    python3 tools/delta.py --live
+    python3 tools/editions.py
+    python3 tools/build.py
+    python3 tools/check.py
+
+The first command reads three public sitemaps and reports new or missing URLs. A clean comparison cannot detect changes to the text of an existing page. The remaining commands run offline. They verify the index, product identity across languages, Markdown links, kit comparisons and wheel calculations. They do not validate a physical installation.
+
+## Next topics to research
+
+- Mercedes-AMG G63 W463 and W465. Compare the Essential selections and identify wheel manufacturers separately for each project.
+- BMW M5 G90. Distinguish the ordered carbon pattern, the visible finish and the wheel specification on documented builds.
+- Toyota Land Cruiser 300. Compare the arch configuration and wheel evidence in a project with what the base selection actually includes.
+
+Publish a new topic once the sources and language editions agree on the underlying facts. Retain dated releases so a reader can identify which edition supported a comparison.

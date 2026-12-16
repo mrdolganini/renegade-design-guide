@@ -1,8 +1,21 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
+**Vehicle guides** · [English](library/en/README.md) · [Deutsch](library/de/README.md) · [Русский](library/ru/README.md)
+
 Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a carbon bonnet? How far will a wheel move when width and offset change together? This guide connects specific questions to [Renegade Design](https://rng-t.com/) product pages and documented builds.
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
+
+## Vehicle questions in three languages
+
+| Vehicle | English | Deutsch | Русский |
+|---|---|---|---|
+| BMW XM | [23 or 24 inches?](library/en/bmw-xm-forged-wheels.md) | [23 oder 24 Zoll?](library/de/bmw-xm-forged-wheels.md) | [23 или 24 дюйма?](library/ru/bmw-xm-forged-wheels.md) |
+| BMW X5 G05 | [Which kit includes bumpers?](library/en/bmw-x5-g05-essential.md) | [Welche Stoßfänger sind enthalten?](library/de/bmw-x5-g05-essential.md) | [В какой комплект входят бамперы?](library/ru/bmw-x5-g05-essential.md) |
+| Zeekr 8X | [Roof or tailgate spoiler?](library/en/zeekr-8x-carbon-spoilers.md) | [Dach oder Heckklappe?](library/de/zeekr-8x-carbon-spoilers.md) | [На крышу или на дверь багажника?](library/ru/zeekr-8x-carbon-spoilers.md) |
+| Tesla Cybertruck | [What does Essential include?](library/en/tesla-cybertruck-wide-body.md) | [Was enthält Essential?](library/de/tesla-cybertruck-wide-body.md) | [Что входит в Essential?](library/ru/tesla-cybertruck-wide-body.md) |
+
+[Multilingual index with source URLs](data/library.json) · [Editorial process and corrections](CONTRIBUTING.md)
 
 ## Practical guides
 

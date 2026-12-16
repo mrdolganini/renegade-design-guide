@@ -1,0 +1,331 @@
+[
+  {
+    "topic": "bmw-x5-g05-essential",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-x5-g05-essential.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05 Essential body kits. Which one includes both bumpers?",
+        "answer": "The standard or wide body G05 programme lists both bumper assemblies. The M Package version lists a front lip, diffuser and side skirts. Both selectors start with three entries, so the count alone hides a substantial difference.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-30ab2a37f6ee",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-x5-g05-punisher/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2e5f771c50e9",
+            "url": "https://rng-t.com/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-x5-g05-essential.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05 Essential. Welches Bodykit enthält beide Stoßfänger?",
+        "answer": "Beim G05 für Serienbreite oder Breitbau nennt das Essential-Paket beide Stoßfänger. Beim M Paket umfasst die Auswahl eine Frontlippe, einen Diffusor und Seitenschweller. Beide Listen enthalten drei Positionen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-30ab2a37f6ee",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-punisher/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2e5f771c50e9",
+            "url": "https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-x5-g05-essential.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW X5 G05. В какой комплект Essential входят оба бампера?",
+        "answer": "В программе для стандартного или расширенного кузова G05 в Essential входят передний и задний бамперы. Для M Package выбраны губа, диффузор и пороги. В обоих случаях селектор показывает три позиции.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-30ab2a37f6ee",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-x5-g05-punisher/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-2e5f771c50e9",
+            "url": "https://rng-t.ru/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "bmw-xm-forged-wheels",
+    "editions": {
+      "en": {
+        "path": "library/en/bmw-xm-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM forged wheels in 23 and 24 inches. What was actually fitted?",
+        "answer": "Renegade Design documents both sizes. The BMW XM in Chicago received 23-inch forged wheels. The car in Sofia received a 24-inch set. The photographs show complete builds with different specifications.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/bmw-xm-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "BMW XM mit 23 oder 24 Zoll. Welche Schmiedefelgen wurden verbaut?",
+        "answer": "Renegade Design dokumentiert beide Größen. Der BMW XM in Chicago erhielt 23-Zoll-Schmiedefelgen, der Wagen in Sofia einen 24-Zoll-Satz. Für den Vergleich lohnt sich ein Blick auf den gesamten Umbau.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/bmw-xm-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Кованые диски BMW XM на 23 и 24 дюйма. Что поставили на реальные автомобили?",
+        "answer": "Renegade Design показывает два проекта BMW XM. В Чикаго на автомобиль поставили кованые диски диаметром 23 дюйма, в Софии — 24 дюйма. Чтобы повторить внешний вид, важно сравнить комплектацию обеих машин.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-bmw-xm-kit-forged-wheels-for-restorefx-chicago/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "tesla-cybertruck-wide-body",
+    "editions": {
+      "en": {
+        "path": "library/en/tesla-cybertruck-wide-body.md",
+        "reviewed": "2026-12-16",
+        "title": "Tesla Cybertruck wide body kit. Are the arches and spoiler in Essential?",
+        "answer": "The Cybertruck Essential selection lists a front splitter, rear diffuser and side skirts. The arch extensions and spoiler shown on the Polish build are additional items to confirm when ordering.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/spoiler-for-tesla-cybertruck-in-scottsdale-az/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4acb43d79aa3",
+            "url": "https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f65de4ca341d",
+            "url": "https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.com/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/tesla-cybertruck-wide-body.md",
+        "reviewed": "2026-12-16",
+        "title": "Tesla Cybertruck Breitbau. Gehören Radlaufverbreiterungen und Spoiler zu Essential?",
+        "answer": "Die Essential-Auswahl für den Cybertruck enthält Frontsplitter, Heckdiffusor und Seitenschweller. Die Radlaufverbreiterungen und der Spoiler aus dem polnischen Projekt müssen zusätzlich im Angebot geprüft werden.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/spoiler-for-tesla-cybertruck-in-scottsdale-az/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4acb43d79aa3",
+            "url": "https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f65de4ca341d",
+            "url": "https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.com/de/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/tesla-cybertruck-wide-body.md",
+        "reviewed": "2026-12-16",
+        "title": "Tesla Cybertruck. Есть ли в Essential расширители арок и спойлер?",
+        "answer": "В комплект Essential для Cybertruck входят губа переднего бампера, задний диффузор и пороги. Чтобы повторить проект из Польши, отдельно проверьте наличие в смете расширителей арок и спойлера.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-c961c1b94423",
+            "url": "https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/spoiler-for-tesla-cybertruck-in-scottsdale-az/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4acb43d79aa3",
+            "url": "https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f65de4ca341d",
+            "url": "https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.ru/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "topic": "zeekr-8x-carbon-spoilers",
+    "editions": {
+      "en": {
+        "path": "library/en/zeekr-8x-carbon-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "Zeekr 8X carbon spoilers. Which reference goes above the glass?",
+        "answer": "Use the rear window as the dividing line. RNG-ZK8X-RSP extends the roof spoiler above the glass. RNG-ZK8X-MSP sits below it on the tailgate.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-16f85f90c610",
+            "url": "https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b6673e939280",
+            "url": "https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4cf312e7e5dc",
+            "url": "https://rng-t.com/body_kit/zeekr/zeekr-8x-shadow-edition-body-kit/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/zeekr-8x-carbon-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "Carbonspoiler für den Zeekr 8X. Welche Teilenummer gehört über die Heckscheibe?",
+        "answer": "Die Heckscheibe trennt die beiden Positionen. RNG-ZK8X-RSP verlängert den Dachspoiler oberhalb der Scheibe. RNG-ZK8X-MSP sitzt darunter auf der Heckklappe.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-16f85f90c610",
+            "url": "https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b6673e939280",
+            "url": "https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4cf312e7e5dc",
+            "url": "https://rng-t.com/de/body_kit/zeekr-de/zeekr-8x-shadow-edition-body-kit/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/zeekr-8x-carbon-spoilers.md",
+        "reviewed": "2026-12-16",
+        "title": "Карбоновые спойлеры Zeekr 8X. Какой артикул выбрать по фотографии?",
+        "answer": "Ориентир на фотографии — заднее стекло. RNG-ZK8X-RSP продолжает линию крыши над стеклом. RNG-ZK8X-MSP располагается под стеклом на двери багажника.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-16f85f90c610",
+            "url": "https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b6673e939280",
+            "url": "https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-4cf312e7e5dc",
+            "url": "https://rng-t.ru/body_kit/zeekr-ru/zeekr-8x-shadow-edition-body-kit/"
+          }
+        ]
+      }
+    }
+  }
+]
