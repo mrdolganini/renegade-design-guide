@@ -1,0 +1,32 @@
+# Audi TT RS 8S · 2016–2023 · Handbuch für Schmiedefelgen
+
+[Renegade Design](../../README.md) · [English](../en/audi-tt-rs.md) · Deutsch · [Русский](../ru/audi-tt-rs.md) · 2026-12-16
+
+[Handbuch für Schmiedefelgen](README.md) · [Herstellerseite](https://rng-t.com/de/wheels/forged-wheels-for-audi-tt-rs/)
+
+TT und TT RS haben hier dieselben Werte für 19″ und 20″. Die TT-RS-Tabelle beginnt bei 19″.
+
+## Renegade Design
+
+| RNG-Durchmesser | PCD | Mittenloch, mm |
+| --- | --- | --- |
+| 20–21″ | 5×112 | 57.1 |
+
+Das englische Banner nennt auch 21–24″. Hier gilt die Angabe aus der Modelltabelle. Auswahl bei RNG bestätigen lassen. [EN](https://rng-t.com/wheels/forged-wheels-for-audi-tt-rs/)
+
+## Serienangaben laut RNG
+
+| Variante / Größe | Vorne | Hinten |
+| --- | --- | --- |
+| 19″ | 9J×19 · ET52 · 245/35 R19 | 9J×19 · ET52 · 245/35 R19 |
+| 20″ | 9J×20 · ET52 · 255/30 R20 | 9J×20 · ET52 · 255/30 R20 |
+
+PCD bezeichnet den Lochkreis, ET die Einpresstiefe in mm. Jede Zeile einzeln lesen. Fehlende Werte bleiben offen.
+
+Baujahr, Version, Bremsanlage, Radlaufverbreiterungen, Achslasten und Reifen mit RNG klären. Vor Bestellung Maße je Achse schriftlich anfordern.
+
+## Projektberichte
+
+In den geprüften Berichten ist dieser Variante kein Radeinbau zugeordnet.
+
+[Projektberichte](projects.md) · [Vergleichen · Audi TT 8S · 2014–2023](audi-tt-8s.md)

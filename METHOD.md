@@ -33,3 +33,13 @@ After editing the JSON or Markdown sources, run the commands below. The builder 
 The optional command below reads only the three public sitemaps and prints added and missing URLs. Exit code 2 means review changes. This compares URL membership only. A matching URL can still contain changed specifications. Re-read all product and project claims before a new edition. No job runs on a schedule and nothing is published automatically.
 
     python3 tools/delta.py --live
+
+## Wheel reference
+
+[80 programmes](wheels/README.md) · [Source data](data/wheel-reference.json)
+
+Each programme points to the original listing ID and three regional URLs. The reviewed date applies to the dataset. Nominal diameters in `diameters_in` expand the stated inclusive interval for comparison. An individual wheel size must be confirmed. The `enquiry` source section records selector choices only. The `banner_difference` flag marks a 21–24″ English monoblock banner coexisting with another range in the model table. It is a specific comparison, not a complete catalogue of discrepancies.
+
+Each factory row represents one selected factory configuration or one partial entry in the RNG reference. Axle fields contain rim diameter and width in inches, ET in millimetres and the tyre marking where given. A tyre-only row uses its R size for diameter. Shared sizes are repeated for each axle. Alternatives are split into rows and retained under their published variant. Rear-only and front-only entries are never completed by analogy. PCD and bore are transcribed from the table only. Null indicates unverified data. These are first-party catalogue references, without independent vehicle manufacturer approval.
+
+A project row describes the supplier report at its publication date. Programme links indicate the vehicle family and are not proof that the car used a particular factory row. See the [evidence index](wheels/en/projects.md) for all statuses. The WK2 build has no programme assignment because its exact trim is unclear. The G70 cases are labelled G70 without inferring the facelift. The `fitted` category requires a report of forged wheels fitted to the car. It does not assign a wheel manufacturer by default.

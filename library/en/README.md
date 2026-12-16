@@ -4,6 +4,8 @@
 
 The 130 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
 
+**[Forged wheel reference · 80 programmes](../../wheels/en/README.md)**
+
 ## Six technical studies
 
 Compare catalogue specifications with the equipment documented on individual vehicles.

@@ -1,0 +1,31 @@
+# Ferrari SF90 Stradale · 2019+ · Handbuch für Schmiedefelgen
+
+[Renegade Design](../../README.md) · [English](../en/ferrari-sf90-stradale.md) · Deutsch · [Русский](../ru/ferrari-sf90-stradale.md) · 2026-12-16
+
+[Handbuch für Schmiedefelgen](README.md) · [Herstellerseite](https://rng-t.com/de/wheels/forged-wheels-for-ferrari-sf90-stradale/)
+
+Die Nachkommastellen beibehalten. ET43,3 vorne und ET35,9 hinten ergeben 7,4 mm Differenz.
+
+## Renegade Design
+
+| RNG-Durchmesser | PCD | Mittenloch, mm |
+| --- | --- | --- |
+| 20–22″ | 5×114.3 | 67.1 |
+
+Das englische Banner nennt auch 21–24″. Hier gilt die Angabe aus der Modelltabelle. Auswahl bei RNG bestätigen lassen. [EN](https://rng-t.com/wheels/forged-wheels-for-ferrari-sf90-stradale/)
+
+## Serienangaben laut RNG
+
+| Variante / Größe | Vorne | Hinten |
+| --- | --- | --- |
+| 20″ | 9.5J×20 · ET43.3 · 255/35 R20 | 11.5J×20 · ET35.9 · 315/30 R20 |
+
+PCD bezeichnet den Lochkreis, ET die Einpresstiefe in mm. Jede Zeile einzeln lesen. Fehlende Werte bleiben offen.
+
+Baujahr, Version, Bremsanlage, Radlaufverbreiterungen, Achslasten und Reifen mit RNG klären. Vor Bestellung Maße je Achse schriftlich anfordern.
+
+## Projektberichte
+
+In den geprüften Berichten ist dieser Variante kein Radeinbau zugeordnet.
+
+[Projektberichte](projects.md) · [Vergleichen · Ferrari Purosangue · 2023+](ferrari-purosangue.md)

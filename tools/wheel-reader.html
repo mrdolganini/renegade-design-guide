@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Renegade Design · Forged wheels</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f3;color:#151c22;font:16px/1.5 system-ui,sans-serif}
+header{background:#121c22;color:white;border-bottom:4px solid #ee522c}main,nav{max-width:1220px;margin:auto;padding:20px 4%}
+nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}nav b{letter-spacing:.13em;font-size:14px}nav select{width:auto;color:white;background:#202d35;border-color:#51606c}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;line-height:1.13}
+h2{font-size:23px;line-height:1.23}h3{margin-top:24px;font-size:16px}a{color:#145381;text-underline-offset:3px}
+small,.meta{color:#51616d;font-size:13px}.meta{font-weight:650;letter-spacing:.09em;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+article,.picker{padding:22px;border:1px solid #d5dadc;background:#fff;border-radius:10px;overflow-wrap:anywhere}
+.picker{padding:14px 18px}.picker b{color:#ad381b}.picker select{margin-top:5px;font-weight:600}
+select,button{width:100%;padding:11px 9px;border-radius:6px;border:1px solid #aeb8bf;background:white;font:inherit;color:inherit}
+button{color:white;background:#223746;text-align:left;cursor:pointer;margin-top:12px;border:0}button:hover{background:#34576b}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:10px 0 18px;table-layout:fixed}
+td,th{padding:9px 5px;text-align:left;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid #dce1e4}th{background:#edf1f3}
+.facts{display:flex;flex-wrap:wrap;gap:15px;margin:20px 0}.facts strong{display:block;font-size:21px}
+.warn{padding:12px;border-left:3px solid #d54b24;background:#fff4ea;font-size:14px}
+summary{cursor:pointer;font-weight:600;padding:12px 0}footer{margin:20px 0 35px;color:#42505b}article p{font-size:15px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:10px}main{padding:18px 12px}.picker,article{padding:14px}th,td{font-size:13px}nav b{font-size:12px}.facts{gap:12px}nav{padding:12px}article{min-width:0}h2{font-size:21px}}
+@media(min-width:851px){#cards{row-gap:0}article{display:grid;grid-template-rows:subgrid;grid-row:span 4}article>div{min-width:0}}
+@media print{body{background:white}header,.picker,button{display:none}.grid{display:block}article{break-inside:avoid;margin-bottom:16px}}
+</style>
+<header><nav><b>RENEGADE DESIGN</b><select aria-label="Language" id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="ru">Русский</option></select></nav></header>
+<main><div class="meta">RNG &nbsp; / &nbsp; 80 × 3 &nbsp; / &nbsp; <span id="date"></span></div><h1></h1><p id="method"></p>
+<div class="grid" id="picks"></div><div class="grid" id="cards" aria-live="polite"></div><footer></footer></main>
+<script>
+const [book,labels]=/*DATA*/;
+const cars=book.programmes, $=s=>document.querySelector(s), langs=['en','de','ru'];
+const ids=['lexus-lx600','toyota-land-cruiser-300'];
+const locale=navigator.language.slice(0,2);
+$('#lang').value=langs.includes(locale)?locale:'en';
+$('#date').textContent=book.reviewed;
+function label(k){return labels[k]?.[langs.indexOf($('#lang').value)]??k}
+function table(h,rows){return '<table><thead><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function axle(a){return a?[a.width_in?a.width_in+'J×'+a.diameter_in:'',a.offset_mm==null?'':'ET'+a.offset_mm,a.tyre].filter(Boolean).join('<br>'):'—'}
+function link(u,t){return '<a target="_blank" rel="noopener noreferrer" href="'+u+'">'+t+' ↗</a>'}
+const get=id=>cars.find(r=>r.slug===id);
+function card(k,j){
+ const r=get(k),l=$('#lang').value,a=r.diameters_in,t=label;
+ const facts=[[t(r.factory.length?'sizes':'form'),a[0]+'–'+a.at(-1)+'″'+(r.factory.length?'':'*')],['PCD',r.pcd], [t('bore'),r.bore_mm]];
+ const list=book.projects.filter(p=>p.programme===k);
+ const rows=r.factory.map(z=>[[...new Set([z.front,z.rear].filter(Boolean).map(v=>v.diameter_in+'″'))].join(' / ')+(z.variant?'<br>'+t(z.variant):''),axle(z.front),axle(z.rear)]);
+ return '<article><div><div class="meta">'+(j?'B':'A')+' &nbsp; / &nbsp; '+t('vehicle')+'</div><h2>'+r.vehicle+'</h2>'+link(r.links[l],t('source'))+'</div>'+
+ '<div><div class="facts">'+facts.map(([name,value])=>'<div><small>'+name+'</small><strong>'+(value??'—')+'</strong></div>').join('')+'</div>'+
+ '<p>'+r.note[l]+'</p>'+(r.banner_difference?'<p class="warn">'+t('banner')+' '+link(r.links.en,'EN')+'</p>':'')+
+ '</div><div><h3>'+t('factory')+'</h3>'+(rows.length?table([t('variant'),t('front'),t('rear')],rows):'<p class="warn">'+t('no_data')+'</p>')+
+ '</div><div><details><summary>'+t('archive')+' · '+list.length+'</summary>'+(list.length?'<p>'+t('evidence')+'</p>'+table([t('project'),'Ø ″',t('record')],list.map(p=>[link(p.source,p.city),p.diameter_in??'—',[t(p.wheel_status),t(p.detail)].filter(Boolean).join(' · ')])):'<p>'+t('missing')+'</p>')+'</details>'+
+ (ids[1-j]===r.other?'':'<button data-index="'+j+'">'+t('compare')+' → '+get(r.other).vehicle+'</button>')+'</div></article>'
+}
+function draw(){
+ document.documentElement.lang=$('#lang').value;
+ $('h1').textContent=label('title');$('#method').textContent=label('method');
+ $('#picks').innerHTML=ids.map((k,j)=>'<label class="picker"><b>'+(j?'B':'A')+'</b> · '+label('vehicle')+'<select id="car'+j+'">'+cars.map(c=>'<option value="'+c.slug+'" '+(c.slug===k?'selected':'')+'>'+c.vehicle+'</option>').join('')+'</select></label>').join('');
+ $('#cards').innerHTML=ids.map(card).join('');
+ $('footer').textContent=label('terms')+' '+label('limit');
+}
+$('#picks').onchange=e=>{const j=+e.target.id.slice(-1);if(ids[1-j]===e.target.value)ids[1-j]=ids[j];ids[j]=e.target.value;draw();$('#car'+j).focus()};
+$('#cards').onclick=e=>{if(e.target.tagName==='BUTTON'){const j=+e.target.dataset.index;ids[1-j]=get(ids[j]).other;draw();$('#picks').scrollIntoView()}};
+$('#lang').onchange=draw;draw();
+</script></html>

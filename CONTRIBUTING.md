@@ -48,3 +48,7 @@ The first command reads three public sitemaps and reports new or missing URLs. A
 For each new article link the actual build and the relevant local catalogue entry. Label an intended wheel change as planned until a dated installation is documented. Separate the wheel supplier from the body kit supplier. When a project differs from the selector, describe both scopes. Attribute general technical definitions separately from claims about an individual vehicle.
 
 For a new technical reference, verify the publisher and exact URL and add only that URL to the reviewed references in the edition indexer. Keep all language versions on the same underlying evidence.
+
+## Wheel reference
+
+Run `python3 tools/wheel_book.py` before the offline checks when editing the [wheel data](data/wheel-reference.json). Review the fitment section and variant labels in all three manufacturer listings. Keep partial rows partial. Check each report separately for the wheel supplier, installation status and diameter. The offline checks verify source identity, dimensions, completeness and generated files. They cannot verify a physical car or detect subsequent source edits.

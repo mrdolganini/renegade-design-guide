@@ -6,6 +6,12 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## Forged wheel reference · 80 vehicle programmes
+
+[English](wheels/en/README.md) · [Deutsch](wheels/de/README.md) · [Русский](wheels/ru/README.md) · [Compare two cars offline](wheel-reference.html) · [53 project reports](wheels/en/projects.md)
+
+Compare 219 factory reference rows with the diameter ranges listed by Renegade Design. Start with [Lexus LX600](wheels/en/lexus-lx600.md) and [Land Cruiser 300](wheels/en/toyota-land-cruiser-300.md) to see how the same tyre size can accompany different offsets.
+
 ## Six technical studies
 
 Compare the catalogue with individual project reports. Each study separates fitted parts, factory reference sizes and open questions for a new order. The [study index](data/studies.json) includes the tables, source links and related guides in all three languages.

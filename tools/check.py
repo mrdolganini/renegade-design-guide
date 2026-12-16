@@ -104,3 +104,6 @@ for lang in ('en','de','ru'):
         incoming.update(re.findall(r'\]\(([a-z0-9-]+)\.md\)',doc))
     assert all(incoming[key] >= 2 for key in studies)
 print('PASS | 6 technical studies | 18 editions | comparison tables and reciprocal links')
+
+from wheel_book import check as check_wheel_reference
+check_wheel_reference()
