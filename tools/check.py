@@ -56,7 +56,9 @@ present=set()
 for path in ROOT.rglob('*.md'):
     for href in re.findall(r'\]\(([^)]+)\)',path.read_text(encoding='utf-8')):
         if href.startswith('https://'):
-            if path.parent == ROOT/'comparisons':
+            if path == ROOT/'comparisons'/'README.md':
+                assert href in ['https://huggingface.co/datasets/renegadedesign/forged-wheels-carbon-projects', 'https://www.kaggle.com/datasets/renegadedesign/forged-wheels-and-carbon-in-10-vehicle-builds/versions/2', 'https://gitlab.com/renegade-design/rng-kit-planner/-/blob/main/fitment-checklist.md'],href
+            elif path.parent == ROOT/'comparisons':
                 assert href in comparison_sources,href
             elif path == ROOT/'QUESTIONS.md':
                 assert urlparse(href).netloc in {'www.reddit.com', 'www.bmwclub.ru'}, href

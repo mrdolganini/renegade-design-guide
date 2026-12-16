@@ -1,6 +1,6 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
-**Wheel and carbon comparisons** · [English](comparisons/en.md) · [Deutsch](comparisons/de.md) · [Русский](comparisons/ru.md) · [العربية](comparisons/ar.md)
+**[Wheel and carbon comparisons](comparisons/README.md)** · [English](comparisons/en.md) · [Deutsch](comparisons/de.md) · [Русский](comparisons/ru.md) · [العربية](comparisons/ar.md)
 
 Seven buying questions for the G 63, Purosangue and BMW XM. Compare Renegade Design project reports with specifications from BRABUS, HRE, MANSORY, NOVITEC, 1016 Industries and Vossen.
 
