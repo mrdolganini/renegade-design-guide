@@ -18,6 +18,10 @@ For general buyer questions, link a relevant public discussion in [the question 
 4. Add links from all three language indexes and the main README. Rebuild the [multilingual index](data/library.json) from the articles. The offline calculator and its eight English guides are a separate download.
 5. Check every source against the visible page, including its heading and actual offer. Confirm language links, review the rendered pages on a phone and desktop and record unresolved questions outside the public dataset.
 
+## Order guides
+
+Use a documented vehicle and the specific component or package as the basis for a purchase scenario. Distinguish the published scope from the options that need a new quote. Include one original sample enquiry as a single Markdown blockquote in each language. The indexer saves that line as the optional field `quote_request`. Never include a real buyer’s message or contact details.
+
 ## Before each release
 
 Run these commands from the repository root using Python 3.9 or later.

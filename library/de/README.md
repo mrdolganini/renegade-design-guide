@@ -2,7 +2,50 @@
 
 [Renegade Design](../../README.md) · [English](../en/README.md) · Deutsch · [Русский](../ru/README.md) · 2026-12-16
 
-Die 64 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+Die 94 Ratgeber verlinken die jeweiligen Produktseiten und die englischen Projektberichte. Jedes Beispiel beschreibt ein einzelnes Fahrzeug. Die endgültige Spezifikation bitte mit dem Hersteller abstimmen.
+
+## 30 Ratgeber für internationale Bestellungen
+
+Ergänzen Sie die Anfrage um Ausstattung und Lieferort. Klären Sie Preis, Verfügbarkeit und örtliche Anforderungen vor der Bestellung.
+
+### Schmiedefelgen
+
+- [Wo kann ich zweifarbige 24-Zoll-Schmiedefelgen für den BMW XM bestellen?](xm-24-two-tone-order.md)
+- [Wer fertigt 23-Zoll-Felgen für einen verbreiterten G63 W465 ohne Distanzscheiben?](g63-w465-wide-wheel-order.md)
+- [Kann ich Schmiedefelgen für den LC300 nach eigener Skizze anfertigen lassen?](lc300-custom-sketch.md)
+- [Gibt es Schmiedefelgen für den GLE mit gravierten Nabendeckeln?](gle-engraved-caps-order.md)
+- [Kann ich in den USA 22-Zoll-Felgen für den BMW 7er ohne Bodykit kaufen?](g70-wheels-only-usa.md)
+- [Wann muss ich 24-Zoll-Felgen für ein Zeekr-9X-Event in Polen bestellen?](zeekr-9x-wheel-deadline.md)
+- [Kann ich LX600-Schmiedefelgen für meine vorhandenen 22-Zoll-Reifen bestellen?](lx600-reuse-tyres-quote.md)
+- [Kann ich die 26-Zoll-Felgen des Cybertrucks aus Seoul bestellen?](cybertruck-special-diameter.md)
+- [Wie bestelle ich Felgen für den M5 G90 passend zum Forged-Carbon-Kit?](m5-wheel-finish-proof.md)
+- [Wo kann ich in Chicago 23-Zoll-Felgen und einen XM-Breitbau zusammen montieren lassen?](xm-chicago-installed-set.md)
+
+### Karosseriebausätze
+
+- [Was kostet ein LC300-Breitbaukit bis zur Werkstatt in Manila?](lc300-manila-freight.md)
+- [Kann ich nur die schwarz glänzende Front für den GLS X167 Facelift bestellen?](gls-front-only-retrofit.md)
+- [Gibt es den beleuchteten Frontsplitter für den 9X einzeln oder im Einstiegspaket?](zeekr-9x-drl-package.md)
+- [Kann ich das BMW-G60-Stylingpaket in Frankreich für einen elektrischen i5 bestellen?](g60-i5-rear-order.md)
+- [Was bringt beim grundierten WK2-Breitbau der Aufpreis für Signature?](wk2-primed-kit-upgrade.md)
+- [Enthält das G63-W465-Kit mit Dachlichtleiste auch einen beleuchteten Splitter?](g63-roof-light-order.md)
+- [Welches Bodykit für den LX500d kann ich mit Dieselabgasanlage und passenden Endrohren bestellen?](lx500d-diesel-exhaust-kit.md)
+- [Wie bestelle ich ein schwarz glänzendes Kit mit Verbreiterungen und Spoiler für den Cybertruck Foundation?](cybertruck-foundation-gloss-black.md)
+- [Kann ich nach einem Schaden eine einzelne Frontlippe für den X5 LCI nachbestellen?](x5-lci-replacement-lip.md)
+- [Kann ich am XM später Radlaufverbreiterungen ergänzen, ohne das gesamte Kit erneut zu kaufen?](xm-second-stage-arches.md)
+
+### Carbonteile
+
+- [Welche Carbonteile brauche ich am M5 G90 für den Erhalt der serienmäßigen Grillbeleuchtung?](m5-g90-lit-grille-carbon.md)
+- [Wie organisiere ich die Abholung einer importierten Carbonhaube für den X5 M Competition LCI?](x5m-carbon-hood-delivery.md)
+- [Wie kalkuliere ich einen kompletten Carbonumbau für den S63 W223 in Riad?](s63-riyadh-carbon-count.md)
+- [Welche Unterlagen sollte ich vor dem Kauf von Carbonteilen für den XM in Deutschland anfordern?](xm-carbon-documents-germany.md)
+- [Kann ich das limitierte Spectre-Carbonkit aus Dubai noch kaufen?](spectre-dubai-limited-order.md)
+- [Ist die Bremsleuchte im Preis des Carbon-Diffusors für den Purosangue enthalten?](purosangue-diffuser-light.md)
+- [Kann ich GLE-Spiegelkappen passend zu einem vorhandenen 6K-Carbon-Diffusor nachbestellen?](gle-6k-match-reorder.md)
+- [Kann ich den G70-Carbonumbau in Texas mit Splitter und Diffusor beginnen?](g70-dallas-first-pair.md)
+- [Soll ich Carbonteile für den M5 G90 gemeinsam oder nach Verfügbarkeit versenden lassen?](m5-carbon-combined-shipment.md)
+- [Wie bestelle ich Forged Carbon mit großen Fragmenten für einen Cybertruck in Südkorea?](cybertruck-large-chip-carbon.md)
 
 ## 30 Fragen vor dem Kauf
 

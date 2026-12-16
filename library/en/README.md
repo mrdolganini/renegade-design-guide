@@ -2,7 +2,50 @@
 
 [Renegade Design](../../README.md) · English · [Deutsch](../de/README.md) · [Русский](../ru/README.md) · 2026-12-16
 
-The 64 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+The 94 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+
+## 30 international order guides
+
+Use the sample enquiry with your trim and destination. Confirm current pricing, availability and local requirements before ordering.
+
+### Forged wheels
+
+- [Where can I order two-tone 24-inch forged wheels for a BMW XM?](xm-24-two-tone-order.md)
+- [Who makes 23-inch wheels for a wide G63 W465 without spacers?](g63-w465-wide-wheel-order.md)
+- [Can I commission LC300 forged wheels from my own sketch?](lc300-custom-sketch.md)
+- [Can I buy forged GLE wheels with matching engraved centre caps?](gle-engraved-caps-order.md)
+- [Can I buy 22-inch BMW 7 Series wheels in the US without buying the body kit?](g70-wheels-only-usa.md)
+- [How far ahead should I order 24-inch Zeekr 9X wheels for an event in Poland?](zeekr-9x-wheel-deadline.md)
+- [Can I order forged LX600 wheels for my existing 22-inch tyres?](lx600-reuse-tyres-quote.md)
+- [Can I order the 26-inch Cybertruck wheels shown on the Seoul build?](cybertruck-special-diameter.md)
+- [How do I order M5 G90 wheels to match a forged carbon kit?](m5-wheel-finish-proof.md)
+- [Where can I get 23-inch XM wheels and a wide body installed together in Chicago?](xm-chicago-installed-set.md)
+
+### Body kits
+
+- [What does it cost to get an LC300 wide body kit to a workshop in Manila?](lc300-manila-freight.md)
+- [Can I order just the gloss black front end for a facelift GLS X167?](gls-front-only-retrofit.md)
+- [Can I buy the illuminated 9X front splitter separately or in a starter kit?](zeekr-9x-drl-package.md)
+- [Can I order the BMW G60 styling package for an electric i5 in France?](g60-i5-rear-order.md)
+- [What extra parts do I get by upgrading a primed WK2 wide body order to Signature?](wk2-primed-kit-upgrade.md)
+- [Does a G63 W465 kit with a roof light bar also include a lit splitter?](g63-roof-light-order.md)
+- [Which LX500d body kit should I order with a diesel exhaust and matching tips?](lx500d-diesel-exhaust-kit.md)
+- [How do I order a gloss black Cybertruck Foundation kit with arches and a spoiler?](cybertruck-foundation-gloss-black.md)
+- [Can I order one replacement front lip for an X5 LCI after damage?](x5-lci-replacement-lip.md)
+- [Can I add XM arch extensions later without buying the entire kit again?](xm-second-stage-arches.md)
+
+### Carbon fibre
+
+- [Which carbon grille parts should I order to keep the factory lighting on an M5 G90?](m5-g90-lit-grille-carbon.md)
+- [How should I arrange collection of an imported X5 M Competition LCI carbon bonnet?](x5m-carbon-hood-delivery.md)
+- [How do I price a complete S63 W223 carbon conversion in Riyadh?](s63-riyadh-carbon-count.md)
+- [What documents should I request before buying carbon XM exterior parts in Germany?](xm-carbon-documents-germany.md)
+- [Can I still buy the limited Spectre carbon kit shown in Dubai?](spectre-dubai-limited-order.md)
+- [Does the Purosangue carbon diffuser price include the brake light?](purosangue-diffuser-light.md)
+- [Can I order GLE mirror caps to match an existing 6K carbon diffuser?](gle-6k-match-reorder.md)
+- [Can I start a G70 carbon conversion in Texas with just the splitter and diffuser?](g70-dallas-first-pair.md)
+- [Should I ship M5 G90 carbon parts together or collect each as it becomes available?](m5-carbon-combined-shipment.md)
+- [How do I specify large-pattern forged carbon on a Cybertruck order for South Korea?](cybertruck-large-chip-carbon.md)
 
 ## 30 buyer questions
 

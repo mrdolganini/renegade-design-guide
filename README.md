@@ -6,6 +6,55 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## 30 international order guides
+
+Choose a vehicle and a purchase decision. Each guide includes a project, localised product links and a request you can adapt for a quote. These scenarios are based on the catalogue and documented installations. Availability, final pricing and local requirements need confirmation for each order.
+
+### Forged wheels · Ordering
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [Where can I order two-tone 24-inch forged wheels for a BMW XM?](library/en/xm-24-two-tone-order.md) | [Deutsch](library/de/xm-24-two-tone-order.md) | [Русский](library/ru/xm-24-two-tone-order.md) |
+| [Who makes 23-inch wheels for a wide G63 W465 without spacers?](library/en/g63-w465-wide-wheel-order.md) | [Deutsch](library/de/g63-w465-wide-wheel-order.md) | [Русский](library/ru/g63-w465-wide-wheel-order.md) |
+| [Can I commission LC300 forged wheels from my own sketch?](library/en/lc300-custom-sketch.md) | [Deutsch](library/de/lc300-custom-sketch.md) | [Русский](library/ru/lc300-custom-sketch.md) |
+| [Can I buy forged GLE wheels with matching engraved centre caps?](library/en/gle-engraved-caps-order.md) | [Deutsch](library/de/gle-engraved-caps-order.md) | [Русский](library/ru/gle-engraved-caps-order.md) |
+| [Can I buy 22-inch BMW 7 Series wheels in the US without buying the body kit?](library/en/g70-wheels-only-usa.md) | [Deutsch](library/de/g70-wheels-only-usa.md) | [Русский](library/ru/g70-wheels-only-usa.md) |
+| [How far ahead should I order 24-inch Zeekr 9X wheels for an event in Poland?](library/en/zeekr-9x-wheel-deadline.md) | [Deutsch](library/de/zeekr-9x-wheel-deadline.md) | [Русский](library/ru/zeekr-9x-wheel-deadline.md) |
+| [Can I order forged LX600 wheels for my existing 22-inch tyres?](library/en/lx600-reuse-tyres-quote.md) | [Deutsch](library/de/lx600-reuse-tyres-quote.md) | [Русский](library/ru/lx600-reuse-tyres-quote.md) |
+| [Can I order the 26-inch Cybertruck wheels shown on the Seoul build?](library/en/cybertruck-special-diameter.md) | [Deutsch](library/de/cybertruck-special-diameter.md) | [Русский](library/ru/cybertruck-special-diameter.md) |
+| [How do I order M5 G90 wheels to match a forged carbon kit?](library/en/m5-wheel-finish-proof.md) | [Deutsch](library/de/m5-wheel-finish-proof.md) | [Русский](library/ru/m5-wheel-finish-proof.md) |
+| [Where can I get 23-inch XM wheels and a wide body installed together in Chicago?](library/en/xm-chicago-installed-set.md) | [Deutsch](library/de/xm-chicago-installed-set.md) | [Русский](library/ru/xm-chicago-installed-set.md) |
+
+### Body kits · Ordering
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [What does it cost to get an LC300 wide body kit to a workshop in Manila?](library/en/lc300-manila-freight.md) | [Deutsch](library/de/lc300-manila-freight.md) | [Русский](library/ru/lc300-manila-freight.md) |
+| [Can I order just the gloss black front end for a facelift GLS X167?](library/en/gls-front-only-retrofit.md) | [Deutsch](library/de/gls-front-only-retrofit.md) | [Русский](library/ru/gls-front-only-retrofit.md) |
+| [Can I buy the illuminated 9X front splitter separately or in a starter kit?](library/en/zeekr-9x-drl-package.md) | [Deutsch](library/de/zeekr-9x-drl-package.md) | [Русский](library/ru/zeekr-9x-drl-package.md) |
+| [Can I order the BMW G60 styling package for an electric i5 in France?](library/en/g60-i5-rear-order.md) | [Deutsch](library/de/g60-i5-rear-order.md) | [Русский](library/ru/g60-i5-rear-order.md) |
+| [What extra parts do I get by upgrading a primed WK2 wide body order to Signature?](library/en/wk2-primed-kit-upgrade.md) | [Deutsch](library/de/wk2-primed-kit-upgrade.md) | [Русский](library/ru/wk2-primed-kit-upgrade.md) |
+| [Does a G63 W465 kit with a roof light bar also include a lit splitter?](library/en/g63-roof-light-order.md) | [Deutsch](library/de/g63-roof-light-order.md) | [Русский](library/ru/g63-roof-light-order.md) |
+| [Which LX500d body kit should I order with a diesel exhaust and matching tips?](library/en/lx500d-diesel-exhaust-kit.md) | [Deutsch](library/de/lx500d-diesel-exhaust-kit.md) | [Русский](library/ru/lx500d-diesel-exhaust-kit.md) |
+| [How do I order a gloss black Cybertruck Foundation kit with arches and a spoiler?](library/en/cybertruck-foundation-gloss-black.md) | [Deutsch](library/de/cybertruck-foundation-gloss-black.md) | [Русский](library/ru/cybertruck-foundation-gloss-black.md) |
+| [Can I order one replacement front lip for an X5 LCI after damage?](library/en/x5-lci-replacement-lip.md) | [Deutsch](library/de/x5-lci-replacement-lip.md) | [Русский](library/ru/x5-lci-replacement-lip.md) |
+| [Can I add XM arch extensions later without buying the entire kit again?](library/en/xm-second-stage-arches.md) | [Deutsch](library/de/xm-second-stage-arches.md) | [Русский](library/ru/xm-second-stage-arches.md) |
+
+### Carbon fibre · Ordering
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [Which carbon grille parts should I order to keep the factory lighting on an M5 G90?](library/en/m5-g90-lit-grille-carbon.md) | [Deutsch](library/de/m5-g90-lit-grille-carbon.md) | [Русский](library/ru/m5-g90-lit-grille-carbon.md) |
+| [How should I arrange collection of an imported X5 M Competition LCI carbon bonnet?](library/en/x5m-carbon-hood-delivery.md) | [Deutsch](library/de/x5m-carbon-hood-delivery.md) | [Русский](library/ru/x5m-carbon-hood-delivery.md) |
+| [How do I price a complete S63 W223 carbon conversion in Riyadh?](library/en/s63-riyadh-carbon-count.md) | [Deutsch](library/de/s63-riyadh-carbon-count.md) | [Русский](library/ru/s63-riyadh-carbon-count.md) |
+| [What documents should I request before buying carbon XM exterior parts in Germany?](library/en/xm-carbon-documents-germany.md) | [Deutsch](library/de/xm-carbon-documents-germany.md) | [Русский](library/ru/xm-carbon-documents-germany.md) |
+| [Can I still buy the limited Spectre carbon kit shown in Dubai?](library/en/spectre-dubai-limited-order.md) | [Deutsch](library/de/spectre-dubai-limited-order.md) | [Русский](library/ru/spectre-dubai-limited-order.md) |
+| [Does the Purosangue carbon diffuser price include the brake light?](library/en/purosangue-diffuser-light.md) | [Deutsch](library/de/purosangue-diffuser-light.md) | [Русский](library/ru/purosangue-diffuser-light.md) |
+| [Can I order GLE mirror caps to match an existing 6K carbon diffuser?](library/en/gle-6k-match-reorder.md) | [Deutsch](library/de/gle-6k-match-reorder.md) | [Русский](library/ru/gle-6k-match-reorder.md) |
+| [Can I start a G70 carbon conversion in Texas with just the splitter and diffuser?](library/en/g70-dallas-first-pair.md) | [Deutsch](library/de/g70-dallas-first-pair.md) | [Русский](library/ru/g70-dallas-first-pair.md) |
+| [Should I ship M5 G90 carbon parts together or collect each as it becomes available?](library/en/m5-carbon-combined-shipment.md) | [Deutsch](library/de/m5-carbon-combined-shipment.md) | [Русский](library/ru/m5-carbon-combined-shipment.md) |
+| [How do I specify large-pattern forged carbon on a Cybertruck order for South Korea?](library/en/cybertruck-large-chip-carbon.md) | [Deutsch](library/de/cybertruck-large-chip-carbon.md) | [Русский](library/ru/cybertruck-large-chip-carbon.md) |
+
 ## 30 buyer questions
 
 Start with the decision you need to make. Each answer includes a documented example and a practical check before ordering. [Explore the public discussions behind these questions](QUESTIONS.md).
@@ -57,7 +106,7 @@ Start with the decision you need to make. Each answer includes a documented exam
 
 ## 30 vehicle case studies
 
-Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 64 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
+Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 94 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
 
 ### Forged wheels
 

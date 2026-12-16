@@ -71,7 +71,10 @@ print('PASS | EN DE RU articles, language links, consistent listing IDs, source 
 
 # Every language must be discoverable through the root and language index.
 library=json.loads(read('data/library.json'))
-assert len(library)==64
+assert len(library)==94
+orders = [t for t in library if 'quote_request' in t['editions']['en']]
+assert len(orders)==30
+assert len({a['quote_request'] for t in orders for a in t['editions'].values()})==90
 discussions=[t['discussion'] for t in library if 'discussion' in t]
 assert len(discussions)==len(set(discussions))==30
 for topic in library:
@@ -82,4 +85,4 @@ for topic in library:
             'bmw-x5-g05-essential', 'zeekr-8x-carbon-spoilers'}
         assert 'listing' in {s['kind'] for s in article['sources']}
         assert len(article['answer'])>=65
-print('PASS | 64 topics in three languages | 192 indexed articles | 30 discussion sources')
+print('PASS | 94 topics in three languages | 282 indexed articles | 90 sample enquiries | 30 discussion sources')

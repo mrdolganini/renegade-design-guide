@@ -4,6 +4,7 @@ import re
 from build import ROOT,read
 
 REFERENCES = {
+    'https://rng-t.com/refund-policy/',
     'https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf',
     'https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf',
     'https://www.3m.com/3M/en_US/car-personalization-us/support/',
@@ -65,6 +66,13 @@ def make_index():
             variants[lang]=dict(path=path,reviewed=date,title=heading[2:],
                                 answer=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',content.split('\n\n')[0]),
                                 sources=sources)
+            requests = re.findall(r'^> (.+)$', content, flags=re.MULTILINE)
+            if requests:
+                if len(requests) != 1 or len(requests[0]) < 60:
+                    raise ValueError('Check sample enquiry in '+path)
+                variants[lang]['quote_request'] = requests[0]
+        if len({'quote_request' in x for x in variants.values()}) != 1:
+            raise ValueError('Missing translated enquiry for '+key)
         entry = dict(topic=key,editions=variants)
         if key in discussion:
             entry['discussion'] = discussion[key]
