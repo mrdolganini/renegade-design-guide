@@ -6,9 +6,58 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
-## 30 new field guides
+## 30 buyer questions
 
-Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 34 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
+Start with the decision you need to make. Each answer includes a documented example and a practical check before ordering. [Explore the public discussions behind these questions](QUESTIONS.md).
+
+### Forged wheels · Buying advice
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [How do I compare two forged wheel quotes when both claim the same quality?](library/en/compare-forged-wheel-quotes.md) | [Deutsch](library/de/compare-forged-wheel-quotes.md) | [Русский](library/ru/compare-forged-wheel-quotes.md) |
+| [Do I need three-piece wheels for an unusual size?](library/en/monoblock-or-three-piece.md) | [Deutsch](library/de/monoblock-or-three-piece.md) | [Русский](library/ru/monoblock-or-three-piece.md) |
+| [How can I check whether new wheels will clear my brake calipers before ordering?](library/en/caliper-clearance-before-order.md) | [Deutsch](library/de/caliper-clearance-before-order.md) | [Русский](library/ru/caliper-clearance-before-order.md) |
+| [How do I check a wheel’s load rating for a heavy SUV or electric car?](library/en/wheel-load-rating-for-heavy-cars.md) | [Deutsch](library/de/wheel-load-rating-for-heavy-cars.md) | [Русский](library/ru/wheel-load-rating-for-heavy-cars.md) |
+| [Can I reuse my original tyre pressure sensors on forged wheels?](library/en/reuse-tpms-on-forged-wheels.md) | [Deutsch](library/de/reuse-tpms-on-forged-wheels.md) | [Русский](library/ru/reuse-tpms-on-forged-wheels.md) |
+| [Should a black car have black or silver wheels?](library/en/black-or-silver-wheels.md) | [Deutsch](library/de/black-or-silver-wheels.md) | [Русский](library/ru/black-or-silver-wheels.md) |
+| [How much tyre sidewall do I gain by choosing smaller wheels?](library/en/smaller-rims-sidewall.md) | [Deutsch](library/de/smaller-rims-sidewall.md) | [Русский](library/ru/smaller-rims-sidewall.md) |
+| [Can I order four identical wheels instead of a staggered set?](library/en/square-set-vs-staggered.md) | [Deutsch](library/de/square-set-vs-staggered.md) | [Русский](library/ru/square-set-vs-staggered.md) |
+| [How do I find a reliable forged wheel supplier when buying abroad?](library/en/verify-custom-wheel-supplier.md) | [Deutsch](library/de/verify-custom-wheel-supplier.md) | [Русский](library/ru/verify-custom-wheel-supplier.md) |
+| [Which wheel finish is easiest to live with every day?](library/en/wheel-finish-maintenance.md) | [Deutsch](library/de/wheel-finish-maintenance.md) | [Русский](library/ru/wheel-finish-maintenance.md) |
+
+### Body kits · Buying advice
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [Will a front lip scrape on my driveway at standard ride height?](library/en/front-lip-driveway-clearance.md) | [Deutsch](library/de/front-lip-driveway-clearance.md) | [Русский](library/ru/front-lip-driveway-clearance.md) |
+| [Can I fit a wide body kit without cutting the original arches?](library/en/widebody-without-cutting.md) | [Deutsch](library/de/widebody-without-cutting.md) | [Русский](library/ru/widebody-without-cutting.md) |
+| [Is an ABS body kit worth the extra cost over fibreglass?](library/en/abs-vs-fibreglass-body-kit.md) | [Deutsch](library/de/abs-vs-fibreglass-body-kit.md) | [Русский](library/ru/abs-vs-fibreglass-body-kit.md) |
+| [Can I keep access to the factory tow hitch with a rear diffuser?](library/en/rear-diffuser-tow-hitch-access.md) | [Deutsch](library/de/rear-diffuser-tow-hitch-access.md) | [Русский](library/ru/rear-diffuser-tow-hitch-access.md) |
+| [Can I add a front lip to a leased car without drilling holes?](library/en/no-drill-lip-leased-car.md) | [Deutsch](library/de/no-drill-lip-leased-car.md) | [Русский](library/ru/no-drill-lip-leased-car.md) |
+| [Will side skirts look out of place without a front lip?](library/en/side-skirts-without-a-front-lip.md) | [Deutsch](library/de/side-skirts-without-a-front-lip.md) | [Русский](library/ru/side-skirts-without-a-front-lip.md) |
+| [Will an aftermarket exhaust fit a replacement diffuser?](library/en/diffuser-aftermarket-exhaust.md) | [Deutsch](library/de/diffuser-aftermarket-exhaust.md) | [Русский](library/ru/diffuser-aftermarket-exhaust.md) |
+| [How much should a shop charge to fit and paint a body kit?](library/en/installed-body-kit-cost.md) | [Deutsch](library/de/installed-body-kit-cost.md) | [Русский](library/ru/installed-body-kit-cost.md) |
+| [Will a pre-painted bumper match my car if the paint code is correct?](library/en/paint-code-bumper-match.md) | [Deutsch](library/de/paint-code-bumper-match.md) | [Русский](library/ru/paint-code-bumper-match.md) |
+| [Should I wrap a bumper lip before or after fitting the body kit?](library/en/wrap-before-body-kit.md) | [Deutsch](library/de/wrap-before-body-kit.md) | [Русский](library/ru/wrap-before-body-kit.md) |
+
+### Carbon fibre · Buying advice
+
+| English | Deutsch | Русский |
+| --- | --- | --- |
+| [Forged carbon or woven carbon for exterior trim? How should I choose?](library/en/forged-or-woven-carbon.md) | [Deutsch](library/de/forged-or-woven-carbon.md) | [Русский](library/ru/forged-or-woven-carbon.md) |
+| [Should carbon parts get paint protection film before or after installation?](library/en/ppf-before-or-after-installation.md) | [Deutsch](library/de/ppf-before-or-after-installation.md) | [Русский](library/ru/ppf-before-or-after-installation.md) |
+| [How much weight will a carbon bonnet actually save?](library/en/carbon-hood-weight-comparison.md) | [Deutsch](library/de/carbon-hood-weight-comparison.md) | [Русский](library/ru/carbon-hood-weight-comparison.md) |
+| [Should I paint part of a carbon bonnet or leave the entire weave visible?](library/en/partial-paint-on-carbon.md) | [Deutsch](library/de/partial-paint-on-carbon.md) | [Русский](library/ru/partial-paint-on-carbon.md) |
+| [Are carbon mirror caps replacements or covers that go over the original shell?](library/en/mirror-caps-overlay-or-replacement.md) | [Deutsch](library/de/mirror-caps-overlay-or-replacement.md) | [Русский](library/ru/mirror-caps-overlay-or-replacement.md) |
+| [Can I tell real carbon from a printed pattern in a seller’s photos?](library/en/real-carbon-before-buying.md) | [Deutsch](library/de/real-carbon-before-buying.md) | [Русский](library/ru/real-carbon-before-buying.md) |
+| [Should my spoiler match the body colour or contrast with it?](library/en/spoiler-paint-match-or-contrast.md) | [Deutsch](library/de/spoiler-paint-match-or-contrast.md) | [Русский](library/ru/spoiler-paint-match-or-contrast.md) |
+| [How do I reduce the risk of yellowing when buying exterior carbon parts?](library/en/carbon-yellowing-warranty.md) | [Deutsch](library/de/carbon-yellowing-warranty.md) | [Русский](library/ru/carbon-yellowing-warranty.md) |
+| [Can satin protection film give glossy carbon a matte look?](library/en/satin-film-on-gloss-carbon.md) | [Deutsch](library/de/satin-film-on-gloss-carbon.md) | [Русский](library/ru/satin-film-on-gloss-carbon.md) |
+| [Where should I buy a real carbon spoiler online, and what should the seller confirm?](library/en/buy-carbon-spoiler-online.md) | [Deutsch](library/de/buy-carbon-spoiler-online.md) | [Русский](library/ru/buy-carbon-spoiler-online.md) |
+
+## 30 vehicle case studies
+
+Read about individual builds in three languages. Start with a model below or open the [English](library/en/README.md), [German](library/de/README.md) or [Russian](library/ru/README.md) contents for all 64 topics. Reports describe individual cars. Vehicle specifications must be checked separately.
 
 ### Forged wheels
 

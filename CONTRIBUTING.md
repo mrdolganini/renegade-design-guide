@@ -10,6 +10,8 @@ Give the article path, language, specific claim, corrected wording and a public 
 
 ## Add a topic
 
+For general buyer questions, link a relevant public discussion in [the question register](QUESTIONS.md). Paraphrase the decision without quoting or identifying participants. Use separate evidence for the technical answer.
+
 1. Check all three local product pages. Record the trim, model code and version. If offerings differ by market, describe that explicitly. Keep uncertain fitment, diameters, prices and stock out of the answer.
 2. Write the answer first. Include relevant differences, a practical example and the limits of the evidence. Link each factual comparison to the manufacturer's source. When evidence differs, resolve it before publication.
 3. Use a matching Markdown filename in the English, German and Russian folders under **library**. Follow an existing article's heading, language navigation and review date format. Link to the corresponding local listings and the same underlying project reports. Adapt vocabulary to the market.

@@ -3,7 +3,19 @@ import json
 import re
 from build import ROOT,read
 
-REFERENCES = {'https://www.toraycma.com/products/carbon-fiber/'}
+REFERENCES = {
+    'https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf',
+    'https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf',
+    'https://www.3m.com/3M/en_US/car-personalization-us/support/',
+    'https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre',
+    'https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre',
+    'https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/',
+    'https://www.ppg.com/en-US/refinish/support/standard-operating-procedures/pd-0631-identify-color-formula',
+    'https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-B3DD905E-4642-4B5C-9149-480CA2C4F177.html',
+    'https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed',
+    'https://www.tirerack.com/upgrade-garage/how-do-i-clean-my-wheels',
+    'https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2',
+    'https://www.toraycma.com/products/carbon-fiber/'}
 LANGUAGES = ('en', 'de', 'ru')
 
 def make_index():
@@ -18,6 +30,10 @@ def make_index():
     keys = slugs('en')
     if not keys or any(slugs(lang)!=keys for lang in LANGUAGES):
         raise ValueError('Missing language edition')
+    pairs = re.findall(r'\]\(library/en/([a-z0-9-]+)\.md\).*?\]\((https://[^)]+)\)', read('QUESTIONS.md'))
+    discussion = dict(pairs)
+    if len(discussion) != len(pairs) or not set(discussion) <= keys:
+        raise ValueError('Check discussion links and article paths')
     index = []
     for key in sorted(keys):
         variants = {}
@@ -49,7 +65,10 @@ def make_index():
             variants[lang]=dict(path=path,reviewed=date,title=heading[2:],
                                 answer=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',content.split('\n\n')[0]),
                                 sources=sources)
-        index.append(dict(topic=key,editions=variants))
+        entry = dict(topic=key,editions=variants)
+        if key in discussion:
+            entry['discussion'] = discussion[key]
+        index.append(entry)
     return json.dumps(index,ensure_ascii=False,indent=2)+'\n'
 
 if __name__=='__main__':

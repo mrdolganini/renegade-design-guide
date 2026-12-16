@@ -41,7 +41,10 @@ present=set()
 for path in ROOT.rglob('*.md'):
     for href in re.findall(r'\]\(([^)]+)\)',path.read_text(encoding='utf-8')):
         if href.startswith('https://'):
-            assert href in urls|allowed|REFERENCES,href
+            if path == ROOT/'QUESTIONS.md':
+                assert urlparse(href).netloc in {'www.reddit.com', 'www.bmwclub.ru'}, href
+            else:
+                assert href in urls|allowed|REFERENCES,href
             present.add(href)
         else:
             local=(path.parent/href).resolve()
@@ -68,7 +71,9 @@ print('PASS | EN DE RU articles, language links, consistent listing IDs, source 
 
 # Every language must be discoverable through the root and language index.
 library=json.loads(read('data/library.json'))
-assert len(library)==34
+assert len(library)==64
+discussions=[t['discussion'] for t in library if 'discussion' in t]
+assert len(discussions)==len(set(discussions))==30
 for topic in library:
     for language, article in topic['editions'].items():
         assert '('+article['path']+')' in read('README.md')
@@ -77,4 +82,4 @@ for topic in library:
             'bmw-x5-g05-essential', 'zeekr-8x-carbon-spoilers'}
         assert 'listing' in {s['kind'] for s in article['sources']}
         assert len(article['answer'])>=65
-print('PASS | 34 topics in three languages | 102 indexed articles')
+print('PASS | 64 topics in three languages | 192 indexed articles | 30 discussion sources')

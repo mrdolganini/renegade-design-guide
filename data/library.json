@@ -1,5 +1,146 @@
 [
   {
+    "topic": "abs-vs-fibreglass-body-kit",
+    "editions": {
+      "en": {
+        "path": "library/en/abs-vs-fibreglass-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Is an ABS body kit worth the extra cost over fibreglass?",
+        "answer": "Compare the actual panels and the cost of finishing them. A single kit can combine several materials. Ask the seller to identify the substrate, delivery finish and preparation required for each part before comparing two headline prices.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/abs-vs-fibreglass-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Lohnt sich der Aufpreis für ein ABS-Bodykit gegenüber GFK?",
+        "answer": "Die einzelnen Bauteile und die Kosten bis zur fertigen Oberfläche vergleichen. Ein Satz kann mehrere Materialien enthalten. Für jede Position Grundwerkstoff, Lieferzustand und erforderliche Vorarbeiten erfragen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/abs-vs-fibreglass-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Стоит ли переплачивать за обвес из ABS по сравнению со стеклопластиком?",
+        "answer": "Сравните конкретные детали и затраты на доведение их до готового состояния. В одном обвесе могут сочетаться разные материалы. Запросите основу, состояние поставки и подготовку по каждой позиции.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-by-import-hookup/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarsPH/comments/1ulqada/people_who_have_fiberglass_body_kits_how_is_it/"
+  },
+  {
+    "topic": "black-or-silver-wheels",
+    "editions": {
+      "en": {
+        "path": "library/en/black-or-silver-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Should a black car have black or silver wheels?",
+        "answer": "Choose black if you want the tyre, arch and wheel to read as one dark area. A lighter face makes the spoke pattern easier to see. If both effects appeal to you, try a dark centre with a contrasting machined or painted surface.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-10e797ef50f1",
+            "url": "https://rng-t.com/forged-wheels/rng-m07/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/black-or-silver-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Schwarzes Auto mit schwarzen oder silbernen Felgen?",
+        "answer": "Schwarz lässt Reifen, Radlauf und Felge optisch zusammenrücken. Eine helle Front macht die Speichen besser sichtbar. Wer beides möchte, kann ein dunkles Zentrum mit einer kontrastierenden bearbeiteten oder lackierten Fläche vergleichen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-10e797ef50f1",
+            "url": "https://rng-t.com/de/forged-wheels/rng-m07/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/black-or-silver-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Какие диски выбрать для чёрной машины — чёрные или серебристые?",
+        "answer": "Чёрные диски визуально объединяют шину, арку и колесо в одно тёмное пятно. На светлой поверхности лучше читаются спицы. Промежуточный вариант — тёмный центр и контрастная лицевая поверхность с механической обработкой или окраской.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/black-bmw-xm-body-kit-and-wheels/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-10e797ef50f1",
+            "url": "https://rng-t.ru/forged-wheels/rng-m07/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/automobil/comments/1j5kbn9/all_black_mit_schwarzen_oder_silbernen_felgen/"
+  },
+  {
     "topic": "bmw-g60-paris-five-parts",
     "editions": {
       "en": {
@@ -891,6 +1032,369 @@
     }
   },
   {
+    "topic": "buy-carbon-spoiler-online",
+    "editions": {
+      "en": {
+        "path": "library/en/buy-carbon-spoiler-online.md",
+        "reviewed": "2026-12-16",
+        "title": "Where should I buy a real carbon spoiler online, and what should the seller confirm?",
+        "answer": "Start with a specialist who can identify the exact vehicle variant, construction, mounting interface and return conditions in writing. A marketplace title containing “carbon look” or “dry carbon” is too vague to settle the purchase.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-fcd014b380dc",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-83032c1e701a",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/buy-carbon-spoiler-online.md",
+        "reviewed": "2026-12-16",
+        "title": "Wo kaufe ich online einen echten Carbonspoiler und was sollte der Händler bestätigen?",
+        "answer": "Ein Fachanbieter sollte Fahrzeugvariante, Bauteilaufbau, Befestigung und Rückgabebedingungen schriftlich benennen können. Schlagworte wie „Carbonoptik“ oder „Dry Carbon“ im Angebot lassen wichtige Fragen offen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-fcd014b380dc",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-83032c1e701a",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/buy-carbon-spoiler-online.md",
+        "reviewed": "2026-12-16",
+        "title": "Где заказать настоящий карбоновый спойлер онлайн и что уточнить у продавца?",
+        "answer": "Начните с профильного поставщика, который письменно подтвердит версию автомобиля, конструкцию детали, крепления и условия возврата. Слов «под карбон» или «сухой карбон» в названии объявления для выбора мало.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-fcd014b380dc",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-83032c1e701a",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/introduction-to-out-of-autoclave-prepreg-carbon-fibre"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/hondacivic/comments/1epavd1"
+  },
+  {
+    "topic": "caliper-clearance-before-order",
+    "editions": {
+      "en": {
+        "path": "library/en/caliper-clearance-before-order.md",
+        "reviewed": "2026-12-16",
+        "title": "How can I check whether new wheels will clear my brake calipers before ordering?",
+        "answer": "Ask the supplier to check both the inner barrel and the backs of the spokes against your exact brake package. Two designs with the same diameter, width and offset can have different spoke contours.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/caliper-clearance-before-order.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie prüfe ich vor der Bestellung, ob die Felge am Bremssattel vorbeipasst?",
+        "answer": "Der Anbieter sollte das innere Felgenbett und die Speichenrückseiten für die konkrete Bremsanlage prüfen. Selbst bei gleichem Durchmesser, gleicher Breite und gleicher Einpresstiefe können sich die Speichenkonturen unterscheiden.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/caliper-clearance-before-order.md",
+        "reviewed": "2026-12-16",
+        "title": "Как до заказа узнать, пройдут ли новые диски по тормозным суппортам?",
+        "answer": "Попросите проверить внутреннюю поверхность обода и обратную сторону спиц с учётом конкретной тормозной системы. При одинаковых диаметре, ширине и вылете контуры спиц могут различаться.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Wheels/comments/1fdwbd2"
+  },
+  {
+    "topic": "carbon-hood-weight-comparison",
+    "editions": {
+      "en": {
+        "path": "library/en/carbon-hood-weight-comparison.md",
+        "reviewed": "2026-12-16",
+        "title": "How much weight will a carbon bonnet actually save?",
+        "answer": "Weigh the outgoing and incoming assemblies in the same condition. The useful figure is the mass removed minus the mass installed. Shipping weights and bare panels do not describe the same thing.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/carbon-hood-weight-comparison.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie viel Gewicht spart eine Carbonhaube tatsächlich?",
+        "answer": "Die alte und die neue Baugruppe im gleichen Ausstattungszustand wiegen. Entscheidend ist die ausgebaute Masse abzüglich der eingebauten Masse. Versandgewicht und Gewicht einer nackten Haube sind dafür nicht vergleichbar.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/carbon-hood-weight-comparison.md",
+        "reviewed": "2026-12-16",
+        "title": "Сколько веса реально сэкономит карбоновый капот?",
+        "answer": "Взвесьте старый и новый узлы в одинаковой комплектации. Экономия равна массе снятого узла за вычетом массы установленного. Вес посылки и голой панели для такого сравнения не подходят.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/forged-carbon-m5-in-dubai/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-931a0370f317",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/q50/comments/1dxdqe6"
+  },
+  {
+    "topic": "carbon-yellowing-warranty",
+    "editions": {
+      "en": {
+        "path": "library/en/carbon-yellowing-warranty.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I reduce the risk of yellowing when buying exterior carbon parts?",
+        "answer": "Ask for the exterior coating specification and written coverage for discolouration. The fibre pattern tells you little about the protective coating. Distinguish yellowing, loss of gloss and separation of layers in the supplier’s warranty terms.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-454a272c5ac8",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/carbon-yellowing-warranty.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie lässt sich beim Kauf von Carbonteilen für außen das Risiko einer Vergilbung einschätzen?",
+        "answer": "Die Spezifikation der Außenbeschichtung und die schriftliche Abdeckung von Verfärbungen erfragen. Das Fasermuster verrät wenig über den Oberflächenschutz. In den Garantiebedingungen Vergilbung, Glanzverlust und Ablösung einzelner Schichten unterscheiden.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-454a272c5ac8",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/carbon-yellowing-warranty.md",
+        "reviewed": "2026-12-16",
+        "title": "Как снизить риск пожелтения наружного карбона при покупке?",
+        "answer": "Запросите спецификацию защитного покрытия и письменные условия по изменению цвета. Рисунок волокна мало говорит о защите поверхности. Отдельно проверьте, как в гарантии описаны пожелтение, потеря блеска и расслоение.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-carbon-bmw-xm-kit-for-folientechnik-geier-design-gmbh/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ec3e706c6f79",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-454a272c5ac8",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://media.easycomposites.co.uk/datasheets/FANTOM-CLEAR-CX-GLOSS-TDS-V1_0.pdf"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/AutoDetailing/comments/1qiq7q6/how_to_prevent_cf_clear_failure/"
+  },
+  {
+    "topic": "compare-forged-wheel-quotes",
+    "editions": {
+      "en": {
+        "path": "library/en/compare-forged-wheel-quotes.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I compare two forged wheel quotes when both claim the same quality?",
+        "answer": "Start by matching the wheel dimensions, construction and documented load rating. A price comparison is meaningful only when both suppliers are quoting the same configuration for the same car.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/compare-forged-wheel-quotes.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie vergleiche ich zwei Angebote für Schmiedefelgen mit ähnlichen Qualitätsversprechen?",
+        "answer": "Zuerst Maße, Bauweise und dokumentierte Traglast abgleichen. Ein Preisvergleich ist erst aussagekräftig, wenn beide Anbieter dieselbe Ausführung für dasselbe Fahrzeug kalkulieren.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/compare-forged-wheel-quotes.md",
+        "reviewed": "2026-12-16",
+        "title": "Как сравнить два предложения на кованые диски, если оба продавца обещают одинаковое качество?",
+        "answer": "Сначала сопоставьте размеры, конструкцию и документально подтверждённую нагрузку. Разница в цене имеет смысл, когда оба поставщика рассчитали одно исполнение для одного автомобиля.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Wheels/comments/1beclh6"
+  },
+  {
     "topic": "cybertruck-forged-wheel-evidence",
     "editions": {
       "en": {
@@ -957,6 +1461,231 @@
         ]
       }
     }
+  },
+  {
+    "topic": "diffuser-aftermarket-exhaust",
+    "editions": {
+      "en": {
+        "path": "library/en/diffuser-aftermarket-exhaust.md",
+        "reviewed": "2026-12-16",
+        "title": "Will an aftermarket exhaust fit a replacement diffuser?",
+        "answer": "Check the position and shape of the outlets against the actual diffuser openings. A tip diameter alone cannot locate the outlet. Two exhaust systems with identical tips can position them differently relative to the bumper.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-94996db52cfb",
+            "url": "https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/diffuser-aftermarket-exhaust.md",
+        "reviewed": "2026-12-16",
+        "title": "Passt eine Zubehörabgasanlage in einen neuen Heckdiffusor?",
+        "answer": "Die Lage und Form der Endrohre mit den tatsächlichen Ausschnitten vergleichen. Der Rohrdurchmesser allein definiert die Position nicht. Zwei Anlagen mit denselben Blenden können unterschiedlich weit aus dem Stoßfänger ragen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-94996db52cfb",
+            "url": "https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/diffuser-aftermarket-exhaust.md",
+        "reviewed": "2026-12-16",
+        "title": "Подойдёт ли новый диффузор к уже установленному нестандартному выхлопу?",
+        "answer": "Сверьте форму и положение выходов с проёмами конкретного диффузора. По одному диаметру насадок положение выходов определить нельзя. Две системы с одинаковыми насадками могут по-разному выступать за бампер.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-94996db52cfb",
+            "url": "https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-167/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-ce77947274fc",
+            "url": "https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/q50/comments/1fcs13g"
+  },
+  {
+    "topic": "forged-or-woven-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/forged-or-woven-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Forged carbon or woven carbon for exterior trim? How should I choose?",
+        "answer": "Choose by the pattern you want to repeat across the car. Woven carbon gives a directional pattern. Forged carbon typically shows irregular patches from chopped fibre bundles. The visual choice does not establish which finished part is stronger.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7f3ab0ecaf8f",
+            "url": "https://rng-t.com/accesories/diffusers/carbon-diffuser-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/forged-or-woven-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Forged Carbon oder gewebtes Carbon für außen? Wie entscheide ich mich?",
+        "answer": "Entscheidend ist das Muster, das sich über mehrere Teile ziehen soll. Gewebe hat eine erkennbare Richtung. Forged Carbon zeigt meist unregelmäßige Flächen aus kurzen Faserbündeln. Aus der Optik lässt sich die Festigkeit des fertigen Teils nicht ableiten.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7f3ab0ecaf8f",
+            "url": "https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/forged-or-woven-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Какой карбон выбрать для внешней отделки — кованый или плетёный?",
+        "answer": "Выбирайте рисунок, который хотите повторить на нескольких деталях. У ткани есть направление плетения. Для кованого карбона характерны неравномерные участки из рубленых пучков волокон. По внешнему виду нельзя определить прочность готовой детали.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/chief-keef-x-renegade-design-a-personal-bmw-m5-g90-forged-carbon-project-in-los-angeles/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7f3ab0ecaf8f",
+            "url": "https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-bmw-m5-g90/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.easycomposites.co.uk/learning/mechanical-properties-of-forged-carbon-fibre"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Supra/comments/19cfglo/how_do_yall_feel_about_forged_carbon_fiber_and/"
+  },
+  {
+    "topic": "front-lip-driveway-clearance",
+    "editions": {
+      "en": {
+        "path": "library/en/front-lip-driveway-clearance.md",
+        "reviewed": "2026-12-16",
+        "title": "Will a front lip scrape on my driveway at standard ride height?",
+        "answer": "The relevant dimensions are the height of the lowest edge and its distance ahead of the front wheels. A lip can move the leading edge forward as well as down. A standard suspension therefore does not answer the question.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-cb3bd39b85fa",
+            "url": "https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/front-lip-driveway-clearance.md",
+        "reviewed": "2026-12-16",
+        "title": "Setzt eine Frontlippe bei Serienfahrwerk an meiner Einfahrt auf?",
+        "answer": "Entscheidend sind die Höhe der tiefsten Kante und ihr Abstand vor den Vorderrädern. Eine Lippe kann die Vorderkante zugleich nach vorn und nach unten versetzen. Die Serienhöhe allein reicht zur Beurteilung nicht aus.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-cb3bd39b85fa",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/front-lip-driveway-clearance.md",
+        "reviewed": "2026-12-16",
+        "title": "Будет ли передняя губа задевать въезд в гараж на штатной подвеске?",
+        "answer": "Важны высота нижней кромки и её расстояние от передних колёс. Губа может выступать и вперёд, и вниз. Поэтому одной информации о штатной подвеске недостаточно.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-cb3bd39b85fa",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/civic/comments/1so08wj/those_with_front_lipsside_skirts/"
   },
   {
     "topic": "g63-essential-roof-arches",
@@ -1444,6 +2173,63 @@
     }
   },
   {
+    "topic": "installed-body-kit-cost",
+    "editions": {
+      "en": {
+        "path": "library/en/installed-body-kit-cost.md",
+        "reviewed": "2026-12-16",
+        "title": "How much should a shop charge to fit and paint a body kit?",
+        "answer": "A useful comparison starts with labour hours and a defined paint area. A price to finish loose panels and a price to respray the entire vehicle cover different work. Both can arrive under the same heading on an estimate.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/installed-body-kit-cost.md",
+        "reviewed": "2026-12-16",
+        "title": "Was darf die Montage und Lackierung eines Bodykits kosten?",
+        "answer": "Für einen brauchbaren Vergleich braucht man Arbeitsstunden und eine definierte Lackierfläche. Die Lackierung loser Anbauteile und die Komplettlackierung eines Autos können im Angebot unter derselben Überschrift stehen, obwohl der Aufwand stark abweicht.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/installed-body-kit-cost.md",
+        "reviewed": "2026-12-16",
+        "title": "Сколько должна стоить установка и покраска обвеса?",
+        "answer": "Для сравнения нужны трудочасы и согласованная площадь окраски. Под одной строкой в смете могут подразумевать окраску снятых деталей или полный перекрас автомобиля. Объём этих работ сильно отличается.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-de9fce2f593e",
+            "url": "https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-trackhawk-kit-for-road-show-international/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Autobody/comments/1glptaa"
+  },
+  {
     "topic": "jeep-wk2-trackhawk-bumper",
     "editions": {
       "en": {
@@ -1763,6 +2549,426 @@
     }
   },
   {
+    "topic": "mirror-caps-overlay-or-replacement",
+    "editions": {
+      "en": {
+        "path": "library/en/mirror-caps-overlay-or-replacement.md",
+        "reviewed": "2026-12-16",
+        "title": "Are carbon mirror caps replacements or covers that go over the original shell?",
+        "answer": "Both constructions exist. Ask whether the original painted cap stays on the mirror. An overlay sits above the existing shell. A replacement takes its place. Retailers sometimes use “cap” and “cover” for both.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-21c14dc4d853",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/mirror-caps-overlay-or-replacement.md",
+        "reviewed": "2026-12-16",
+        "title": "Ersetzen Carbon-Spiegelkappen die Originalteile oder werden sie darübergesetzt?",
+        "answer": "Beide Ausführungen gibt es. Die erste Frage lautet, ob die lackierte Originalkappe am Spiegel bleibt. Ein Aufsatz sitzt darüber, eine Ersatzkappe nimmt ihren Platz ein. Im Handel werden die Begriffe oft unterschiedlich verwendet.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-21c14dc4d853",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/mirror-caps-overlay-or-replacement.md",
+        "reviewed": "2026-12-16",
+        "title": "Карбоновые накладки зеркал ставят поверх штатной крышки или вместо неё?",
+        "answer": "Встречаются оба варианта. Спросите, останется ли на зеркале окрашенная заводская крышка. Накладка устанавливается поверх неё, сменная крышка занимает её место. В магазинах оба изделия могут называться одинаково.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/combined-body-kit-for-bmw-x5m-lci-in-chicago/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-21c14dc4d853",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/BMWI4/comments/1m63axr"
+  },
+  {
+    "topic": "monoblock-or-three-piece",
+    "editions": {
+      "en": {
+        "path": "library/en/monoblock-or-three-piece.md",
+        "reviewed": "2026-12-16",
+        "title": "Do I need three-piece wheels for an unusual size?",
+        "answer": "A custom size alone does not determine the construction. Ask whether a one-piece wheel can meet the dimensions and face profile you want. If a supplier proposes a multi-piece design, find out how many pieces it uses and why.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/monoblock-or-three-piece.md",
+        "reviewed": "2026-12-16",
+        "title": "Brauche ich für ein Sondermaß dreiteilige Felgen?",
+        "answer": "Ein Sondermaß legt die Bauweise noch nicht fest. Zunächst klären, ob eine einteilige Felge die gewünschten Maße und das Speichenprofil ermöglicht. Bei einer mehrteiligen Alternative nach der Anzahl der Teile und dem konkreten Vorteil fragen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/monoblock-or-three-piece.md",
+        "reviewed": "2026-12-16",
+        "title": "Нужны ли трёхсоставные диски для нестандартного размера?",
+        "answer": "Индивидуальный размер сам по себе не определяет конструкцию. Сначала узнайте, можно ли получить нужные размеры и профиль спиц в моноблоке. Для составного варианта уточните число частей и причину такого выбора.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Wheels/comments/1uqf3xg/school_me_on_three_piece_wheels/"
+  },
+  {
+    "topic": "no-drill-lip-leased-car",
+    "editions": {
+      "en": {
+        "path": "library/en/no-drill-lip-leased-car.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I add a front lip to a leased car without drilling holes?",
+        "answer": "Look for a part that explicitly uses existing mounting points on your bumper variant. Then check removal requirements and the terms of your lease. A no-drill description cannot guarantee an acceptable return condition.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-4395453ded35",
+            "url": "https://rng-t.com/accesories/splitters/carbon-front-splitter-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/no-drill-lip-leased-car.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich an einem Leasingauto eine Frontlippe ohne Bohren montieren lassen?",
+        "answer": "Für die genaue Stoßfängervariante nach einem Teil mit vorhandenen Befestigungspunkten suchen. Danach die Demontage und die Leasingbedingungen klären. Die Angabe „ohne Bohren“ garantiert keinen bestimmten Rückgabezustand.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-4395453ded35",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-front-splitter-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/no-drill-lip-leased-car.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли поставить переднюю губу на лизинговую машину без сверления?",
+        "answer": "Ищите деталь, для которой прямо указано использование штатных точек крепления на вашей версии бампера. Затем проверьте условия демонтажа и возврата машины. Отсутствие отверстий само по себе не гарантирует приёмку автомобиля.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-4395453ded35",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-front-splitter-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-for-giken-seikoh/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/KiaK5/comments/1v1z49a/looking_for_front_lip_for_2025_gtline/"
+  },
+  {
+    "topic": "paint-code-bumper-match",
+    "editions": {
+      "en": {
+        "path": "library/en/paint-code-bumper-match.md",
+        "reviewed": "2026-12-16",
+        "title": "Will a pre-painted bumper match my car if the paint code is correct?",
+        "answer": "The code identifies a starting formula. Before approving a match, compare a sample with the adjacent panels on your own vehicle. Variants of a colour can require a closer comparison than the name suggests.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.ppg.com/en-US/refinish/support/standard-operating-procedures/pd-0631-identify-color-formula"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/paint-code-bumper-match.md",
+        "reviewed": "2026-12-16",
+        "title": "Passt ein vorlackierter Stoßfänger bei richtigem Farbcode zum Auto?",
+        "answer": "Der Farbcode liefert eine Ausgangsformel. Für die Freigabe sollte ein Muster mit den angrenzenden Flächen am eigenen Fahrzeug verglichen werden. Unter derselben Farbbezeichnung können Varianten vorkommen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.ppg.com/en-US/refinish/support/standard-operating-procedures/pd-0631-identify-color-formula"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/paint-code-bumper-match.md",
+        "reviewed": "2026-12-16",
+        "title": "Совпадёт ли цвет заранее окрашенного бампера с кузовом, если код краски правильный?",
+        "answer": "Код даёт исходную формулу. Для согласования цвета сравните образец с соседними панелями своего автомобиля. У одного цвета могут быть разные варианты оттенка.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/toyota-land-cruiser-300-widebody-style-kit-and-custom-23-forged-wheels/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.ppg.com/en-US/refinish/support/standard-operating-procedures/pd-0631-identify-color-formula"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Volvo/comments/1pf6fyo/will_volvo_prepainted_rear_bumper_replacement_be/"
+  },
+  {
+    "topic": "partial-paint-on-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/partial-paint-on-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Should I paint part of a carbon bonnet or leave the entire weave visible?",
+        "answer": "Decide which body lines should continue across the bonnet. A body-colour centre can visually reconnect the wings. A visible carbon centre can echo a dark roof. Ask for both options on the same photograph before deciding.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.com/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/partial-paint-on-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Carbonhaube teilweise lackieren oder das ganze Gewebe sichtbar lassen?",
+        "answer": "Entscheiden Sie, welche Linien über die Haube weiterlaufen sollen. Eine Mitte in Wagenfarbe kann die Kotflügel optisch verbinden. Eine sichtbare Carbonmitte kann ein dunkles Dach aufgreifen. Beide Varianten auf demselben Foto vergleichen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/partial-paint-on-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Покрасить карбоновый капот частично или оставить весь рисунок открытым?",
+        "answer": "Решите, какие линии кузова должны продолжаться по капоту. Центр в цвет кузова визуально связывает крылья. Открытая карбоновая середина может перекликаться с тёмной крышей. Сравните оба варианта на одной фотографии.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-eca60dd67514",
+            "url": "https://rng-t.ru/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/1st-in-the-world-ferrari-purosangue-with-carbon-kit-by-rng-design/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/370z/comments/18qcxdi"
+  },
+  {
+    "topic": "ppf-before-or-after-installation",
+    "editions": {
+      "en": {
+        "path": "library/en/ppf-before-or-after-installation.md",
+        "reviewed": "2026-12-16",
+        "title": "Should carbon parts get paint protection film before or after installation?",
+        "answer": "Plan the film coverage after a trial fit. Loose pieces may give the installer better access to edges. The assembled car reveals which edges actually remain visible and which areas must be left free for mounting.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/ppf-before-or-after-installation.md",
+        "reviewed": "2026-12-16",
+        "title": "Steinschlagschutzfolie auf Carbonteilen vor oder nach dem Einbau?",
+        "answer": "Die Folienabdeckung nach einer Probemontage planen. Am losen Bauteil sind Kanten oft besser zugänglich. Am Fahrzeug sieht man, welche Kanten sichtbar bleiben und welche Flächen für die Befestigung frei sein müssen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/ppf-before-or-after-installation.md",
+        "reviewed": "2026-12-16",
+        "title": "Когда оклеивать карбон защитной плёнкой — до установки или после?",
+        "answer": "Планируйте оклейку после примерки. На снятой детали проще добраться до некоторых кромок. В сборе видно, какие края останутся открытыми и какие зоны нужно оставить под крепления.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-emerald-bmw-x5m-lci-in-latvia/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-68470bd76751",
+            "url": "https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-185683ea5adf",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarWraps/comments/1u3srrb/new_carbon_pieces_ppf_on_or_off_the_car/"
+  },
+  {
     "topic": "purosangue-carbon-hood-inserts",
     "editions": {
       "en": {
@@ -1885,6 +3091,189 @@
         ]
       }
     }
+  },
+  {
+    "topic": "real-carbon-before-buying",
+    "editions": {
+      "en": {
+        "path": "library/en/real-carbon-before-buying.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I tell real carbon from a printed pattern in a seller’s photos?",
+        "answer": "A photograph can reveal inconsistencies, but it cannot prove the full construction. Separate three questions. Is there real carbon on the surface? What supports it? How is the finished part made?",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.com/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/real-carbon-before-buying.md",
+        "reviewed": "2026-12-16",
+        "title": "Erkenne ich echtes Carbon auf den Produktfotos eines Verkäufers?",
+        "answer": "Fotos können Unstimmigkeiten zeigen. Für den vollständigen Aufbau braucht man weitere Angaben. Enthält die Sichtseite echte Carbonfasern? Welches Material trägt sie? Wie wird das fertige Teil hergestellt?",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/real-carbon-before-buying.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли отличить настоящий карбон от имитации по фотографиям продавца?",
+        "answer": "Снимки помогают заметить несоответствия, но не раскрывают всю конструкцию. Задайте три вопроса. Есть ли настоящее углеволокно на лицевой поверхности? Что находится под ним? Как изготовлена деталь?",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-gle-v167-full-6k-carbon-kit-de-chrome-and-forged-wheels-with-custom-initials/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f26bf847537d",
+            "url": "https://rng-t.ru/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarbonFiber/comments/1krm12i/is_this_carbon_fiber_real_or_fake/"
+  },
+  {
+    "topic": "rear-diffuser-tow-hitch-access",
+    "editions": {
+      "en": {
+        "path": "library/en/rear-diffuser-tow-hitch-access.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I keep access to the factory tow hitch with a rear diffuser?",
+        "answer": "Yes, if the specific diffuser and hitch arrangement provide the necessary access. A small opening for a recovery eye and access to a towing receiver are different requirements. Identify which one you need.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/rear-diffuser-tow-hitch-access.md",
+        "reviewed": "2026-12-16",
+        "title": "Bleibt die serienmäßige Anhängerkupplung mit einem Heckdiffusor zugänglich?",
+        "answer": "Ja, wenn der konkrete Diffusor zur vorhandenen Kupplung passt und den Zugang ermöglicht. Eine kleine Öffnung für die Abschleppöse erfüllt einen anderen Zweck als der Zugang zur Anhängerkupplung.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/rear-diffuser-tow-hitch-access.md",
+        "reviewed": "2026-12-16",
+        "title": "Останется ли доступ к штатному фаркопу после установки диффузора?",
+        "answer": "Да, если конструкция конкретного диффузора совместима с фаркопом и оставляет нужный доступ. Небольшое отверстие под буксировочную проушину и проём под сцепное устройство выполняют разные задачи.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Audi/comments/1kgh608/need_help_finding_a_diffuser_for_oem_tow_hitch/"
+  },
+  {
+    "topic": "reuse-tpms-on-forged-wheels",
+    "editions": {
+      "en": {
+        "path": "library/en/reuse-tpms-on-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I reuse my original tyre pressure sensors on forged wheels?",
+        "answer": "Possibly. The tyre shop needs to verify the sensor type, the valve interface on the new wheel and compatibility with your car. A quoted set of four wheels may exclude sensors and the work to transfer them.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-B3DD905E-4642-4B5C-9149-480CA2C4F177.html"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/reuse-tpms-on-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich meine Reifendrucksensoren für neue Schmiedefelgen weiterverwenden?",
+        "answer": "Das hängt von Sensor, Ventilaufnahme der neuen Felge und Fahrzeug ab. Der Reifenbetrieb sollte alle drei prüfen. Ein Preis für vier Felgen kann die Sensoren und den Umbau offenlassen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-B3DD905E-4642-4B5C-9149-480CA2C4F177.html"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/reuse-tpms-on-forged-wheels.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли переставить штатные датчики давления на кованые диски?",
+        "answer": "Иногда можно. Шинному центру нужно проверить тип датчика, посадочное место вентиля на новом диске и совместимость с автомобилем. Цена четырёх дисков может не включать датчики и работу по переносу.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-df289554f21c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-B3DD905E-4642-4B5C-9149-480CA2C4F177.html"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/TeslaModelY/comments/1ojl6nq"
   },
   {
     "topic": "s63-w223-carbon-painted-spoiler",
@@ -2014,6 +3403,213 @@
     }
   },
   {
+    "topic": "satin-film-on-gloss-carbon",
+    "editions": {
+      "en": {
+        "path": "library/en/satin-film-on-gloss-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Can satin protection film give glossy carbon a matte look?",
+        "answer": "A matte or satin film can change the sheen of a glossy surface. The original pattern remains underneath. A film sample over the actual carbon is the most useful preview of how the reflections and pattern contrast will change.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.com/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/satin-film-on-gloss-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann eine matte Schutzfolie glänzendes Carbon seidenmatt wirken lassen?",
+        "answer": "Eine matte oder satinierte Folie kann den Glanzgrad verändern. Das ursprüngliche Muster bleibt darunter erhalten. Ein Folienmuster auf dem konkreten Carbon zeigt am besten, wie sich Reflexionen und Kontrast verändern.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.com/de/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/satin-film-on-gloss-carbon.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли получить матовый эффект на глянцевом карбоне с помощью защитной плёнки?",
+        "answer": "Матовая или сатиновая плёнка может изменить блеск поверхности. Исходный рисунок останется под ней. Пробная оклейка образца именно вашего карбона лучше всего покажет, как изменятся отражения и контраст рисунка.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/mercedes-benz-g63-w463-matte-forged-carbon-23-forged-wheels-and-a-fully-reupholstered-interior/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-89d3e185c211",
+            "url": "https://rng-t.ru/accesories/other/carbon-grille-trim-for-mercedes-benz-g-class-w463/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.3m.com/3M/en_US/car-personalization-us/support/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarWraps/comments/1xhmswi/carbon_fiber_spoiler_wrapped_in_stealth_ppf/"
+  },
+  {
+    "topic": "side-skirts-without-a-front-lip",
+    "editions": {
+      "en": {
+        "path": "library/en/side-skirts-without-a-front-lip.md",
+        "reviewed": "2026-12-16",
+        "title": "Will side skirts look out of place without a front lip?",
+        "answer": "They can work on their own if the front of the skirt meets the existing bumper line visually. The key view is a level side photograph, where a sudden step down behind the front wheel becomes obvious.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/side-skirts-without-a-front-lip.md",
+        "reviewed": "2026-12-16",
+        "title": "Wirken Seitenschweller ohne Frontlippe unvollständig?",
+        "answer": "Seitenschweller können allein funktionieren, wenn ihr vorderes Ende optisch zur vorhandenen Stoßfängerkante passt. Auf einer geraden Seitenaufnahme fällt ein großer Höhensprung hinter dem Vorderrad besonders auf.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.com/de/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/side-skirts-without-a-front-lip.md",
+        "reviewed": "2026-12-16",
+        "title": "Будут ли пороги смотреться без передней губы?",
+        "answer": "Пороги могут хорошо смотреться отдельно, если их передняя часть визуально продолжает линию штатного бампера. На ровном снимке сбоку особенно заметен резкий перепад высоты за передним колесом.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/green-bmw-xm-with-gloss-black-kit-in-netherlands/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/non-wide-body-kit-3/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-b51a2d097596",
+            "url": "https://rng-t.ru/body_kit/bmw/bmw-xm/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/F30/comments/1ya8701/would_removing_the_front_lip_look_stupid_with/"
+  },
+  {
+    "topic": "smaller-rims-sidewall",
+    "editions": {
+      "en": {
+        "path": "library/en/smaller-rims-sidewall.md",
+        "reviewed": "2026-12-16",
+        "title": "How much tyre sidewall do I gain by choosing smaller wheels?",
+        "answer": "Compare the complete tyre markings. Nominal sidewall height in millimetres equals the section width times the aspect ratio divided by 100. A change in wheel diameter alone does not give that answer.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/smaller-rims-sidewall.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie viel Reifenflanke gewinne ich mit kleineren Felgen?",
+        "answer": "Die vollständige Reifenbezeichnung vergleichen. Die nominelle Flankenhöhe in Millimetern ergibt sich aus der Reifenbreite mal Querschnittsverhältnis geteilt durch 100. Der Felgendurchmesser allein reicht dafür nicht aus.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/smaller-rims-sidewall.md",
+        "reviewed": "2026-12-16",
+        "title": "Насколько выше станет профиль шины при переходе на меньшие диски?",
+        "answer": "Сопоставьте полную маркировку шин. Номинальная высота боковины в миллиметрах равна ширине шины, умноженной на показатель профиля и делённой на 100. Одного диаметра диска для расчёта недостаточно.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-2a1137ad12f8",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarsIndia/comments/1oxwti4"
+  },
+  {
     "topic": "spectre-carbon-spoiler-positions",
     "editions": {
       "en": {
@@ -2098,6 +3694,150 @@
         ]
       }
     }
+  },
+  {
+    "topic": "spoiler-paint-match-or-contrast",
+    "editions": {
+      "en": {
+        "path": "library/en/spoiler-paint-match-or-contrast.md",
+        "reviewed": "2026-12-16",
+        "title": "Should my spoiler match the body colour or contrast with it?",
+        "answer": "Choose the outline you want the eye to follow. A body-colour spoiler can extend the silhouette. A dark or exposed carbon edge can visually connect the rear glass and other black trim. The position of the spoiler changes the effect.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.com/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.com/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/spoiler-paint-match-or-contrast.md",
+        "reviewed": "2026-12-16",
+        "title": "Spoiler in Wagenfarbe oder als Kontrast bestellen?",
+        "answer": "Entscheiden Sie, welcher Linie das Auge folgen soll. Ein Spoiler in Wagenfarbe verlängert optisch die Karosserie. Eine dunkle Kante oder Sichtcarbon kann Heckscheibe und schwarze Zierteile verbinden. Die Position beeinflusst die Wirkung.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.com/de/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/spoiler-paint-match-or-contrast.md",
+        "reviewed": "2026-12-16",
+        "title": "Красить спойлер в цвет кузова или сделать контрастным?",
+        "answer": "Выберите линию, которую хотите подчеркнуть. Спойлер в цвет кузова визуально продолжает силуэт. Тёмная кромка или открытый карбон могут связать заднее стекло и чёрную отделку. Эффект зависит от места установки.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-kit-for-mercedes-benz-s63-e-in-south-africa/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-7e82ec108de2",
+            "url": "https://rng-t.ru/accesories/spoilers/spoiler-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-499c0a2d3fa2",
+            "url": "https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/askcarguys/comments/f6mkb9"
+  },
+  {
+    "topic": "square-set-vs-staggered",
+    "editions": {
+      "en": {
+        "path": "library/en/square-set-vs-staggered.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I order four identical wheels instead of a staggered set?",
+        "answer": "Only if the complete combination is approved for both axles on your vehicle. Equal tyre labels, equal rim widths and interchangeable wheel assemblies are three different claims. Check each separately.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-3c401e33d2ca",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/square-set-vs-staggered.md",
+        "reviewed": "2026-12-16",
+        "title": "Kann ich vier gleiche Felgen statt unterschiedlicher Breiten bestellen?",
+        "answer": "Nur wenn die gesamte Kombination für beide Achsen des konkreten Fahrzeugs zugelassen ist. Gleiche Reifenbezeichnungen, gleiche Felgenbreiten und untereinander tauschbare Kompletträder sind drei getrennte Fragen.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-3c401e33d2ca",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/square-set-vs-staggered.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли заказать четыре одинаковых диска вместо разноширокого комплекта?",
+        "answer": "Только если вся комбинация разрешена на обеих осях вашего автомобиля. Одинаковая маркировка шин, одинаковая ширина обода и возможность переставлять колёса в сборе — три разных вопроса.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-3c401e33d2ca",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5-lci/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-f5c3b286b853",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-x5m-f95/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/gloss-black-kit-for-bmw-x5-lci-in-poland/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.bmwclub.ru/threads/vybor-diskov-obschaja-tema.1367458/page-4"
   },
   {
     "topic": "tesla-cybertruck-wide-body",
@@ -2226,6 +3966,351 @@
         ]
       }
     }
+  },
+  {
+    "topic": "verify-custom-wheel-supplier",
+    "editions": {
+      "en": {
+        "path": "library/en/verify-custom-wheel-supplier.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I find a reliable forged wheel supplier when buying abroad?",
+        "answer": "Shortlist suppliers who will identify the manufacturer, specify the production method and document the exact set before taking an order. Ask who is responsible for a replacement wheel in your country.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-d9b2dc569f9c",
+            "url": "https://rng-t.com/forged-wheels/rng-c01/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/verify-custom-wheel-supplier.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie finde ich beim Kauf im Ausland einen zuverlässigen Anbieter für Schmiedefelgen?",
+        "answer": "Auf die Auswahlliste gehören Anbieter, die Hersteller, Fertigungsverfahren und konkrete Ausführung vor der Bestellung dokumentieren. Klären Sie, wer im eigenen Land eine einzelne Ersatzfelge beschaffen kann.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-d9b2dc569f9c",
+            "url": "https://rng-t.com/de/forged-wheels/rng-c01/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/verify-custom-wheel-supplier.md",
+        "reviewed": "2026-12-16",
+        "title": "Как выбрать надёжного поставщика кованых дисков при заказе из другой страны?",
+        "answer": "Отберите поставщиков, которые до заказа назовут изготовителя, укажут технологию производства и подтвердят спецификацию конкретного комплекта. Узнайте, кто сможет поставить один диск на замену в вашей стране.",
+        "sources": [
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-d9b2dc569f9c",
+            "url": "https://rng-t.ru/forged-wheels/rng-c01/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1smv4ce/struggling_to_find_good_19_wheels_in_dubaisharjah/"
+  },
+  {
+    "topic": "wheel-finish-maintenance",
+    "editions": {
+      "en": {
+        "path": "library/en/wheel-finish-maintenance.md",
+        "reviewed": "2026-12-16",
+        "title": "Which wheel finish is easiest to live with every day?",
+        "answer": "Compare the exposed coating and the care instructions as well as the colour. “Brushed” describes a surface texture. A satin or gloss label describes sheen. Neither word by itself tells you what covers the surface or how a local shop could restore it.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-do-i-clean-my-wheels"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/wheel-finish-maintenance.md",
+        "reviewed": "2026-12-16",
+        "title": "Welche Felgenoberfläche ist im Alltag am pflegeleichtesten?",
+        "answer": "Neben dem Farbton zählen die oberste Beschichtung und die Pflegehinweise. „Gebürstet“ beschreibt eine Struktur, „seidenmatt“ oder „glänzend“ den Glanzgrad. Daraus geht noch nicht hervor, welcher Schutz auf der Oberfläche liegt und wie ein Betrieb sie wiederherstellen kann.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-do-i-clean-my-wheels"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/wheel-finish-maintenance.md",
+        "reviewed": "2026-12-16",
+        "title": "Какую отделку дисков проще содержать в порядке каждый день?",
+        "answer": "Сравнивайте наружное покрытие и правила ухода вместе с цветом. Браширование описывает фактуру поверхности. Сатиновый или глянцевый финиш характеризует блеск. Этих слов недостаточно, чтобы понять, чем защищена поверхность и как её восстановить.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-626e10c2b0d3",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/how-do-i-clean-my-wheels"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Wheels/comments/1iscaav"
+  },
+  {
+    "topic": "wheel-load-rating-for-heavy-cars",
+    "editions": {
+      "en": {
+        "path": "library/en/wheel-load-rating-for-heavy-cars.md",
+        "reviewed": "2026-12-16",
+        "title": "How do I check a wheel’s load rating for a heavy SUV or electric car?",
+        "answer": "Get the rating for the exact wheel size and configuration. A tyre load index describes a tyre. It cannot establish the rating of the wheel beneath it. Have the supplier compare the wheel documentation with the vehicle’s permitted axle loads.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/wheel-load-rating-for-heavy-cars.md",
+        "reviewed": "2026-12-16",
+        "title": "Wie prüfe ich die Felgentraglast bei einem schweren SUV oder Elektroauto?",
+        "answer": "Die Traglast für das genaue Felgenmaß und die angebotene Ausführung anfordern. Der Lastindex des Reifens gilt für den Reifen. Für die Felge braucht man einen eigenen Nachweis und den Abgleich mit den zulässigen Achslasten.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.com/de/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/wheel-load-rating-for-heavy-cars.md",
+        "reviewed": "2026-12-16",
+        "title": "Как проверить допустимую нагрузку на диск для тяжёлого внедорожника или электромобиля?",
+        "answer": "Запросите нагрузку именно для предлагаемого размера и исполнения диска. Индекс нагрузки на шине относится к шине. Для диска нужен отдельный документ и сверка с разрешёнными нагрузками на оси автомобиля.",
+        "sources": [
+          {
+            "kind": "listing",
+            "id": "rd-db721d27f96c",
+            "url": "https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/"
+          },
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://www.tirerack.com/upgrade-garage/why-shop-for-wheels-by-first-selecting-a-vehicle-2"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Wheels/comments/xa2qg0/stock_rim_load_rating/"
+  },
+  {
+    "topic": "widebody-without-cutting",
+    "editions": {
+      "en": {
+        "path": "library/en/widebody-without-cutting.md",
+        "reviewed": "2026-12-16",
+        "title": "Can I fit a wide body kit without cutting the original arches?",
+        "answer": "Some kits have documented installations without trimming. Establish whether the work changes the original metal, plastic liners or mounting points. A supplier promising no drilling has answered only one of those questions.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/widebody-without-cutting.md",
+        "reviewed": "2026-12-16",
+        "title": "Geht ein Breitbau ohne Ausschneiden der originalen Radläufe?",
+        "answer": "Für einige Kits ist ein Einbau ohne Zuschnitt dokumentiert. Entscheidend ist, ob Blech, Kunststoffverkleidungen oder Befestigungspunkte verändert werden. Die Angabe „ohne Bohren“ beantwortet nur einen Teil dieser Fragen.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/widebody-without-cutting.md",
+        "reviewed": "2026-12-16",
+        "title": "Можно ли установить широкий обвес без подрезки штатных арок?",
+        "answer": "Для некоторых комплектов есть проекты с установкой без подрезки. Отдельно выясните, меняются ли металл кузова, пластиковые подкрылки и штатные крепления. Формулировка «без сверления» отвечает лишь на часть вопроса.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-45ca4c363466",
+            "url": "https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/Dodge/comments/1m5bd1s/widebody_kit_w_out_cutting_fenders/"
+  },
+  {
+    "topic": "wrap-before-body-kit",
+    "editions": {
+      "en": {
+        "path": "library/en/wrap-before-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Should I wrap a bumper lip before or after fitting the body kit?",
+        "answer": "Agree the fit and the film boundaries first. A separate colour on the lip may favour wrapping the loose part after a trial fit. A graphic crossing the bumper joint needs alignment on the car before the installer decides where to divide the film.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf"
+          }
+        ]
+      },
+      "de": {
+        "path": "library/de/wrap-before-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Frontlippe vor oder nach der Montage des Bodykits folieren?",
+        "answer": "Zuerst Passform und Foliengrenzen festlegen. Bei einer eigenen Farbe kann die Lippe nach der Probemontage separat foliert werden. Bei einem über die Fuge laufenden Motiv muss der Verlauf vorher am Fahrzeug abgestimmt werden.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf"
+          }
+        ]
+      },
+      "ru": {
+        "path": "library/ru/wrap-before-body-kit.md",
+        "reviewed": "2026-12-16",
+        "title": "Оклеивать губу бампера до или после установки обвеса?",
+        "answer": "Сначала согласуйте посадку детали и границы плёнки. Если губа будет другого цвета, её можно оклеить отдельно после примерки. Если рисунок переходит через стык бампера, сначала выровняйте его на машине и определите место разделения плёнки.",
+        "sources": [
+          {
+            "kind": "project",
+            "url": "https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/"
+          },
+          {
+            "kind": "listing",
+            "id": "rd-5211029ef5bf",
+            "url": "https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/"
+          },
+          {
+            "kind": "reference",
+            "url": "https://multimedia.3m.com/mws/media/2398176O/3m-protection-wrap-film-installation-guide-rev-a.pdf"
+          }
+        ]
+      }
+    },
+    "discussion": "https://www.reddit.com/r/CarWraps/comments/1t5qd4i/wrap_bumper_lip_before_or_after_install/"
   },
   {
     "topic": "zeekr-8x-carbon-spoilers",

@@ -2,7 +2,50 @@
 
 [Renegade Design](../../README.md) · English · [Deutsch](../de/README.md) · [Русский](../ru/README.md) · 2026-12-16
 
-The 34 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+The 64 guides link to manufacturer listings and original project reports. Each example describes one vehicle. Confirm the final specification with the manufacturer.
+
+## 30 buyer questions
+
+[Discussion sources](../../QUESTIONS.md)
+
+### Forged wheels
+
+- [How do I compare two forged wheel quotes when both claim the same quality?](compare-forged-wheel-quotes.md)
+- [Do I need three-piece wheels for an unusual size?](monoblock-or-three-piece.md)
+- [How can I check whether new wheels will clear my brake calipers before ordering?](caliper-clearance-before-order.md)
+- [How do I check a wheel’s load rating for a heavy SUV or electric car?](wheel-load-rating-for-heavy-cars.md)
+- [Can I reuse my original tyre pressure sensors on forged wheels?](reuse-tpms-on-forged-wheels.md)
+- [Should a black car have black or silver wheels?](black-or-silver-wheels.md)
+- [How much tyre sidewall do I gain by choosing smaller wheels?](smaller-rims-sidewall.md)
+- [Can I order four identical wheels instead of a staggered set?](square-set-vs-staggered.md)
+- [How do I find a reliable forged wheel supplier when buying abroad?](verify-custom-wheel-supplier.md)
+- [Which wheel finish is easiest to live with every day?](wheel-finish-maintenance.md)
+
+### Body kits
+
+- [Will a front lip scrape on my driveway at standard ride height?](front-lip-driveway-clearance.md)
+- [Can I fit a wide body kit without cutting the original arches?](widebody-without-cutting.md)
+- [Is an ABS body kit worth the extra cost over fibreglass?](abs-vs-fibreglass-body-kit.md)
+- [Can I keep access to the factory tow hitch with a rear diffuser?](rear-diffuser-tow-hitch-access.md)
+- [Can I add a front lip to a leased car without drilling holes?](no-drill-lip-leased-car.md)
+- [Will side skirts look out of place without a front lip?](side-skirts-without-a-front-lip.md)
+- [Will an aftermarket exhaust fit a replacement diffuser?](diffuser-aftermarket-exhaust.md)
+- [How much should a shop charge to fit and paint a body kit?](installed-body-kit-cost.md)
+- [Will a pre-painted bumper match my car if the paint code is correct?](paint-code-bumper-match.md)
+- [Should I wrap a bumper lip before or after fitting the body kit?](wrap-before-body-kit.md)
+
+### Carbon fibre
+
+- [Forged carbon or woven carbon for exterior trim? How should I choose?](forged-or-woven-carbon.md)
+- [Should carbon parts get paint protection film before or after installation?](ppf-before-or-after-installation.md)
+- [How much weight will a carbon bonnet actually save?](carbon-hood-weight-comparison.md)
+- [Should I paint part of a carbon bonnet or leave the entire weave visible?](partial-paint-on-carbon.md)
+- [Are carbon mirror caps replacements or covers that go over the original shell?](mirror-caps-overlay-or-replacement.md)
+- [Can I tell real carbon from a printed pattern in a seller’s photos?](real-carbon-before-buying.md)
+- [Should my spoiler match the body colour or contrast with it?](spoiler-paint-match-or-contrast.md)
+- [How do I reduce the risk of yellowing when buying exterior carbon parts?](carbon-yellowing-warranty.md)
+- [Can satin protection film give glossy carbon a matte look?](satin-film-on-gloss-carbon.md)
+- [Where should I buy a real carbon spoiler online, and what should the seller confirm?](buy-carbon-spoiler-online.md)
 
 ## Forged wheels
 

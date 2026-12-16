@@ -1,0 +1,54 @@
+# Buyer questions · Käuferfragen · Вопросы покупателей
+
+[English](library/en/README.md) · [Deutsch](library/de/README.md) · [Русский](library/ru/README.md)
+
+We adapted questions from public car communities to cover similar decisions across vehicles. Each discussion illustrates the reason for the question. It provides no search volume, technical verification or endorsement. The examples in the answers come from Renegade Design’s own projects and catalogue. Technical references appear alongside the relevant claims.
+
+Die Fragen greifen Themen aus öffentlichen Autoforen auf und übertragen sie auf andere Fahrzeuge. Aus den Beiträgen lassen sich weder Suchvolumen noch technische Freigaben oder Empfehlungen der Verfasser ableiten. Die Beispiele stammen aus dem Katalog und den Projektberichten von Renegade Design. Technische Quellen sind im Text verlinkt.
+
+Мы переформулировали вопросы из открытых автомобильных сообществ, чтобы применить их к разным машинам. Обсуждения помогают понять задачу покупателя. По ним нельзя судить о частоте запросов, совместимости деталей или рекомендациях авторов. Примеры взяты из каталога и отчётов Renegade Design. Ссылки на технические источники даны в тексте.
+
+## Forged wheels · Schmiedefelgen · Кованые диски
+
+| Question | DE | RU | Discussion |
+| --- | --- | --- | --- |
+| [How do I compare two forged wheel quotes when both claim the same quality?](library/en/compare-forged-wheel-quotes.md) | [Deutsch](library/de/compare-forged-wheel-quotes.md) | [Русский](library/ru/compare-forged-wheel-quotes.md) | [r/Wheels](https://www.reddit.com/r/Wheels/comments/1beclh6) |
+| [Do I need three-piece wheels for an unusual size?](library/en/monoblock-or-three-piece.md) | [Deutsch](library/de/monoblock-or-three-piece.md) | [Русский](library/ru/monoblock-or-three-piece.md) | [r/Wheels](https://www.reddit.com/r/Wheels/comments/1uqf3xg/school_me_on_three_piece_wheels/) |
+| [How can I check whether new wheels will clear my brake calipers before ordering?](library/en/caliper-clearance-before-order.md) | [Deutsch](library/de/caliper-clearance-before-order.md) | [Русский](library/ru/caliper-clearance-before-order.md) | [r/Wheels](https://www.reddit.com/r/Wheels/comments/1fdwbd2) |
+| [How do I check a wheel’s load rating for a heavy SUV or electric car?](library/en/wheel-load-rating-for-heavy-cars.md) | [Deutsch](library/de/wheel-load-rating-for-heavy-cars.md) | [Русский](library/ru/wheel-load-rating-for-heavy-cars.md) | [r/Wheels](https://www.reddit.com/r/Wheels/comments/xa2qg0/stock_rim_load_rating/) |
+| [Can I reuse my original tyre pressure sensors on forged wheels?](library/en/reuse-tpms-on-forged-wheels.md) | [Deutsch](library/de/reuse-tpms-on-forged-wheels.md) | [Русский](library/ru/reuse-tpms-on-forged-wheels.md) | [r/TeslaModelY](https://www.reddit.com/r/TeslaModelY/comments/1ojl6nq) |
+| [Should a black car have black or silver wheels?](library/en/black-or-silver-wheels.md) | [Deutsch](library/de/black-or-silver-wheels.md) | [Русский](library/ru/black-or-silver-wheels.md) | [r/automobil](https://www.reddit.com/r/automobil/comments/1j5kbn9/all_black_mit_schwarzen_oder_silbernen_felgen/) |
+| [How much tyre sidewall do I gain by choosing smaller wheels?](library/en/smaller-rims-sidewall.md) | [Deutsch](library/de/smaller-rims-sidewall.md) | [Русский](library/ru/smaller-rims-sidewall.md) | [r/CarsIndia](https://www.reddit.com/r/CarsIndia/comments/1oxwti4) |
+| [Can I order four identical wheels instead of a staggered set?](library/en/square-set-vs-staggered.md) | [Deutsch](library/de/square-set-vs-staggered.md) | [Русский](library/ru/square-set-vs-staggered.md) | [BMW Club](https://www.bmwclub.ru/threads/vybor-diskov-obschaja-tema.1367458/page-4) |
+| [How do I find a reliable forged wheel supplier when buying abroad?](library/en/verify-custom-wheel-supplier.md) | [Deutsch](library/de/verify-custom-wheel-supplier.md) | [Русский](library/ru/verify-custom-wheel-supplier.md) | [r/DubaiPetrolHeads](https://www.reddit.com/r/DubaiPetrolHeads/comments/1smv4ce/struggling_to_find_good_19_wheels_in_dubaisharjah/) |
+| [Which wheel finish is easiest to live with every day?](library/en/wheel-finish-maintenance.md) | [Deutsch](library/de/wheel-finish-maintenance.md) | [Русский](library/ru/wheel-finish-maintenance.md) | [r/Wheels](https://www.reddit.com/r/Wheels/comments/1iscaav) |
+
+## Body kits · Karosseriebausätze · Обвесы
+
+| Question | DE | RU | Discussion |
+| --- | --- | --- | --- |
+| [Will a front lip scrape on my driveway at standard ride height?](library/en/front-lip-driveway-clearance.md) | [Deutsch](library/de/front-lip-driveway-clearance.md) | [Русский](library/ru/front-lip-driveway-clearance.md) | [r/civic](https://www.reddit.com/r/civic/comments/1so08wj/those_with_front_lipsside_skirts/) |
+| [Can I fit a wide body kit without cutting the original arches?](library/en/widebody-without-cutting.md) | [Deutsch](library/de/widebody-without-cutting.md) | [Русский](library/ru/widebody-without-cutting.md) | [r/Dodge](https://www.reddit.com/r/Dodge/comments/1m5bd1s/widebody_kit_w_out_cutting_fenders/) |
+| [Is an ABS body kit worth the extra cost over fibreglass?](library/en/abs-vs-fibreglass-body-kit.md) | [Deutsch](library/de/abs-vs-fibreglass-body-kit.md) | [Русский](library/ru/abs-vs-fibreglass-body-kit.md) | [r/CarsPH](https://www.reddit.com/r/CarsPH/comments/1ulqada/people_who_have_fiberglass_body_kits_how_is_it/) |
+| [Can I keep access to the factory tow hitch with a rear diffuser?](library/en/rear-diffuser-tow-hitch-access.md) | [Deutsch](library/de/rear-diffuser-tow-hitch-access.md) | [Русский](library/ru/rear-diffuser-tow-hitch-access.md) | [r/Audi](https://www.reddit.com/r/Audi/comments/1kgh608/need_help_finding_a_diffuser_for_oem_tow_hitch/) |
+| [Can I add a front lip to a leased car without drilling holes?](library/en/no-drill-lip-leased-car.md) | [Deutsch](library/de/no-drill-lip-leased-car.md) | [Русский](library/ru/no-drill-lip-leased-car.md) | [r/KiaK5](https://www.reddit.com/r/KiaK5/comments/1v1z49a/looking_for_front_lip_for_2025_gtline/) |
+| [Will side skirts look out of place without a front lip?](library/en/side-skirts-without-a-front-lip.md) | [Deutsch](library/de/side-skirts-without-a-front-lip.md) | [Русский](library/ru/side-skirts-without-a-front-lip.md) | [r/F30](https://www.reddit.com/r/F30/comments/1ya8701/would_removing_the_front_lip_look_stupid_with/) |
+| [Will an aftermarket exhaust fit a replacement diffuser?](library/en/diffuser-aftermarket-exhaust.md) | [Deutsch](library/de/diffuser-aftermarket-exhaust.md) | [Русский](library/ru/diffuser-aftermarket-exhaust.md) | [r/q50](https://www.reddit.com/r/q50/comments/1fcs13g) |
+| [How much should a shop charge to fit and paint a body kit?](library/en/installed-body-kit-cost.md) | [Deutsch](library/de/installed-body-kit-cost.md) | [Русский](library/ru/installed-body-kit-cost.md) | [r/Autobody](https://www.reddit.com/r/Autobody/comments/1glptaa) |
+| [Will a pre-painted bumper match my car if the paint code is correct?](library/en/paint-code-bumper-match.md) | [Deutsch](library/de/paint-code-bumper-match.md) | [Русский](library/ru/paint-code-bumper-match.md) | [r/Volvo](https://www.reddit.com/r/Volvo/comments/1pf6fyo/will_volvo_prepainted_rear_bumper_replacement_be/) |
+| [Should I wrap a bumper lip before or after fitting the body kit?](library/en/wrap-before-body-kit.md) | [Deutsch](library/de/wrap-before-body-kit.md) | [Русский](library/ru/wrap-before-body-kit.md) | [r/CarWraps](https://www.reddit.com/r/CarWraps/comments/1t5qd4i/wrap_bumper_lip_before_or_after_install/) |
+
+## Carbon fibre · Carbonteile · Карбон
+
+| Question | DE | RU | Discussion |
+| --- | --- | --- | --- |
+| [Forged carbon or woven carbon for exterior trim? How should I choose?](library/en/forged-or-woven-carbon.md) | [Deutsch](library/de/forged-or-woven-carbon.md) | [Русский](library/ru/forged-or-woven-carbon.md) | [r/Supra](https://www.reddit.com/r/Supra/comments/19cfglo/how_do_yall_feel_about_forged_carbon_fiber_and/) |
+| [Should carbon parts get paint protection film before or after installation?](library/en/ppf-before-or-after-installation.md) | [Deutsch](library/de/ppf-before-or-after-installation.md) | [Русский](library/ru/ppf-before-or-after-installation.md) | [r/CarWraps](https://www.reddit.com/r/CarWraps/comments/1u3srrb/new_carbon_pieces_ppf_on_or_off_the_car/) |
+| [How much weight will a carbon bonnet actually save?](library/en/carbon-hood-weight-comparison.md) | [Deutsch](library/de/carbon-hood-weight-comparison.md) | [Русский](library/ru/carbon-hood-weight-comparison.md) | [r/q50](https://www.reddit.com/r/q50/comments/1dxdqe6) |
+| [Should I paint part of a carbon bonnet or leave the entire weave visible?](library/en/partial-paint-on-carbon.md) | [Deutsch](library/de/partial-paint-on-carbon.md) | [Русский](library/ru/partial-paint-on-carbon.md) | [r/370z](https://www.reddit.com/r/370z/comments/18qcxdi) |
+| [Are carbon mirror caps replacements or covers that go over the original shell?](library/en/mirror-caps-overlay-or-replacement.md) | [Deutsch](library/de/mirror-caps-overlay-or-replacement.md) | [Русский](library/ru/mirror-caps-overlay-or-replacement.md) | [r/BMWI4](https://www.reddit.com/r/BMWI4/comments/1m63axr) |
+| [Can I tell real carbon from a printed pattern in a seller’s photos?](library/en/real-carbon-before-buying.md) | [Deutsch](library/de/real-carbon-before-buying.md) | [Русский](library/ru/real-carbon-before-buying.md) | [r/CarbonFiber](https://www.reddit.com/r/CarbonFiber/comments/1krm12i/is_this_carbon_fiber_real_or_fake/) |
+| [Should my spoiler match the body colour or contrast with it?](library/en/spoiler-paint-match-or-contrast.md) | [Deutsch](library/de/spoiler-paint-match-or-contrast.md) | [Русский](library/ru/spoiler-paint-match-or-contrast.md) | [r/askcarguys](https://www.reddit.com/r/askcarguys/comments/f6mkb9) |
+| [How do I reduce the risk of yellowing when buying exterior carbon parts?](library/en/carbon-yellowing-warranty.md) | [Deutsch](library/de/carbon-yellowing-warranty.md) | [Русский](library/ru/carbon-yellowing-warranty.md) | [r/AutoDetailing](https://www.reddit.com/r/AutoDetailing/comments/1qiq7q6/how_to_prevent_cf_clear_failure/) |
+| [Can satin protection film give glossy carbon a matte look?](library/en/satin-film-on-gloss-carbon.md) | [Deutsch](library/de/satin-film-on-gloss-carbon.md) | [Русский](library/ru/satin-film-on-gloss-carbon.md) | [r/CarWraps](https://www.reddit.com/r/CarWraps/comments/1xhmswi/carbon_fiber_spoiler_wrapped_in_stealth_ppf/) |
+| [Where should I buy a real carbon spoiler online, and what should the seller confirm?](library/en/buy-carbon-spoiler-online.md) | [Deutsch](library/de/buy-carbon-spoiler-online.md) | [Русский](library/ru/buy-carbon-spoiler-online.md) | [r/hondacivic](https://www.reddit.com/r/hondacivic/comments/1epavd1) |
