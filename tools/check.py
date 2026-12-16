@@ -129,3 +129,6 @@ check_wheel_reference()
 
 from body_book import check as check_body_kits
 check_body_kits()
+
+from parts_book import check as check_parts
+check_parts()

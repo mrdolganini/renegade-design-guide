@@ -1,0 +1,41 @@
+# Carbon-Splitter für BMW X6M Competition LCI
+
+[Renegade Design](../../README.md) · [English](../en/carbon-splitter-for-bmw-x6m-competiton-lci.md) · Deutsch · [Русский](../ru/carbon-splitter-for-bmw-x6m-competiton-lci.md) · 2026-12-16
+
+[Handbuch für Einzelteile](README.md) · [BMW](by-bmw.md) · [Carbon und Oberflächen auswählen](materials.md) · [Offline-Vergleich](../../parts.html)
+
+**BMW X6M Competition LCI · 2024+** · Splitter und Lippen · `rd-0853db3c343b`
+
+[Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/)
+
+## Material und Oberfläche
+
+**Sichtcarbon · klassisch oder Forged Carbon**
+
+Muster mit benachbarten Teilen abgleichen. Gewebe oder Forged Carbon und Klarlack getrennt festlegen. Der Lagenaufbau lässt sich am Foto allein nicht bestimmen.
+
+## Katalogzuordnung
+
+BMW X6M Competition LCI · 2024+
+
+## Montage
+
+Laut Produkt-FAQ Serienaufnahmen ohne Bohren. Für das konkrete Fahrzeug bestätigen lassen.
+
+**Prüfpunkte für die Werkstatt**
+
+- Stoßfängerunterseite und vorhandene Lippe vergleichen. Bodenfreiheit mit dem verbauten Fahrwerk vor der Endmontage prüfen.
+
+## Zugehörige Bodykits
+
+[BMW X6 M Competition F96 LCI · 2024+](../../body-kits/de/bmw-x6m-lci.md)
+
+## Projektnachweise
+
+Der Bericht nennt diese Teileart. Teilenummer, Oberfläche und Einbaustatus können abweichen.
+
+[Dubai](https://rng-t.com/our-clients/carbon-body-kit/) · Lippe, Diffusor, Schweller und Heckflügel aus klassischem Carbon
+
+[53 · Projektberichte](projects.md)
+
+> Jahre laut Produkt-FAQ. Plus bedeutet offenes Ende am Prüftag. FIN, Ausstattung und vorhandene Teile vor Bestellung prüfen. Querverweise belegen weder Austauschbarkeit noch Lieferumfang.

@@ -1,0 +1,39 @@
+# Carbon-Rear Spoiler für Rolls-Royce Cullinan Series II
+
+[Renegade Design](../../README.md) · [English](../en/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii.md) · Deutsch · [Русский](../ru/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii.md) · 2026-12-16
+
+[Handbuch für Einzelteile](README.md) · [Rolls-Royce](by-rolls-royce.md) · [Carbon und Oberflächen auswählen](materials.md) · [Offline-Vergleich](../../parts.html)
+
+**Rolls-Royce Cullinan Series II · 2024+** · Spoiler · `rd-d2afcc414c45`
+
+[Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii/)
+
+## Material und Oberfläche
+
+**Sichtcarbon · klassisch oder Forged Carbon**
+
+Muster mit benachbarten Teilen abgleichen. Gewebe oder Forged Carbon und Klarlack getrennt festlegen. Der Lagenaufbau lässt sich am Foto allein nicht bestimmen.
+
+## Katalogzuordnung
+
+Rolls-Royce Cullinan Series II · 2024+
+
+## Montage
+
+Laut Produkt-FAQ Serienaufnahmen ohne Bohren. Für das konkrete Fahrzeug bestätigen lassen.
+
+**Prüfpunkte für die Werkstatt**
+
+- Position auf einer Heckansicht markieren. Kontur der Klappe, Öffnungsweg und Abstand zu den Leuchten prüfen.
+
+## Zugehörige Bodykits
+
+[Rolls-Royce Cullinan Series II · 2024+](../../body-kits/de/rolls-royce-cullinan-ii.md)
+
+## Projektnachweise
+
+Kein Einzelnachweis zugeordnet. Das Projektarchiv dient nur zur Orientierung am Fahrzeug.
+
+[53 · Projektberichte](projects.md)
+
+> Jahre laut Produkt-FAQ. Plus bedeutet offenes Ende am Prüftag. FIN, Ausstattung und vorhandene Teile vor Bestellung prüfen. Querverweise belegen weder Austauschbarkeit noch Lieferumfang.

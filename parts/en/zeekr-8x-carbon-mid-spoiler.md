@@ -1,0 +1,48 @@
+# Carbon mid spoiler for Zeekr 8X
+
+[Renegade Design](../../README.md) · English · [Deutsch](../de/zeekr-8x-carbon-mid-spoiler.md) · [Русский](../ru/zeekr-8x-carbon-mid-spoiler.md) · 2026-12-16
+
+[Individual parts reference](README.md) · [Zeekr](by-zeekr.md) · [Choosing carbon and other finishes](materials.md) · [Offline comparison](../../parts.html)
+
+**Zeekr 8X Max / Ultra / Ultra+** · Spoilers · `rd-b6673e939280`
+
+[Product page · EN](https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/)
+
+## Material and finish
+
+**Visible carbon · classic or forged**
+
+Check a sample against adjacent trim. Specify woven or forged carbon and the clear coat separately. A photograph alone cannot establish the layup.
+
+## Catalogue scope
+
+Zeekr 8X Max / Ultra / Ultra+
+
+The listing directs Shadow Edition owners to a different part.
+
+## Installation
+
+Overlay on the tailgate between the rear glass and light bar.
+
+**Workshop checks**
+
+- Mark the intended position on a rear view. Check the lid contour, opening travel and distance from the lights.
+
+## Related entries
+
+| Part | Catalogue scope | Material and finish |
+| --- | --- | --- |
+| [Carbon mid spoiler for Zeekr 8X](zeekr-8x-carbon-mid-spoiler.md) | Zeekr 8X Max / Ultra / Ultra+ | Visible carbon · classic or forged |
+| [Carbon roof spoiler for Zeekr 8X](zeekr-8x-carbon-roof-spoiler.md) | Zeekr 8X Max / Ultra / Ultra+ | Visible carbon · classic or forged |
+
+## Related kit programmes
+
+[Zeekr 8X Max / Ultra / Ultra+ · 2025+](../../body-kits/en/zeekr-8x.md)
+
+## Project evidence
+
+No item-level match documented here. Use the project archive for vehicle context only.
+
+[53 · Project reports](projects.md)
+
+> Years refer to the product FAQ. A plus sign marks an open range at review. Check VIN, trim and existing panels before ordering. Cross-links do not imply interchangeability or inclusion in a kit.

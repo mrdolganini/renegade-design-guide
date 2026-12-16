@@ -1,0 +1,49 @@
+# Карбоновая люстра на крышу для Mercedes-Benz G-Class W463
+
+[Renegade Design](../../README.md) · [English](../en/carbon-roof-light-bar-for-mercedes-benz-g-class-w463.md) · [Deutsch](../de/carbon-roof-light-bar-for-mercedes-benz-g-class-w463.md) · Русский · 2026-12-16
+
+[Справочник по отдельным деталям](README.md) · [Mercedes-Benz](by-mercedes-benz.md) · [Как выбрать карбон и отделку](materials.md) · [Офлайн-сравнение](../../parts.html)
+
+**Mercedes-Benz G-Class W463** · Вставки и накладки · `rd-53848f08499d`
+
+[Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-roof-light-bar-for-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-roof-light-bar-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-roof-light-bar-for-mercedes-benz-g-class-w463/)
+
+## Материал и отделка
+
+**Видимый карбон · классический или кованый**
+
+Сравните образец с соседними деталями. Отдельно согласуйте плетение или кованый карбон и финишный лак. По фотографии нельзя определить структуру слоёв.
+
+## По каталогу
+
+Mercedes-Benz G-Class W463
+
+В карточке указан W463. Для сравнения с комплектом сверьте исполнение G63 и дату выпуска.
+
+## Установка
+
+В ответах производителя указаны штатные точки без сверления. Подтвердите это для конкретного автомобиля.
+
+**Что проверить в мастерской**
+
+- Сверьте корпус фонаря и разъём. После монтажа попросите мастерскую проверить работу и видимость светотехники.
+
+## Связанные позиции
+
+| Деталь | По каталогу | Материал и отделка |
+| --- | --- | --- |
+| [Карбоновая люстра на крышу для Mercedes-Benz G-Class W463](carbon-roof-light-bar-for-mercedes-benz-g-class-w463.md) | Mercedes-Benz G-Class W463 | Видимый карбон · классический или кованый |
+| [Карбоновые накладки на фары для Mercedes-Benz G-Class W463](carbon-headlight-covers-for-mercedes-benz-g-class-w463.md) | Mercedes-Benz G-Class W463 | Видимый карбон · классический или кованый |
+| [Карбоновые накладки на задние фонари для Mercedes-Benz G-Class W463](carbon-rear-lamp-covers-for-mercedes-benz-g-class-w463.md) | Mercedes-Benz G-Class W463 | Видимый карбон · классический или кованый |
+
+## Обвесы для сравнения
+
+[Mercedes-AMG G63 W463 · 2018–2024](../../body-kits/ru/mercedes-g63-w463.md)
+
+## Примеры в проектах
+
+Для этой позиции нет прямой привязки к отчёту. В архиве можно посмотреть примеры автомобилей.
+
+[53 · Отчёты о проектах](projects.md)
+
+> Годы приведены по ответам производителя. Плюс обозначает открытый диапазон на дату проверки. До заказа сверьте VIN, комплектацию и установленные панели. Ссылки для сравнения не подтверждают взаимозаменяемость или состав комплекта.

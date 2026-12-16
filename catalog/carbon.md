@@ -2,6 +2,8 @@
 
 [Guide](../README.md) · 2026-12-16
 
+[Choosing carbon](../parts/en/materials.md) · [All 391 parts](../parts/en/README.md) · [Alle 391 Einzelteile](../parts/de/README.md) · [Справочник по 391 позиции](../parts/ru/README.md) · [Compare offline](../parts.html)
+
 Only explicit carbon labels with consistent visible finish data are shown. Confirm weave, final finish and fitment. [How to specify carbon](../guides/carbon.md).
 
 | Listing | Label | Local pages |

@@ -56,3 +56,7 @@ Run `python3 tools/wheel_book.py` before the offline checks when editing the [wh
 ## Body kits
 
 Review the three official pages and the individual report before updating [body-kits.json](data/body-kits.json). Check each selector total against named lines, inherited items, grouped entries and extras. Use the parts table when no detailed selector exists. Keep conflicting regional labels visible. Run `python3 tools/body_book.py` to regenerate the sheets and the standalone file. Run the full release checks, including `python3 tools/check_fieldbook.py`.
+
+## Individual parts
+
+Review the original pages, variants and linked report text before editing [parts.json](data/parts.json). Keep a single record per catalogue ID, including regional entries. Review any discrepancies between the title, material selector, description and FAQ. Do not copy generic carbon or mounting claims to unrelated equipment. Keep workshop checks separate. Rebuild with `python3 tools/parts_book.py` and run the full release checks. Verify the offline filters, language switch, A/B selection and direct source links on narrow and wide screens.

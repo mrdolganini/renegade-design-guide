@@ -57,3 +57,11 @@ The 53 listing IDs match the kit records in the catalogue. The reference uses 39
 - Each project links to the original report. Links group examples by vehicle family, without identifying a package from a photograph or assigning a report to an unspecified facelift. The GLE project in Berlin remains separate because the report does not identify a facelift. The German and Russian M5 pages supply the mounting information.
 
 The HTML comparison operates locally. Source links open the public manufacturer pages. The 53 reports are an evidence archive, not one installation per programme.
+
+## Individual parts
+
+Count source records, including the regional [Durango diffuser](parts/en/by-dodge.md) and [GLS mirror covers](parts/en/by-mercedes-benz.md). No unique physical SKU count is inferred. The source set contains 389 trilingual records, one Russian-only record and one German-only record. A single-source badge identifies translations. The source in the reader’s language comes first when available. Model ranges and general mounting claims refer to the English product FAQ where available. Overlapping ranges need individual confirmation.
+
+For [parts.json](data/parts.json), resolve text keys through `terms[key][language]`. The visible-carbon filter requires explicit visible finish data in the catalogue. It excludes carbon with a gloss black finish, optional carbon, regional records missing the indexed finish and conflicting descriptions. Use dedicated product descriptions ahead of generic banners, especially for mats and supplier systems. Compare workshop questions with the product description before installation.
+
+The [project index](parts/en/projects.md) maps reports to component types in the same model family. It includes documented deliveries and differing finishes. A recommendation carousel, a photo alone or a shared part number never establishes a match. Related kits and comparisons are reading links. Neither fitment approval nor exact SKU identity follows from a link.

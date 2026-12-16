@@ -1,0 +1,46 @@
+# Frontstoßstange für Toyota Tundra
+
+[Renegade Design](../../README.md) · [English](../en/front-bumper-for-toyota-tundra.md) · Deutsch · [Русский](../ru/front-bumper-for-toyota-tundra.md) · 2026-12-16
+
+[Handbuch für Einzelteile](README.md) · [Toyota](by-toyota.md) · [Carbon und Oberflächen auswählen](materials.md) · [Offline-Vergleich](../../parts.html)
+
+**Toyota Tundra · 2022+** · Stoßfänger · `rd-2b7b7f88c3ac`
+
+[Produktseite · DE](https://rng-t.com/de/accesories/bumpers/front-bumper-for-toyota-tundra/) · [Produktseite · EN](https://rng-t.com/accesories/bumpers/front-bumper-for-toyota-tundra/) · [Produktseite · RU](https://rng-t.ru/accesories/bumpers/front-bumper-for-toyota-tundra/)
+
+## Material und Oberfläche
+
+**Grundierter Verbundwerkstoff**
+
+Spaltmaße vor dem Lackieren prüfen. Farbcode und zu lackierende Flächen abstimmen.
+
+## Katalogzuordnung
+
+Toyota Tundra · 2022+
+
+## Montage
+
+Laut Produkt-FAQ Serienaufnahmen ohne Bohren. Für das konkrete Fahrzeug bestätigen lassen.
+
+**Prüfpunkte für die Werkstatt**
+
+- Sensorpositionen, Kameraöffnungen, Blenden und Zugang zur Abschleppöse mit einem Foto des Serienstoßfängers abgleichen.
+
+## Verwandte Einträge
+
+| Einzelteil | Katalogzuordnung | Material und Oberfläche |
+| --- | --- | --- |
+| [Frontstoßstange für Toyota Tundra](front-bumper-for-toyota-tundra.md) | Toyota Tundra · 2022+ | Grundierter Verbundwerkstoff |
+| [Hintere Stoßstange für Toyota Tundra](rear-bumper-for-toyota-tundra.md) | Toyota Tundra · 2022+ | Grundierter Verbundwerkstoff |
+
+## Zugehörige Bodykits
+
+[Toyota Tundra · 2022+](../../body-kits/de/toyota-tundra.md)
+
+## Projektnachweise
+
+Kein Einzelnachweis zugeordnet. Das Projektarchiv dient nur zur Orientierung am Fahrzeug.
+
+[53 · Projektberichte](projects.md)
+
+> Jahre laut Produkt-FAQ. Plus bedeutet offenes Ende am Prüftag. FIN, Ausstattung und vorhandene Teile vor Bestellung prüfen. Querverweise belegen weder Austauschbarkeit noch Lieferumfang.

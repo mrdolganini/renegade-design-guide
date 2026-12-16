@@ -10,6 +10,12 @@ Which BMW X5 kit replaces the bumpers? Can you mix gloss black skirts with a car
 
 **Start with your car** · [80 wheel programmes](catalog/wheels.md) · [26 designs](catalog/rng.md) · [39 Essential lists](catalog/essential.md) · [Carbon parts](catalog/carbon.md) · [53 builds](catalog/builds.md)
 
+## Individual parts reference · 391 listings
+
+[English](parts/en/README.md) · [Deutsch](parts/de/README.md) · [Русский](parts/ru/README.md) · [Offline comparison](parts.html) · [Project reports](parts/en/projects.md) · [JSON](data/parts.json)
+
+Compare a [BMW XM bonnet](parts/en/carbon-hood-for-bmw-xm-2.md) with its [overlay](parts/en/carbon-hood-cover-for-bmw-xm.md), or check how [Zeekr 8X arch extensions](parts/en/zeekr-8x-carbon-wide-body-extensions.md) replace the original mouldings. Each entry separates the catalogue description from workshop checks. Download the HTML file and open it locally to compare two parts.
+
 ## Body kit reference · 53 vehicle programmes
 
 [English](body-kits/en/README.md) · [Deutsch](body-kits/de/README.md) · [Русский](body-kits/ru/README.md) · [Offline comparison](body-kits.html) · [Project reports](body-kits/en/projects.md)
