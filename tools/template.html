@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Renegade Design — Wheel & body guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#141e34;background:#eff2f5;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header{background:#121d36;color:white;overflow:hidden}main,.shell{width:min(1120px,92%);margin:auto}.shell{position:relative;padding:22px 0 32px}.bar,nav,footer,.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bar{justify-content:space-between}.bar strong{font:italic 900 18px Arial;letter-spacing:-.7px}.bar span{margin-left:8px;font:11px Menlo,monospace;letter-spacing:1px;color:#a6c8fe}.shell>*:not(svg){position:relative;z-index:1}#disc{position:absolute;width:420px;right:4%;top:-54px}h1{font:700 clamp(38px,5.2vw,72px)/1 Arial;letter-spacing:-.055em;margin:40px 0 24px;max-width:70%}h1 em{color:#a6c8fe;font-style:normal}button,input,select{font:inherit;color:inherit;padding:12px 14px;border:1px solid #bec9d8;background:white;border-radius:6px;max-width:100%}button,select,summary{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #4880e9;outline-offset:2px}button:hover{border-color:#1755cb}header button{background:#121d36;color:white;border:1px solid #617293;padding:7px 12px;font-size:14px}nav{gap:4px;padding:20px 0 10px}nav button{background:transparent;border:0;font-weight:600}nav button.active{background:#1646aa;color:white}
+main{min-height:450px}h2{font-size:clamp(25px,3vw,34px);line-height:1.13;letter-spacing:-.04em;margin:18px 0 8px}p{margin:8px 0 16px}.sub,footer,small{color:#4d607d}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}article,details,.box{background:white;border:1px solid #d5deea;border-radius:10px;padding:22px;min-width:0}article select{width:100%;margin:12px 0;font-weight:600}article h3{margin:0 0 12px;letter-spacing:-.02em}article div.line{border-top:1px solid #e3e8ef;padding:10px 0;display:flex;gap:10px;align-items:center}article div.line:before{content:"";flex:none;width:9px;height:9px;background:#245ccd;border-radius:50%}article div.same:before{background:#b4c0d0}.minor{display:block;color:#1646aa;font:600 12px Menlo,monospace;text-transform:uppercase;letter-spacing:1px}a{color:#1646aa;text-underline-offset:3px;text-decoration-thickness:1px}article>a{display:inline-block;margin-top:12px}
+.filters>*{flex:1;min-width:140px}.filters input{flex:2}#count{margin:16px 0}.item{padding:14px 0;border-top:1px solid #c9d4e4}.item>a:first-child{font-weight:650;font-size:18px}.item small{display:block;margin:4px 0}.item>a+a{margin-left:10px;font-size:13px}#more{margin-top:12px}.num{display:flex;gap:10px;margin:12px 0 16px}.num label{min-width:0;font-size:14px}.num input{width:100%;margin-top:5px;font-size:19px}#diagram{width:100%}#stats{font-weight:700;font-size:20px;color:#1646aa}.legend{margin-top:20px}
+summary{font-size:19px;font-weight:650}details{margin:10px 0}details[open] summary{color:#1646aa;padding-bottom:14px}details section{max-width:790px}table{width:100%;border-collapse:collapse;overflow-wrap:anywhere}td{border:1px solid #d5deea;padding:7px}tr:first-child{font-weight:bold;background:#eff2f5}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}footer{margin:44px auto 0;padding:19px 0 36px;border-top:1px solid #c9d4e4;justify-content:space-between;font-size:14px}
+@media(max-width:800px){#disc{right:-15%;width:385px;opacity:.65}.grid{grid-template-columns:1fr}h1{max-width:86%}.bar span{display:none}.filters input{flex-basis:100%}}
+@media(max-width:570px){.shell{padding:14px 0 22px}#disc{right:-102px;width:282px;top:17px;opacity:.38}.bar strong{font-size:16px}h1{font-size:clamp(29px,8.5vw,43px);max-width:100%;margin:36px 0 19px}nav{display:grid;grid-template-columns:1fr 1fr;padding-top:13px}nav button{padding:10px 5px;font-size:15px}article,details,.box{padding:14px}body{font-size:15px}summary{font-size:17px}td{font-size:13px;padding:4px}select{font-size:16px}footer{gap:4px}}
+</style>
+<header><div class="shell">
+<svg id="disc" aria-hidden="true" viewBox="-200 -200 400 400">
+<defs><linearGradient id="al" x2="1" y2="1"><stop stop-color="#f8ffff"/><stop offset=".25" stop-color="#7285a5"/><stop offset=".55" stop-color="#28344d"/><stop offset=".78" stop-color="#b3c9e6"/><stop offset="1" stop-color="#3b4e6f"/></linearGradient><path id="spoke" d="M-19 -37L-30 -91 -82 -146 -67 -154 -11 -109 0 -57 14 -111 57 -160 68 -154 31 -92 19 -37Z" stroke="#91aacf" stroke-width=".7" fill="url(#al)"/></defs>
+<circle r="186" fill="#081021" stroke="url(#al)" stroke-width="16"/><circle r="172" fill="none" stroke="#465b7c" stroke-width="9"/><circle r="161" fill="none" stroke="#394863" stroke-width="2"/><g id="spokes"></g><circle r="49" fill="url(#al)"/><circle r="28" fill="#121d36" stroke="#a6c8fe" stroke-width="2"/><text y="5" text-anchor="middle" fill="#eff2f5" font-family="Arial" font-weight="900" font-style="italic" font-size="16">RNG</text><g id="nuts"></g>
+</svg>
+<div class="bar"><strong>RENEGADE DESIGN</strong><span>16.12.2026</span><button id="lang"></button></div><h1 id="title"></h1><div id="subtitle"></div>
+</div></header>
+<main><nav></nav><div id="app"></div><footer><span id="note"></span><a target="_blank" rel="noopener" href="https://rng-t.com/">rng-t.com ↗</a></footer></main>
+<script>
+const data=%%SNAPSHOT%%;
+const $=s=>document.querySelector(s),tr=(a,b)=>ru?b:a,esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let ru=navigator.language.startsWith('ru'),state={a:'rd-30ab2a37f6ee',b:'rd-2e5f771c50e9',q:'',brand:'',kind:'',vals:[8.5,35,9.5,30]};
+for(let i=0;i<10;i++)$('#spokes').innerHTML+='<use href="#spoke" transform="rotate('+36*i+')"/>';
+for(let i=0;i<5;i++)$('#nuts').innerHTML+='<circle transform="rotate('+72*i+')" cy="-39" r="6" fill="#121d36" stroke="#bac8d7"/>';
+const url=(u,s)=>'<a target="_blank" rel="noopener" href="'+esc(u)+'">'+esc(s)+' ↗</a>',opt=(v,t,selected)=>'<option value="'+esc(v)+'" '+(v===selected?'selected':'')+'>'+esc(t)+'</option>';
+const labels={"Brake light": "Стоп-сигнал", "Diffuser": "Диффузор", "Exhaust system": "Выхлопная система", "Exhaust tips": "Насадки на выхлоп", "Front bumper": "Передний бампер", "Front bumper lip": "Губа переднего бампера", "Front bumper lip (Version 1)": "Губа переднего бампера (версия 1)", "Front bumper side covers": "Боковые накладки переднего бампера", "Front bumper splitter": "Сплиттер переднего бампера", "Front bumper splitter with DRLs": "Передний сплиттер с ДХО", "Front bumper with grille": "Передний бампер с решёткой", "Front bumper with splitter": "Передний бампер со сплиттером", "Hood": "Капот", "Rear bumper diffuser": "Диффузор заднего бампера", "Rear bumper diffuser (Version 1)": "Диффузор заднего бампера (версия 1)", "Rear bumper with diffuser": "Задний бампер с диффузором", "Roof light bar with DRLs": "Световая панель на крышу с ДХО", "Roof spoiler": "Спойлер на крышу", "Side skirts": "Пороги", "Upper spoiler": "Верхний спойлер", "Wide body extensions": "Расширители арок", "Wide body extensions — +30 mm over stock": "Расширители арок, +30 мм к штатным"};
+const kits=data.catalog.filter(d=>d.essential),heading=(a,b)=>'<h2>'+a+'</h2><p class="sub">'+b+'</p>';
+function kitsView(){
+ $('#app').innerHTML=heading(tr('Compare Essential packages','Сравнение комплектов Essential'),tr('Blue dots mark labels unique to each selection. Identical names do not prove interchangeability.','Синим отмечены отличия в составе. Одинаковые названия не гарантируют взаимозаменяемость.'))+'<div class="grid">'+['a','b'].map((k,i)=>{
+ let x=kits.find(d=>d.id===state[k]),y=kits.find(d=>d.id===state[i?'a':'b']),z=x.essential;
+ return '<article><label class="minor" for="'+k+'">Essential · '+z.items.length+tr(' of ',' из ')+z.selector_total+'</label><select id="'+k+'">'+kits.map(d=>opt(d.id,d.title.replace(/^.*?kit for /i,''),x.id)).join('')+'</select><h3>'+esc(x.title)+'</h3>'+z.items.map(t=>'<div class="line '+(y.essential.items.includes(t)?'same':'')+'">'+esc(tr(t,labels[t]))+'</div>').join('')+url(x.source,tr('See package on RNG','Комплект на сайте RNG'))+'</article>'
+ }).join('')+'</div><p class="sub legend">'+tr('39 explicit lists. The total is the selector count. Compare the final quote separately.','Доступно 39 составов. Общее число взято из селектора. Финальную комплектацию сверяйте по заказу.')+'</p>';
+ for(let k of ['a','b'])$('#'+k).onchange=e=>{state[k]=e.target.value;kitsView();$('#'+k).focus()}
+}
+function search(){
+ let kinds={'kit':tr('Body kits','Обвесы'),'part':tr('Parts','Детали'),'carbon':tr('Carbon parts','Карбон'),'wheel-application':tr('Wheels by vehicle','Диски по авто'),'wheel-design':tr('Wheel designs','Дизайны дисков'),'build':tr('Builds','Проекты')};
+ let items=data.catalog.concat(data.builds.map(d=>({kind:'build',source:d.source,title:d.project,make:d.project.startsWith('TOYOTA')?'Toyota':d.project.split(' ')[0]})));
+ $('#app').innerHTML=heading(tr('Find a source','Найти первоисточник'),tr('Search original titles, design codes and project locations.','Поиск по оригинальным названиям, кодам дизайна и городам.'))+'<div class="filters"><input type="search" aria-label="Search" id="q" placeholder="G05, Zeekr, M07, Chicago…" value="'+esc(state.q)+'"><select aria-label="Brand" id="brand">'+opt('',tr('All makes','Все марки'))+[...new Set(items.map(x=>x.make))].sort().map(m=>opt(m,m,state.brand)).join('')+'</select><select id="kind" aria-label="Category">'+opt('',tr('All categories','Все категории'))+Object.keys(kinds).map(k=>opt(k,kinds[k],state.kind)).join('')+'</select></div><div id="count" aria-live="polite"></div><div id="results"></div><button id="more">'+tr('Show more','Показать ещё')+'</button>';
+ let limit=20;
+ function results(){
+ const found=items.filter(d=>(!state.brand||d.make===state.brand)&&(!state.kind||d.kind===state.kind||state.kind==='carbon'&&d.material_label==='Carbon/Forged carbon')&&state.q.toLowerCase().trim().split(/\s+/).every(t=>[d.make,d.title,d.part_reference,d.shape,d.finish_label,d.material_label,d.id].join(' ').toLowerCase().includes(t)));
+ $('#count').textContent=tr('Results · ','Найдено · ')+found.length;$('#more').hidden=found.length<=limit;
+ $('#results').innerHTML=found.slice(0,limit).map(d=>'<div class="item">'+url(d.source,d.title)+Object.entries(d.alternates||{}).map(([k,u])=>url(u,k.toUpperCase())).join('')+'<small>'+[kinds[d.kind],d.shape,d.part_reference,d.material_label,d.finish_label,d.layout_discussed,d.check,d.essential?.items.map(t=>tr(t,labels[t])).join(', ')].filter(Boolean).map(esc).join(' · ')+'</small></div>').join('')
+ }
+ for(let k of ['q','brand','kind'])$('#'+k).oninput=e=>{state[k]=e.target.value;limit=20;results()};
+ $('#more').onclick=()=>{limit+=20;results()};results()
+}
+function rim(){
+ $('#app').innerHTML=heading(tr('Width and offset calculator','Калькулятор ширины и вылета'),tr('Illustrative inputs. Calculate each axle separately.','Для примера подставлены условные числа. Считайте каждую ось отдельно.'))+'<div class="grid"><article>'+[tr('Current','Сейчас'),tr('Proposed','Новый диск')].map((t,i)=>'<strong>'+t+'</strong><div class="num">'+[tr('Width, inches','Ширина, дюймы'),tr('ET, mm','Вылет ET, мм')].map((l,j)=>'<label>'+l+'<input id="n'+(2*i+j)+'" type="number" step="any" value="'+state.vals[2*i+j]+'"></label>').join('')+'</div>').join('')+'</article><article><div id="stats" aria-live="polite"></div><svg id="diagram" viewBox="0 0 400 155"></svg><small>'+tr('Left is inboard. The vertical line is the mounting plane. Negative values mean the edge retreats.','Слева внутренняя сторона. Линия отмечает привалочную плоскость. Минус означает отступ края.')+'</small></article></div><p class="sub legend">'+tr('Nominal bead-seat movement only. Does not assess tyres, brakes, safety or fitment.','Только смещение по номинальной ширине обода. Шины, тормоза и совместимость не оцениваются.')+' <a href="#guide-geometry">'+tr('Formula','Формула')+'</a></p>';
+ function calc(){
+ let v=[...document.querySelectorAll('.num input')].map(e=>e.valueAsNumber),[w,t,W,T]=v,s=$('#stats'),p=$('#diagram');
+ if(!v.every(n=>Number.isFinite(n)&&Math.abs(n)<=1000)||w<=0||W<=0){p.innerHTML='';s.textContent=tr('Use positive widths and numbers up to 1000.','Проверьте значения до 1000 и положительную ширину.');return}
+ state.vals=v;
+ let h=(W-w)*12.7,delta=T-t,fmt=n=>(n>0?'+':'')+n.toFixed(1)+tr(' mm',' мм');
+ s.innerHTML=tr('Outward ','Наружу ')+fmt(h-delta)+'<br>'+tr('Inward ','Внутрь ')+fmt(h+delta);
+ let edges=[[-12.7*w-t,12.7*w-t],[-12.7*W-T,12.7*W-T]],min=Math.min(0,...edges.flat()),max=Math.max(0,...edges.flat()),X=n=>18+364*(n-min)/(max-min);
+ p.innerHTML=edges.map(([l,r],i)=>'<text x="18" y="'+(22+i*66)+'" fill="#4d607d" font-size="15">'+v[i*2]+'″  ET '+v[i*2+1]+'</text><rect x="'+X(l)+'" y="'+(30+i*66)+'" width="'+(X(r)-X(l))+'" height="26" fill="'+(i?'#1646aa':'#b4c0d0')+'"/>').join('')+'<path d="M'+X(0)+' 27v110" stroke="#141e34" stroke-width="2" stroke-dasharray="4 3"/>'
+ }
+ document.querySelectorAll('.num input').forEach(e=>e.oninput=calc);calc()
+}
+function guides(){
+ const id=location.hash.slice(7);
+ $('#app').innerHTML=heading(tr('Technical guides','Практические руководства'),tr('Read the English guides with links to individual products and builds.','Тексты на английском с прямыми ссылками на изделия и проекты.'))+data.guides.map(g=>'<details '+(id===g.slug?'open':'')+'><summary>'+esc(tr(g.title,g.ru))+'</summary><section>'+g.html+'</section></details>').join('');
+ if(id)document.querySelector('details[open]')?.scrollIntoView()
+}
+function render(){
+ document.documentElement.lang=ru?'ru':'en';$('#lang').textContent=ru?'EN':'RU';
+ $('#title').innerHTML=tr('Forged wheels<br><em>& body kits</em>','Кованые диски<br><em>и обвесы</em>');
+ $('#subtitle').textContent=tr('20 makes  /  550 listings  /  53 builds','20 марок  /  550 карточек  /  53 проекта');
+ $('#note').textContent=tr('Catalogue snapshot · 16 Dec 2026 · Confirm availability with RNG','Срез каталога · 16.12.2026 · Наличие уточняйте у RNG');
+ let k=location.hash.slice(1),map={kits:[tr('Compare kits','Сравнить обвесы'),kitsView],search:[tr('Catalogue','Каталог'),search],rim:[tr('Wheel calculator','Расчёт дисков'),rim],guides:[tr('Guides','Руководства'),guides]};
+ if(k.startsWith('filter-')){
+ let to=k.slice(7);state.brand=to==='bmw'?'BMW':'';state.q='';state.kind=({'rng':'wheel-design','essential':'kit','wheels':'wheel-application'})[to]||'';k='search'
+ }
+ k=k.startsWith('guide-')?'guides':Object.hasOwn(map,k)?k:'kits';
+ $('nav').innerHTML=Object.entries(map).map(([v,[s]])=>'<button data-k="'+v+'" class="'+(k===v?'active':'')+'">'+s+'</button>').join('');
+ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.k});
+ map[k][1]()
+}
+$('#lang').onclick=()=>{ru=!ru;render()};window.onhashchange=render;render()
+</script></html>

@@ -1,0 +1,63 @@
+"""Offline release checks. All URLs must be from the curated sources."""
+from collections import Counter
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlparse
+from build import ROOT,build,read
+from compare import DATA,compare,geometry
+
+if not __debug__:
+    raise RuntimeError('Run without -O')
+projects=json.loads(read('data/builds.json'))
+guides=json.loads(read('data/guides.json'))
+assert Counter(x['kind'] for x in DATA)=={'wheel-application':80,'part':391,'kit':53,'wheel-design':26}
+assert len({x['id'] for x in DATA})==550
+assert len({x['make'] for x in DATA}-{'RNG'})==20
+urls=set()
+for x in DATA+projects:
+    assert x['source'] not in urls
+    urls.add(x['source'])
+assert len(urls)==603
+for x in DATA:
+    assert x['title'] and re.fullmatch(r'rd-[a-f0-9]{12}',x['id'])
+    assert not {'price','in_stock','fitment','approved_diameters'} & set(x)
+    urls.update(x['alternates'].values())
+    if 'essential' in x:
+        z=x['essential']
+        assert x['kind']=='kit' and 0<len(z['items'])<=z['selector_total']
+        assert all(0<len(t)<56 for t in z['items'])
+for u in urls:
+    v=urlparse(u)
+    assert v.netloc in {'rng-t.com','rng-t.ru'} and v.scheme=='https' and not v.query and not v.fragment
+assert len(urls)==1699
+assert sum('essential' in x for x in DATA)==39
+assert sum(x.get('material_label')=='Carbon/Forged carbon' for x in DATA)==218
+assert len(guides)==8 and all((ROOT/'guides'/(g['slug']+'.md')).exists() for g in guides)
+allowed={'https://rng-t.com/','https://rng-t.com/sitemap_en.xml','https://rng-t.com/sitemap_de.xml',
+         'https://rng-t.ru/sitemap_ru.xml','https://www.tirerack.com/upgrade-garage/what-is-wheel-offset'}
+present=set()
+for path in ROOT.rglob('*.md'):
+    for href in re.findall(r'\]\(([^)]+)\)',path.read_text(encoding='utf-8')):
+        if href.startswith('https://'):
+            assert href in urls|allowed,href
+            present.add(href)
+        else:
+            local=(path.parent/href).resolve()
+            assert ROOT in local.parents and local.is_file(),local
+assert urls<=present,urls-present
+assert read('index.html')==build()
+assert geometry(8.5,35,9.5,30)==dict(outward_mm=17.7,inward_mm=7.7)
+assert geometry(8,20,8,25)==dict(outward_mm=-5,inward_mm=5)
+for w in (6,8.5,10,12):
+    for et in (-25,0,20,55):
+        a,b=geometry(w,et,10,40).values()
+        assert abs(a+b-(10-w)*25.4)<1e-6
+for v in [float('inf'),float('nan'),-1,0]:
+    try: geometry(v,35,9,30)
+    except ValueError: pass
+    else: raise AssertionError(v)
+by_id={x['id']:x for x in DATA}
+r=compare(by_id['rd-30ab2a37f6ee'],by_id['rd-2e5f771c50e9'])
+assert not r['same_labels_only'] and 'Exhaust tips' in r['only_first'] and 'Side skirts' in r['only_second']
+print('PASS | 550 listings + 53 builds | 1699 linked source and regional URLs | 39 lists | 8 guides | Markdown | offline build | rim math | kit comparison')
