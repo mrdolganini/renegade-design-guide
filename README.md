@@ -1,5 +1,62 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
+[![2027 BMW 7 Series G70 LCI with the Renegade Design carbon body kit](assets/bmw-7-g70-lci.webp)](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/)
+
+**[BMW 7 Series G70 LCI](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · 2027**　/　Carbon programme · Pre-order
+
+The front lip, rear diffuser and side skirts form the Essential set. The 13-part Ultimate package also covers the grille, mirrors and the trim between the rear lights. [Explore the design](https://rng-t.com/blog/bmw-7-series-g70-lci-widebody-kit-carbon-programme/).
+
+Renegade Design documents what each body kit includes, which forged wheels were fitted and how carbon parts were finished. Use the vehicle guides for ordering and the project reports for evidence of an installation.
+
+**[19 buyer guides](knowledge/buyer-guides.md)** · **[6 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
+
+## What comes with the body kit?
+
+Package selectors checked on 18 December 2026. Counts refer to catalogue entries. A pair of side skirts can occupy one entry.
+
+| Vehicle and source | Essential | What changes with the upgrade? |
+| --- | --- | --- |
+| [Dodge Durango SRT 392 / Hellcat](https://rng-t.com/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/) | 5 entries. Front bumper, rear bumper with diffuser, brake light, arch extensions and side skirts. | Signature adds a front lip, daytime running lights and exhaust tips for 8 entries. Ultimate adds roof and rear spoilers for 10, plus R22 forged wheels. |
+| [Audi RS7 Sportback C8](https://rng-t.com/body_kit/audi/audi-rs7-4k/) | 3 entries. Front lip, rear diffuser and side skirts. | Ultimate adds front bumper inserts as the fourth entry. Forged wheels are sold separately. Request a current Ultimate quote. |
+| [Jeep Grand Cherokee WK2 Tyrannos V3](https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) | The brake light is included. Both spoilers and wheels are outside Essential. | The selector lists both spoilers and R22 forged wheels in Ultimate. |
+
+## Read the order checks in your language
+
+| Vehicle | English | Deutsch | Русский | العربية |
+| --- | --- | --- | --- | --- |
+| Jeep WK2 | [EN](knowledge/en/order-decisions/rng04-01.md) | [DE](knowledge/de/order-decisions/rng04-01.md) | [RU](knowledge/ru/order-decisions/rng04-01.md) | [AR](knowledge/ar/order-decisions/rng04-01.md) |
+| Dodge Durango | [EN](knowledge/en/order-decisions/rng04-02.md) | [DE](knowledge/de/order-decisions/rng04-02.md) | [RU](knowledge/ru/order-decisions/rng04-02.md) | [AR](knowledge/ar/order-decisions/rng04-02.md) |
+| Audi RS7 C8 | [EN](knowledge/en/order-decisions/rng04-03.md) | [DE](knowledge/de/order-decisions/rng04-03.md) | [RU](knowledge/ru/order-decisions/rng04-03.md) | [AR](knowledge/ar/order-decisions/rng04-03.md) |
+| BMW X5 G05 | [EN](knowledge/en/order-decisions/rng04-04.md) | [DE](knowledge/de/order-decisions/rng04-04.md) | [RU](knowledge/ru/order-decisions/rng04-04.md) | [AR](knowledge/ar/order-decisions/rng04-04.md) |
+| BMW X5 F15 / X5 M F85 | [EN](knowledge/en/order-decisions/rng04-05.md) | [DE](knowledge/de/order-decisions/rng04-05.md) | [RU](knowledge/ru/order-decisions/rng04-05.md) | [AR](knowledge/ar/order-decisions/rng04-05.md) |
+| Toyota Land Cruiser 300 | [EN](knowledge/en/order-decisions/rng04-06.md) | [DE](knowledge/de/order-decisions/rng04-06.md) | [RU](knowledge/ru/order-decisions/rng04-06.md) | [AR](knowledge/ar/order-decisions/rng04-06.md) |
+
+## Which Cybertruck actually wore 26-inch forged wheels?
+
+| Seoul · South Korea | Gręboszów · Poland |
+| --- | --- |
+| [![Seoul Cybertruck on 26-inch forged wheels](fieldbook/photos/seoul-cybertruck.jpg)](https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/) | [![Matte pink Cybertruck on factory wheels in Poland](fieldbook/photos/greboszow-cybertruck.jpg)](https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/) |
+| **26″ fitted** · [Seoul build report](https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/) | **24″ planned** · [Poland build report](https://rng-t.com/our-clients/matte-pink-cybertruck-in-poland-built-to-be-unmissable/) |
+
+The pink truck still had factory wheels with spacers when photographed. Read the [side-by-side project notes](knowledge/en/build-notes/01-cybertruck.md) before using either photo as a wheel reference.
+
+## Ten field notes in English
+
+- [Cybertruck · fitted or planned](knowledge/en/build-notes/01-cybertruck.md)
+- [G 63 · reference photos across generations](knowledge/en/build-notes/02-g63.md)
+- [Purosangue · wheels and bonnet](knowledge/en/build-notes/03-purosangue.md)
+- [Spectre · colour contrast](knowledge/en/build-notes/04-spectre.md)
+- [GLE · wheels and weave](knowledge/en/build-notes/05-gle.md)
+- [Lexus LX · colour breaks](knowledge/en/build-notes/06-lexus.md)
+- [Land Cruiser 300 · the Manila build](knowledge/en/build-notes/07-lc300.md)
+- [Zeekr 9X · spacers](knowledge/en/build-notes/08-zeekr.md)
+- [BMW M · specifying 6K carbon](knowledge/en/build-notes/09-bmw-m.md)
+- [Forged wheels · negative space](knowledge/en/build-notes/10-wheel-faces.md)
+
+**بالعربية** · [تصميم الجنوط](knowledge/ar/wheel-design.md) · [اختيار الجنوط حسب السيارة](knowledge/ar/wheel-application.md)
+
+## Comparisons and vehicle guides
+
 **[Wheel and carbon comparisons](comparisons/README.md)** · [English](comparisons/en.md) · [Deutsch](comparisons/de.md) · [Русский](comparisons/ru.md) · [العربية](comparisons/ar.md)
 
 Seven buying questions for the G 63, Purosangue and BMW XM. Compare Renegade Design project reports with specifications from BRABUS, HRE, MANSORY, NOVITEC, 1016 Industries and Vossen.
