@@ -1,5 +1,7 @@
 # Does the Cullinan Series II widebody kit include the arch extensions?
 
+[Full study](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ![Rolls-Royce Cullinan Series II · RNG catalogue image](../media/rolls-royce-cullinan-ii.webp)
 
 *Rolls-Royce Cullinan Series II · RNG catalogue image*

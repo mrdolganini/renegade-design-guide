@@ -1,5 +1,7 @@
 # Входят ли расширители арок в обвес Wide Body для Cullinan Series II?
 
+[Исследование](https://rng-t.ru/research/rolls-royce-cullinan-ii-rasshiriteli-arok/)
+
 ![Rolls-Royce Cullinan Series II · Изображение из каталога RNG](../media/rolls-royce-cullinan-ii.webp)
 
 *Rolls-Royce Cullinan Series II · Изображение из каталога RNG*

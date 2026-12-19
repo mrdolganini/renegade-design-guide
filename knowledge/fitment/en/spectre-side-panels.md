@@ -1,5 +1,7 @@
 # Which Rolls-Royce Spectre kit includes carbon C-pillar panels?
 
+[Full study](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+
 ![Rolls-Royce Spectre · Dubai · RNG project photograph](../media/spectre.jpg)
 
 *Rolls-Royce Spectre · Dubai · RNG project photograph*

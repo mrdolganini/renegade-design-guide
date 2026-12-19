@@ -14,6 +14,8 @@
 
 [الدليل](ar/cullinan-ii-arches.md)
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ## Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost Series II · صورة من كتالوج RNG](media/rolls-royce-ghost-ii.webp)
@@ -27,6 +29,8 @@
 [الكتالوج بالإنجليزية](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/)
 
 [الدليل](ar/ghost-ii-tips.md)
+
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
 
 ## Rolls-Royce Spectre
 
@@ -42,6 +46,8 @@
 
 [الدليل](ar/spectre-side-panels.md)
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+
 ## BMW X5 G65
 
 ![BMW X5 G65 · تصوّر للطلب المسبق من RNG](media/bmw-x5-g65.webp)
@@ -55,6 +61,8 @@
 [الكتالوج بالإنجليزية](https://rng-t.com/body_kit/bmw/bmw-x5-g65-body-kit/)
 
 [الدليل](ar/x5-g65-preorder.md)
+
+[الدراسة بالإنجليزية](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
 
 ## BMW 7 G70 LCI
 

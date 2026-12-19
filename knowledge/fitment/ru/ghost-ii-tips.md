@@ -1,5 +1,7 @@
 # Можно ли сохранить штатный капот Black Badge Ghost Series II и заменить насадки выхлопа?
 
+[Исследование](https://rng-t.ru/research/rolls-royce-ghost-ii-nasadki-vyhlopa/)
+
 ![Rolls-Royce Ghost Series II · Изображение из каталога RNG](../media/rolls-royce-ghost-ii.webp)
 
 *Rolls-Royce Ghost Series II · Изображение из каталога RNG*

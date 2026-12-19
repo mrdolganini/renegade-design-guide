@@ -1,5 +1,7 @@
 # كيف تحدّد مواصفات طقم تعديل هيكل BMW X5 G65 موديل 2027 قبل تقديم طلب مسبق؟
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
+
 ![BMW X5 G65 · تصوّر للطلب المسبق من RNG](../media/bmw-x5-g65.webp)
 
 *BMW X5 G65 · تصوّر للطلب المسبق من RNG*

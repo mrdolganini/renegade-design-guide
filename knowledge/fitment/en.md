@@ -14,6 +14,8 @@ The Series II widebody Essential set includes arch extensions. Confirm widebody 
 
 [Guide](en/cullinan-ii-arches.md)
 
+[Full study](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ## Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost Series II · RNG catalogue image](media/rolls-royce-ghost-ii.webp)
@@ -27,6 +29,8 @@ The Series II Essential set lists the tips and rear diffuser. The grille is list
 [Catalogue](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/)
 
 [Guide](en/ghost-ii-tips.md)
+
+[Full study](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
 
 ## Rolls-Royce Spectre
 
@@ -42,6 +46,8 @@ Both are in the full Spectre programme. RNG lists individual ordering. Ask for t
 
 [Guide](en/spectre-side-panels.md)
 
+[Full study](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+
 ## BMW X5 G65
 
 ![BMW X5 G65 · RNG pre-order illustration](media/bmw-x5-g65.webp)
@@ -55,6 +61,8 @@ The 2027 M60e rear bumper has four exhaust outlets. The diffuser must match this
 [Catalogue](https://rng-t.com/body_kit/bmw/bmw-x5-g65-body-kit/)
 
 [Guide](en/x5-g65-preorder.md)
+
+[Full study](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
 
 ## BMW 7 G70 LCI
 

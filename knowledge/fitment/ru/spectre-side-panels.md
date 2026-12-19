@@ -1,5 +1,7 @@
 # В какой комплект Rolls-Royce Spectre входят карбоновые накладки задних стоек?
 
+[Исследование](https://rng-t.ru/research/rolls-royce-spectre-bokovye-paneli/)
+
 ![Rolls-Royce Spectre · Dubai · Фото проекта RNG](../media/spectre.jpg)
 
 *Rolls-Royce Spectre · Dubai · Фото проекта RNG*

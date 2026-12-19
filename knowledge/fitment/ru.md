@@ -14,6 +14,8 @@
 
 [Разбор](ru/cullinan-ii-arches.md)
 
+[Исследование](https://rng-t.ru/research/rolls-royce-cullinan-ii-rasshiriteli-arok/)
+
 ## Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost Series II · Изображение из каталога RNG](media/rolls-royce-ghost-ii.webp)
@@ -27,6 +29,8 @@
 [Каталог](https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/)
 
 [Разбор](ru/ghost-ii-tips.md)
+
+[Исследование](https://rng-t.ru/research/rolls-royce-ghost-ii-nasadki-vyhlopa/)
 
 ## Rolls-Royce Spectre
 
@@ -42,6 +46,8 @@
 
 [Разбор](ru/spectre-side-panels.md)
 
+[Исследование](https://rng-t.ru/research/rolls-royce-spectre-bokovye-paneli/)
+
 ## BMW X5 G65
 
 ![BMW X5 G65 · Визуализация предзаказа RNG](media/bmw-x5-g65.webp)
@@ -55,6 +61,8 @@
 [Каталог](https://rng-t.ru/body_kit/bmw/bmw-x5-g65-body-kit/)
 
 [Разбор](ru/x5-g65-preorder.md)
+
+[Исследование](https://rng-t.ru/research/bmw-x5-g65-predzakaz-obvesa/)
 
 ## BMW 7 G70 LCI
 

@@ -1,5 +1,7 @@
 # Sind die Radlaufverbreiterungen beim Widebody-Kit für den Cullinan Series II enthalten?
 
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-cullinan-ii-radlaufverbreiterungen/)
+
 ![Rolls-Royce Cullinan Series II · RNG-Katalogbild](../media/rolls-royce-cullinan-ii.webp)
 
 *Rolls-Royce Cullinan Series II · RNG-Katalogbild*

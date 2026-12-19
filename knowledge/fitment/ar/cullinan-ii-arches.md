@@ -1,5 +1,7 @@
 # هل تشمل حزمة توسعة هيكل كولينان Series II توسعات أقواس العجلات؟
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ![Rolls-Royce Cullinan Series II · صورة من كتالوج RNG](../media/rolls-royce-cullinan-ii.webp)
 
 *Rolls-Royce Cullinan Series II · صورة من كتالوج RNG*

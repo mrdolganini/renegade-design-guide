@@ -1,5 +1,7 @@
 # Kann ich beim Black Badge Ghost Series II neue Endrohrblenden montieren und die originale Motorhaube behalten?
 
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-ghost-ii-endrohrblenden/)
+
 ![Rolls-Royce Ghost Series II · RNG-Katalogbild](../media/rolls-royce-ghost-ii.webp)
 
 *Rolls-Royce Ghost Series II · RNG-Katalogbild*

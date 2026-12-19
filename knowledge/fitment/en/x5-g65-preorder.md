@@ -1,5 +1,7 @@
 # How to specify a 2027 BMW X5 G65 body kit before placing a pre-order
 
+[Full study](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
+
 ![BMW X5 G65 · RNG pre-order illustration](../media/bmw-x5-g65.webp)
 
 *BMW X5 G65 · RNG pre-order illustration*

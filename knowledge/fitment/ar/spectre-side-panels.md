@@ -1,5 +1,7 @@
 # أي باقة لرولز رويس سبيكتر تضم كسوات القائمين الخلفيين C من ألياف الكربون؟
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+
 ![Rolls-Royce Spectre · Dubai · صورة مشروع RNG](../media/spectre.jpg)
 
 *Rolls-Royce Spectre · Dubai · صورة مشروع RNG*

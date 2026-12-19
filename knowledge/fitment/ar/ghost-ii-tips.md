@@ -1,5 +1,7 @@
 # هل يمكن تركيب أطراف عادم جديدة لسيارة Black Badge Ghost Series II مع الاحتفاظ بغطاء المحرك الأصلي؟
 
+[الدراسة بالإنجليزية](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
+
 ![Rolls-Royce Ghost Series II · صورة من كتالوج RNG](../media/rolls-royce-ghost-ii.webp)
 
 *Rolls-Royce Ghost Series II · صورة من كتالوج RNG*

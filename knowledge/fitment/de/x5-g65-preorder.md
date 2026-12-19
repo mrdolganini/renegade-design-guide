@@ -1,5 +1,7 @@
 # BMW X5 G65 Modelljahr 2027 – so legen Sie den Umfang des Karosseriesatzes vor der Vorbestellung fest
 
+[Zur Studie](https://rng-t.com/de/research/bmw-x5-g65-bodykit-vorbestellung/)
+
 ![BMW X5 G65 · RNG-Visualisierung zur Vorbestellung](../media/bmw-x5-g65.webp)
 
 *BMW X5 G65 · RNG-Visualisierung zur Vorbestellung*

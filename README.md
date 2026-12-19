@@ -16,7 +16,7 @@ Check arch clearance, wheel specifications and package contents before requestin
 
 **[19 buyer guides](knowledge/buyer-guides.md)** · **[12 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
 
-**[Renegade Design Research](knowledge/research/README.md)** · 13 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
+**[Renegade Design Research](knowledge/research/README.md)** · 27 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
 
 ## What comes with the body kit?
 

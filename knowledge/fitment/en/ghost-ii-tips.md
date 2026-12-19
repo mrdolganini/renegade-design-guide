@@ -1,5 +1,7 @@
 # Can a Black Badge Ghost Series II keep its original hood and gain new exhaust tips?
 
+[Full study](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
+
 ![Rolls-Royce Ghost Series II · RNG catalogue image](../media/rolls-royce-ghost-ii.webp)
 
 *Rolls-Royce Ghost Series II · RNG catalogue image*

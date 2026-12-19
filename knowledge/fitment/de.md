@@ -14,6 +14,8 @@ Die Widebody-Ausführung von Essential für die Series II enthält die Radlaufve
 
 [Leitfaden](de/cullinan-ii-arches.md)
 
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-cullinan-ii-radlaufverbreiterungen/)
+
 ## Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost Series II · RNG-Katalogbild](media/rolls-royce-ghost-ii.webp)
@@ -27,6 +29,8 @@ Essential für die Series II enthält Endrohrblenden und Heckdiffusor. Der Grill
 [Katalog](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-ghost-series-ii-bodykit/)
 
 [Leitfaden](de/ghost-ii-tips.md)
+
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-ghost-ii-endrohrblenden/)
 
 ## Rolls-Royce Spectre
 
@@ -42,6 +46,8 @@ Beide gehören zum vollständigen Spectre-Programm. Laut Katalog sind Einzelbest
 
 [Leitfaden](de/spectre-side-panels.md)
 
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-spectre-carbon-seitenteile/)
+
 ## BMW X5 G65
 
 ![BMW X5 G65 · RNG-Visualisierung zur Vorbestellung](media/bmw-x5-g65.webp)
@@ -55,6 +61,8 @@ Der M60e des Modelljahrs 2027 hat vier Auslässe. Der Diffusor muss dazu passen.
 [Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x5-g65-body-kit/)
 
 [Leitfaden](de/x5-g65-preorder.md)
+
+[Zur Studie](https://rng-t.com/de/research/bmw-x5-g65-bodykit-vorbestellung/)
 
 ## BMW 7 G70 LCI
 

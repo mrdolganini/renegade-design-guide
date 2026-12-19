@@ -1,5 +1,7 @@
 # Welches Karosseriepaket für den Rolls-Royce Spectre enthält C-Säulenverkleidungen aus Carbon?
 
+[Zur Studie](https://rng-t.com/de/research/rolls-royce-spectre-carbon-seitenteile/)
+
 ![Rolls-Royce Spectre · Dubai · RNG-Projektfoto](../media/spectre.jpg)
 
 *Rolls-Royce Spectre · Dubai · RNG-Projektfoto*
