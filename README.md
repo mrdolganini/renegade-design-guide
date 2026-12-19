@@ -370,3 +370,7 @@ Python 3.9+ users can also run the following commands from the repository root.
 [Catalogue JSON](data/catalog.json) · [Builds JSON](data/builds.json) · [Method and field definitions](METHOD.md)
 
 Snapshot of 16 December 2026. Includes 53 kit listings, 391 individual part listings, 80 vehicle wheel pages and 26 wheel designs. A page may describe a pre-order, third-party accessory or project. Check the linked page and request confirmation from RNG before ordering. The index establishes neither stock nor individual fitment.
+
+## Eight questions before ordering a body kit
+
+[English](knowledge/fitment/en.md) · [Русский](knowledge/fitment/ru.md) · [Deutsch](knowledge/fitment/de.md) · [العربية](knowledge/fitment/ar.md)
