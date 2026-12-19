@@ -18,6 +18,8 @@ Check arch clearance, wheel specifications and package contents before requestin
 
 **[Renegade Design Research](knowledge/research/README.md)** · 27 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
 
+Direct studies · [Cullinan II wheel arch extensions](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/) · [Ghost II exhaust tips](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/) · [Spectre carbon side panels](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/) · [BMW X5 G65 body kit pre-order](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
+
 ## What comes with the body kit?
 
 Package selectors checked on 18 December 2026. Counts refer to catalogue entries. A pair of side skirts can occupy one entry.

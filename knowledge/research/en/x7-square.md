@@ -5,3 +5,7 @@ Yes. The BMW X7 catalogue’s base 20-inch example uses the same width on both a
 [Full study · Renegade Design Research](https://rng-t.com/research/bmw-x7-g07-22-inch-staggered-wheels/)
 
 [Product](https://rng-t.com/wheels/forged-wheels-for-bmw-x7-g07/)
+
+---
+
+[All studies](../README.md) · [DE](../de/x7-square.md) · [RU](../ru/x7-square.md)

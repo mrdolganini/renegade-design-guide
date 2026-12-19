@@ -5,3 +5,7 @@
 [Исследование · Renegade Design Research](https://rng-t.ru/research/bmw-x7-g07-raznoshirokie-diski-22/)
 
 [К товару](https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-g07/)
+
+---
+
+[Все исследования](../README.md) · [EN](../en/x7-square.md) · [DE](../de/x7-square.md)
