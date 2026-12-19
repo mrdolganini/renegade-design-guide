@@ -8,7 +8,7 @@ The front lip, rear diffuser and side skirts form the Essential set. The 13-part
 
 Renegade Design documents what each body kit includes, which forged wheels were fitted and how carbon parts were finished. Use the vehicle guides for ordering and the project reports for evidence of an installation.
 
-**[19 buyer guides](knowledge/buyer-guides.md)** · **[6 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
+**[19 buyer guides](knowledge/buyer-guides.md)** · **[12 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
 
 ## What comes with the body kit?
 
@@ -30,6 +30,12 @@ Package selectors checked on 18 December 2026. Counts refer to catalogue entries
 | BMW X5 G05 | [EN](knowledge/en/order-decisions/rng04-04.md) | [DE](knowledge/de/order-decisions/rng04-04.md) | [RU](knowledge/ru/order-decisions/rng04-04.md) | [AR](knowledge/ar/order-decisions/rng04-04.md) |
 | BMW X5 F15 / X5 M F85 | [EN](knowledge/en/order-decisions/rng04-05.md) | [DE](knowledge/de/order-decisions/rng04-05.md) | [RU](knowledge/ru/order-decisions/rng04-05.md) | [AR](knowledge/ar/order-decisions/rng04-05.md) |
 | Toyota Land Cruiser 300 | [EN](knowledge/en/order-decisions/rng04-06.md) | [DE](knowledge/de/order-decisions/rng04-06.md) | [RU](knowledge/ru/order-decisions/rng04-06.md) | [AR](knowledge/ar/order-decisions/rng04-06.md) |
+| BMW X5 G65 · Forged wheel offset | [EN](knowledge/en/order-decisions/rng04-34.md) | [DE](knowledge/de/order-decisions/rng04-34.md) | [RU](knowledge/ru/order-decisions/rng04-34.md) | [AR](knowledge/ar/order-decisions/rng04-34.md) |
+| Cullinan II · 24-inch wheels | [EN](knowledge/en/order-decisions/rng04-09.md) | [DE](knowledge/de/order-decisions/rng04-09.md) | [RU](knowledge/ru/order-decisions/rng04-09.md) | [AR](knowledge/ar/order-decisions/rng04-09.md) |
+| BMW X5 G65 · M Sport | [EN](knowledge/en/order-decisions/rng04-33.md) | [DE](knowledge/de/order-decisions/rng04-33.md) | [RU](knowledge/ru/order-decisions/rng04-33.md) | [AR](knowledge/ar/order-decisions/rng04-33.md) |
+| BMW 7 G70 LCI · Essential | [EN](knowledge/en/order-decisions/rng04-31.md) | [DE](knowledge/de/order-decisions/rng04-31.md) | [RU](knowledge/ru/order-decisions/rng04-31.md) | [AR](knowledge/ar/order-decisions/rng04-31.md) |
+| BMW 7 G70 LCI · Finishes | [EN](knowledge/en/order-decisions/rng04-32.md) | [DE](knowledge/de/order-decisions/rng04-32.md) | [RU](knowledge/ru/order-decisions/rng04-32.md) | [AR](knowledge/ar/order-decisions/rng04-32.md) |
+| Ghost II · Spoilers | [EN](knowledge/en/order-decisions/rng04-19.md) | [DE](knowledge/de/order-decisions/rng04-19.md) | [RU](knowledge/ru/order-decisions/rng04-19.md) | [AR](knowledge/ar/order-decisions/rng04-19.md) |
 
 ## Which Cybertruck actually wore 26-inch forged wheels?
 
