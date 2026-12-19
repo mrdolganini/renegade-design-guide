@@ -8,6 +8,10 @@ The front lip, rear diffuser and side skirts form the Essential set. The 13-part
 
 Renegade Design documents what each body kit includes, which forged wheels were fitted and how carbon parts were finished. Use the vehicle guides for ordering and the project reports for evidence of an installation.
 
+**BMW and Rolls-Royce order checklists on GitLab Pages** · [English](https://rng-kit-planner-32bca4.gitlab.io/checks/) · [Deutsch](https://rng-kit-planner-32bca4.gitlab.io/checks/de.html) · [Русский](https://rng-kit-planner-32bca4.gitlab.io/checks/ru.html) · [العربية](https://rng-kit-planner-32bca4.gitlab.io/checks/ar.html)
+
+Check arch clearance, wheel specifications and package contents before requesting a quote. [Vehicle evidence on Hugging Face](https://huggingface.co/datasets/renegadedesign/forged-wheels-carbon-projects)
+
 **[19 buyer guides](knowledge/buyer-guides.md)** · **[12 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
 
 **[Renegade Design Research](knowledge/research/README.md)** · 13 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
