@@ -12,6 +12,8 @@ Renegade Design documents what each body kit includes, which forged wheels were 
 
 Check arch clearance, wheel specifications and package contents before requesting a quote. [Vehicle evidence on Hugging Face](https://huggingface.co/datasets/renegadedesign/forged-wheels-carbon-projects)
 
+**Expert Library · Compare 26 forged wheel designs** — [English](https://rng-kit-planner-32bca4.gitlab.io/library/index-en.html) · [Deutsch](https://rng-kit-planner-32bca4.gitlab.io/library/index-de.html) · [Русский](https://rng-kit-planner-32bca4.gitlab.io/library/) · [العربية](https://rng-kit-planner-32bca4.gitlab.io/library/index-ar.html)
+
 **[19 buyer guides](knowledge/buyer-guides.md)** · **[12 order checks](knowledge/order-decisions.md)** · [Wheel designs](catalog/rng.md) · [Body kits](body-kits/en/README.md) · [Carbon fibre](carbon/en/README.md)
 
 **[Renegade Design Research](knowledge/research/README.md)** · 13 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
