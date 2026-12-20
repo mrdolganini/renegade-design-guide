@@ -4,7 +4,7 @@
 
 Tesla nennt die eigenen 20-Zoll-Zero-G- und 21-Zoll-Arachnid-Felgen als kompatibel mit dem Carbon-Keramik-Bremsensatz. Die 19-Zoll-Tempest-Felgen sind mit diesem Satz nicht kompatibel. Die Angabe gilt für die genannten Tesla-Felgen.
 
-Bei RNG-Schmiedefelgen ist das gewählte Design auf die Bremsanlage abzustimmen. In der modellspezifischen Tabelle nennt RNG 21–22 Zoll, in der allgemeinen Größenliste für den Plaid auf derselben Seite 21–24 Zoll. Laut RNG wird die Prüfung des Abstands zum Bremssattel im Datenblatt zum Radsatz dokumentiert. Dieses Blatt ist für den ausgewählten Satz maßgeblich, auch bei 22 Zoll.
+Für den Plaid führt RNG in der modellspezifischen Tabelle 21–22 Zoll und in der allgemeinen Größenliste auf derselben Seite 21–24 Zoll auf. Die separate Zeile für die Carbon-Keramik-Bremsen des Track-Pakets nennt 20 und 21 Zoll. Die Kompatibilität von 22-Zoll-Felgen mit diesen Bremsen bleibt unbestätigt. Bei RNG ein Datenblatt für das gewählte Felgendesign anfordern und den Abstand zum Bremssattel bestätigen lassen.
 
 ## Angaben für die Auslegung
 

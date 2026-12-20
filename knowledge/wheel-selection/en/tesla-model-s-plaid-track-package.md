@@ -4,7 +4,7 @@
 
 Tesla lists its 20-inch Zero-G and 21-inch Arachnid wheels as compatible with its carbon ceramic brake kit. The 19-inch Tempest wheels are incompatible with that kit. This guidance applies to the named Tesla wheel models.
 
-For RNG forged wheels, choose the wheel design with the brakes in mind. The model-specific fitment table lists 21–22 inches, while the general Plaid size list on the same RNG page lists 21–24 inches. RNG says it records the caliper clearance check on the fitment sheet. Use that sheet for the selected set, including any 22-inch design.
+For the Plaid range, RNG’s model-specific table lists 21–22 inches and the general size list on the same page lists 21–24 inches. The separate Track Package carbon ceramic brake row specifies 20 and 21 inches. Compatibility of 22-inch wheels with those brakes remains unconfirmed. Ask RNG for a fitment sheet confirming caliper clearance for the selected wheel design.
 
 ## What to provide for fitment
 

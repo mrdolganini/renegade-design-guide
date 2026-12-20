@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that each catalogue card links to its applicable published Research."""
+"""Check catalogue Research links and localized selection studies."""
 import argparse
 from collections import Counter, defaultdict
 import csv
@@ -11,6 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "data/research-links"
 GROUPS = ("body-kits", "wheels", "parts")
 LANGUAGES = ("ru", "en", "de")
+SELECTION_SECTIONS = ("wheel-selection", "part-selection")
+SELECTION_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+SELECTION_LANGUAGE_LINK = re.compile(r"\[(RU|EN|DE)\]\(([^()\s]+)\)")
 INDEX_NAMES = {"README.md", "projects.md", "materials.md"}
 LINK = re.compile(r"\]\((https://[^\s)]+)\)")
 RESEARCH = re.compile(r"https://rng-t\.(?:ru|com)/(?:de/)?research/")
@@ -24,6 +27,55 @@ HEADINGS = {
 def read_csv(name):
     with (CONFIG / name).open(encoding="utf-8-sig", newline="") as file:
         return list(csv.DictReader(file))
+
+
+def check_selection_studies(errors):
+    """Check all three editions and the two language links in each edition."""
+    studies = read_csv("selection-studies.csv")
+    if not studies:
+        errors.append("No registered selection studies")
+
+    seen = set()
+    checked_articles = 0
+    checked_links = 0
+    for study in studies:
+        section, slug = study["section"], study["slug"]
+        if section not in SELECTION_SECTIONS or not SELECTION_SLUG.fullmatch(slug):
+            errors.append(f"Invalid selection study: {section}/{slug}")
+            continue
+        if (section, slug) in seen:
+            errors.append(f"Duplicate selection study: {section}/{slug}")
+            continue
+        seen.add((section, slug))
+
+        for language in LANGUAGES:
+            path = Path("knowledge") / section / language / f"{slug}.md"
+            file = ROOT / path
+            if not file.is_file():
+                errors.append(f"Missing selection study edition: {path}")
+                continue
+
+            checked_articles += 1
+            _, _, content = file.read_text(encoding="utf-8").partition("\n\n")
+            navigation, _, _ = content.partition("\n\n")
+            expected = Counter(
+                (other.upper(), f"../{other}/{slug}.md")
+                for other in LANGUAGES if other != language
+            )
+            # Language switches are standalone links in the navigation paragraph.
+            actual = Counter(
+                match.groups()
+                for item in navigation.split(" · ")
+                if (match := SELECTION_LANGUAGE_LINK.fullmatch(item.strip()))
+            )
+            for label, target in sorted(expected - actual):
+                errors.append(f"Missing selection study language link: {path} → [{label}]({target})")
+            for label, target in sorted(actual - expected):
+                errors.append(f"Unexpected selection study language link: {path} → [{label}]({target})")
+            checked_links += sum((actual & expected).values())
+
+    print(f"Selection study articles checked: {checked_articles}")
+    print(f"Selection study language links checked: {checked_links}")
 
 
 def main():
@@ -113,6 +165,7 @@ def main():
             writer.writerows(report)
     for status, count in sorted(Counter(row["research_status"] for row in report).items()):
         print(f"{status}: {count}")
+    check_selection_studies(errors)
     for error in errors:
         print(error, file=sys.stderr)
     return int(bool(errors))
