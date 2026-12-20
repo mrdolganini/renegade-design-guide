@@ -6,6 +6,10 @@
 
 Beim Wechsel 2013 die Modellbezeichnung FX oder QX70 prüfen.
 
+## Teileauswahl
+
+- [Was umfasst der Basissatz für FX S51 und QX70?](../../knowledge/selection/de/infiniti-qx70-fx.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [English](https://rng-t.com/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Deutsch](https://rng-t.com/de/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Русский](https://rng-t.ru/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/)

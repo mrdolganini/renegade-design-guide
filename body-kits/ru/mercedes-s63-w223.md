@@ -6,6 +6,10 @@
 
 В Атолле верхний спойлер окрашен, другие детали выполнены из классического карбона. Задайте отделку для каждого спойлера.
 
+## Выбор деталей
+
+- [Research — Карбон 2×2 на Mercedes-AMG S63 W223](https://rng-t.ru/research/mercedes-amg-s63-w223-karbon-2x2/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/)

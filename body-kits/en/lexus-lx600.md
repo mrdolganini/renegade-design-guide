@@ -6,6 +6,10 @@
 
 The earlier LX table names bumpers. The LX600 / LX500d base list names a lip, diffuser and exhaust components.
 
+## Choosing parts
+
+- [Research — Lexus LX600 spoilers without arch extensions](https://rng-t.com/research/lexus-lx600-spoilers-without-arch-extensions/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/lexus/lexus-lx600/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx600/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx600/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx600/)

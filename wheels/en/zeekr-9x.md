@@ -6,6 +6,10 @@
 
 The Warsaw report describes a planned change. The wheel gallery separately documents 24″ forged sets on white and carbon 9X builds.
 
+## Research for this product
+
+- [Carbon grille and 24-inch wheels for the Zeekr 9X](https://rng-t.com/research/zeekr-9x-carbon-grille-24-inch-wheels/)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

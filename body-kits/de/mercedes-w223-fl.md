@@ -6,6 +6,10 @@
 
 Schweller richten sich nach dem Radstand. W223 oder V223 und Stoßfängerversion nennen. Ultimate führt zwei Diffusorangaben. Lieferumfang bestätigen lassen.
 
+## Teileauswahl
+
+- [Wie wähle ich Schweller und Diffusor für W223 oder V223?](../../knowledge/selection/de/mercedes-w223-fl.md)
+
 ## Paketbeschreibung
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-223/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-223/)

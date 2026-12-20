@@ -6,6 +6,10 @@
 
 В одной программе G05 предусмотрены бамперы в сборе, в M Sport сохраняются заводские M-бамперы. Проверьте, какие установлены сейчас.
 
+## Выбор деталей
+
+- [Бамперы в сборе или накладки на M Sport?](../../knowledge/selection/ru/bmw-x5-g05.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x5-g05-punisher/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-g05-punisher/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-punisher/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-g05-punisher/)

@@ -6,6 +6,10 @@
 
 Die G70-Projekte zeigen Sonderanfertigungen. Für das LCI 2026 gibt es einen eigenen Katalogeintrag.
 
+## Research zu diesem Produkt
+
+- [22-Zoll-Schmiedefelgen für den BMW 7er G70](https://rng-t.com/de/research/bmw-7er-g70-22-zoll-schmiedefelgen/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

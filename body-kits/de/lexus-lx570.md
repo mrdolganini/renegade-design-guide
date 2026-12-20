@@ -6,6 +6,10 @@
 
 Beim früheren LX sind Stoßfänger genannt. Die Basisliste für LX600 / LX500d führt Lippe, Diffusor und Abgasteile auf.
 
+## Teileauswahl
+
+- [Wie unterscheiden sich die Hauptteile für LX570 und LX600?](../../knowledge/selection/de/lexus-lx570.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/lexus/lexus-lx-450d-570/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx-450d-570/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx-450d-570/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx-450d-570/)

@@ -6,6 +6,10 @@
 
 Confirm F15 or F85 before quoting both replacement bumpers.
 
+## Choosing parts
+
+- [What is included when both bumpers are replaced?](../../knowledge/selection/en/bmw-x5-f15.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-x5-f15-f85/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f15-f85/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f15-f85/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f15-f85/)

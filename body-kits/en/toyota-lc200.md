@@ -6,6 +6,10 @@
 
 Both programmes mention 2021. Confirm LC200 or LC300 before selecting bumper assemblies.
 
+## Choosing parts
+
+- [What distinguishes the LC200 and LC300 kits at the 2021 changeover?](../../knowledge/selection/en/toyota-lc200.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-200-warrior/)

@@ -6,6 +6,10 @@
 
 At the 2013 changeover confirm whether the car is badged FX or QX70.
 
+## Choosing parts
+
+- [What does the FX S51 and QX70 base kit include?](../../knowledge/selection/en/infiniti-qx70-fx.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [English](https://rng-t.com/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Deutsch](https://rng-t.com/de/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Русский](https://rng-t.ru/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/)

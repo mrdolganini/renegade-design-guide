@@ -6,6 +6,10 @@
 
 До расчёта обоих бамперов уточните кузов F15 или F85.
 
+## Выбор деталей
+
+- [Что меняется при замене обоих бамперов?](../../knowledge/selection/ru/bmw-x5-f15.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x5-f15-f85/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f15-f85/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f15-f85/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f15-f85/)

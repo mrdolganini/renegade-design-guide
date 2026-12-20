@@ -6,6 +6,10 @@
 
 В Праге комплект 23″ обошёлся без проставок. В Маниле указаны диски Brixton 24″.
 
+## Исследования по этой позиции
+
+- [Mercedes-AMG G63 W465 на 23″ без проставок](https://rng-t.ru/research/mercedes-amg-g63-w465-diski-23-bez-prostavok/)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

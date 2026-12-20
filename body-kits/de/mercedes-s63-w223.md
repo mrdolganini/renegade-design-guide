@@ -6,6 +6,10 @@
 
 In Atholl wurden ein lackierter oberer Spoiler und klassisches Carbon kombiniert. Oberfläche je Spoiler festlegen.
 
+## Teileauswahl
+
+- [Research — 2×2-Carbon am Mercedes-AMG S63 W223](https://rng-t.com/de/research/mercedes-amg-s63-w223-2x2-carbon/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/)

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/)
 
+## Исследования по этой позиции
+
+- [Jeep WK2 — расширители или Tyrannos V3](https://rng-t.ru/research/jeep-wk2-trackhawk-rasshiriteli-ili-tyrannos-v3/)
+
 ## Материал и отделка
 
 **Грунтованный композит**

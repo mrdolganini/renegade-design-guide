@@ -6,6 +6,10 @@
 
 The Prague build records no spacers for its 23″ set. The 24″ Manila set is credited to Brixton.
 
+## Research for this product
+
+- [23-inch wheels without spacers on a G63 W465](https://rng-t.com/research/mercedes-amg-g63-w465-23-inch-wheels-without-spacers/)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

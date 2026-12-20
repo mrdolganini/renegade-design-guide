@@ -8,6 +8,10 @@ W465 Essential includes arch extensions and a roof light bar. Check the light ba
 
 **Signature says hood cover in English and hood in German and Russian. Clarify overlay versus replacement before ordering.**
 
+## Choosing parts
+
+- [Research — 23-inch wheels without spacers on a G63 W465](https://rng-t.com/research/mercedes-amg-g63-w465-23-inch-wheels-without-spacers/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/)

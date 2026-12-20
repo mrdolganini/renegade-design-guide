@@ -6,6 +6,10 @@
 
 Beide Grundlisten enthalten Canards. Die optionalen Fronteinsätze des Temerario mit dem Heckspoiler beim Revuelto vergleichen.
 
+## Teileauswahl
+
+- [Wie unterscheiden sich die Carbon-Optionen für Front und Heck?](../../knowledge/selection/de/lamborghini-temerario.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-temerario-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/)

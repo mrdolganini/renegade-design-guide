@@ -6,6 +6,10 @@
 
 In Warschau war der Wechsel geplant. Die Felgengalerie zeigt separat 24″-Schmiedefelgen am weißen 9X und am Carbon-Umbau.
 
+## Research zu diesem Produkt
+
+- [Carbon-Grill und 24-Zoll-Felgen für den Zeekr 9X](https://rng-t.com/de/research/zeekr-9x-carbon-grill-24-zoll/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

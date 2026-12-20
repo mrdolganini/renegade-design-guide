@@ -6,6 +6,11 @@
 
 The Warsaw report describes door additions that accommodate the retractable steps. Confirm the step arrangement before specifying skirts.
 
+## Choosing parts
+
+- [Research — Carbon grille and 24-inch wheels for the Zeekr 9X](https://rng-t.com/research/zeekr-9x-carbon-grille-24-inch-wheels/)
+- [Research — Zeekr 9X with power running boards](https://rng-t.com/research/zeekr-9x-body-kit-power-running-boards/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/) · [English](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/) · [Deutsch](https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-9x/) · [Русский](https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/)

@@ -6,6 +6,10 @@
 
 Der Eintrag nennt die Taycan-Limousine. Vor dem Vergleich die Karosserieform prüfen.
 
+## Teileauswahl
+
+- [Für welche Karosserie gilt die Teileliste?](../../knowledge/selection/de/porsche-taycan.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/porsche/porsche-taycan/) · [English](https://rng-t.com/body_kit/porsche/porsche-taycan/) · [Deutsch](https://rng-t.com/de/body_kit/porsche/porsche-taycan/) · [Русский](https://rng-t.ru/body_kit/porsche/porsche-taycan/)

@@ -6,6 +6,10 @@
 
 Beim früheren GLE gehören Blenden und Bremslicht zur Grundliste. Beim Facelift beides separat prüfen.
 
+## Teileauswahl
+
+- [Was ändert sich an der GLE-Heckteileliste nach dem Facelift?](../../knowledge/selection/de/mercedes-gle-w167.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-167/)

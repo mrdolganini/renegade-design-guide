@@ -6,6 +6,10 @@
 
 В Париже к трём базовым группам добавили вставки и спойлер. Пакет в отчёте не назван.
 
+## Выбор деталей
+
+- [Что добавить к базовому набору по примеру проекта в Париже?](../../knowledge/selection/ru/bmw-g60.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/)

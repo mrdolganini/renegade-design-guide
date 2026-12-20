@@ -68,3 +68,9 @@ Review the three localized product pages, the manufacturer process or care artic
 ## Forged wheel encyclopaedia
 
 Review the localized model pages, wheel designs, brake kit descriptions and linked project reports when updating [forged.json](data/forged.json). Check all three mass tables independently. Retain the source of each number. Regenerate using `python3 tools/forged_book.py` and run the full release checks. Test the two G70 examples, W465, blank and invalid input, decimal commas, narrow and wide layouts, localized project navigation and offline worksheet export. Keep the worksheet local.
+
+## Keep catalogue and Research links in sync
+
+Register each new or renamed catalogue card in `data/research-links/cards.csv` with its exact same-language product URL when available. Register each published Research summary and its canonical article and product URLs in `research.csv` in the same directory. Use `part-routes.csv` when the public article explicitly links to an individual product discussed in the article. Keep local drafts in the selection guides until they have a public Research route.
+
+When a new Research entry matches an existing product, add the direct link to every matching catalogue card in the same change. A card for which no exact study exists stays visible in the coverage report. Run `python3 scripts/check-research-links.py --report coverage.csv` before release. The check runs on pull requests and pushes to main and checks that the tracked catalogue and Research cards match their indexes.

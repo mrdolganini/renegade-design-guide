@@ -6,6 +6,10 @@
 
 The Toruń build documents a selection without a hood. Quote the hood separately if required.
 
+## Choosing parts
+
+- [Can I keep the factory bonnet?](../../knowledge/selection/en/bmw-x5-g05-lci.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-g05-facelift/)

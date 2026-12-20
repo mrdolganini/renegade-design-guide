@@ -6,6 +6,10 @@
 
 Для переходного 2013 года уточните обозначение FX или QX70.
 
+## Выбор деталей
+
+- [Что включает комплект для FX S51 и QX70?](../../knowledge/selection/ru/infiniti-qx70-fx.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [English](https://rng-t.com/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Deutsch](https://rng-t.com/de/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/) · [Русский](https://rng-t.ru/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/)

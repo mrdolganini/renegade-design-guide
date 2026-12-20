@@ -6,6 +6,10 @@
 
 Сверьте переднюю часть по фотографии. Обозначение G70 само по себе не подтверждает совместимость с LCI.
 
+## Выбор деталей
+
+- [Research — Четыре детали решётки BMW G70 LCI](https://rng-t.ru/research/bmw-7-g70-lci-detali-reshetki/)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/obves-dlya-bmw-7-g70-lci/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bodykit-fur-bmw-7-g70-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/obves-dlya-bmw-7-g70-lci/)

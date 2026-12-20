@@ -8,6 +8,10 @@
 
 **Der Konfigurator nennt zwei Versionen von Lippe und Diffusor. Ein passendes Paar zum Stoßfänger bestätigen lassen.**
 
+## Teileauswahl
+
+- [Welches Kit passt zu einem X7 aus dem Übergangsjahr 2023?](../../knowledge/selection/de/bmw-x7-lci.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x7-lci/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7-lci/)

@@ -6,6 +6,10 @@
 
 Die drei Grundbezeichnungen stimmen überein. Shadow Edition hat eigene Stoßfänger- und Grilldetails. Version vor Bestellung prüfen.
 
+## Teileauswahl
+
+- [Research — Bodykits für Zeekr 8X und Shadow Edition](https://rng-t.com/de/research/zeekr-8x-shadow-edition-bodykit-unterschiede/)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-8x/) · [English](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-8x/) · [Deutsch](https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-8x/) · [Русский](https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-8x/)

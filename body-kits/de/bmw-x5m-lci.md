@@ -6,6 +6,10 @@
 
 F95 und LCI nach Stoßfängerversion unterscheiden. Jedes Gitter nach Einbauort benennen.
 
+## Teileauswahl
+
+- [Research — BMW X5 M LCI in Carbon und Glanzschwarz](https://rng-t.com/de/research/bmw-x5-m-lci-carbon-glanzschwarz/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x5m-lci/)

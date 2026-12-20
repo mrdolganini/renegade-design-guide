@@ -6,6 +6,10 @@
 
 2024 W463 und W465 unterscheiden. Die deutsche Beschreibungstabelle hat 29 Positionen, der Konfigurator zählt 31. Vollständige Liste bestätigen lassen.
 
+## Teileauswahl
+
+- [Wie prüfe ich die Teile für W463 und W465 im Übergangsjahr 2024?](../../knowledge/selection/de/mercedes-g63-w463.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/)

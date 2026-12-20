@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/spoiler-for-tesla-cybertruck/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-tesla-cybertruck/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-tesla-cybertruck/)
 
+## Research for this product
+
+- [Tesla Cybertruck spoiler or body kit?](https://rng-t.com/research/tesla-cybertruck-spoiler-without-flares/)
+
 ## Material and finish
 
 **Composite · gloss black**

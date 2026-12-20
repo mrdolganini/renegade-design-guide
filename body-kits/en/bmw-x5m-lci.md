@@ -6,6 +6,10 @@
 
 Use the bumper generation to separate F95 from LCI. Identify each grille by its position.
 
+## Choosing parts
+
+- [Research — Carbon and gloss black on the BMW X5 M LCI](https://rng-t.com/research/bmw-x5-m-lci-carbon-gloss-black/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x5m-lci/)

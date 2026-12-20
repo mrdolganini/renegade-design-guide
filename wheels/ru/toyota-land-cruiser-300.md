@@ -6,6 +6,10 @@
 
 При 8J×20 у LX600 и LC300 одинаковые шины. У Lexus указан ET55, у Toyota ET60. Разница составляет 5 мм.
 
+## Исследования по этой позиции
+
+- [Land Cruiser 300 с расширением и дисками 23″](https://rng-t.ru/research/toyota-land-cruiser-300-rasshirenie-diski-23/)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

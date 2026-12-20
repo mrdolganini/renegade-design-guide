@@ -6,6 +6,10 @@
 
 Der Konfigurator führt R22-Felgen zusätzlich zu zehn Ultimate-Positionen. Vor dem Lackieren Umfang des Heckstoßfängers und Beleuchtung klären.
 
+## Teileauswahl
+
+- [Research — Jeep WK2 – Verbreiterungen oder Tyrannos V3?](https://rng-t.com/de/research/jeep-wk2-trackhawk-verbreiterungen-tyrannos-v3/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [English](https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Deutsch](https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Русский](https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/)

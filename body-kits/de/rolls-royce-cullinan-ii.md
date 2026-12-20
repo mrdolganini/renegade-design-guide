@@ -6,6 +6,10 @@
 
 Series II auch beim Black Badge ausdrücklich prüfen. Die Grundlisten von Cullinan und Ghost unterscheiden sich bei Radläufen und Auspuff.
 
+## Teileauswahl
+
+- [Research — Cullinan II – Radlaufverbreiterungen](https://rng-t.com/de/research/rolls-royce-cullinan-ii-radlaufverbreiterungen/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-cullinan/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-cullinan/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-cullinan/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-cullinan/)

@@ -6,6 +6,11 @@
 
 The German and Russian listings specify the sedan from 2025. Verify the grille if retaining factory illumination.
 
+## Choosing parts
+
+- [Research — Forged carbon on the BMW M5 G90](https://rng-t.com/research/bmw-m5-g90-forged-carbon/)
+- [Research — Ordering a BMW M5 G90 hood separately](https://rng-t.com/research/bmw-m5-g90-hood-only/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-m5-g90/)

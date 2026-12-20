@@ -6,6 +6,10 @@
 
 Две базовые позиции — бамперы в сборе. Капот и расширители запросите отдельно.
 
+## Выбор деталей
+
+- [Что заказывать отдельно от пары бамперов?](../../knowledge/selection/ru/toyota-tundra.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/toyota/toyota-tundra/) · [English](https://rng-t.com/body_kit/toyota/toyota-tundra/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-tundra/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-tundra/)

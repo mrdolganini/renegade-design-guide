@@ -6,6 +6,10 @@
 
 The listed years overlap in 2023. Confirm the facelift and the exact lip and diffuser versions.
 
+## Choosing parts
+
+- [Which kit applies to a 2023 X7 at the facelift changeover?](../../knowledge/selection/en/bmw-x7-g07.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-x7/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7/)

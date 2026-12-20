@@ -18,6 +18,8 @@ Bei reinen Tabelleneinträgen ergeben Optionen kein festes höheres Paket. Das M
 
 ## BMW
 
+[BMW X5 G65 — Vorbestellung](bmw-x5-g65.md)
+
 | Programm | Essential | Signature | Ultimate |
 | --- | --- | --- | --- |
 | [BMW 5 Series G60 / i5 · 2023+](bmw-g60.md) | 3 | 7 | 11 |

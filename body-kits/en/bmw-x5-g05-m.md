@@ -6,6 +6,10 @@
 
 The G05 replacement kit lists bumper assemblies. The M Sport programme retains the M bumpers. Check the car before choosing.
 
+## Choosing parts
+
+- [Replacement bumpers or add-ons for M Sport?](../../knowledge/selection/en/bmw-x5-g05-m.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [English](https://rng-t.com/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [Русский](https://rng-t.ru/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/)

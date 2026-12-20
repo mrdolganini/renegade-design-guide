@@ -6,6 +6,10 @@
 
 Use the bumper generation to separate F95 from LCI. Identify each grille by its position.
 
+## Choosing parts
+
+- [How do I pick front parts for the pre-facelift F95?](../../knowledge/selection/en/bmw-x5m-f95.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-x5-f95/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f95/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f95/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f95/)

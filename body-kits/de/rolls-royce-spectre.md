@@ -6,6 +6,10 @@
 
 Dubai dokumentiert Carbon. Vor der Nachbildung Gewebe und lackierte Flächen klären.
 
+## Teileauswahl
+
+- [Research — Spectre – Carbon an der Flanke](https://rng-t.com/de/research/rolls-royce-spectre-carbon-seitenteile/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-spectre/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-spectre/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-spectre/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/)

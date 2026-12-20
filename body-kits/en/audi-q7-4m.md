@@ -6,6 +6,10 @@
 
 Five selector lines include the hood and exhaust tips. Confirm the paint colour before ordering.
 
+## Choosing parts
+
+- [What does Essential include?](../../knowledge/selection/en/audi-q7-4m.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/audi/audi-q7-anubis/) · [English](https://rng-t.com/body_kit/audi/audi-q7-anubis/) · [Deutsch](https://rng-t.com/de/body_kit/audi/audi-q7-anubis/) · [Русский](https://rng-t.ru/body_kit/audi/audi-q7-anubis/)

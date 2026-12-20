@@ -6,6 +6,12 @@
 
 Die Berichte zeigen Umbauten mit 23″ und 24″. Nur beim 21″-Serienpaar stehen hier beide ET-Werte.
 
+## Research zu diesem Produkt
+
+- [BMW XM mit 23″ und 24″](https://rng-t.com/de/research/bmw-xm-23-24-zoll-felgen/)
+- [BMW XM mit Serienfelgen und Breitbau](https://rng-t.com/de/research/bmw-xm-breitbau-serienfelgen/)
+- [BMW XM – Einpresstiefe je Achse](https://rng-t.com/de/research/bmw-xm-einpresstiefe-vorder-hinterachse/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

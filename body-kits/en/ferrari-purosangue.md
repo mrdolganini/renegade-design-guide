@@ -6,6 +6,10 @@
 
 Compare the complete bonnet in Miami with the bonnet side inserts listed in Riyadh.
 
+## Choosing parts
+
+- [Research — Ferrari Purosangue hood or side inserts?](https://rng-t.com/research/ferrari-purosangue-hood-vs-inserts/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [English](https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Deutsch](https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Русский](https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/)

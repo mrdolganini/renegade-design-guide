@@ -8,6 +8,10 @@ Series II auch beim Black Badge ausdrücklich prüfen. Die Grundlisten von Culli
 
 **Essential nennt auf Englisch Seitenschweller, auf Russisch stattdessen Bremsleuchten. Die deutschen Lichtbezeichnungen sind mehrdeutig. Schweller und Beleuchtung nach Teilenummer klären.**
 
+## Teileauswahl
+
+- [Research — Ghost II – Endrohrblenden](https://rng-t.com/de/research/rolls-royce-ghost-ii-endrohrblenden/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-ghost-series-ii-bodykit/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-ghost-series-ii-bodykit/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/)

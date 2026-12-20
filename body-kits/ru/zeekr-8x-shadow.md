@@ -6,6 +6,10 @@
 
 Три базовых названия совпадают. У Shadow Edition свои элементы бамперов и решётки. Подтвердите версию до заказа.
 
+## Выбор деталей
+
+- [Research — Zeekr 8X и Shadow Edition — разные обвесы](https://rng-t.ru/research/zeekr-8x-shadow-edition-razlichiya-obvesov/)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/zeekr-ru/zeekr-8x-shadow-edition-body-kit/) · [English](https://rng-t.com/body_kit/zeekr/zeekr-8x-shadow-edition-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/zeekr-de/zeekr-8x-shadow-edition-body-kit/) · [Русский](https://rng-t.ru/body_kit/zeekr-ru/zeekr-8x-shadow-edition-body-kit/)

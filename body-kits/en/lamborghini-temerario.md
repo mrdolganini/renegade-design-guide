@@ -6,6 +6,10 @@
 
 Both base lists include canards. Compare the optional front inserts on Temerario with the rear spoiler listed for Revuelto.
 
+## Choosing parts
+
+- [How do front and rear carbon options differ?](../../knowledge/selection/en/lamborghini-temerario.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/lamborghini/lamborghini-temerario-body-kit/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-temerario-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/)

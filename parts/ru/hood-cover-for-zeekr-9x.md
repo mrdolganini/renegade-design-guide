@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-cover-for-zeekr-9x/)
 
+## Исследования по этой позиции
+
+- [Zeekr 9X с выдвижными подножками](https://rng-t.ru/research/zeekr-9x-obves-vydvizhnye-podnozhki/)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

@@ -6,6 +6,10 @@
 
 В пяти строках есть капот и насадки выхлопа. До заказа согласуйте цвет окраски.
 
+## Выбор деталей
+
+- [Какие детали входят в Essential?](../../knowledge/selection/ru/audi-q7-4m.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/audi/audi-q7-anubis/) · [English](https://rng-t.com/body_kit/audi/audi-q7-anubis/) · [Deutsch](https://rng-t.com/de/body_kit/audi/audi-q7-anubis/) · [Русский](https://rng-t.ru/body_kit/audi/audi-q7-anubis/)

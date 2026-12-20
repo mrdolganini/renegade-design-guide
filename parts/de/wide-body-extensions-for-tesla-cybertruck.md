@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/)
 
+## Research zu diesem Produkt
+
+- [Tesla Cybertruck – Spoiler oder Bodykit?](https://rng-t.com/de/research/tesla-cybertruck-spoiler-ohne-verbreiterungen/)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

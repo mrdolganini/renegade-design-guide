@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/hood-cover-for-zeekr-9x/)
 
+## Research zu diesem Produkt
+
+- [Zeekr 9X mit ausfahrbaren Trittbrettern](https://rng-t.com/de/research/zeekr-9x-bodykit-ausfahrbare-trittbretter/)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

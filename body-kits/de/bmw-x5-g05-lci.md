@@ -6,6 +6,10 @@
 
 Der Umbau in Toruń kam ohne Haube aus. Bei Bedarf separat anbieten lassen.
 
+## Teileauswahl
+
+- [Kann die Serienhaube bleiben?](../../knowledge/selection/de/bmw-x5-g05-lci.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-g05-facelift/)

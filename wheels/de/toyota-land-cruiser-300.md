@@ -6,6 +6,10 @@
 
 Bei 8J×20 ist die Reifengröße gleich. Lexus nennt ET55, Toyota ET60. Das ergibt 5 mm Differenz.
 
+## Research zu diesem Produkt
+
+- [Land Cruiser 300 mit Breitbau und 23-Zoll-Felgen](https://rng-t.com/de/research/toyota-land-cruiser-300-breitbau-23-zoll/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

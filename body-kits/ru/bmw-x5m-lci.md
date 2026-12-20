@@ -6,6 +6,10 @@
 
 Разделите F95 и LCI по версии бамперов. Для каждой решётки укажите место установки.
 
+## Выбор деталей
+
+- [Research — BMW X5 M LCI в карбоне и чёрном глянце](https://rng-t.ru/research/bmw-x5-m-lci-karbon-chernyy-glyanets/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x5m-lci/)

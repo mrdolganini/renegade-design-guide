@@ -6,6 +6,10 @@
 
 2023 überschneiden sich die Baujahre. Facelift und genaue Ausführung von Lippe und Diffusor prüfen.
 
+## Teileauswahl
+
+- [Welches Kit passt zu einem X7 aus dem Übergangsjahr 2023?](../../knowledge/selection/de/bmw-x7-g07.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x7/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7/)

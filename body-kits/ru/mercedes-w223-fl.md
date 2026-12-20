@@ -6,6 +6,10 @@
 
 Пороги зависят от базы. Укажите W223 или V223 и версию бампера. В отдельном списке Ultimate два упоминания диффузора. Уточните, что именно входит в поставку.
 
+## Выбор деталей
+
+- [Как выбрать пороги и диффузор для W223 или V223?](../../knowledge/selection/ru/mercedes-w223-fl.md)
+
 ## Описание комплектов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-223/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-223/)

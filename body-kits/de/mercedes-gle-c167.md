@@ -6,6 +6,10 @@
 
 Vor der Kalkulation der Endrohrblenden das C167-Facelift prüfen. Ab 2024 stehen sie in der Basisliste.
 
+## Teileauswahl
+
+- [Wann gehören Endrohrblenden zum Basissatz des GLE Coupé?](../../knowledge/selection/de/mercedes-gle-c167.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/)

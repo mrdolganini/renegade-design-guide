@@ -6,6 +6,10 @@
 
 В конфигураторе к десяти позициям Ultimate добавлены диски R22. До окраски отдельно уточните состав заднего бампера и светотехнику.
 
+## Выбор деталей
+
+- [Research — Jeep WK2 — расширители или Tyrannos V3](https://rng-t.ru/research/jeep-wk2-trackhawk-rasshiriteli-ili-tyrannos-v3/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [English](https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Deutsch](https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Русский](https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/)

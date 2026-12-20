@@ -6,6 +6,10 @@
 
 L460 und L494 haben eigene Programme. Beim L460 steht eine Frontlippe, beim L494 ein Stoßfänger.
 
+## Teileauswahl
+
+- [Lippe oder kompletter Stoßfänger für L460 und Sport L494?](../../knowledge/selection/de/range-rover-l460.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/land-rover/range-rover-vogue/) · [English](https://rng-t.com/body_kit/land-rover/range-rover-vogue/) · [Deutsch](https://rng-t.com/de/body_kit/land-rover/range-rover-vogue/) · [Русский](https://rng-t.ru/body_kit/land-rover/range-rover-vogue/)

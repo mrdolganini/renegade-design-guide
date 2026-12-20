@@ -6,6 +6,12 @@
 
 The reports show 23″ and 24″ builds. Only the 21″ factory pair lists both offsets here.
 
+## Research for this product
+
+- [BMW XM on 23″ and 24″ wheels](https://rng-t.com/research/bmw-xm-23-24-inch-wheels/)
+- [BMW XM widebody on factory wheels](https://rng-t.com/research/bmw-xm-widebody-factory-wheels/)
+- [BMW XM wheel offset by axle](https://rng-t.com/research/bmw-xm-wheel-offset-by-axle/)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

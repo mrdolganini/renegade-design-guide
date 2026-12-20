@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Check that each catalogue card links to its applicable published Research."""
+import argparse
+from collections import Counter, defaultdict
+import csv
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / "data/research-links"
+GROUPS = ("body-kits", "wheels", "parts")
+LANGUAGES = ("ru", "en", "de")
+INDEX_NAMES = {"README.md", "projects.md", "materials.md"}
+LINK = re.compile(r"\]\((https://[^\s)]+)\)")
+RESEARCH = re.compile(r"https://rng-t\.(?:ru|com)/(?:de/)?research/")
+HEADINGS = {
+    "ru": "Исследования по этой позиции",
+    "en": "Research for this product",
+    "de": "Research zu diesem Produkt",
+}
+
+
+def read_csv(name):
+    with (CONFIG / name).open(encoding="utf-8-sig", newline="") as file:
+        return list(csv.DictReader(file))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--report", type=Path, help="write the per-card coverage CSV")
+    args = parser.parse_args()
+    errors = []
+    cards = read_csv("cards.csv")
+    registered = {row["path"] for row in cards}
+    discovered = {
+        file.relative_to(ROOT).as_posix()
+        for group in GROUPS
+        for language in LANGUAGES
+        for file in (ROOT / group / language).glob("*.md")
+        if file.name not in INDEX_NAMES and not file.name.startswith("by-")
+    }
+    errors.extend(f"Card has no index entry: {path}" for path in sorted(discovered - registered))
+    errors.extend(f"Stale card entry: {path}" for path in sorted(registered - discovered))
+    if len(registered) != len(cards):
+        errors.append("Duplicate paths in cards.csv")
+
+    studies = read_csv("research.csv")
+    index = {(row["research_id"], row["language"]): row for row in studies}
+    if len(index) != len(studies):
+        errors.append("Duplicate study/locale in research.csv")
+    research_root = ROOT / "knowledge/research"
+    study_paths = {f"{language}/{study}.md" for study, language in index}
+    published_cards = {
+        file.relative_to(research_root).as_posix()
+        for language in LANGUAGES
+        for file in (research_root / language).glob("*.md")
+        if file.name != "README.md"
+    }
+    errors.extend(f"Study has no index entry: {path}" for path in sorted(published_cards - study_paths))
+    errors.extend(f"Stale study entry: {path}" for path in sorted(study_paths - published_cards))
+    expected = defaultdict(dict)
+    for (study, language), row in index.items():
+        canonical_prefix = {
+            "ru": "https://rng-t.ru/research/",
+            "en": "https://rng-t.com/research/",
+            "de": "https://rng-t.com/de/research/",
+        }.get(language)
+        url = row["research_url"]
+        if not canonical_prefix or not url.startswith(canonical_prefix) or "?" in url or "#" in url:
+            errors.append(f"Invalid Research locale or canonical URL: {study}/{language}")
+        summary = research_root / language / f"{study}.md"
+        if summary.is_file() and url not in LINK.findall(summary.read_text(encoding="utf-8")):
+            errors.append(f"Research summary lacks its canonical link: {study}/{language}")
+        for field in ("product_url", "secondary_url"):
+            if row[field]:
+                expected[language, row[field]][url] = row["title"]
+    part_products = {(row["language"], row["catalogue"]) for row in cards if row["group"] == "parts" and row["catalogue"]}
+    for row in read_csv("part-routes.csv"):
+        key = (row["research_id"], row["language"])
+        source = index.get(key)
+        if (
+            not source or source["research_url"] != row["research_url"]
+            or (row["language"], row["product_url"]) not in part_products
+            or row["evidence"] != "editorial_product_link"
+        ):
+            errors.append(f"Unverified part route: {key}")
+            continue
+        expected[row["language"], row["product_url"]][source["research_url"]] = source["title"]
+
+    report = []
+    for row in cards:
+        path, product, language = (row[k] for k in ("path", "catalogue", "language"))
+        if path not in discovered:
+            continue
+        if not path.startswith(f'{row["group"]}/{language}/'):
+            errors.append(f"Card group or locale mismatch: {path}")
+            continue
+        hrefs = set(LINK.findall((ROOT / path).read_text(encoding="utf-8")))
+        if product and product not in hrefs:
+            errors.append(f"Exact product link missing: {path} → {product}")
+        wanted = set(expected.get((language, product), {}))
+        actual = {url for url in hrefs if RESEARCH.match(url)}
+        errors.extend(f"Missing Research link: {path} → {url}" for url in sorted(wanted - actual))
+        errors.extend(f"Unregistered or unrelated Research link: {path} → {url}" for url in sorted(actual - wanted))
+        status = "linked" if wanted and wanted == actual else "link_error" if wanted or actual else "no_exact_research" if product else "no_same_locale_product"
+        report.append(row | {"research_status": status, "research_urls": " | ".join(sorted(wanted))})
+
+    if args.report and report:
+        with args.report.open("w", encoding="utf-8-sig", newline="") as file:
+            writer = csv.DictWriter(file, fieldnames=list(report[0]))
+            writer.writeheader()
+            writer.writerows(report)
+    for status, count in sorted(Counter(row["research_status"] for row in report).items()):
+        print(f"{status}: {count}")
+    for error in errors:
+        print(error, file=sys.stderr)
+    return int(bool(errors))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

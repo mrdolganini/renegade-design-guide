@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/)
 
+## Research zu diesem Produkt
+
+- [Jeep WK2 – Verbreiterungen oder Tyrannos V3?](https://rng-t.com/de/research/jeep-wk2-trackhawk-verbreiterungen-tyrannos-v3/)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

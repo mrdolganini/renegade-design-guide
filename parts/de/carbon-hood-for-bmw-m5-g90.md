@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/)
 
+## Research zu diesem Produkt
+
+- [BMW M5 G90 – Motorhaube einzeln bestellen](https://rng-t.com/de/research/bmw-m5-g90-motorhaube-einzeln/)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

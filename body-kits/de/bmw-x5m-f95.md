@@ -6,6 +6,10 @@
 
 F95 und LCI nach Stoßfängerversion unterscheiden. Jedes Gitter nach Einbauort benennen.
 
+## Teileauswahl
+
+- [Wie wähle ich Frontteile für den F95 vor dem Facelift?](../../knowledge/selection/de/bmw-x5m-f95.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x5-f95/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f95/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f95/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f95/)

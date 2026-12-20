@@ -6,6 +6,10 @@
 
 В обеих базовых таблицах есть канарды. У Temerario в опциях передние вставки, у Revuelto — задний спойлер.
 
+## Выбор деталей
+
+- [Чем различается выбор карбоновых деталей спереди и сзади?](../../knowledge/selection/ru/lamborghini-temerario.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-temerario-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/body-kit-for-lamborghini-temerario/)

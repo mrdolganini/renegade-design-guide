@@ -6,6 +6,10 @@
 
 The selector lists R22 wheels in addition to ten Ultimate lines. Confirm the rear bumper scope and lighting separately before paint.
 
+## Choosing parts
+
+- [Research — Dodge Durango diffuser and exhaust tips](https://rng-t.com/research/dodge-durango-srt-hellcat-diffuser-tips/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/) · [English](https://rng-t.com/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/) · [Deutsch](https://rng-t.com/de/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/) · [Русский](https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/)

@@ -6,6 +6,10 @@
 
 Die komplette Haube in Miami mit den seitlichen Haubeneinsätzen in Riad vergleichen.
 
+## Teileauswahl
+
+- [Research — Ferrari Purosangue mit Haube oder Einsätzen?](https://rng-t.com/de/research/ferrari-purosangue-haube-oder-einsaetze/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [English](https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Deutsch](https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Русский](https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/)

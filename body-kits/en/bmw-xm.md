@@ -6,6 +6,12 @@
 
 Compare Berlin without a hood cover and Miami with or without extensions. Specify these choices independently.
 
+## Choosing parts
+
+- [Research — BMW XM without wider arches](https://rng-t.com/research/bmw-xm-non-wide-body-kit/)
+- [Research — BMW XM widebody on factory wheels](https://rng-t.com/research/bmw-xm-widebody-factory-wheels/)
+- [Research — Counting carbon parts on the BMW XM](https://rng-t.com/research/bmw-xm-carbon-kit-parts-count/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-xm/) · [English](https://rng-t.com/body_kit/bmw/bmw-xm/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-xm/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-xm/)

@@ -6,6 +6,10 @@
 
 Vor dem Angebot für beide Stoßfänger F15 oder F85 klären.
 
+## Teileauswahl
+
+- [Was gehört zum Austausch beider Stoßfänger?](../../knowledge/selection/de/bmw-x5-f15.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x5-f15-f85/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f15-f85/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f15-f85/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f15-f85/)

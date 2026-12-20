@@ -6,6 +6,10 @@
 
 Карточка относится к седану Taycan. Перед подбором уточните тип кузова.
 
+## Выбор деталей
+
+- [На какой кузов рассчитан перечень обвеса?](../../knowledge/selection/ru/porsche-taycan.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/porsche/porsche-taycan/) · [English](https://rng-t.com/body_kit/porsche/porsche-taycan/) · [Deutsch](https://rng-t.com/de/body_kit/porsche/porsche-taycan/) · [Русский](https://rng-t.ru/body_kit/porsche/porsche-taycan/)

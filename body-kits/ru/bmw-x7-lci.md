@@ -8,6 +8,10 @@
 
 **В конфигураторе две версии губы и диффузора. Согласуйте подходящую пару для конкретных бамперов.**
 
+## Выбор деталей
+
+- [Как выбрать обвес для X7 переходного 2023 года?](../../knowledge/selection/ru/bmw-x7-lci.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x7-lci/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7-lci/)

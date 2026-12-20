@@ -6,6 +6,10 @@
 
 The earlier GLE base list includes tips and a brake light. Confirm both separately for the facelift.
 
+## Choosing parts
+
+- [What changes in the GLE rear parts list after the facelift?](../../knowledge/selection/en/mercedes-gle-w167-fl.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-w167-facelift/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-w167-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-2024/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-2024/)

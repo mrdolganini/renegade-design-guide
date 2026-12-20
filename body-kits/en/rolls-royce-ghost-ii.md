@@ -8,6 +8,10 @@ Check Series II explicitly, including on Black Badge cars. The Cullinan and Ghos
 
 **The English Essential list names side skirts. The Russian list names brake lights instead. German lighting labels are ambiguous. Confirm the skirts and lighting by part number.**
 
+## Choosing parts
+
+- [Research — Ghost II exhaust tips](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-ghost-series-ii-bodykit/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/)

@@ -18,6 +18,8 @@
 
 ## BMW
 
+[BMW X5 G65 — предзаказ](bmw-x5-g65.md)
+
 | Программа | Essential | Signature | Ultimate |
 | --- | --- | --- | --- |
 | [BMW 5 Series G60 / i5 · 2023+](bmw-g60.md) | 3 | 7 | 11 |

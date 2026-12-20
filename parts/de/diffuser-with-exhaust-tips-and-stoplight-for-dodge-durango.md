@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
 
+## Research zu diesem Produkt
+
+- [Dodge Durango – Diffusor und Endrohrblenden](https://rng-t.com/de/research/dodge-durango-srt-hellcat-diffusor-endrohrblenden/)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**
