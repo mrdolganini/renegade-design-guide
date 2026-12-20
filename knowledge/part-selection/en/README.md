@@ -1,5 +1,11 @@
 # Choosing separate parts Renegade Design
 
+## Detailed selection guides
+
+- [Choosing a rear diffuser for the BMW X5 G05](bmw-x5-g05-rear-diffuser.md)
+- [Zeekr 8X rear diffuser with brake light and the Shadow Edition programme](zeekr-8x-diffuser-stop-light.md)
+- [Centre and side carbon rear bumper inserts for the BMW X7](bmw-x7-rear-bumper-inserts.md)
+
 Choose the relevant part group. Each entry gives the source listing, finish and questions for the quote. Project evidence is tied to the vehicle described in the report.
 
 [Browse this part group](https://rng-t.com/category/accesories/)

@@ -1,5 +1,11 @@
 # Wheel selection Renegade Design
 
+## Detailed selection guides
+
+- [Wheels for the Tesla Model S Plaid with Track Package](tesla-model-s-plaid-track-package.md)
+- [Wheels for the Cullinan Series II with standard or widened arches](cullinan-series-ii-wheels.md)
+- [Tesla Cybertruck on 24- and 26-inch wheels: what RNG’s builds show](tesla-cybertruck-24-26-inch-wheels.md)
+
 [Wheel designs](designs.md) · [Design and vehicle catalogue](https://rng-t.com/category/wheels/)
 
 - [Audi A5 F5 · 2019–2024](audi-a5.md)

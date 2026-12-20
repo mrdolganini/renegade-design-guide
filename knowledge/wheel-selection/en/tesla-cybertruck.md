@@ -1,5 +1,7 @@
 # Tesla Cybertruck · 2024+ — What does the Seoul 26-inch project establish?
 
+- [Tesla Cybertruck on 24- and 26-inch wheels: what RNG’s builds show](tesla-cybertruck-24-26-inch-wheels.md)
+
 ## Factory references and the requested set
 
 Seoul documents a special 26″ set for the widened body. The programme table stops at 24″.

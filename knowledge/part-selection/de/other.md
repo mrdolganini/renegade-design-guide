@@ -1,5 +1,7 @@
 # Einsätze und Zierteile — Auswahl von Einzelteilen
 
+- [Mittlere und seitliche Carbon-Einsätze für den BMW X7](bmw-x7-rear-bumper-inserts.md)
+
 ## Wie wähle ich Spiegelkappe, Einsatz oder Seitenblende?
 
 Zuerst Position und Seite bestimmen. Bei beidseitigen Teilen klären, ob ein Einzelteil oder Paar geliefert wird. Austausch oder Aufsatz festlegen und Material sowie sichtbares Muster abstimmen.
