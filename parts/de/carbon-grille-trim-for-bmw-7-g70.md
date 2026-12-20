@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-7-g70/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-7-g70/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-7-g70/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-7b1489e62e13)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

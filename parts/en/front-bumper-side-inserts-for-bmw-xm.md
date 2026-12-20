@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/front-bumper-side-inserts-for-bmw-xm/) · [Product page · DE](https://rng-t.com/de/accesories/other/front-bumper-side-inserts-for-bmw-xm/) · [Product page · RU](https://rng-t.ru/accesories/other/front-bumper-side-inserts-for-bmw-xm/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-cf05d157ddaa)
+
 ## Material and finish
 
 **Composite · gloss black**

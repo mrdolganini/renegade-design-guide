@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-68470bd76751)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

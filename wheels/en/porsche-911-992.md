@@ -6,6 +6,10 @@
 
 Five-bolt hubs only. RNG asks for confirmation of the rear ET on 992.2 cars from 2024.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/porsche-911-992.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

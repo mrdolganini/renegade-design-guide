@@ -6,6 +6,10 @@
 
 Zwei Reifenbreiten stehen bei 21″ auf derselben 9J-Felge. Die 17″-Angabe gilt für den 50 TDI.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-a8-d5.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

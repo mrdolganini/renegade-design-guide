@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/) · [Product page · RU](https://rng-t.ru/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-510ff7da6a89)
+
 ## Material and finish
 
 **Primed composite**

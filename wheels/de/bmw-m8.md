@@ -6,6 +6,10 @@
 
 Bei 19″ betragen die Nennbreiten 265 und 285 mm. Bei 20″ ändert sich nur die vordere Nennbreite.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-m8.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

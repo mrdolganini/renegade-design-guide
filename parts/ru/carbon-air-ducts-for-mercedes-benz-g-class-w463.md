@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-air-ducts-for-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-air-ducts-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-air-ducts-for-mercedes-benz-g-class-w463/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-3c4e94b392fc)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

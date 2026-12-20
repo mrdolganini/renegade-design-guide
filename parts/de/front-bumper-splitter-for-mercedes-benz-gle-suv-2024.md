@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gle-suv-2024/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gle-suv-2024/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gle-suv-2024/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-71facd06991c)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

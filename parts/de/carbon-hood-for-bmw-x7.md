@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x7/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x7/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x7/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-9fd0099b76d1)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

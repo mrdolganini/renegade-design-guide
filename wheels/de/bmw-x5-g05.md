@@ -6,6 +6,10 @@
 
 Es gibt zwei 20″-Varianten. Die Angabe 275/45 R20 vorne lässt die Hinterachse offen.
 
+## Felgenauswahl
+
+[Wie unterscheide ich X5-Sätze mit 275/45 R20 vorn?](../../knowledge/wheel-selection/de/bmw-x5-g05.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-89bd038e0d1e)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

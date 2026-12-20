@@ -6,6 +6,10 @@
 
 Die 20″-Zeile nennt nur Reifen. Die Breiten von Modena und Trofeo gehören zu den jeweiligen Zeilen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/maserati-levante.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

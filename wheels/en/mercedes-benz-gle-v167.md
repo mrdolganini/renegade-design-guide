@@ -6,6 +6,10 @@
 
 The heading uses W167 and the table V167. At 20″ the two ET values differ by 13.5 mm despite equal widths.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-gle-v167.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-front-lip-for-porsche-taycan/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-front-lip-for-porsche-taycan/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-front-lip-for-porsche-taycan/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-a9873729b61b)
+
 ## Material and finish
 
 **Carbon · gloss black listed**

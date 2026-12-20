@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x7/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x7/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-a3cb185a3e19)
+
 ## Material and finish
 
 **Primed composite**

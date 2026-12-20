@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-lexus-lx600/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-lexus-lx600/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-lexus-lx600/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/wide-body-elements.md#part-rd-648f0be58bf6)
+
 ## Material and finish
 
 **Primed composite**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-4df29a2407b3)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

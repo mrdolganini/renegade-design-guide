@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-2e8039a27a5d)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

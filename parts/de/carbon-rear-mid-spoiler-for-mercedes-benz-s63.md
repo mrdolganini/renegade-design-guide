@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-558caaa8d2ab)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

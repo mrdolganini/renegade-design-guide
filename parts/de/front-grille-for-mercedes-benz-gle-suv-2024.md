@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/front-grille-for-mercedes-benz-gle-suv-2024/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/front-grille-for-mercedes-benz-gle-suv-2024/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/front-grille-for-mercedes-benz-gle-suv-2024/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-c3a751a66264)
+
 ## Material und Oberfläche
 
 **ABS-Kunststoff · Schwarz glänzend**

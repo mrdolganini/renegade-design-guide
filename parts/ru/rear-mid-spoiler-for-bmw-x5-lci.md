@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-mid-spoiler-for-bmw-x5-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-mid-spoiler-for-bmw-x5-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-mid-spoiler-for-bmw-x5-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-15b8ee738be9)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

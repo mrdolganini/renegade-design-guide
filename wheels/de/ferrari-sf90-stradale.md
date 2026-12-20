@@ -6,6 +6,10 @@
 
 Die Nachkommastellen beibehalten. ET43,3 vorne und ET35,9 hinten ergeben 7,4 mm Differenz.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/ferrari-sf90-stradale.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

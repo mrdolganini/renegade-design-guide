@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-454a272c5ac8)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

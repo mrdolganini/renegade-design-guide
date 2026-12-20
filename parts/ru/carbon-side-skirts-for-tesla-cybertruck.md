@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-b71fba0cb6ff)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

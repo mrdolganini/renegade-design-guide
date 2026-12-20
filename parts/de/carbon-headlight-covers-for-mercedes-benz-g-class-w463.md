@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-headlight-covers-for-mercedes-benz-g-class-w463/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-headlight-covers-for-mercedes-benz-g-class-w463/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-headlight-covers-for-mercedes-benz-g-class-w463/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-7f95d0a03b5a)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

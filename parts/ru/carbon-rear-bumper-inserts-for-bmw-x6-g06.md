@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-rear-bumper-inserts-for-bmw-x6-g06/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-rear-bumper-inserts-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-rear-bumper-inserts-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-016dfe9fd10e)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

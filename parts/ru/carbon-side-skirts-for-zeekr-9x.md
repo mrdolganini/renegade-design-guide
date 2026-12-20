@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-3220c3be78bf)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

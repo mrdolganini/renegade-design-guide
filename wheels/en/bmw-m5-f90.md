@@ -6,6 +6,10 @@
 
 The F90 Competition pairs two 20″ rims. The G90 pairs a 20″ front with a 21″ rear. Both examples use ET28.
 
+## Wheel selection
+
+[What changes between the M5 F90 and G90?](../../knowledge/wheel-selection/en/bmw-m5-f90.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

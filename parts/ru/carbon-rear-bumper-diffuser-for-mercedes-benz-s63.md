@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-47066d17b8b2)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

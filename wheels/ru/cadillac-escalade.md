@@ -6,6 +6,10 @@
 
 У Escalade-V увеличенные тормоза. Электрический Escalade IQ относится к другой платформе и в эту таблицу не входит.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/cadillac-escalade.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

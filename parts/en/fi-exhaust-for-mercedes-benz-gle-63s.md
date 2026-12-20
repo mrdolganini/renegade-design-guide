@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/) · [Product page · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/) · [Product page · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/exhaust-system.md#part-rd-41f050cea11a)
+
 ## Material and finish
 
 **T304 stainless steel**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-lip-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-lip-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-lip-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-3c44aeeb00d9)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

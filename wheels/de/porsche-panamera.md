@@ -6,6 +6,10 @@
 
 Die hintere ET steigt von 62 über 68 auf 69. Die mittlere Zeile gehört zu den aufgeführten Varianten.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/porsche-panamera.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

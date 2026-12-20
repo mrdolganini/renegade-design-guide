@@ -6,6 +6,10 @@
 
 Von 20″ bis 22″ bleibt ET28. Bei 23″ wechselt die Tabelle auf 10,5J mit ET23.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bentley-bentayga.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

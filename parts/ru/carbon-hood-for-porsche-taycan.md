@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-porsche-taycan/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-porsche-taycan/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-porsche-taycan/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-48949570eb03)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

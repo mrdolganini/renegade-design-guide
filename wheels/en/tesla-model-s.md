@@ -6,6 +6,10 @@
 
 Use these rows for Long Range and Dual Motor from 2021. RNG lists 2012–2020 cars separately.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/tesla-model-s.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x6-g06/) · [Карточка товара · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-b0bc6ec468ff)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

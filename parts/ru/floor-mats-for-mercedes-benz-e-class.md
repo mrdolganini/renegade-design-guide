@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-36dc474c06fc)
+
 ## Материал и отделка
 
 **Экокожа**

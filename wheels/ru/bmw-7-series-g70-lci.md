@@ -6,6 +6,10 @@
 
 Для LCI упомянуты 21″ с M Sport Professional и новая опция 22″. Ширина и ET для них не приведены.
 
+## Подбор дисков
+
+[Можно ли взять готовую спецификацию дорестайлингового G70?](../../knowledge/wheel-selection/ru/bmw-7-series-g70-lci.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

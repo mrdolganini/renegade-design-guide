@@ -6,6 +6,10 @@
 
 GT 43/53 und GT 63 S haben an beiden Achsen unterschiedliche ET-Werte. Die genaue Variante angeben.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-amg-gt.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

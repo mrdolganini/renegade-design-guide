@@ -6,6 +6,10 @@
 
 Das Datenblatt nennt serienmäßige Carbon-Keramikbremsen. Diese bei der Anfrage angeben.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-r8-gt.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

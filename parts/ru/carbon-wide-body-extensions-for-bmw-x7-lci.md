@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-62cae7439c1a)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

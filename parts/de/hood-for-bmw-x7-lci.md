@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-6a52c56f819d)
+
 ## Material und Oberfläche
 
 **Grundierter Kunststoff**

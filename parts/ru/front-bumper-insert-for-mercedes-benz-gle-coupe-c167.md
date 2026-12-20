@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-insert-for-mercedes-benz-gle-coupe-c167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-ffa205f34a01)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

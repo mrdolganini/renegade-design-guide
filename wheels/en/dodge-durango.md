@@ -6,6 +6,10 @@
 
 These figures cover the SRT variants. A shared bolt pattern alone cannot extend them to other Durango versions.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/dodge-durango.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-399f7e494011)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

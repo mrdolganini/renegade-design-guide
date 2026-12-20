@@ -6,6 +6,10 @@
 
 At 20″ the front tyre is unchanged from the GT listing. At 19″ the rear tyre in this table is 295/35 R19.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-r8.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

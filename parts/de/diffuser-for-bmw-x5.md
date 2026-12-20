@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x5/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x5/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x5/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-4e8a142be301)
+
 ## Material und Oberfläche
 
 **Angaben zu Schwarz glänzend und Carbon abweichend**

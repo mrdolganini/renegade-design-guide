@@ -6,6 +6,10 @@
 
 Der A7 behält bei 20″ und 21″ ET30. Beim A6 steht in beiden Zeilen ET43.
 
+## Felgenauswahl
+
+[Warum bei 8,5J×20 die ET vergleichen?](../../knowledge/wheel-selection/de/audi-a7.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

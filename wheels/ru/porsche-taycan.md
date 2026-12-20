@@ -6,6 +6,10 @@
 
 Для Turbo и Turbo S приведены разные размеры. Turbo GT указан в строке 21″ вместе с Turbo S.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/porsche-taycan.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

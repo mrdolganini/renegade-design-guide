@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/front-grille/front-grille-for-mercedes-benz-gle-coupe-2024/) · [Product page · DE](https://rng-t.com/de/accesories/front-grille/front-grille-for-mercedes-benz-gle-coupe-2024/) · [Product page · RU](https://rng-t.ru/accesories/front-grille/front-grille-for-mercedes-benz-gle-coupe-2024/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/front-grille.md#part-rd-99b0350b0400)
+
 ## Material and finish
 
 **ABS plastic · gloss black**

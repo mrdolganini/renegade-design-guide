@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/demon-hood-for-jeep-grand-cherokee-wk2/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/demon-hood-for-jeep-grand-cherokee-wk2/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/demon-hood-for-jeep-grand-cherokee-wk2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-9e7c4dbdd931)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

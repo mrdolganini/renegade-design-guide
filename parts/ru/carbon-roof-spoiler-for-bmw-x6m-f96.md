@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-x6m-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-x6m-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-2a5f40777490)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

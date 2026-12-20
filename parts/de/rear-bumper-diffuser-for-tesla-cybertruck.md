@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/rear-bumper-diffuser-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/rear-bumper-diffuser-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/rear-bumper-diffuser-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-934e693fe62e)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

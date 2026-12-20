@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x5m-competition-lci/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x5m-competition-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x5m-competition-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-8169458ced40)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

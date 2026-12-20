@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-ab0d87aae7f9)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

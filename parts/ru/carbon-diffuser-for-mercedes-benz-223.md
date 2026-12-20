@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-1c56fdb54f24)
+
 ## Материал и отделка
 
 **Чёрный глянец или карбон**

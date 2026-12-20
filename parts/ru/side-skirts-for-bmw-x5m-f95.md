@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-52ef892eb1b6)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

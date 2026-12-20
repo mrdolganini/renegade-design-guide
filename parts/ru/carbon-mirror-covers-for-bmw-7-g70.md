@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-ace3bcf7fc08)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

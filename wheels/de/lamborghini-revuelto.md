@@ -6,6 +6,10 @@
 
 Die größere Reifenoption kombiniert 21″ mit 22″. Die angegebenen ET-Werte für 20″ und 21″ gehören zum ersten Paar.
 
+## Felgenauswahl
+
+[Wie halte ich die Serienkombinationen von Revuelto und Temerario auseinander?](../../knowledge/wheel-selection/de/lamborghini-revuelto.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

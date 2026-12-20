@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-5-g60/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-5-g60/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-5-g60/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-215be7de0ae4)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

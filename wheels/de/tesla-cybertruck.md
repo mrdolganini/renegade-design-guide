@@ -6,6 +6,10 @@
 
 In Seoul ist ein 26″-Sondersatz für den Breitbau belegt. Die Programmtabelle endet bei 24″.
 
+## Felgenauswahl
+
+[Was belegt das 26-Zoll-Projekt in Seoul?](../../knowledge/wheel-selection/de/tesla-cybertruck.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

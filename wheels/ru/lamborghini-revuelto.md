@@ -6,6 +6,10 @@
 
 В увеличенной паре шин сочетаются 21″ и 22″. Вылеты для 20″ и 21″ относятся только к первой паре.
 
+## Подбор дисков
+
+[Как не смешать штатные пары Revuelto и Temerario?](../../knowledge/wheel-selection/ru/lamborghini-revuelto.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

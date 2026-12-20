@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-for-jeep-grand-cherokee-wk2/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-jeep-grand-cherokee-wk2/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-for-jeep-grand-cherokee-wk2/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-322cd5a04909)
+
 ## Material and finish
 
 **Primed composite**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-x6-g06/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-x6-g06/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/karbonovye-porogi-dlya-bmw-x6-g06-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-53109bb831b0)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

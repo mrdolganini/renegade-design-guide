@@ -6,6 +6,10 @@
 
 Den Sport-Eintrag wählen und Ausstattung sowie aktuelle Reifengröße je Achse angeben.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/range-rover-sport.md)
+
 ## Renegade Design
 
 | Nur Anfrageformular | PCD | Mittenloch, mm |

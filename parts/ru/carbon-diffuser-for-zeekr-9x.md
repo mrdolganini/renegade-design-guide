@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-zeekr-9x/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-03bae560ea22)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

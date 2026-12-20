@@ -6,6 +6,10 @@
 
 Die 24″-Angabe gehört zum Denali Ultimate ab 2025. Die ET bleibt offen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/gmc-yukon.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/front-grille/carbon-grille-for-bmw-x7-lci/) · [Product page · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-for-bmw-x7-lci/) · [Product page · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-for-bmw-x7-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/front-grille.md#part-rd-92bcd07535c1)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

@@ -6,6 +6,10 @@
 
 Строка 24″ относится к Denali Ultimate с 2025 года. Вылет не указан.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/gmc-yukon.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

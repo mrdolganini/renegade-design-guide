@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/spoilers-for-bmw-x7/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/spoilers-for-bmw-x7/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/spoilers-for-bmw-x7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-2ebd4d578867)
+
 ## Material and finish
 
 **Composite · gloss black**

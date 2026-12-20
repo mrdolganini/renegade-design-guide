@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-lip-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/front-lip-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-lip-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-633f391a48b7)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

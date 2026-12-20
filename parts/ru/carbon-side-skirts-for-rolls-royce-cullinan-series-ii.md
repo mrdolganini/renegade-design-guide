@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-cullinan-series-ii/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-a0ee62857a9c)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

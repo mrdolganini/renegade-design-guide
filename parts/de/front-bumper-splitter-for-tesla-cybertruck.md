@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-5211029ef5bf)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

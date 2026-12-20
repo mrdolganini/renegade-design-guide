@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/spoilers-for-bmw-x5-g06-f95/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/spoilers-for-bmw-x5-g06-f95/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/spoilers-for-bmw-x5-g06-f95/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-1de9b0f089a0)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

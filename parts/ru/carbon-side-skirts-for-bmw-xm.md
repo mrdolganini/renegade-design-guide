@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-moldings-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-845866e7a7e9)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

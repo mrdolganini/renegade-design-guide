@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-dde2be904c34)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

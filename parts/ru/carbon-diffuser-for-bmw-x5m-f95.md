@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-bmw-x5m-f95/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-bmw-x5m-f95/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-bmw-x5m-f95/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-1bc3f9ae770b)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

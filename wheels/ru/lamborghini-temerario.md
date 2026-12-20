@@ -6,6 +6,10 @@
 
 В таблице есть размеры шин. Параметры ступицы снимают с автомобиля. Не переносите разболтовку Revuelto.
 
+## Подбор дисков
+
+[Как не смешать штатные пары Revuelto и Temerario?](../../knowledge/wheel-selection/ru/lamborghini-temerario.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

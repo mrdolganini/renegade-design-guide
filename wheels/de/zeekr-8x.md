@@ -6,6 +6,10 @@
 
 Bei 22″ den Hinterreifen prüfen. Performance kombiniert 275/40 R22 mit 315/35 R22. Nabe am Fahrzeug prüfen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/zeekr-8x.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

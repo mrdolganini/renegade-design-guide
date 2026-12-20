@@ -6,6 +6,10 @@
 
 The GT report lists standard carbon ceramic brakes. Specify this brake package with the request.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-r8-gt.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

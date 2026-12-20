@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/splitter-for-mercedes-benz-223/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/splitter-for-mercedes-benz-223/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/splitter-for-mercedes-benz-223/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-773c8335ab7f)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

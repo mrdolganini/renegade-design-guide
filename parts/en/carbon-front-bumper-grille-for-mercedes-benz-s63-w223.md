@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/front-grille/carbon-front-bumper-grille-for-mercedes-benz-s63-w223/) · [Product page · DE](https://rng-t.com/de/accesories/front-grille/carbon-front-bumper-grille-for-mercedes-benz-s63-w223/) · [Product page · RU](https://rng-t.ru/accesories/front-grille/carbon-front-bumper-grille-for-mercedes-benz-s63-w223/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/front-grille.md#part-rd-0998dda33259)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

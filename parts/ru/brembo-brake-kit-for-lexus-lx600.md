@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Карточка товара · EN](https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Карточка товара · DE](https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/brake-kits.md#part-rd-ff6f318610a8)
+
 ## Материал и отделка
 
 **Литые алюминиевые суппорты · двухсоставные диски**

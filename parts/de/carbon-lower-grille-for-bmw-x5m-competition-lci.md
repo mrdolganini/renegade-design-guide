@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-c4a452891abc)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

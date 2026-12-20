@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-bmw-x5m-competition-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-bmw-x5m-competition-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-bmw-x5m-competition-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-4ba2a9be5030)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

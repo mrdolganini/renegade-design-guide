@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-b6673e939280)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

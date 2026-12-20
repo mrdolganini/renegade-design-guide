@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/) · [Produktseite · EN](https://rng-t.com/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-grille-trim-for-mercedes-benz-g-class-w463/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-89d3e185c211)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-cb7eab553f5a)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

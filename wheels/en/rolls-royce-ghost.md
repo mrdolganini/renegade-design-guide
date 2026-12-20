@@ -6,6 +6,10 @@
 
 The listing mentions 22″ designs for Series II. The table gives tyre pairs for 20″ and 21″ only.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/rolls-royce-ghost.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

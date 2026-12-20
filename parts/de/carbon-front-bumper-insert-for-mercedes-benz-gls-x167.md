@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gls-x167/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gls-x167/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gls-x167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-97567200439c)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

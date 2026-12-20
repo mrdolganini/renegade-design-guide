@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-510ff7da6a89)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

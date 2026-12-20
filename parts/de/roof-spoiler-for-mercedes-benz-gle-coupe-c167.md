@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-0aac6a5d6a1d)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

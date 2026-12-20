@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-ca911637147b)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

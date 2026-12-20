@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-00e418b21cce)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

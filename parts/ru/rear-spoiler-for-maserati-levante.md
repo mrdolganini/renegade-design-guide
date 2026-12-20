@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-maserati-levante/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-maserati-levante/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-maserati-levante/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-6499130e9f9b)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

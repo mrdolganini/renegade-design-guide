@@ -6,6 +6,10 @@
 
 At 20″ both rims are 8.5J but the two offsets differ by 27 mm. The London wheels were planned.
 
+## Wheel selection
+
+[What did the London GLS project establish?](../../knowledge/wheel-selection/en/mercedes-benz-gls-x167.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

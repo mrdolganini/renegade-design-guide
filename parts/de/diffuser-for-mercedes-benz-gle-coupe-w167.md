@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-mercedes-benz-gle-coupe-w167/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-mercedes-benz-gle-coupe-w167/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-mercedes-benz-gle-coupe-w167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-872e86991338)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

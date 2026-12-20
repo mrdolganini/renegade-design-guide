@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/bumpers/rear-bumper-for-toyota-land-cruiser-300/) · [Карточка товара · EN](https://rng-t.com/accesories/bumpers/rear-bumper-for-toyota-land-cruiser-300/) · [Карточка товара · DE](https://rng-t.com/de/accesories/bumpers/rear-bumper-for-toyota-land-cruiser-300/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/bumpers.md#part-rd-bdec9aa5c31f)
+
 ## Материал и отделка
 
 **АБС-пластик · окрашен**

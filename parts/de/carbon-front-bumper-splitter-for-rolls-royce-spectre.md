@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-207394c5c8b7)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

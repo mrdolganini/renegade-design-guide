@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-audi-rs6/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-audi-rs6/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-audi-rs6/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-369e62f781e1)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

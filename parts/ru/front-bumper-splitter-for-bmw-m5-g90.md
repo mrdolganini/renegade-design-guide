@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-bmw-m5-g90/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-bmw-m5-g90/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-bmw-m5-g90/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-977a49962a6e)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

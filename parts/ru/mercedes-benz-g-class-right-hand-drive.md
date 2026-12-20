@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-6ed39c197c7b)
+
 ## Материал и отделка
 
 **Экокожа**

@@ -10,6 +10,10 @@
 
 Nur eine regionale Quelle. Die beiden anderen Titel sind redaktionelle Übersetzungen.
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-0f82d0587dc8)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

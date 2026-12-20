@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x6-g06/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-a749f46921ee)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

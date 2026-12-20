@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-rear-lamp-covers-for-mercedes-benz-g-class-w463/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-rear-lamp-covers-for-mercedes-benz-g-class-w463/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-rear-lamp-covers-for-mercedes-benz-g-class-w463/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-eb7b01490be3)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

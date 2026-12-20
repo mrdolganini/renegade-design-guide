@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-4d524101ea8a)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

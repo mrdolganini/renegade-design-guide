@@ -6,6 +6,10 @@
 
 The SRT and Trackhawk entries match at 20″. The Atlanta report says WK2 without specifying either trim.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/jeep-srt-wk2.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

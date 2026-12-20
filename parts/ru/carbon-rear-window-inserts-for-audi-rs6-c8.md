@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-00e418b21cce)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

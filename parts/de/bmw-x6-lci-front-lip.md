@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/bmw-x6-lci-front-lip/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/bmw-x6-lci-front-lip/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/bmw-x6-lci-front-lip/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-a0d38763d606)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

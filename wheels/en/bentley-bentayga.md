@@ -6,6 +6,10 @@
 
 From 20″ to 22″ the offset stays at ET28. At 23″ it changes to ET23 with a 10.5J rim.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bentley-bentayga.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

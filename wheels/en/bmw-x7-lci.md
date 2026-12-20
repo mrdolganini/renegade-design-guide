@@ -6,6 +6,10 @@
 
 Both X7 tables pair 275/40 R22 with 315/35 R22. Only the LCI table also gives a 23″ pair.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-x7-lci.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

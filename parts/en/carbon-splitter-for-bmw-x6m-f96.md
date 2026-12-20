@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-x6m-f96/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-x6m-f96/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-x6m-f96/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-6a450a2bcce8)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

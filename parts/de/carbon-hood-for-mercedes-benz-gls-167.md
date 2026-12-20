@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-25b9ef94588e)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

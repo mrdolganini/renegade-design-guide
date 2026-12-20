@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/) · [Product page · DE](https://rng-t.com/de/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/) · [Product page · RU](https://rng-t.ru/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-5df05afa068a)
+
 ## Material and finish
 
 **Composite · gloss black**

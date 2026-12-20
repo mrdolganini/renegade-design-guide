@@ -6,6 +6,10 @@
 
 The 17″ and 18″ lines both use ET29. The width changes from 7.5J to 8.5J.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-a5.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

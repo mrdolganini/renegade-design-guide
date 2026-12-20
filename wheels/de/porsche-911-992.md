@@ -6,6 +6,10 @@
 
 Nur für Fünfloch-Naben. Ab 2024 beim 992.2 die hintere ET durch RNG bestätigen lassen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/porsche-911-992.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-f1738376427e)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

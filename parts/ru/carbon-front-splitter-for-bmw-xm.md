@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-4395453ded35)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

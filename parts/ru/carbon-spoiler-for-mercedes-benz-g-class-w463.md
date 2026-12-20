@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-mercedes-benz-g-class-w463/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-c8c3b82a4718)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-v2-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-v2-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-v2-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-a397c0e2b3cb)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

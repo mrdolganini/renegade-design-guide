@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-zeekr-9x/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-zeekr-9x/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-zeekr-9x/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/wide-body-elements.md#part-rd-5884fe7aeffd)
+
 ## Material and finish
 
 **Composite · gloss black**

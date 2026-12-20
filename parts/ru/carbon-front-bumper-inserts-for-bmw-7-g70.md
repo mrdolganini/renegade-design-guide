@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-inserts-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-bumper-inserts-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-inserts-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-1f0e2a9ad2c3)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

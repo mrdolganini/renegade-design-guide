@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/front-grille-gt-for-mercedes-benz-gle-coupe-w167/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/front-grille-gt-for-mercedes-benz-gle-coupe-w167/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/front-grille-gt-for-mercedes-benz-gle-coupe-w167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-f05350f0a965)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

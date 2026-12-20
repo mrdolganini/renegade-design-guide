@@ -28,6 +28,10 @@ Jahre laut Produkt-FAQ. Plus bedeutet offenes Ende am Prüftag. FIN, Ausstattung
 
 38 von 53 Berichten sind über die Teileart mit 118 Einträgen verknüpft. Maßgeblich ist die im Bericht beschriebene Ausführung. Ein Strich bedeutet keine Zuordnung. Produktempfehlungen unter dem Bericht bleiben unberücksichtigt.
 
+## Auswahl von Einzelteilen
+
+[Auswahl von Einzelteilen](../../knowledge/part-selection/de/README.md)
+
 ## Teile vergleichen
 
 | Einzelteil | Katalogzuordnung | Material und Oberfläche |

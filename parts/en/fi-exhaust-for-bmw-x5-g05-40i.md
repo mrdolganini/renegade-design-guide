@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-bmw-x5-g05-40i/) · [Product page · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-bmw-x5-g05-40i/) · [Product page · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-bmw-x5-g05-40i/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/exhaust-system.md#part-rd-7cbe5ee4e643)
+
 ## Material and finish
 
 **T304 stainless steel**

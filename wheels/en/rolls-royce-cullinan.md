@@ -6,6 +6,10 @@
 
 Series II adds a 23″ rim pair. The table gives both offsets but no corresponding tyre markings.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/rolls-royce-cullinan.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

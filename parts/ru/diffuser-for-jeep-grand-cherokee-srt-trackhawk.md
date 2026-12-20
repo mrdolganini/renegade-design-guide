@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-jeep-grand-cherokee-srt-trackhawk/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-jeep-grand-cherokee-srt-trackhawk/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-jeep-grand-cherokee-srt-trackhawk/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-23aa28d68410)
+
 ## Материал и отделка
 
 **Грунтованный композит**

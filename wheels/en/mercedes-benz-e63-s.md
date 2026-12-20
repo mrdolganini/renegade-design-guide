@@ -6,6 +6,10 @@
 
 Both rims are 20″. Their offsets differ by 30 mm and their widths by half an inch.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-e63-s.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

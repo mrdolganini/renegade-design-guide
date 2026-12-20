@@ -6,6 +6,10 @@
 
 Turbo und Turbo S haben unterschiedliche Maße. Der Turbo GT steht zusammen mit dem Turbo S in der 21″-Zeile.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/porsche-taycan.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

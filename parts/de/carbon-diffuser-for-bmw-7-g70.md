@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-bmw-7-g70/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-bmw-7-g70/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-bmw-7-g70/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-6ab6d4018655)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

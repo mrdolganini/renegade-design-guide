@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/spoilers-for-bmw-x7/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/spoilers-for-bmw-x7/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/spoilers-for-bmw-x7/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-2ebd4d578867)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

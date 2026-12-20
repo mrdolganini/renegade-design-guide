@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm-2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/wide-body-elements.md#part-rd-570740382821)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

@@ -6,6 +6,10 @@
 
 Escalade-V has larger brakes. RNG treats Escalade IQ as a separate platform outside this table.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/cadillac-escalade.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

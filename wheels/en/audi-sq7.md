@@ -6,6 +6,10 @@
 
 The Q7 table starts at 18″. The SQ7 starts at 20″ with larger brakes. Their 20″ entries match.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-sq7.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

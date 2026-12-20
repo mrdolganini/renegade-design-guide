@@ -6,6 +6,10 @@
 
 The heading uses W463. The fitment table covers W463A from 2018 to 2024. State the year explicitly.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-g63-w463.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

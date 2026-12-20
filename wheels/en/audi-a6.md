@@ -6,6 +6,10 @@
 
 Compare A6 and A7 at 8.5J×20. ET43 on the A6 and ET30 on the A7 differ by 13 mm.
 
+## Wheel selection
+
+[Why compare ET on the same 8.5J×20 size?](../../knowledge/wheel-selection/en/audi-a6.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

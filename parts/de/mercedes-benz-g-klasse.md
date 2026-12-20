@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/floor-mats/mercedes-benz-g-klasse/) · [Produktseite · EN](https://rng-t.com/accesories/floor-mats/mercedes-benz-g-klasse/) · [Produktseite · RU](https://rng-t.ru/accesories/floor-mats/mercedes-benz-g-klasse/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/floor-mats.md#part-rd-fd3c3a8aa902)
+
 ## Material und Oberfläche
 
 **Kunstleder**

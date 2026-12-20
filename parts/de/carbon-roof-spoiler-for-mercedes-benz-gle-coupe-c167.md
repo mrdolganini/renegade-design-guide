@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-720c000dae69)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

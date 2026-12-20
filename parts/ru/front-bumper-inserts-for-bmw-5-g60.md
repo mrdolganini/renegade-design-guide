@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/front-bumper-inserts-for-bmw-5-g60/) · [Карточка товара · EN](https://rng-t.com/accesories/other/front-bumper-inserts-for-bmw-5-g60/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/vstavki-v-perednij-bamper-dlya-bmw-5-g60/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-044030cf560d)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

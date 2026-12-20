@@ -6,6 +6,10 @@
 
 Diese Zeilen betreffen Long Range und Dual Motor ab 2021. RNG führt die Fahrzeuge von 2012 bis 2020 separat auf.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/tesla-model-s.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

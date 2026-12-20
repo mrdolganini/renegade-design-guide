@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-inserts-fro-bmw-x5-lci/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-bumper-inserts-fro-bmw-x5-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-inserts-fro-bmw-x5-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-8662d85ecc39)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

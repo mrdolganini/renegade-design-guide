@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-14b0385359d9)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

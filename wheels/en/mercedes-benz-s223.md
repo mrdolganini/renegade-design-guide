@@ -6,6 +6,10 @@
 
 The rear ET stays at 48 across the three rows. The front changes from 31.5 to 34.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-s223.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

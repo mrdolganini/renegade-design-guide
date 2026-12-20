@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/exhaust-system/akrapovic-exhaust-system-for-akrapovic-for-mercedes-amg-w463a-g63/) · [Product page · DE](https://rng-t.com/de/accesories/exhaust-system/akrapovic-exhaust-system-for-akrapovic-for-mercedes-amg-w463a-g63/) · [Product page · RU](https://rng-t.ru/accesories/exhaust-system/akrapovic-exhaust-system-for-akrapovic-for-mercedes-amg-w463a-g63/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/exhaust-system.md#part-rd-b233da46065c)
+
 ## Material and finish
 
 **Confirm by supplier part number**

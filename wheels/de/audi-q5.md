@@ -6,6 +6,10 @@
 
 Für S line und SQ5 nennt RNG 19″. Die ET der 18″-Basisfelge gilt nicht automatisch für 20″.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-q5.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

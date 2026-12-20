@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/) · [Карточка товара · EN](https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/front-grille.md#part-rd-c93bc2aa8cde)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

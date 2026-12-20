@@ -6,6 +6,10 @@
 
 Bei 8,5J×20 unterscheiden sich A6 und A7 um 13 mm, ET43 gegenüber ET30.
 
+## Felgenauswahl
+
+[Warum bei 8,5J×20 die ET vergleichen?](../../knowledge/wheel-selection/de/audi-a6.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

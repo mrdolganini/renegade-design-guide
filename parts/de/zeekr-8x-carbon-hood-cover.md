@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/zeekr-8x-carbon-hood-cover/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/zeekr-8x-carbon-hood-cover/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/zeekr-8x-carbon-hood-cover/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-7f047bf58ba6)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

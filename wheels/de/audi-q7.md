@@ -6,6 +6,10 @@
 
 Die Q7-Tabelle beginnt bei 18″, die des SQ7 mit größeren Bremsen bei 20″. Die 20″-Zeilen stimmen überein.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-q7.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

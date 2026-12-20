@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-mercedes-benz-223/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-61f312f282b8)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

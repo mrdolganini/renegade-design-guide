@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-52ef892eb1b6)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

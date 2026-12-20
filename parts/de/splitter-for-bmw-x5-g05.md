@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/splitter-for-bmw-x5-g05/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/splitter-for-bmw-x5-g05/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/splitter-for-bmw-x5-g05/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-c354df378f35)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

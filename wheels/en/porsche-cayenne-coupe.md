@@ -6,6 +6,10 @@
 
 The 22″ rear rim is 11.5J in both entries. The Cayenne row gives ET61 and the Coupé Turbo GT row ET52.
 
+## Wheel selection
+
+[Why is an 11.5J×22 rear rim insufficient to identify the set?](../../knowledge/wheel-selection/en/porsche-cayenne-coupe.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

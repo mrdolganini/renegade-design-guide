@@ -6,6 +6,10 @@
 
 Для Series II упомянуты дизайны 22″. Пары шин указаны только для 20″ и 21″.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/rolls-royce-ghost.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

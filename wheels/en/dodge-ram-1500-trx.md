@@ -6,6 +6,10 @@
 
 The 35″ figure in the listing refers to approximate tyre height. The factory rim is 18″.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/dodge-ram-1500-trx.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

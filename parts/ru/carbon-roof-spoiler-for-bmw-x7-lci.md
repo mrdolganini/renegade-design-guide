@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-d6f162130b4b)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

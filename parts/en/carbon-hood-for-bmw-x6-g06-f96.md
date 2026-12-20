@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x6-g06-f96/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x6-g06-f96/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x6-g06-f96/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-f4b3a210b998)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

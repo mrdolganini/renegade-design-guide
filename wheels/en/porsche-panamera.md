@@ -6,6 +6,10 @@
 
 The rear ET steps from 62 to 68 to 69 across the three diameters. Keep the middle row with its named trims.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/porsche-panamera.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

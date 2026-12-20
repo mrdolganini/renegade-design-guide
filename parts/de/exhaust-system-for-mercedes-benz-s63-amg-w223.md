@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/exhaust-system/exhaust-system-for-mercedes-benz-s63-amg-w223/) · [Produktseite · EN](https://rng-t.com/accesories/exhaust-system/exhaust-system-for-mercedes-benz-s63-amg-w223/) · [Produktseite · RU](https://rng-t.ru/accesories/exhaust-system/exhaust-system-for-mercedes-benz-s63-amg-w223/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/exhaust-system.md#part-rd-9ebfd1179c32)
+
 ## Material und Oberfläche
 
 **Edelstahl T304**

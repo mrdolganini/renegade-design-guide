@@ -6,6 +6,10 @@
 
 Defender-Version und Bremsanlage angeben. Das Formular bietet nur die Durchmesser zur Auswahl.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/land-rover-defender.md)
+
 ## Renegade Design
 
 | Nur Anfrageformular | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/mercedes-maybach-s-class/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-maybach-s-class/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/autofussmatten-fuer-mercedes-maybach-s-klasse/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-d47342c87121)
+
 ## Материал и отделка
 
 **Экокожа**

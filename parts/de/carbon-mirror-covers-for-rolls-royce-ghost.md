@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-rolls-royce-ghost/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-rolls-royce-ghost/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-rolls-royce-ghost/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-0b542860ccd4)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

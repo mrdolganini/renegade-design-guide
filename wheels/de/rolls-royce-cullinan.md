@@ -6,6 +6,10 @@
 
 Für Series II kommt ein 23″-Felgenpaar hinzu. Die Tabelle nennt beide ET-Werte, aber keine Reifengrößen dazu.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/rolls-royce-cullinan.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-for-audi-rs7/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-audi-rs7/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-audi-rs7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-af1b440dd249)
+
 ## Material and finish
 
 **Composite · gloss black**

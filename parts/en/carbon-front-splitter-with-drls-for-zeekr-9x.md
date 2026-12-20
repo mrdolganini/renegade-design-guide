@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-356f3967e884)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

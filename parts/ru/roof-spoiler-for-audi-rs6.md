@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-audi-rs6/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-audi-rs6/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-audi-rs6/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-f920f707468b)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

@@ -6,6 +6,10 @@
 
 Ширина заднего обода 22″ в обеих карточках равна 11,5J. У Cayenne указан ET61, у Coupé Turbo GT — ET52.
 
+## Подбор дисков
+
+[Почему задний 11,5J×22 ещё не определяет комплект?](../../knowledge/wheel-selection/ru/porsche-cayenne.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

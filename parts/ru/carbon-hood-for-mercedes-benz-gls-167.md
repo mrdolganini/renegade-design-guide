@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-25b9ef94588e)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

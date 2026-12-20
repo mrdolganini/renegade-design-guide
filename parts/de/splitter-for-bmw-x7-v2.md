@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/splitter-for-bmw-x7-v2/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/splitter-for-bmw-x7-v2/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/splitter-for-bmw-x7-v2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-916ba579cb4a)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

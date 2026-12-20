@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-toyota-land-cruiser-300/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-toyota-land-cruiser-300/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-toyota-land-cruiser-300/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-ee4c1a395934)
+
 ## Материал и отделка
 
 **Грунтованный композит**

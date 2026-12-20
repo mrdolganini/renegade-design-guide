@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/audi-rs5/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/audi-rs5/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/audi-rs5/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-4fff86725a43)
+
 ## Материал и отделка
 
 **Экокожа**

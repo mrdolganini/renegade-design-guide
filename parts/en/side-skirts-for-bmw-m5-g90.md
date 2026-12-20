@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-m5-g90/) · [Product page · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-m5-g90/) · [Product page · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-m5-g90/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/side-skirts.md#part-rd-d95c06daf6a1)
+
 ## Material and finish
 
 **Composite · gloss black**

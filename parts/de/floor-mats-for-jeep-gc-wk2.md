@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/) · [Produktseite · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/) · [Produktseite · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/floor-mats.md#part-rd-5e46d6aa2a55)
+
 ## Material und Oberfläche
 
 **Kunstleder**

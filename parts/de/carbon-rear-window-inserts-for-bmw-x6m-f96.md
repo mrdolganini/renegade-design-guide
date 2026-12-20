@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-rear-window-inserts-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-rear-window-inserts-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-rear-window-inserts-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-172cdaec7526)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

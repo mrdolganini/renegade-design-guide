@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/exhaust-system/capristo-exhaust-for-bmw-xm-g09/) · [Карточка товара · EN](https://rng-t.com/accesories/exhaust-system/capristo-exhaust-for-bmw-xm-g09/) · [Карточка товара · DE](https://rng-t.com/de/accesories/exhaust-system/capristo-exhaust-for-bmw-xm-g09/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/exhaust-system.md#part-rd-c1c5462cc52b)
+
 ## Материал и отделка
 
 **Уточнить по артикулу поставщика**

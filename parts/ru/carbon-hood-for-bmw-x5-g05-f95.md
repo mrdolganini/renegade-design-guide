@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5-g05-f95/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5-g05-f95/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5-g05-f95/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-86d9b65f68d3)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

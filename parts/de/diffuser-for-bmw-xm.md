@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-a3c116afa37b)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

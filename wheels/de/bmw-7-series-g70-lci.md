@@ -6,6 +6,10 @@
 
 Die LCI-Daten nennen 21″ mit M Sport Professional und eine neue 22″-Option. Angaben zu Breite und ET fehlen dort.
 
+## Felgenauswahl
+
+[Kann ich eine frühere G70-Spezifikation für den LCI übernehmen?](../../knowledge/wheel-selection/de/bmw-7-series-g70-lci.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

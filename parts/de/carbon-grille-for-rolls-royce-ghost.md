@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-for-rolls-royce-ghost/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-grille-for-rolls-royce-ghost/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-for-rolls-royce-ghost/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-1fb9d15c1bb0)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-d1383dec7e39)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

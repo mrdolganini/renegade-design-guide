@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-4c468fe282a2)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

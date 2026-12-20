@@ -6,6 +6,10 @@
 
 Vorne 19″ und hinten 20″ haben beide ET20. Die hintere Felge ist einen Zoll breiter.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-m2-g87.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

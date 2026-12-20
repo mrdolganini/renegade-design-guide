@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-mercedes-benz-s63-w223/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-mercedes-benz-s63-w223/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-mercedes-benz-s63-w223/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-e3fe785a0883)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

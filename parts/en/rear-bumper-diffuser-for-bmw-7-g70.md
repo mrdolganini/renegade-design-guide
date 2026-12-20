@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/rear-bumper-diffuser-for-bmw-7-g70/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/rear-bumper-diffuser-for-bmw-7-g70/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/rear-bumper-diffuser-for-bmw-7-g70/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-9f9a0dfa3a59)
+
 ## Material and finish
 
 **Composite · gloss black**

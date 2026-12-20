@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5-g05/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5-g05/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5-g05/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-f1fb5eda1835)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

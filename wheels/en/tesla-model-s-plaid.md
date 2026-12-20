@@ -6,6 +6,10 @@
 
 RNG excludes 19″ for Track Package carbon ceramic brakes and lists 20″ or 21″ for that package. Confirm the specific order separately.
 
+## Wheel selection
+
+[How do I choose a size for the Plaid Track Package?](../../knowledge/wheel-selection/en/tesla-model-s-plaid.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

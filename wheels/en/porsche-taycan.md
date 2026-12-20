@@ -6,6 +6,10 @@
 
 Turbo and Turbo S have different references. The Turbo GT appears in the 21″ row with Turbo S.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/porsche-taycan.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

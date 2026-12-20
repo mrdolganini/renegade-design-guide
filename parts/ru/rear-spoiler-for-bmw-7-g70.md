@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-ff2e9f505fa8)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

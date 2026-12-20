@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-f95/) · [Product page · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-f9/) · [Product page · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-f9/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/side-skirts.md#part-rd-c96e538d4f1a)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

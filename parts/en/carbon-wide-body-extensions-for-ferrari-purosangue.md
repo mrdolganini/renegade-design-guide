@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-ferrari-purosangue/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-ferrari-purosangue/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-ferrari-purosangue/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/wide-body-elements.md#part-rd-9008bb047fdb)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

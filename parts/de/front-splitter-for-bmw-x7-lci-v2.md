@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-splitter-for-bmw-x7-lci-v2/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/front-splitter-for-bmw-x7-lci-v2/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-splitter-for-bmw-x7-lci-v2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-a39a7c752746)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

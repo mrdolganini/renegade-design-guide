@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-for-toyota-tundra/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-toyota-tundra/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-for-toyota-tundra/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-cdcb3e8a13ad)
+
 ## Material and finish
 
 **Primed composite**

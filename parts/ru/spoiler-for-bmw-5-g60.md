@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-bmw-5-g60/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/spoiler-for-bmw-5-g60/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-bmw-5-g60/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-6d4a0bd02972)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

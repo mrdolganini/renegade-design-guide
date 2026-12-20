@@ -6,6 +6,10 @@
 
 Two rear widths are listed at 19″. Confirm which rear tyre is fitted before comparing offsets.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-5-series-g60.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

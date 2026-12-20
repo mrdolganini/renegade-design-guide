@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-mercedes-benz-223/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-61f312f282b8)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

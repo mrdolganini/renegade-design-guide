@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/wide-body-elements.md#part-rd-66c0381070f3)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

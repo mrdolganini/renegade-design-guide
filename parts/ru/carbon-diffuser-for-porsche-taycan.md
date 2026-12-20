@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-porsche-taycan/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-porsche-taycan/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-porsche-taycan/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-1d9b43fadb46)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

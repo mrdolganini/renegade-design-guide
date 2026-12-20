@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-mercedes-benz-s63/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-mercedes-benz-s63/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-s63/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-5946a0dfd6ab)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

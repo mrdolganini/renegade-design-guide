@@ -6,6 +6,10 @@
 
 The 22″ and 23″ pairs keep the same widths and offsets. The tyre profiles differ.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-maybach-gls.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

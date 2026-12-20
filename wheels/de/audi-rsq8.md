@@ -6,6 +6,10 @@
 
 Bei 22″ nennt der Q8 10J ET21, der RS Q8 10J ET18. Bremsanlage gesondert angeben.
 
+## Felgenauswahl
+
+[Was ändert sich zwischen Q8 und RS Q8?](../../knowledge/wheel-selection/de/audi-rsq8.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

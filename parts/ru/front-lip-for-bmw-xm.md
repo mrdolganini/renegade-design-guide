@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-lip-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-lip-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-lip-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-633f391a48b7)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

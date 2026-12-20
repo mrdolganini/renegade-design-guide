@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-cb3bd39b85fa)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

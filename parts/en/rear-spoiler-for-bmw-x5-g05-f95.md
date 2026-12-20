@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-bmw-x5-g05-f95/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-bmw-x5-g05-f95/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-bmw-x5-g05-f95/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-d70e6f0ea5ea)
+
 ## Material and finish
 
 **Composite · gloss black**

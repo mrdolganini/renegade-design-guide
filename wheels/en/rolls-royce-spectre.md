@@ -6,6 +6,10 @@
 
 The front rim is specified. The rear line gives a tyre only. Hub dimensions require a vehicle check.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/rolls-royce-spectre.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

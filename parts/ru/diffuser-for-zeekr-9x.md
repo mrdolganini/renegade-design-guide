@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-zeekr-9x/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-73873c755ba9)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

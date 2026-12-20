@@ -6,6 +6,10 @@
 
 At 19″ the front and rear tyres are 265 and 285 mm wide. At 20″ only the front nominal width changes.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-m8.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

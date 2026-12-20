@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-dodge-durango/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-dodge-durango/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-dodge-durango/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-780c78aad5e1)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

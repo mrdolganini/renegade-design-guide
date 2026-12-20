@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x5-g05-f95-v2/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x5-g05-f95-v2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x5-g05-f95-v2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-64778397df01)
+
 ## Материал и отделка
 
 **Грунтованный композит**

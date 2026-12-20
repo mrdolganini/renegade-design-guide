@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/mercedes-g63-w465-carbon-hood/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/mercedes-g63-w465-carbon-hood/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/mercedes-g63-w465-carbon-hood/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-ae33512e6ac9)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

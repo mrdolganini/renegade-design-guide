@@ -6,6 +6,10 @@
 
 Die 21″-Zeile nach Version wählen. Vor dem Facelift nennt RNG M50i und M50d, beim LCI M60i.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-x6-lci.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

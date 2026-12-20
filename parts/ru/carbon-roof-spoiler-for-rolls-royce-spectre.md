@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-a140424387cb)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

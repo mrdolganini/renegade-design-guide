@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-rolls-royce-ghost/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-rolls-royce-ghost/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-rolls-royce-ghost/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-1b16d4a51633)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

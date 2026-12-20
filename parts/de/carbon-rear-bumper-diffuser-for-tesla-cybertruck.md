@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-d9dcf3e93731)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

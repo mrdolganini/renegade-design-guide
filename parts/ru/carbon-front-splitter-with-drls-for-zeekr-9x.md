@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-356f3967e884)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

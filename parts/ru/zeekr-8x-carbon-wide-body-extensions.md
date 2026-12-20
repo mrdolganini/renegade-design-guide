@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/rasshiriteli-arok-zeekr-8x-karbon/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-cb1e2e41477c)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

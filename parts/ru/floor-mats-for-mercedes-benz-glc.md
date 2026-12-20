@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-befa1037efa6)
+
 ## Материал и отделка
 
 **Экокожа**

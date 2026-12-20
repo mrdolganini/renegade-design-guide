@@ -6,6 +6,10 @@
 
 The Miami report confirms forged wheels without a diameter. The 22″ and 23″ pair below comes from the factory table.
 
+## Wheel selection
+
+[What can I use from the Miami Purosangue build?](../../knowledge/wheel-selection/en/ferrari-purosangue.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

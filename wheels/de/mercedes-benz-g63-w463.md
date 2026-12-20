@@ -6,6 +6,10 @@
 
 Die Überschrift nennt W463, die Tabelle W463A von 2018 bis 2024. Baujahr ausdrücklich angeben.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-g63-w463.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

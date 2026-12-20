@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/wide-body-elements.md#part-rd-62cae7439c1a)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-v1-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-v1-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-v1-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-219ff5e6dcc5)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

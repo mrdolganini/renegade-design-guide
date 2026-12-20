@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-air-vents-inserts-for-bmw-x5m-f95/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-bumper-air-vents-inserts-for-bmw-x5m-f95/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-air-vents-inserts-for-bmw-x5m-f95/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-fa248be28551)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

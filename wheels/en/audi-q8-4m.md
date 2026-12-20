@@ -6,6 +6,10 @@
 
 At 22″ the Q8 lists 10J ET21, the RS Q8 10J ET18. State the brake package separately.
 
+## Wheel selection
+
+[What changes between Q8 and RS Q8?](../../knowledge/wheel-selection/en/audi-q8-4m.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

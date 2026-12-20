@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-audi-rs7/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-audi-rs7/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-audi-rs7/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-5bdf03a51dae)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

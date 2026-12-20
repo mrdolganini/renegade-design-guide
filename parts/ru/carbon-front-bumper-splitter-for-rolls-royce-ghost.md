@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-ab0d87aae7f9)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

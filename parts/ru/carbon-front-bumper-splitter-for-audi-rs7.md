@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-14b0385359d9)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

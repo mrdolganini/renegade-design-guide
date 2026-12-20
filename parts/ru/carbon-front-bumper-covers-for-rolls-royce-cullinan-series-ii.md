@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-covers-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-bumper-covers-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-covers-for-rolls-royce-cullinan-series-ii/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-4ea46428436a)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

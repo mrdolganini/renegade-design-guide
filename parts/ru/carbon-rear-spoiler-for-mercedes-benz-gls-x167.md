@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gls-x167/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gls-x167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gls-x167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-4ce04312f936)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

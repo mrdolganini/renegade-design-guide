@@ -6,6 +6,10 @@
 
 Спереди для 20″ указан ET33,5, для 21″ — ET33. В отчёте из Денвера указан Vossen.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/mercedes-benz-s63.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

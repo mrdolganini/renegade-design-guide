@@ -6,6 +6,10 @@
 
 The front ET is 33.5 at 20″ and 33 at 21″. The Denver report credits Vossen.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-s63.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

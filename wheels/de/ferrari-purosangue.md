@@ -6,6 +6,10 @@
 
 Miami bestätigt Schmiedefelgen ohne Durchmesser. Die Kombination 22″ und 23″ stammt aus der Serientabelle.
 
+## Felgenauswahl
+
+[Was lässt sich aus dem Purosangue-Projekt in Miami übernehmen?](../../knowledge/wheel-selection/de/ferrari-purosangue.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

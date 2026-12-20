@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-d9dcf3e93731)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -6,6 +6,10 @@
 
 Die 20″-Einträge für SRT und Trackhawk stimmen überein. Atlanta nennt WK2 ohne genaue Variante.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/jeep-trackhawk.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

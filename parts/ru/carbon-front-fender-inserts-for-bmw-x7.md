@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-bmw-x7/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-bmw-x7/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-bmw-x7/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-906ad105a9f6)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

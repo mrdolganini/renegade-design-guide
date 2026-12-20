@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-b6673e939280)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

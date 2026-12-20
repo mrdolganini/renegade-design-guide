@@ -6,6 +6,10 @@
 
 The 22″ line identifies the standard size for M60 and M70. Check the trim before using it as a reference.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-ix.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

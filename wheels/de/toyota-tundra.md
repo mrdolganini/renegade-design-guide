@@ -6,6 +6,10 @@
 
 Beim 18″-Rad des TRD Pro steht 8,5J ohne ET. Die andere 18″-Zeile nennt ET60 bei 7,5J.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/toyota-tundra.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

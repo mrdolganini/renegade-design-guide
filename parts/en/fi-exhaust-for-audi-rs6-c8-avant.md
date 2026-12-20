@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-audi-rs6-c8-avant/) · [Product page · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-audi-rs6-c8-avant/) · [Product page · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-audi-rs6-c8-avant/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/exhaust-system.md#part-rd-edae51577893)
+
 ## Material and finish
 
 **T304 stainless steel**

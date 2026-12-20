@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/exhaust-system.md#part-rd-f91825c02c1a)
+
 ## Material und Oberfläche
 
 **Edelstahl T304**

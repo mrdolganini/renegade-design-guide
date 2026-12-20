@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-7ec215eedfe5)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

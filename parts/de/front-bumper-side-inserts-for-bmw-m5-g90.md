@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/front-bumper-side-inserts-for-bmw-m5-g90/) · [Produktseite · EN](https://rng-t.com/accesories/other/front-bumper-side-inserts-for-bmw-m5-g90/) · [Produktseite · RU](https://rng-t.ru/accesories/other/front-bumper-side-inserts-for-bmw-m5-g90/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-19dc5b1d6927)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

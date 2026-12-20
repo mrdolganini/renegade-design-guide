@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/) · [Produktseite · EN](https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/) · [Produktseite · RU](https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/brake-kits.md#part-rd-65eab0ce4fa7)
+
 ## Material und Oberfläche
 
 **Aluminiumgusssättel · zweiteilige Scheiben**

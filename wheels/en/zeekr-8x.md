@@ -6,6 +6,10 @@
 
 At 22″ check the rear tyre. Performance pairs 275/40 R22 with 315/35 R22. Confirm the hub on the car.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/zeekr-8x.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

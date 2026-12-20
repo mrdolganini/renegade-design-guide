@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-a0e8d9e9b609)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

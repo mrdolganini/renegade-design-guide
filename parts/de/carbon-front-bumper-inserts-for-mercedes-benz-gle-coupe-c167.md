@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-coupe-c167/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-coupe-c167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-ceaa225857f2)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

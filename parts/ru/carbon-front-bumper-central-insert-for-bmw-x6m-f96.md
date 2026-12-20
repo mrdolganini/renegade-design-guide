@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-central-insert-for-bmw-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-bumper-central-insert-for-bmw-x6m-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-central-insert-for-bmw-x6m-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-c73bfae1ed31)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

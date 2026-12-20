@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-c711fe2b9e5d)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

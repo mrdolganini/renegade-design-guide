@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-v1-for-bmw-x7-lci/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-v1-for-bmw-x7-lci/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-v1-for-bmw-x7-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-7431277a819d)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

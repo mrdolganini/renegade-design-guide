@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-porsche-taycan/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-porsche-taycan/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-porsche-taycan/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-6d07779856f8)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

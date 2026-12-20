@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-cullinan-series-ii/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-cullinan-series-ii/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-cullinan-series-ii/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-df74a49d3265)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

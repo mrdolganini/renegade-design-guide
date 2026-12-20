@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x6-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x6-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x6-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-cdb58ca01380)
+
 ## Материал и отделка
 
 **Грунтованный пластик**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/front-grille/carbon-lower-grille-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/front-grille/carbon-lower-grille-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/front-grille/carbon-lower-grille-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/front-grille.md#part-rd-2f226f6ddfa3)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

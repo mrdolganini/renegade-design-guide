@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-dodge-durango/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-dodge-durango/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-dodge-durango/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-139c7891fbf7)
+
 ## Материал и отделка
 
 **Грунтованный композит**

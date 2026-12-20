@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-56c81d7b3e2d)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

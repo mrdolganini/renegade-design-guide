@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Product page · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-909daa9c25f3)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

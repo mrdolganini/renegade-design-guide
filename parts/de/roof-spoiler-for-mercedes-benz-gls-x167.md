@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-adc37dc9abff)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x5-g05/) · [Produktseite · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x5-g05/) · [Produktseite · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x5-g05/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-8097b72e6d43)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

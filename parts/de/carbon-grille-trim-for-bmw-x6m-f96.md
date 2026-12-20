@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-4b9bc24e55f2)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

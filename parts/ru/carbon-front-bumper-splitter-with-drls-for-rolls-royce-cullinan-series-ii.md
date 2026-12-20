@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-with-drls-for-rolls-royce-series-ii/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-with-drls-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-with-drls-for-rolls-royce-series-ii/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-c1f43e8f33f3)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

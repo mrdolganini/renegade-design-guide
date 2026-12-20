@@ -6,6 +6,10 @@
 
 The 19″ front and 20″ rear wheels both carry ET20. The rear rim is one inch wider.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-m3-g80.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

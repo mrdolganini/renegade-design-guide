@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-porsche-taycan/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-porsche-taycan/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-porsche-taycan/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-1d9b43fadb46)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

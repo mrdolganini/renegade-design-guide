@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/splitter-for-bmw-x6-g06/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/splitter-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/splitter-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-2fa93c1d5069)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

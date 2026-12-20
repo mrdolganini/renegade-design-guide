@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-39e1cd27c0d6)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

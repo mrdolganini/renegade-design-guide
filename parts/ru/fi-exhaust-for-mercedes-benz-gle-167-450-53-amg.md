@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/) · [Карточка товара · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/) · [Карточка товара · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/exhaust-system.md#part-rd-1e02add6960a)
+
 ## Материал и отделка
 
 **Нержавеющая сталь T304**

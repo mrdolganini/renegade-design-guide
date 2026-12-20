@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-xm/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-xm/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-xm/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-a3c116afa37b)
+
 ## Material and finish
 
 **Composite · gloss black**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-4d524101ea8a)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

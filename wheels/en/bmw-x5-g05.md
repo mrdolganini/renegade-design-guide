@@ -6,6 +6,10 @@
 
 Two 20″ layouts appear. A 275/45 R20 front tyre alone leaves the rear choice open.
 
+## Wheel selection
+
+[How do I distinguish X5 sets with the same 275/45 R20 front tyre?](../../knowledge/wheel-selection/en/bmw-x5-g05.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

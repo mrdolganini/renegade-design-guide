@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-ferrari-purosangue/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-ferrari-purosangue/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-ferrari-purosangue/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-ece9dd06e956)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**
