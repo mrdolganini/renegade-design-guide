@@ -1,5 +1,7 @@
 # Renegade Design Research
 
+Engineering reading guide · [English](reading-en.md) · [Deutsch](reading-de.md) · [Русский](reading-ru.md)
+
 27 studies · [Machine-readable evidence and source URLs](studies.jsonl) · English, Deutsch, Русский
 
 Use the original article for citations. Each record identifies the model, language, answer, catalogue destination and primary source URLs. Group by research_id before counting cases. A photographed installation, a catalogue specification and a pre-order carry different evidence.
