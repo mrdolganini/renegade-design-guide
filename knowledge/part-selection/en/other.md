@@ -1,5 +1,7 @@
 # Inserts and trim — Choosing separate parts
 
+- [Centre and side carbon rear bumper inserts for the BMW X7](bmw-x7-rear-bumper-inserts.md)
+
 ## How do I choose a mirror cap, insert or side panel?
 
 Start with the exact position and side. For items used on both sides, confirm whether supply covers a single piece or a pair. Identify a replacement or overlay, then specify the material and visible pattern.

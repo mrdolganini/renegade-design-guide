@@ -1,5 +1,7 @@
 # Tesla Cybertruck · 2024+ — Was belegt das 26-Zoll-Projekt in Seoul?
 
+- [Tesla Cybertruck auf 24- und 26-Zoll-Rädern: Was die RNG-Projekte belegen](tesla-cybertruck-24-26-inch-wheels.md)
+
 ## Serienangaben und gewünschter Radsatz
 
 In Seoul ist ein 26″-Sondersatz für den Breitbau belegt. Die Programmtabelle endet bei 24″.

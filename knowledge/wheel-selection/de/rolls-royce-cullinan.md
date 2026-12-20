@@ -1,5 +1,7 @@
 # Rolls-Royce Cullinan RR31 — Was gehört in die genaue Spezifikation?
 
+- [Räder für den Cullinan Series II mit serienmäßigen oder verbreiterten Radläufen](cullinan-series-ii-wheels.md)
+
 ## Serienangaben und gewünschter Radsatz
 
 Für Series II kommt ein 23″-Felgenpaar hinzu. Die Tabelle nennt beide ET-Werte, aber keine Reifengrößen dazu.

@@ -1,5 +1,8 @@
 # Diffusers — Choosing separate parts
 
+- [Choosing a rear diffuser for the BMW X5 G05](bmw-x5-g05-rear-diffuser.md)
+- [Zeekr 8X rear diffuser with brake light and the Shadow Edition programme](zeekr-8x-diffuser-stop-light.md)
+
 ## What is included with the rear diffuser?
 
 Itemise the diffuser, tips, lamp and fixings. Compare the number and position of exhaust cut-outs against a rear-bumper photo. If the car has a towbar or a modified exhaust, request a check for that configuration.

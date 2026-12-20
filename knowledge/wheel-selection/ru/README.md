@@ -1,5 +1,11 @@
 # Подбор дисков Renegade Design
 
+## Подробные руководства по подбору
+
+- [Диски для Tesla Model S Plaid с Track Package](tesla-model-s-plaid-track-package.md)
+- [Диски для Cullinan Series II со штатными или расширенными арками](cullinan-series-ii-wheels.md)
+- [Tesla Cybertruck на дисках 24″ и 26″: что показывают проекты RNG](tesla-cybertruck-24-26-inch-wheels.md)
+
 [Дизайны дисков](designs.md) · [Каталог дизайнов и моделей](https://rng-t.ru/category/wheels/)
 
 - [Audi A5 F5 · 2019–2024](audi-a5.md)
