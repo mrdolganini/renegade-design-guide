@@ -6,6 +6,10 @@
 
 Сверьте переднюю часть по фотографии. Обозначение G70 само по себе не подтверждает совместимость с LCI.
 
+## Выбор деталей
+
+- [Как отличить комплект G70 от обвеса G70 LCI?](../../knowledge/selection/ru/bmw-g70.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-7-g70/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-g70/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-7-g70/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-7-g70/)

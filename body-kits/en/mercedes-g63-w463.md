@@ -6,6 +6,10 @@
 
 In 2024 check W463 versus W465. The German description table has 29 lines while the selector counts 31. Confirm the complete list.
 
+## Choosing parts
+
+- [How do I check parts for W463 and W465 in the 2024 changeover?](../../knowledge/selection/en/mercedes-g63-w463.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/)

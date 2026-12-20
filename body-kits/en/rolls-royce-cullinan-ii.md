@@ -6,6 +6,10 @@
 
 Check Series II explicitly, including on Black Badge cars. The Cullinan and Ghost base lists differ at the arches and exhaust.
 
+## Choosing parts
+
+- [Research — Cullinan II wheel arch extensions](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/rolls-royce/rolls-royce-cullinan/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-cullinan/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-cullinan/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-cullinan/)

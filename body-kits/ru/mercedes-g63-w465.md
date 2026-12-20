@@ -8,6 +8,10 @@
 
 **В Signature английская карточка указывает накладку капота, немецкая и русская — капот. Уточните, нужна накладка или замена детали.**
 
+## Выбор деталей
+
+- [Research — Mercedes-AMG G63 W465 на 23″ без проставок](https://rng-t.ru/research/mercedes-amg-g63-w465-diski-23-bez-prostavok/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/)

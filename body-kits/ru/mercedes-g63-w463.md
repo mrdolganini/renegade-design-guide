@@ -6,6 +6,10 @@
 
 Для 2024 года уточните W463 или W465. В немецкой таблице описания 29 строк, конфигуратор считает 31. Запросите полный перечень.
 
+## Выбор деталей
+
+- [Как сверить детали для W463 и W465 в переходном 2024 году?](../../knowledge/selection/ru/mercedes-g63-w463.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-g/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-g/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-g/)

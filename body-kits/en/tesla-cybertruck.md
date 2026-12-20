@@ -6,6 +6,10 @@
 
 The Russian selector details Essential only. The English and German selectors also list Signature and Ultimate. Check the regional scope.
 
+## Choosing parts
+
+- [Research — Tesla Cybertruck spoiler or body kit?](https://rng-t.com/research/tesla-cybertruck-spoiler-without-flares/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/) · [English](https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/) · [Deutsch](https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/) · [Русский](https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/)

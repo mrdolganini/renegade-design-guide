@@ -6,6 +6,10 @@
 
 В таблице указаны накладки бамперов. Для широкого кузова согласуйте расширители отдельно.
 
+## Выбор деталей
+
+- [Входят ли расширители в набор накладок на бамперы?](../../knowledge/selection/ru/lamborghini-urus.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/lamborghini-body-kits/lamborghini-urus/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-urus/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/lamborghini-urus/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/lamborghini-urus/)

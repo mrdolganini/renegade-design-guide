@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/)
 
+## Research for this product
+
+- [Jeep WK2 flares or Tyrannos V3?](https://rng-t.com/research/jeep-wk2-trackhawk-flares-vs-tyrannos-v3/)
+
 ## Material and finish
 
 **Primed composite**

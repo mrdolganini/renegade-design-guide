@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
 
+## Исследования по этой позиции
+
+- [Dodge Durango — диффузор и насадки](https://rng-t.ru/research/dodge-durango-srt-hellcat-diffuzor-nasadki/)
+
 ## Материал и отделка
 
 **Грунтованный композит**

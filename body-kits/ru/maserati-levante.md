@@ -6,6 +6,10 @@
 
 RNG уточняет версию и бампер. Укажите оба параметра в запросе на стоп-сигнал и диффузор.
 
+## Выбор деталей
+
+- [Что уточнить при заказе диффузора и стоп-сигнала?](../../knowledge/selection/ru/maserati-levante.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/maserati/maserati-levante-tadellos/) · [English](https://rng-t.com/body_kit/maserati/maserati-levante-tadellos/) · [Deutsch](https://rng-t.com/de/body_kit/maserati/maserati-levante-tadellos/) · [Русский](https://rng-t.ru/body_kit/maserati/maserati-levante-tadellos/)

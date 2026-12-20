@@ -6,6 +6,10 @@
 
 С 2024 года в базовом перечне GLS появились насадки. При заказе только передней части выделите решётку отдельно.
 
+## Выбор деталей
+
+- [Что сверить при выборе деталей на дорестайлинговый GLS?](../../knowledge/selection/ru/mercedes-gls-x167.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-167/)

@@ -6,6 +6,10 @@
 
 Для раннего LX указаны бамперы. У LX600 / LX500d в базовом перечне губа, диффузор и компоненты выхлопа.
 
+## Выбор деталей
+
+- [Research — Два спойлера для Lexus LX600 без расширителей](https://rng-t.ru/research/lexus-lx600-dva-spoylera-bez-rasshiriteley/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/lexus/lexus-lx600/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx600/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx600/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx600/)

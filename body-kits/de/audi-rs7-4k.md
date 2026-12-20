@@ -6,6 +6,10 @@
 
 Beim RS6 Avant gibt es drei Pakete. Beim RS7 Sportback folgt auf Essential direkt Ultimate. Heckteile einzeln vergleichen.
 
+## Teileauswahl
+
+- [Wie unterscheiden sich die Pakete für Avant und Sportback?](../../knowledge/selection/de/audi-rs7-4k.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/audi/audi-rs7-4k/) · [English](https://rng-t.com/body_kit/audi/audi-rs7-4k/) · [Deutsch](https://rng-t.com/de/body_kit/audi/audi-rs7-4k/) · [Русский](https://rng-t.ru/body_kit/audi/audi-rs7-4k/)

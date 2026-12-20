@@ -6,6 +6,10 @@
 
 The G70 project reports document custom wheels. Keep the 2026 LCI catalogue entry separate.
 
+## Research for this product
+
+- [22-inch forged wheels for the BMW 7 Series G70](https://rng-t.com/research/bmw-7-series-g70-22-inch-forged-wheels/)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

@@ -6,6 +6,10 @@
 
 The selector lists R22 wheels in addition to ten Ultimate lines. Confirm the rear bumper scope and lighting separately before paint.
 
+## Choosing parts
+
+- [Research — Jeep WK2 flares or Tyrannos V3?](https://rng-t.com/research/jeep-wk2-trackhawk-flares-vs-tyrannos-v3/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [English](https://rng-t.com/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Deutsch](https://rng-t.com/de/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/) · [Русский](https://rng-t.ru/body_kit/jeep/jeep-gc-trackhawk-tyrannos-v3/)

@@ -6,6 +6,10 @@
 
 Das G05-Austauschkit enthält Stoßfänger. Beim M-Sport-Programm bleiben die M-Stoßfänger erhalten. Fahrzeug vorab prüfen.
 
+## Teileauswahl
+
+- [Komplette Stoßfänger oder Anbauteile für M Sport?](../../knowledge/selection/de/bmw-x5-g05-m.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [English](https://rng-t.com/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/) · [Русский](https://rng-t.ru/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/)

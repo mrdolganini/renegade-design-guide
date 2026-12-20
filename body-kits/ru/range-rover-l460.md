@@ -6,6 +6,10 @@
 
 У L460 и L494 разные программы. В первой указана передняя губа, во второй — бампер.
 
+## Выбор деталей
+
+- [Губа или бампер в сборе для L460 и Sport L494?](../../knowledge/selection/ru/range-rover-l460.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/land-rover/range-rover-vogue/) · [English](https://rng-t.com/body_kit/land-rover/range-rover-vogue/) · [Deutsch](https://rng-t.com/de/body_kit/land-rover/range-rover-vogue/) · [Русский](https://rng-t.ru/body_kit/land-rover/range-rover-vogue/)

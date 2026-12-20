@@ -6,6 +6,10 @@
 
 Confirm the front end against a photograph. A G70 report alone does not establish LCI compatibility.
 
+## Choosing parts
+
+- [Research — Four grille parts for the BMW G70 LCI](https://rng-t.com/research/bmw-7-g70-lci-grille-parts/)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bodykit-fur-bmw-7-g70-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/obves-dlya-bmw-7-g70-lci/)

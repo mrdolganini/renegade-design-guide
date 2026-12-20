@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
 
+## Research for this product
+
+- [Dodge Durango diffuser and exhaust tips](https://rng-t.com/research/dodge-durango-srt-hellcat-diffuser-tips/)
+
 ## Material and finish
 
 **Primed composite**

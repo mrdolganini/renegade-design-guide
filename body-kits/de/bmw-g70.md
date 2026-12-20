@@ -6,6 +6,10 @@
 
 Front anhand eines Fotos bestimmen. Die Bezeichnung G70 allein belegt keine LCI-Passform.
 
+## Teileauswahl
+
+- [Wie unterscheide ich das G70-Kit vom G70-LCI-Kit?](../../knowledge/selection/de/bmw-g70.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-7-g70/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-g70/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-7-g70/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-7-g70/)

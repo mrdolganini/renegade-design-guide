@@ -6,6 +6,10 @@
 
 Der russische Konfigurator zeigt nur Essential. Englisch und Deutsch führen auch Signature und Ultimate. Regionalen Umfang prüfen.
 
+## Teileauswahl
+
+- [Research — Tesla Cybertruck – Spoiler oder Bodykit?](https://rng-t.com/de/research/tesla-cybertruck-spoiler-ohne-verbreiterungen/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/) · [English](https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/) · [Deutsch](https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/) · [Русский](https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/)

@@ -6,6 +6,10 @@
 
 Front anhand eines Fotos bestimmen. Die Bezeichnung G70 allein belegt keine LCI-Passform.
 
+## Teileauswahl
+
+- [Research — Vier Grillteile für den BMW G70 LCI](https://rng-t.com/de/research/bmw-7-g70-lci-grillteile/)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bodykit-fur-bmw-7-g70-lci/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bodykit-fur-bmw-7-g70-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/obves-dlya-bmw-7-g70-lci/)

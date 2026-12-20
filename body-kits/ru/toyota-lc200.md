@@ -6,6 +6,10 @@
 
 В обеих программах указан 2021 год. До выбора бамперов подтвердите LC200 или LC300.
 
+## Выбор деталей
+
+- [Что проверить при выборе между LC200 и LC300 2021 года?](../../knowledge/selection/ru/toyota-lc200.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-200-warrior/)

@@ -6,6 +6,10 @@
 
 В обеих карточках встречается 2023 год. Подтвердите рестайлинг и конкретные версии губы и диффузора.
 
+## Выбор деталей
+
+- [Как выбрать обвес для X7 переходного 2023 года?](../../knowledge/selection/ru/bmw-x7-g07.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x7/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7/)

@@ -6,6 +6,10 @@
 
 Confirm the front end against a photograph. A G70 report alone does not establish LCI compatibility.
 
+## Choosing parts
+
+- [How do I distinguish the G70 kit from the G70 LCI kit?](../../knowledge/selection/en/bmw-g70.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-7-g70/) · [English](https://rng-t.com/body_kit/bmw/bmw-7-g70/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-7-g70/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-7-g70/)

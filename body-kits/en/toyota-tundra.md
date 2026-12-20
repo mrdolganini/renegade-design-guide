@@ -6,6 +6,10 @@
 
 The two base groups are bumper assemblies. Quote the hood and extensions separately.
 
+## Choosing parts
+
+- [What should I order separately from the bumper pair?](../../knowledge/selection/en/toyota-tundra.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/toyota/toyota-tundra/) · [English](https://rng-t.com/body_kit/toyota/toyota-tundra/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-tundra/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-tundra/)

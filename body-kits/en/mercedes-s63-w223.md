@@ -6,6 +6,10 @@
 
 The Atholl project mixes a painted upper spoiler with classic carbon. Specify finish per spoiler.
 
+## Choosing parts
+
+- [Research — What a 2×2 carbon kit covers on the S63 W223](https://rng-t.com/research/mercedes-amg-s63-w223-2x2-carbon-kit/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/)

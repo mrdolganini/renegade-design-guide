@@ -6,6 +6,10 @@
 
 У раннего GLE в базовой таблице есть насадки и стоп-сигнал. Для рестайлинга уточните обе позиции.
 
+## Выбор деталей
+
+- [Что меняется в задней части GLE после рестайлинга?](../../knowledge/selection/ru/mercedes-gle-w167.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-167/)

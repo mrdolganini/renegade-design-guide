@@ -6,6 +6,10 @@
 
 Beim früheren LX sind Stoßfänger genannt. Die Basisliste für LX600 / LX500d führt Lippe, Diffusor und Abgasteile auf.
 
+## Teileauswahl
+
+- [Research — Zwei Spoiler am Lexus LX600 ohne Verbreiterungen](https://rng-t.com/de/research/lexus-lx600-spoiler-ohne-verbreiterungen/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/lexus/lexus-lx600/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx600/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx600/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx600/)

@@ -6,6 +6,10 @@
 
 The RS6 Avant lists three packages. The RS7 Sportback selector goes directly from Essential to Ultimate. Compare the rear pieces separately.
 
+## Choosing parts
+
+- [How do the Avant and Sportback packages differ?](../../knowledge/selection/en/audi-rs6-c8.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/audi/audi-rs6-c8/) · [English](https://rng-t.com/body_kit/audi/audi-rs6-c8/) · [Deutsch](https://rng-t.com/de/body_kit/audi/audi-rs6-c8/) · [Русский](https://rng-t.ru/body_kit/audi/audi-rs6-c8/)

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/)
 
+## Research zu diesem Produkt
+
+- [Cullinan II – Radlaufverbreiterungen](https://rng-t.com/de/research/rolls-royce-cullinan-ii-radlaufverbreiterungen/)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@ W465 Essential umfasst Verbreiterungen und Dachlichtleiste. Die Lichtleiste getr
 
 **Signature nennt auf Englisch einen Haubenaufsatz, auf Deutsch und Russisch eine Haube. Aufsatz oder Austausch vor Bestellung klären.**
 
+## Teileauswahl
+
+- [Research — G63 W465 mit 23 Zoll ohne Distanzscheiben](https://rng-t.com/de/research/mercedes-amg-g63-w465-23-zoll-ohne-distanzscheiben/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [English](https://rng-t.com/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/)

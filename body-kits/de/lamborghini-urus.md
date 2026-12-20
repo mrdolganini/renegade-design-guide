@@ -6,6 +6,10 @@
 
 Die Tabelle nennt Stoßfängeraufsätze. Für den Breitbau Verbreiterungen getrennt bestätigen.
 
+## Teileauswahl
+
+- [Gehören Radlaufverbreiterungen zu den Stoßfängerabdeckungen?](../../knowledge/selection/de/lamborghini-urus.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/lamborghini-body-kits/lamborghini-urus/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-urus/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/lamborghini-urus/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/lamborghini-urus/)

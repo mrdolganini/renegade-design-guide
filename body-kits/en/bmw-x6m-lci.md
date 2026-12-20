@@ -6,6 +6,10 @@
 
 Check both the X6 or X6 M designation and bumper generation. A common model year alone leaves two separate decisions.
 
+## Choosing parts
+
+- [How do I choose among the four X6 and X6 M programmes?](../../knowledge/selection/en/bmw-x6m-lci.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-x6m-competition-lci/)

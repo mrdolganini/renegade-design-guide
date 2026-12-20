@@ -6,6 +6,10 @@
 
 The Dubai example documents carbon. Confirm the weave and any painted areas before matching it.
 
+## Choosing parts
+
+- [Research — Spectre carbon side panels](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/rolls-royce/rolls-royce-spectre/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-spectre/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-spectre/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/)

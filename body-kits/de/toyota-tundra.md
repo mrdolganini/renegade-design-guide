@@ -6,6 +6,10 @@
 
 Die beiden Grundgruppen sind Stoßfänger. Haube und Verbreiterungen getrennt anfragen.
 
+## Teileauswahl
+
+- [Welche Teile bestelle ich zusätzlich zu den beiden Stoßfängern?](../../knowledge/selection/de/toyota-tundra.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/toyota/toyota-tundra/) · [English](https://rng-t.com/body_kit/toyota/toyota-tundra/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-tundra/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-tundra/)

@@ -6,6 +6,11 @@
 
 В Варшаве накладки на двери сохранили работу выдвижных подножек. До выбора порогов уточните исполнение подножек.
 
+## Выбор деталей
+
+- [Research — Карбоновая решётка и диски 24″ для Zeekr 9X](https://rng-t.ru/research/zeekr-9x-karbonovaya-reshetka-diski-24/)
+- [Research — Zeekr 9X с выдвижными подножками](https://rng-t.ru/research/zeekr-9x-obves-vydvizhnye-podnozhki/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/) · [English](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/) · [Deutsch](https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-9x/) · [Русский](https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/)

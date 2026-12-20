@@ -6,6 +6,10 @@
 
 The Paris car adds inserts and a spoiler to the three base groups. Its report does not identify a package.
 
+## Choosing parts
+
+- [What can the Paris build add to the base list?](../../knowledge/selection/en/bmw-g60.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/)

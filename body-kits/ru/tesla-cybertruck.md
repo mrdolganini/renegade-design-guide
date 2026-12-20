@@ -6,6 +6,10 @@
 
 Русский конфигуратор раскрывает только Essential. В английском и немецком указаны также Signature и Ultimate. Уточните состав для вашего рынка.
 
+## Выбор деталей
+
+- [Research — Tesla Cybertruck — спойлер или обвес](https://rng-t.ru/research/tesla-cybertruck-spoyler-bez-rasshiriteley/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/) · [English](https://rng-t.com/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/) · [Deutsch](https://rng-t.com/de/body_kit/tesla-body_kit/tesla-cybertruck/) · [Русский](https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/)

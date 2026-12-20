@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/spoiler-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-tesla-cybertruck/)
 
+## Research zu diesem Produkt
+
+- [Tesla Cybertruck – Spoiler oder Bodykit?](https://rng-t.com/de/research/tesla-cybertruck-spoiler-ohne-verbreiterungen/)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

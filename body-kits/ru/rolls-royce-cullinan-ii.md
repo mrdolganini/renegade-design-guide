@@ -6,6 +6,10 @@
 
 Подтвердите Series II, в том числе для Black Badge. Базовые списки Cullinan и Ghost различаются по расширителям и насадкам.
 
+## Выбор деталей
+
+- [Research — Cullinan II — расширители арок](https://rng-t.ru/research/rolls-royce-cullinan-ii-rasshiriteli-arok/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-cullinan/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-cullinan/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-cullinan/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-cullinan/)

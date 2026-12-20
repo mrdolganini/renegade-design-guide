@@ -6,6 +6,10 @@
 
 Beide Programme nennen 2021. Vor der Stoßfängerauswahl LC200 oder LC300 bestätigen.
 
+## Teileauswahl
+
+- [Wie unterscheide ich die Kits für LC200 und LC300 im Übergangsjahr 2021?](../../knowledge/selection/de/toyota-lc200.md)
+
 ## Teiletabelle
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-200-warrior/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-200-warrior/)

@@ -6,6 +6,10 @@
 
 The table lists bumper covers. Confirm extensions separately for a wide build.
 
+## Choosing parts
+
+- [Are arch extensions part of the bumper-cover set?](../../knowledge/selection/en/lamborghini-urus.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/lamborghini/lamborghini-urus/) · [English](https://rng-t.com/body_kit/lamborghini/lamborghini-urus/) · [Deutsch](https://rng-t.com/de/body_kit/lamborghini-body-kits/lamborghini-urus/) · [Русский](https://rng-t.ru/body_kit/lamborghini-body-kits/lamborghini-urus/)

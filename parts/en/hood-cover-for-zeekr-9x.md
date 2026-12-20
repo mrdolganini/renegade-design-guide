@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-cover-for-zeekr-9x/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-cover-for-zeekr-9x/)
 
+## Research for this product
+
+- [Zeekr 9X with power running boards](https://rng-t.com/research/zeekr-9x-body-kit-power-running-boards/)
+
 ## Material and finish
 
 **Composite · gloss black**

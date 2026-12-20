@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/)
 
+## Research for this product
+
+- [Cullinan II wheel arch extensions](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

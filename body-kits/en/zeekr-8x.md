@@ -6,6 +6,10 @@
 
 The three base labels match. Shadow Edition has separate bumper and grille details. Identify the version before ordering.
 
+## Choosing parts
+
+- [Research — Zeekr 8X and Shadow Edition body kits](https://rng-t.com/research/zeekr-8x-vs-shadow-edition-body-kit/)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-8x/) · [English](https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-8x/) · [Deutsch](https://rng-t.com/de/body_kit/zeekr-de/body-kit-for-zeekr-8x/) · [Русский](https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-8x/)

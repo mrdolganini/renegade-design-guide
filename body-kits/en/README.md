@@ -18,6 +18,8 @@ For table-only entries, named options do not define higher packages. Material ch
 
 ## BMW
 
+[BMW X5 G65 — pre-order](bmw-x5-g65.md)
+
 | Programme | Essential | Signature | Ultimate |
 | --- | --- | --- | --- |
 | [BMW 5 Series G60 / i5 · 2023+](bmw-g60.md) | 3 | 7 | 11 |

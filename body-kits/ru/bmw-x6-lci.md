@@ -6,6 +6,10 @@
 
 Проверьте два признака — X6 или X6 M и версию бамперов. Одного года выпуска для выбора недостаточно.
 
+## Выбор деталей
+
+- [Как отличить четыре программы для X6 и X6 M?](../../knowledge/selection/ru/bmw-x6-lci.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x6-g06-facelift/) · [English](https://rng-t.com/body_kit/bmw/bmw-x6-g06-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x6-g06-facelift/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x6-g06-facelift/)

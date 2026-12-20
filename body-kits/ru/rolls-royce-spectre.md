@@ -6,6 +6,10 @@
 
 В Дубае подтверждён карбон. Для повторения уточните плетение и окрашенные зоны.
 
+## Выбор деталей
+
+- [Research — Spectre — карбоновые панели](https://rng-t.ru/research/rolls-royce-spectre-bokovye-paneli/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-spectre/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-spectre/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/)

@@ -6,6 +6,11 @@
 
 На немецкой и русской страницах указан седан с 2025 года. При сохранении штатной подсветки уточните исполнение решётки.
 
+## Выбор деталей
+
+- [Research — Кованый карбон на BMW M5 G90](https://rng-t.ru/research/bmw-m5-g90-kovanyy-karbon/)
+- [Research — Капот BMW M5 G90 отдельно от обвеса](https://rng-t.ru/research/bmw-m5-g90-kapot-otdelno/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-m5-g90/)

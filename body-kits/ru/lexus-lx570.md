@@ -6,6 +6,10 @@
 
 Для раннего LX указаны бамперы. У LX600 / LX500d в базовом перечне губа, диффузор и компоненты выхлопа.
 
+## Выбор деталей
+
+- [Чем отличаются основные кузовные детали LX570 и LX600?](../../knowledge/selection/ru/lexus-lx570.md)
+
 ## Таблица деталей
 
 [Карточка RNG](https://rng-t.ru/body_kit/lexus/lexus-lx-450d-570/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx-450d-570/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx-450d-570/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx-450d-570/)

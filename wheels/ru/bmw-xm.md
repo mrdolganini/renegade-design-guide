@@ -6,6 +6,12 @@
 
 В проектах есть 23″ и 24″. В штатной таблице оба вылета приведены только для 21″.
 
+## Исследования по этой позиции
+
+- [BMW XM на дисках 23″ и 24″](https://rng-t.ru/research/bmw-xm-diski-23-24/)
+- [BMW XM со штатными дисками и расширителями](https://rng-t.ru/research/bmw-xm-rasshiriteli-shtatnye-diski/)
+- [BMW XM — вылет по осям](https://rng-t.ru/research/bmw-xm-vylet-diskov-po-osyam/)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

@@ -6,6 +6,10 @@
 
 В конфигураторе к десяти позициям Ultimate добавлены диски R22. До окраски отдельно уточните состав заднего бампера и светотехнику.
 
+## Выбор деталей
+
+- [Research — Dodge Durango — диффузор и насадки](https://rng-t.ru/research/dodge-durango-srt-hellcat-diffuzor-nasadki/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/) · [English](https://rng-t.com/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/) · [Deutsch](https://rng-t.com/de/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/) · [Русский](https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/)

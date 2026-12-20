@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/)
 
+## Research zu diesem Produkt
+
+- [Ferrari Purosangue mit Haube oder Einsätzen?](https://rng-t.com/de/research/ferrari-purosangue-haube-oder-einsaetze/)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -6,6 +6,10 @@
 
 The earlier LX table names bumpers. The LX600 / LX500d base list names a lip, diffuser and exhaust components.
 
+## Choosing parts
+
+- [How do the main body parts differ between LX570 and LX600?](../../knowledge/selection/en/lexus-lx570.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/lexus/lexus-lx-450d-570/) · [English](https://rng-t.com/body_kit/lexus/lexus-lx-450d-570/) · [Deutsch](https://rng-t.com/de/body_kit/lexus/lexus-lx-450d-570/) · [Русский](https://rng-t.ru/body_kit/lexus/lexus-lx-450d-570/)

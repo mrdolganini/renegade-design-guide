@@ -6,6 +6,12 @@
 
 Сравните Берлин без накладки капота и два проекта Майами с расширением и без него. Выберите эти позиции независимо.
 
+## Выбор деталей
+
+- [Research — BMW XM без расширения арок](https://rng-t.ru/research/bmw-xm-obves-bez-rasshireniya-arok/)
+- [Research — BMW XM со штатными дисками и расширителями](https://rng-t.ru/research/bmw-xm-rasshiriteli-shtatnye-diski/)
+- [Research — BMW XM — как считать карбоновые детали](https://rng-t.ru/research/bmw-xm-karbon-16-poziciy/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-xm/) · [English](https://rng-t.com/body_kit/bmw/bmw-xm/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-xm/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-xm/)

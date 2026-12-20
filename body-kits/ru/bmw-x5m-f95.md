@@ -6,6 +6,10 @@
 
 Разделите F95 и LCI по версии бамперов. Для каждой решётки укажите место установки.
 
+## Выбор деталей
+
+- [Как выбрать детали передка F95 до рестайлинга?](../../knowledge/selection/ru/bmw-x5m-f95.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/bmw-x5-f95/) · [English](https://rng-t.com/body_kit/bmw/bmw-x5-f95/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x5-f95/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x5-f95/)

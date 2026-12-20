@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/)
 
+## Исследования по этой позиции
+
+- [Ferrari Purosangue с капотом или вставками](https://rng-t.ru/research/ferrari-purosangue-kapot-ili-vstavki/)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -6,6 +6,10 @@
 
 The listing names the Taycan sedan. Confirm the body style before using this table.
 
+## Choosing parts
+
+- [Which body style does the kit list apply to?](../../knowledge/selection/en/porsche-taycan.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/porsche/porsche-taycan/) · [English](https://rng-t.com/body_kit/porsche/porsche-taycan/) · [Deutsch](https://rng-t.com/de/body_kit/porsche/porsche-taycan/) · [Русский](https://rng-t.ru/body_kit/porsche/porsche-taycan/)

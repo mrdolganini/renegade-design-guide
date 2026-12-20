@@ -6,6 +6,12 @@
 
 Berlin ohne Haubenaufsatz und Miami mit oder ohne Verbreiterungen vergleichen. Beides getrennt festlegen.
 
+## Teileauswahl
+
+- [Research — BMW XM ohne breitere Radläufe](https://rng-t.com/de/research/bmw-xm-bodykit-ohne-verbreiterung/)
+- [Research — BMW XM mit Serienfelgen und Breitbau](https://rng-t.com/de/research/bmw-xm-breitbau-serienfelgen/)
+- [Research — Carbonteile am BMW XM richtig zählen](https://rng-t.com/de/research/bmw-xm-carbonteile-lieferumfang/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-xm/) · [English](https://rng-t.com/body_kit/bmw/bmw-xm/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-xm/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-xm/)

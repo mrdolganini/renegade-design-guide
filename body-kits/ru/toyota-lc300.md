@@ -6,6 +6,10 @@
 
 В обеих программах указан 2021 год. До выбора бамперов подтвердите LC200 или LC300.
 
+## Выбор деталей
+
+- [Research — Land Cruiser 300 с расширением и дисками 23″](https://rng-t.ru/research/toyota-land-cruiser-300-rasshirenie-diski-23/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/)

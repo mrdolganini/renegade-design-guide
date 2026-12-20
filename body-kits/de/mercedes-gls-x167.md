@@ -6,6 +6,10 @@
 
 Ab 2024 enthält die GLS-Grundliste auch Endrohrblenden. Bei einer reinen Frontanfrage den Grill einzeln aufführen.
 
+## Teileauswahl
+
+- [Was muss ich beim GLS vor dem Facelift prüfen?](../../knowledge/selection/de/mercedes-gls-x167.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gls-167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-167/)

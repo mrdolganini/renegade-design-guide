@@ -8,6 +8,10 @@
 
 **В английском Essential указаны пороги, в русском вместо них стоп-сигналы. Немецкие названия света неоднозначны. Уточните пороги и светотехнику по артикулам.**
 
+## Выбор деталей
+
+- [Research — Ghost II — насадки выхлопа](https://rng-t.ru/research/rolls-royce-ghost-ii-nasadki-vyhlopa/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/) · [English](https://rng-t.com/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/) · [Deutsch](https://rng-t.com/de/body_kit/rolls-royce/rolls-royce-ghost-series-ii-bodykit/) · [Русский](https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/)

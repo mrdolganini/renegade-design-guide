@@ -6,6 +6,10 @@
 
 L460 and L494 use distinct programmes. One lists a front lip, the other a front bumper.
 
+## Choosing parts
+
+- [A lip or a complete bumper for the L460 and Sport L494?](../../knowledge/selection/en/range-rover-sport-l494.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/land-rover/range-rover-sport-2013-20-tornado/) · [English](https://rng-t.com/body_kit/land-rover/range-rover-sport-2013-20-tornado/) · [Deutsch](https://rng-t.com/de/body_kit/land-rover/range-rover-sport-2013-20-tornado/) · [Русский](https://rng-t.ru/body_kit/land-rover/range-rover-sport-2013-20-tornado/)

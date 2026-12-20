@@ -6,6 +6,10 @@
 
 Beide Programme nennen 2021. Vor der Stoßfängerauswahl LC200 oder LC300 bestätigen.
 
+## Teileauswahl
+
+- [Research — Land Cruiser 300 mit Breitbau und 23-Zoll-Felgen](https://rng-t.com/de/research/toyota-land-cruiser-300-breitbau-23-zoll/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/)

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-m5-g90/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-covers-hood-for-bmw-m5-g90/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-covers-hood-for-bmw-m5-g90/)
 
+## Research for this product
+
+- [Ordering a BMW M5 G90 hood separately](https://rng-t.com/research/bmw-m5-g90-hood-only/)
+
 ## Material and finish
 
 **Plastic · check primer**

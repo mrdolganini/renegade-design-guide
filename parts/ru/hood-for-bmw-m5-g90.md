@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-covers-hood-for-bmw-m5-g90/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-m5-g90/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-covers-hood-for-bmw-m5-g90/)
 
+## Исследования по этой позиции
+
+- [Капот BMW M5 G90 отдельно от обвеса](https://rng-t.ru/research/bmw-m5-g90-kapot-otdelno/)
+
 ## Материал и отделка
 
 **Пластик · уточнить грунт**

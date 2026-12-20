@@ -8,6 +8,10 @@ The listed years overlap in 2023. Confirm the facelift and the exact lip and dif
 
 **The selector lists two lip and diffuser versions. Confirm a matching pair for the bumper before ordering.**
 
+## Choosing parts
+
+- [Which kit applies to a 2023 X7 at the facelift changeover?](../../knowledge/selection/en/bmw-x7-lci.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/bmw-x7-lci/) · [English](https://rng-t.com/body_kit/bmw/bmw-x7-lci/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x7-lci/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x7-lci/)

@@ -6,6 +6,10 @@
 
 Check both the X6 or X6 M designation and bumper generation. A common model year alone leaves two separate decisions.
 
+## Choosing parts
+
+- [How do I choose among the four X6 and X6 M programmes?](../../knowledge/selection/en/bmw-x6-g06.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [English](https://rng-t.com/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [Русский](https://rng-t.ru/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/)

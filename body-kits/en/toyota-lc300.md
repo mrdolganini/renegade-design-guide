@@ -6,6 +6,10 @@
 
 Both programmes mention 2021. Confirm LC200 or LC300 before selecting bumper assemblies.
 
+## Choosing parts
+
+- [Research — Land Cruiser 300 widebody with 23-inch wheels](https://rng-t.com/research/toyota-land-cruiser-300-widebody-23-inch-wheels/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/) · [English](https://rng-t.com/body_kit/toyota/toyota-land-cruiser-300/) · [Deutsch](https://rng-t.com/de/body_kit/toyota/toyota-land-cruiser-300/) · [Русский](https://rng-t.ru/body_kit/toyota/toyota-land-cruiser-300/)

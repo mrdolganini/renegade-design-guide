@@ -6,6 +6,11 @@
 
 Die deutsche und russische Seite nennen die Limousine ab 2025. Bei Serienbeleuchtung den Grill prüfen.
 
+## Teileauswahl
+
+- [Research — Forged Carbon am BMW M5 G90](https://rng-t.com/de/research/bmw-m5-g90-forged-carbon/)
+- [Research — BMW M5 G90 – Motorhaube einzeln bestellen](https://rng-t.com/de/research/bmw-m5-g90-motorhaube-einzeln/)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-m5-g90/)

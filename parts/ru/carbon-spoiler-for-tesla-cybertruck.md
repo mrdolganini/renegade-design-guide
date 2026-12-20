@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/)
 
+## Исследования по этой позиции
+
+- [Tesla Cybertruck — спойлер или обвес](https://rng-t.ru/research/tesla-cybertruck-spoyler-bez-rasshiriteley/)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

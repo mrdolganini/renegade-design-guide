@@ -6,6 +6,10 @@
 
 X6 oder X6 M und die Stoßfängergeneration prüfen. Das Baujahr allein reicht zur Auswahl nicht aus.
 
+## Teileauswahl
+
+- [Wie unterscheide ich die vier Programme für X6 und X6 M?](../../knowledge/selection/de/bmw-x6-lci.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/bmw-x6-g06-facelift/) · [English](https://rng-t.com/body_kit/bmw/bmw-x6-g06-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/bmw-x6-g06-facelift/) · [Русский](https://rng-t.ru/body_kit/bmw/bmw-x6-g06-facelift/)

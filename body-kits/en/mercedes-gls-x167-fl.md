@@ -6,6 +6,10 @@
 
 The 2024+ GLS adds tips to the base list. Specify the grille separately when quoting just the front.
 
+## Choosing parts
+
+- [Research — A front-only kit for the GLS X167](https://rng-t.com/research/mercedes-gls-x167-front-body-kit/)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-mercedes-benz-gls-2024/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gls-2024/)

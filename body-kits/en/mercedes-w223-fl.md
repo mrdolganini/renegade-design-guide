@@ -6,6 +6,10 @@
 
 Side skirts follow the wheelbase. State W223 or V223 and the bumper trim. Ultimate has its own list, including two diffuser references. Confirm which diffuser is supplied.
 
+## Choosing parts
+
+- [How do I choose the skirts and diffuser for W223 or V223?](../../knowledge/selection/en/mercedes-w223-fl.md)
+
 ## Package description
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-223/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-223/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-223/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-223/)

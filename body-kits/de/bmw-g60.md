@@ -6,6 +6,10 @@
 
 Paris ergänzt die drei Grundgruppen um Einsätze und Spoiler. Der Bericht nennt kein Paket.
 
+## Teileauswahl
+
+- [Welche Ergänzungen zeigt das Pariser Projekt?](../../knowledge/selection/de/bmw-g60.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/) · [English](https://rng-t.com/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/body-kit-for-bmw-5-g60/) · [Русский](https://rng-t.ru/body_kit/bmw/body-kit-for-bmw-5-g60/)

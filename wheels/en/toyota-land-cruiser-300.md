@@ -6,6 +6,10 @@
 
 At 8J×20 the LX600 and LC300 list the same tyre. The offsets differ by 5 mm, ET55 on the Lexus and ET60 on the Toyota.
 
+## Research for this product
+
+- [Land Cruiser 300 widebody with 23-inch wheels](https://rng-t.com/research/toyota-land-cruiser-300-widebody-23-inch-wheels/)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

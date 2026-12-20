@@ -6,6 +6,10 @@
 
 Beide X7-Tabellen kombinieren 275/40 R22 und 315/35 R22. Nur beim LCI steht zusätzlich ein 23″-Paar.
 
+## Research zu diesem Produkt
+
+- [BMW X7 G07 – Felgenbreiten bei 22 Zoll](https://rng-t.com/de/research/bmw-x7-g07-22-zoll-felgenbreite/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

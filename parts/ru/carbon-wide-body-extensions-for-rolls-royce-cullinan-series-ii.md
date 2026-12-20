@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/)
 
+## Исследования по этой позиции
+
+- [Cullinan II — расширители арок](https://rng-t.ru/research/rolls-royce-cullinan-ii-rasshiriteli-arok/)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

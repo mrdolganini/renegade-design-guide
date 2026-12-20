@@ -6,6 +6,10 @@
 
 У RS6 Avant три пакета. У RS7 Sportback после Essential сразу идёт Ultimate. Задние детали сравнивайте отдельно.
 
+## Выбор деталей
+
+- [Как различаются пакеты для Avant и Sportback?](../../knowledge/selection/ru/audi-rs7-4k.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/audi/audi-rs7-4k/) · [English](https://rng-t.com/body_kit/audi/audi-rs7-4k/) · [Deutsch](https://rng-t.com/de/body_kit/audi/audi-rs7-4k/) · [Русский](https://rng-t.ru/body_kit/audi/audi-rs7-4k/)

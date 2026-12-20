@@ -6,6 +6,10 @@
 
 Check the C167 facelift before quoting the tips. The 2024+ base table includes them.
 
+## Choosing parts
+
+- [When are tips included in the GLE Coupé base list?](../../knowledge/selection/en/mercedes-gle-c167.md)
+
 ## Parts table
 
 [RNG listing](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [English](https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [Deutsch](https://rng-t.com/de/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/) · [Русский](https://rng-t.ru/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/)

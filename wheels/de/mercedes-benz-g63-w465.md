@@ -6,6 +6,10 @@
 
 In Prag kam der 23″-Satz ohne Distanzscheiben aus. In Manila sind 24″-Felgen von Brixton dokumentiert.
 
+## Research zu diesem Produkt
+
+- [G63 W465 mit 23 Zoll ohne Distanzscheiben](https://rng-t.com/de/research/mercedes-amg-g63-w465-23-zoll-ohne-distanzscheiben/)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

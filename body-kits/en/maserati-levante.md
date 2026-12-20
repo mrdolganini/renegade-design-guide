@@ -6,6 +6,10 @@
 
 RNG requests the precise version and bumper. Include both in a request for the brake light and diffuser.
 
+## Choosing parts
+
+- [What should I check when ordering the diffuser and brake light?](../../knowledge/selection/en/maserati-levante.md)
+
 ## Package selector
 
 [RNG listing](https://rng-t.com/body_kit/maserati/maserati-levante-tadellos/) · [English](https://rng-t.com/body_kit/maserati/maserati-levante-tadellos/) · [Deutsch](https://rng-t.com/de/body_kit/maserati/maserati-levante-tadellos/) · [Русский](https://rng-t.ru/body_kit/maserati/maserati-levante-tadellos/)

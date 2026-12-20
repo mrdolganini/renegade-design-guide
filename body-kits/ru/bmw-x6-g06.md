@@ -6,6 +6,10 @@
 
 Проверьте два признака — X6 или X6 M и версию бамперов. Одного года выпуска для выбора недостаточно.
 
+## Выбор деталей
+
+- [Как отличить четыре программы для X6 и X6 M?](../../knowledge/selection/ru/bmw-x6-g06.md)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [English](https://rng-t.com/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [Deutsch](https://rng-t.com/de/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/) · [Русский](https://rng-t.ru/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/)

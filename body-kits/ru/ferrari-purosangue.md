@@ -6,6 +6,10 @@
 
 Сравните капот в Майами и боковые вставки капота, указанные в Эр-Рияде.
 
+## Выбор деталей
+
+- [Research — Ferrari Purosangue с капотом или вставками](https://rng-t.ru/research/ferrari-purosangue-kapot-ili-vstavki/)
+
 ## Конфигуратор пакетов
 
 [Карточка RNG](https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [English](https://rng-t.com/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Deutsch](https://rng-t.com/de/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [Русский](https://rng-t.ru/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/)

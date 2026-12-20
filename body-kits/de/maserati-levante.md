@@ -6,6 +6,10 @@
 
 RNG prüft Version und Stoßfänger. Beides für Bremslicht und Diffusor angeben.
 
+## Teileauswahl
+
+- [Was ist bei Diffusor und Bremslicht zu prüfen?](../../knowledge/selection/de/maserati-levante.md)
+
 ## Paketkonfigurator
 
 [RNG-Katalog](https://rng-t.com/de/body_kit/maserati/maserati-levante-tadellos/) · [English](https://rng-t.com/body_kit/maserati/maserati-levante-tadellos/) · [Deutsch](https://rng-t.com/de/body_kit/maserati/maserati-levante-tadellos/) · [Русский](https://rng-t.ru/body_kit/maserati/maserati-levante-tadellos/)
