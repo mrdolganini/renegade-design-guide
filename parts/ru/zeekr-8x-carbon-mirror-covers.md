@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/zeekr-8x-carbon-mirror-covers/) · [Карточка товара · EN](https://rng-t.com/accesories/other/zeekr-8x-carbon-mirror-covers/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/zeekr-8x-carbon-mirror-covers/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-17a220e9fe36)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

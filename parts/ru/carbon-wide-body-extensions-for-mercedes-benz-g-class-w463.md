@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/karbonovye-rasshireniya-kuzova-dlya-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-wide-body-extensions-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-karosserieverbreiterungen-fuer-mercedes-benz-g-klasse-w463/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-8f967d95b9bd)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

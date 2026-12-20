@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-bmw-5-g60/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-bmw-5-g60/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-bmw-5-g60/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-2d9afba824da)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

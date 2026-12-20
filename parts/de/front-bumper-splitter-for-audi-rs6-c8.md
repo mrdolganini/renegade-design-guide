@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-7ec215eedfe5)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

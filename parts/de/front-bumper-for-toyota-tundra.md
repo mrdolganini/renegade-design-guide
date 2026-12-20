@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/bumpers/front-bumper-for-toyota-tundra/) · [Produktseite · EN](https://rng-t.com/accesories/bumpers/front-bumper-for-toyota-tundra/) · [Produktseite · RU](https://rng-t.ru/accesories/bumpers/front-bumper-for-toyota-tundra/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/bumpers.md#part-rd-2b7b7f88c3ac)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

@@ -6,6 +6,10 @@
 
 Bei 22″ und 23″ bleiben Breiten und ET gleich. Die Reifenquerschnitte ändern sich.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-maybach-gls.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

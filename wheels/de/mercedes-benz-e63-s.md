@@ -6,6 +6,10 @@
 
 Beide Felgen haben 20″. Die ET unterscheidet sich um 30 mm, die Breite um einen halben Zoll.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-e63-s.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

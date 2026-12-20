@@ -6,6 +6,10 @@
 
 The two 21″ rear references differ in both width and ET. Check the winter row separately.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-x6m-f96.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

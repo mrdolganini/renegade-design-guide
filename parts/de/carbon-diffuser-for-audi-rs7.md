@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-audi-rs7/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-audi-rs7/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-audi-rs7/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-ef5e60f03bd4)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

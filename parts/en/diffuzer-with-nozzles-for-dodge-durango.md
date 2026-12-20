@@ -10,6 +10,10 @@
 
 Single regional source. Titles in the other two languages are editorial translations.
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-0f82d0587dc8)
+
 ## Material and finish
 
 **Primed composite**

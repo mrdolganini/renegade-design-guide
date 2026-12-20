@@ -6,6 +6,10 @@
 
 Bei 8J×20 ist die Reifengröße gleich. Lexus nennt ET55, Toyota ET60. Das ergibt 5 mm Differenz.
 
+## Felgenauswahl
+
+[Wie vergleiche ich die 20-Zoll-Referenzen von LX600 und LC300?](../../knowledge/wheel-selection/de/lexus-lx600.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

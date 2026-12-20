@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-07736a7a788c)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

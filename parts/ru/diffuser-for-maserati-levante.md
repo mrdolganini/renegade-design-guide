@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-maserati-levante/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-maserati-levante/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-maserati-levante/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-1bfdbd46ba97)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

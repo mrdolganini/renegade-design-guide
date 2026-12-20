@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-bmw-m5-g90/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-bmw-m5-g90/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-bmw-m5-g90/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-54f92199cf4f)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

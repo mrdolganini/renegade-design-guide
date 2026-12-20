@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/rear-mid-spoiler-for-audi-rs6/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/rear-mid-spoiler-for-audi-rs6/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/rear-mid-spoiler-for-audi-rs6/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-7cf1f33bd4d0)
+
 ## Material and finish
 
 **Composite · gloss black**

@@ -6,6 +6,10 @@
 
 The linked listing identifies the M4 G82 in its heading despite the M3 text in its URL. The xDrive example pairs 19″ and 20″.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-m4-g82.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

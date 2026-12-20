@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-splitter-for-bmw-5-g60/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-splitter-for-bmw-5-g60/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-splitter-for-bmw-5-g60/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-2ee63af40b6c)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

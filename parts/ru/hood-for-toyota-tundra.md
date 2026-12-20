@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-toyota-tundra/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-toyota-tundra/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-toyota-tundra/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-cdcb3e8a13ad)
+
 ## Материал и отделка
 
 **Грунтованный композит**

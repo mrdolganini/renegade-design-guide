@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-x6-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-x6-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-x6-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-c92a55b6fe3d)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

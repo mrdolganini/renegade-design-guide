@@ -6,6 +6,10 @@
 
 The 22″ Performante row specifies both offsets. A separate 22″ tyre option alone cannot identify that trim.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/lamborghini-urus.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

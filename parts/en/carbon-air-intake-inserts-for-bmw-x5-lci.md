@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-4c468fe282a2)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

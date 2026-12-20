@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/front-bumper-side-inserts-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/other/front-bumper-side-inserts-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/other/front-bumper-side-inserts-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-cf05d157ddaa)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

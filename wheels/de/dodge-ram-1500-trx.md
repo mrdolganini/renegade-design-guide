@@ -6,6 +6,10 @@
 
 Die 35″ im Katalog bezeichnen die ungefähre Reifenhöhe. Die Serienfelge hat 18″.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/dodge-ram-1500-trx.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

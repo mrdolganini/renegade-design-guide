@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-7-g70/) · [Product page · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-7-g70/) · [Product page · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-7-g70/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/side-skirts.md#part-rd-95b9b024915b)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-v167/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-v167/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-v167/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-5976c0f3ed96)
+
 ## Material and finish
 
 **Composite · gloss black**

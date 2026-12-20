@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/zeekr-8x-carbon-front-lip-drl/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/zeekr-8x-carbon-front-lip-drl/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/zeekr-8x-carbon-front-lip-drl/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-bd9cea1fcce4)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x7/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x7/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-043962fdca07)
+
 ## Material and finish
 
 **Gloss black and carbon descriptions differ**

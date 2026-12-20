@@ -6,6 +6,10 @@
 
 Specify the Defender version and brake package. The form provides diameter choices only.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/land-rover-defender.md)
+
 ## Renegade Design
 
 | Enquiry form only | PCD | Centre bore, mm |

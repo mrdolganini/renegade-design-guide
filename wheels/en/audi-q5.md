@@ -6,6 +6,10 @@
 
 RNG lists 19″ for S line and SQ5. The 18″ base offset cannot fill the missing 20″ field.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-q5.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-with-drls-for-rolls-royce-series-ii/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-with-drls-for-rolls-royce-cullinan-series-ii/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-with-drls-for-rolls-royce-series-ii/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-c1f43e8f33f3)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

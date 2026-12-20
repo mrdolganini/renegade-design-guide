@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x6-g06-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x6-g06-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x6-g06-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-fc2eaa660ed9)
+
 ## Материал и отделка
 
 **Грунтованный композит**

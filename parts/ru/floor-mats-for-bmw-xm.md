@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-dee2c3310c52)
+
 ## Материал и отделка
 
 **Экокожа**

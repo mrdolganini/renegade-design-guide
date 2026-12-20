@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/splitter-for-mercedes-benz-223/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/splitter-for-mercedes-benz-223/) · [Product page · RU](https://rng-t.ru/accesories/splitters/splitter-for-mercedes-benz-223/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-773c8335ab7f)
+
 ## Material and finish
 
 **Composite · gloss black**

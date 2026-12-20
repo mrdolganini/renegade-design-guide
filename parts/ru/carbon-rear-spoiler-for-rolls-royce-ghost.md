@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-ghost/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-ghost/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-ghost/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-1ed6393f8bf5)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

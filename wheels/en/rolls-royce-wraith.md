@@ -6,6 +6,10 @@
 
 The 19″ base line gives a front reference only. The rear ET33 appears in the 20″ and 21″ rows.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/rolls-royce-wraith.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

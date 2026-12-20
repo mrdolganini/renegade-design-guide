@@ -6,6 +6,10 @@
 
 Die Tabelle nennt Reifenmaße und verlangt Nabendaten vom Fahrzeug. Den Lochkreis des Revuelto nicht übernehmen.
 
+## Felgenauswahl
+
+[Wie halte ich die Serienkombinationen von Revuelto und Temerario auseinander?](../../knowledge/wheel-selection/de/lamborghini-temerario.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

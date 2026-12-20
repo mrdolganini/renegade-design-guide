@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-gle-coupe-2024/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-gle-coupe-2024/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-gle-coupe-2024/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-0e2e58f5c072)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

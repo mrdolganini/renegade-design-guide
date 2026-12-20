@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Product page · DE](https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Product page · RU](https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/brake-kits.md#part-rd-ff6f318610a8)
+
 ## Material and finish
 
 **Cast aluminium calipers · two-piece discs**

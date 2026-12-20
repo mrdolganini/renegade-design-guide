@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/) · [Карточка товара · EN](https://rng-t.com/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-5df05afa068a)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x5-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x5-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x5-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-0653033b42af)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

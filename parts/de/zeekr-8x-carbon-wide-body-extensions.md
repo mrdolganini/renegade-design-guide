@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/) · [Produktseite · EN](https://rng-t.com/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/) · [Produktseite · RU](https://rng-t.ru/accesories/wide-body-elements/rasshiriteli-arok-zeekr-8x-karbon/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/wide-body-elements.md#part-rd-cb1e2e41477c)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

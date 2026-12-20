@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-dodge-durango/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-dodge-durango/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-dodge-durango/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-780c78aad5e1)
+
 ## Материал и отделка
 
 **Грунтованный композит**

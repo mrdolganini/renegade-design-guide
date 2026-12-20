@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-7a05f4dbd0c5)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

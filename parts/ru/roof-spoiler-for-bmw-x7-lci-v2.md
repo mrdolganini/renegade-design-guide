@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-a95f4284f100)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

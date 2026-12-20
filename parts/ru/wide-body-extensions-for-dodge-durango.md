@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-dodge-durango/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-dodge-durango/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-dodge-durango/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-b78edd023c9a)
+
 ## Материал и отделка
 
 **Грунтованный композит**

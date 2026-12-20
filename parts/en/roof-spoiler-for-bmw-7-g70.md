@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-bmw-7-g70/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-bmw-7-g70/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-bmw-7-g70/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-003f0f6c2685)
+
 ## Material and finish
 
 **Composite · gloss black**

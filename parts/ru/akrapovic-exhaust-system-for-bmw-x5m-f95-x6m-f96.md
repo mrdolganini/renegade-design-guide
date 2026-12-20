@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-x5m-f95-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-x5m-f95-x6m-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-x5m-f95-x6m-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/exhaust-system.md#part-rd-3e3ac5fa1d95)
+
 ## Материал и отделка
 
 **Уточнить по артикулу поставщика**

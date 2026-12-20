@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-558caaa8d2ab)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

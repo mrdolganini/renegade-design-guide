@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-7-g70/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-7-g70/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-7-g70/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-ace3bcf7fc08)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

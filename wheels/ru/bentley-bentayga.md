@@ -6,6 +6,10 @@
 
 С 20″ по 22″ сохраняется ET28. Для 23″ приведён обод 10,5J с ET23.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/bentley-bentayga.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

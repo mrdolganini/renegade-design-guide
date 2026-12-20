@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-729383dbf5ab)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

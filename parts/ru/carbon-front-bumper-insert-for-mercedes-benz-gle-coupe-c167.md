@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-909daa9c25f3)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

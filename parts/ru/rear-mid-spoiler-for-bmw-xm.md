@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-43153f3a010d)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

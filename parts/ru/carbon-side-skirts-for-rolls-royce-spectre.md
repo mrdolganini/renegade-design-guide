@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-7a05f4dbd0c5)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

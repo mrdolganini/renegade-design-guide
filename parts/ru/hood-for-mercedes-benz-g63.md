@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-mercedes-benz-g63/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-mercedes-benz-g63/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-mercedes-benz-g63/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-347a003c1a9c)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

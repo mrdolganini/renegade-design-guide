@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-4df29a2407b3)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

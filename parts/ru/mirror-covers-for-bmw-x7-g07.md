@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x7-g07/) · [Карточка товара · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x7-g07/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x7-g07/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-36422bfebeab)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/front-grille/front-grille-for-mercedes-benz-223/) · [Product page · DE](https://rng-t.com/de/accesories/front-grille/front-grille-for-mercedes-benz-223/) · [Product page · RU](https://rng-t.ru/accesories/front-grille/front-grille-for-mercedes-benz-223/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/front-grille.md#part-rd-9ee9b61e100f)
+
 ## Material and finish
 
 **Composite · gloss black**

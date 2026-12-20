@@ -6,6 +6,10 @@
 
 17″ und 18″ haben beide ET29. Die Breite wechselt von 7,5J auf 8,5J.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-a5.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-v167/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-v167/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-v167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-f6d4c8022829)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

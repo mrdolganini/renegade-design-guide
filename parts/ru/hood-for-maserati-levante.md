@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-maserati-levante/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-maserati-levante/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-maserati-levante/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-71b1cca91308)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

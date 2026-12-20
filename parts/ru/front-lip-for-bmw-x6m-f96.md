@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-lip-for-bmw-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-lip-for-bmw-x6m-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-lip-for-bmw-x6m-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-3d133f334719)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

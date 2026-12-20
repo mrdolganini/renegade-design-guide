@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-x5-lci/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-x5-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-x5-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-c5f8357cac82)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

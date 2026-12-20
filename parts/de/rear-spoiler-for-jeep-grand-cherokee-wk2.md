@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-jeep-grand-cherokee-wk2/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-jeep-grand-cherokee-wk2/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-jeep-grand-cherokee-wk2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-ffb64e926c74)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

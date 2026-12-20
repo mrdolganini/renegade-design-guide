@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/) · [Карточка товара · DE](https://rng-t.com/de/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/front-grille.md#part-rd-4b9bc24e55f2)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-maserati-levante/) · [Карточка товара · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-maserati-levante/) · [Карточка товара · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-maserati-levante/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/exhaust-system.md#part-rd-f5c21de5e1b1)
+
 ## Материал и отделка
 
 **Нержавеющая сталь T304**

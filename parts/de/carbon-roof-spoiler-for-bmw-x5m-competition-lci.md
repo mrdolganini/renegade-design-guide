@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-cd377a1a31ff)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

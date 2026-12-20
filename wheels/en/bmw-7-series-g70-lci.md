@@ -6,6 +6,10 @@
 
 The LCI data mentions 21″ with M Sport Professional and a new 22″ option. No widths or offsets are given there.
 
+## Wheel selection
+
+[Can I reuse an earlier G70 specification on the LCI?](../../knowledge/wheel-selection/en/bmw-7-series-g70-lci.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

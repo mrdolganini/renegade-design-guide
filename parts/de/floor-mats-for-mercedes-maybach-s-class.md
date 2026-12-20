@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/floor-mats/autofussmatten-fuer-mercedes-maybach-s-klasse/) · [Produktseite · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-maybach-s-class/) · [Produktseite · RU](https://rng-t.ru/accesories/floor-mats/mercedes-maybach-s-class/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/floor-mats.md#part-rd-d47342c87121)
+
 ## Material und Oberfläche
 
 **Kunstleder**

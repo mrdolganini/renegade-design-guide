@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-bmw-5-g60/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-bmw-5-g60/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-bmw-5-g60/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-51e30f9d3634)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

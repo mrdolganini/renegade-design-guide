@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-rolls-royce-spectre/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-rolls-royce-spectre/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-rolls-royce-spectre/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-5eb73bbd84a0)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

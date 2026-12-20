@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-bmw-x6m-f96/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-bmw-x6m-f96/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-bmw-x6m-f96/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-0bb20b70f736)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

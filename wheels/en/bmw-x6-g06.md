@@ -6,6 +6,10 @@
 
 Match the 21″ row to the version. RNG names M50i and M50d before the facelift and M60i for the LCI.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/bmw-x6-g06.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

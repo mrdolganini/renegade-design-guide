@@ -6,6 +6,10 @@
 
 Vorne steht bei 20″ ET33,5 und bei 21″ ET33. Der Bericht aus Denver nennt Vossen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-s63.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

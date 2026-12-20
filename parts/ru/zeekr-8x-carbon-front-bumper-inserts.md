@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/zeekr-8x-carbon-front-bumper-inserts/) · [Карточка товара · EN](https://rng-t.com/accesories/other/zeekr-8x-carbon-front-bumper-inserts/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/zeekr-8x-carbon-front-bumper-inserts/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-9467a8e76271)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

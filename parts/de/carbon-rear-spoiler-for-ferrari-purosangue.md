@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-83032c1e701a)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-lip-for-dodge-durango/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-lip-for-dodge-durango/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-lip-for-dodge-durango/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-60eec3891520)
+
 ## Материал и отделка
 
 **Грунтованный композит**

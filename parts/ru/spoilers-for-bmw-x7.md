@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/spoilers-for-bmw-x7/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/spoilers-for-bmw-x7/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/spoilers-for-bmw-x7/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-2ebd4d578867)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

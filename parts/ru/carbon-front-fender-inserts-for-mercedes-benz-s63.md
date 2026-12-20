@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-a9bc71bfa8d1)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-911e2d3621dc)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

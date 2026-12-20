@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/zeekr-8x-carbon-front-lip-drl/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/zeekr-8x-carbon-front-lip-drl/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/zeekr-8x-carbon-front-lip-drl/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-bd9cea1fcce4)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

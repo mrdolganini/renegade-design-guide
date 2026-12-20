@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-ec3e706c6f79)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-f99fac03a4a4)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

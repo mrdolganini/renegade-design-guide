@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-d0bcf2b77641)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

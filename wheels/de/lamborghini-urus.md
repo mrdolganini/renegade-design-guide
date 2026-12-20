@@ -6,6 +6,10 @@
 
 Nur die 22″-Zeile für den Performante nennt beide ET-Werte. Die Reifen allein bestimmen die Variante nicht.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/lamborghini-urus.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

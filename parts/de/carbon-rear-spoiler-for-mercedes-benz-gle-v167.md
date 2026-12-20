@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gle-v167/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gle-v167/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gle-v167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-0976beb2dcce)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

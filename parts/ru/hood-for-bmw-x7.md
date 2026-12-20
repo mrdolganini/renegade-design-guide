@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x7/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x7/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x7/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-a3cb185a3e19)
+
 ## Материал и отделка
 
 **Грунтованный композит**

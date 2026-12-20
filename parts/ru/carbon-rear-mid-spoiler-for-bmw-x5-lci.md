@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-77aaf85abf00)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

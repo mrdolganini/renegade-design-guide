@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-bmw-x5m-competition-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-bmw-x5m-competition-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-bmw-x5m-competition-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-61d5d721607f)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

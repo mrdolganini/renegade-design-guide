@@ -6,6 +6,10 @@
 
 The rear changes from 275/45 R20 to 285/35 R22. Both rear rims are 10J with ET35.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/tesla-model-x.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

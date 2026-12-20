@@ -6,6 +6,10 @@
 
 Die beiden 21″-Hinterräder unterscheiden sich in Breite und ET. Die Winterzeile separat prüfen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-x5m-f95.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

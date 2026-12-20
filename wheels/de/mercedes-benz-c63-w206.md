@@ -6,6 +6,10 @@
 
 Beide Felgen haben 9,5J. Der Unterschied zwischen ET25 und ET61 beträgt bei beiden Durchmessern 36 mm.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-c63-w206.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

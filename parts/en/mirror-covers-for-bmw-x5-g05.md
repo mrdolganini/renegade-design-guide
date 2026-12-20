@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x5-g05/) · [Product page · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x5-g05/) · [Product page · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x5-g05/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-8097b72e6d43)
+
 ## Material and finish
 
 **Composite · gloss black**

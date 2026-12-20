@@ -6,6 +6,10 @@
 
 При диаметре 22″ у Q8 указан 10J ET21, у RS Q8 — 10J ET18. Отдельно укажите тормоза.
 
+## Подбор дисков
+
+[Что уточнить при переходе с Q8 на RS Q8?](../../knowledge/wheel-selection/ru/audi-rsq8.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

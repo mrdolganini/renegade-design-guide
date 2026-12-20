@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-bmw-x5-g05-f95/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x5-g05-f95/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/hood-for-bmw-x5-g05-f95/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-ce494f68250b)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

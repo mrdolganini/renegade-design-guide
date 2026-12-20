@@ -6,6 +6,10 @@
 
 Bei 20″ entspricht der Vorderreifen dem GT-Eintrag. Bei 19″ nennt diese Tabelle hinten 295/35 R19.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-r8.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

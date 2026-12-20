@@ -6,6 +6,10 @@
 
 Keep the decimal offsets. ET43.3 at the front and ET35.9 at the rear differ by 7.4 mm.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/ferrari-sf90-stradale.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

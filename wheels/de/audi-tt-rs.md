@@ -6,6 +6,10 @@
 
 TT und TT RS haben hier dieselben Werte für 19″ und 20″. Die TT-RS-Tabelle beginnt bei 19″.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-tt-rs.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

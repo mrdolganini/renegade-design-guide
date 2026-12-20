@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-ec3e706c6f79)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

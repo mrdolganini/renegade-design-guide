@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-3/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-2/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-9a1ef9a7124c)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

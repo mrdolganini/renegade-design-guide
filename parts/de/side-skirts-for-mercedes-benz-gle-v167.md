@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-mercedes-benz-gle-v167/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-mercedes-benz-gle-v167/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-mercedes-benz-gle-v167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-91ed72b4cc9f)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

@@ -6,6 +6,10 @@
 
 Die Werte gelten für die SRT-Varianten. Ein gleicher Lochkreis genügt für andere Durango-Versionen nicht.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/dodge-durango.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

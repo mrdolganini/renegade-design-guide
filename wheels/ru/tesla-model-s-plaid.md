@@ -6,6 +6,10 @@
 
 Для карбон-керамических тормозов Track Package RNG исключает 19″ и указывает 20″ или 21″. Конкретный заказ согласуйте отдельно.
 
+## Подбор дисков
+
+[Как выбрать размер для Plaid с Track Package?](../../knowledge/wheel-selection/ru/tesla-model-s-plaid.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

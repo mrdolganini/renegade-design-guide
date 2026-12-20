@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-729383dbf5ab)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

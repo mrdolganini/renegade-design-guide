@@ -6,6 +6,10 @@
 
 The table gives tyre sizes and calls for hub data from the actual car. Do not copy the Revuelto bolt pattern.
 
+## Wheel selection
+
+[How do I keep Revuelto and Temerario factory pairs separate?](../../knowledge/wheel-selection/en/lamborghini-temerario.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

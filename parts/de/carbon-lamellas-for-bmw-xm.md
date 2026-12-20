@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/front-grille/carbon-lamellas-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/front-grille/carbon-lamellas-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/front-grille/carbon-lamellas-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/front-grille.md#part-rd-c0c539b0d022)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

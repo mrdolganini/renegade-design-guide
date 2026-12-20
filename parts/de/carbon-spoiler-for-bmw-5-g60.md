@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-spoiler-for-bmw-5-g60/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-spoiler-for-bmw-5-g60/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-bmw-5-g60/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-f6f1388abfa7)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

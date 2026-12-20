@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-399f7e494011)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

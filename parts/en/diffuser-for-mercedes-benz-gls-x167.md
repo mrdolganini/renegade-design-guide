@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-for-mercedes-benz-gls-x167/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-mercedes-benz-gls-x167/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-mercedes-benz-gls-x167/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-e0614991fff0)
+
 ## Material and finish
 
 **Composite · gloss black**

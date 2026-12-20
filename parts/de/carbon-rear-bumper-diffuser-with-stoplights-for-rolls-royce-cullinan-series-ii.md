@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/rear-bumper-diffuser-with-stoplights-for-rolls-royce-series-ii/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-with-stoplights-for-rolls-royce-cullinan-series-ii/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/rear-bumper-diffuser-with-stoplights-for-rolls-royce-series-ii/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-d32720f6daa0)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

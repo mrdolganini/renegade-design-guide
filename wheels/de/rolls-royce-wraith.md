@@ -6,6 +6,10 @@
 
 Bei der 19″-Basisversion ist nur das Vordermaß angegeben. ET33 hinten steht bei 20″ und 21″.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/rolls-royce-wraith.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

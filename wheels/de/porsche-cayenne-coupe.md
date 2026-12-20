@@ -6,6 +6,10 @@
 
 Hinten steht bei 22″ jeweils 11,5J. Beim Cayenne gilt ET61 in der Tabelle, beim Coupé Turbo GT ET52.
 
+## Felgenauswahl
+
+[Warum reicht 11,5J×22 hinten für die Auswahl nicht aus?](../../knowledge/wheel-selection/de/porsche-cayenne-coupe.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

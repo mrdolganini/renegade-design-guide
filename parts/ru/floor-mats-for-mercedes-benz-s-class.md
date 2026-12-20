@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/mercedes-benz-s-class/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-benz-s-class/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/mercedes-benz-s-class/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-633e1ea7f020)
+
 ## Материал и отделка
 
 **Экокожа**

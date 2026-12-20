@@ -6,6 +6,10 @@
 
 Bei Carbon-Keramikbremsen des Track Package schließt RNG 19″ aus und nennt 20″ oder 21″. Bestellung separat bestätigen lassen.
 
+## Felgenauswahl
+
+[Wie wähle ich eine Größe für das Plaid Track Package?](../../knowledge/wheel-selection/de/tesla-model-s-plaid.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

@@ -6,6 +6,10 @@
 
 The A7 keeps ET30 at 20″ and 21″. The A6 lists ET43 at both sizes.
 
+## Wheel selection
+
+[Why compare ET on the same 8.5J×20 size?](../../knowledge/wheel-selection/en/audi-a7.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

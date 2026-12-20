@@ -6,6 +6,10 @@
 
 Строки 20″ у SRT и Trackhawk совпадают. В Атланте указано WK2 без точной версии.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/jeep-srt-wk2.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-b05109886a51)
+
 ## Material and finish
 
 **Composite · gloss black**

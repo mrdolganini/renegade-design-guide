@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-16f85f90c610)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

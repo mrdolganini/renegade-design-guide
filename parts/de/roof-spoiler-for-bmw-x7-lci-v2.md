@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-a95f4284f100)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-xm-g09/) · [Карточка товара · EN](https://rng-t.com/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-xm-g09/) · [Карточка товара · DE](https://rng-t.com/de/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-xm-g09/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/exhaust-system.md#part-rd-83c099ef4eb8)
+
 ## Материал и отделка
 
 **Титан**

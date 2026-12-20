@@ -6,6 +6,10 @@
 
 Hinten wechselt der Reifen von 275/45 R20 auf 285/35 R22. Beide hinteren Felgen haben 10J und ET35.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/tesla-model-x.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

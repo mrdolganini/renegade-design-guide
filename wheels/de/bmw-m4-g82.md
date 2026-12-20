@@ -6,6 +6,10 @@
 
 Im Link steht M3, die Überschrift nennt M4 G82. Das xDrive-Beispiel kombiniert 19″ und 20″.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-m4-g82.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

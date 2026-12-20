@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x6-g06/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x6-g06/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x6-g06/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-a749f46921ee)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

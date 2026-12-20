@@ -6,6 +6,10 @@
 
 Строки относятся к Long Range и Dual Motor с 2021 года. Машины 2012–2020 годов указаны у RNG отдельно.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/tesla-model-s.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

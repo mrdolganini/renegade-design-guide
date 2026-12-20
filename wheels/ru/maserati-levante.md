@@ -6,6 +6,10 @@
 
 Для 20″ приведены только шины. Не переносите туда ширины ободов Modena и Trofeo.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/maserati-levante.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

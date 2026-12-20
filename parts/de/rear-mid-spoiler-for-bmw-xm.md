@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-43153f3a010d)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

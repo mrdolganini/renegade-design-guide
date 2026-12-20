@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-16f85f90c610)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

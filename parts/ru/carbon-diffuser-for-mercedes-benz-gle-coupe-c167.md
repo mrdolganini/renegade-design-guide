@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-coupe-c167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-coupe-c167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-cb6d29b8518a)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

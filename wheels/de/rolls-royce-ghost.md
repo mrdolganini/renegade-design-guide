@@ -6,6 +6,10 @@
 
 Für Series II werden 22″-Designs erwähnt. Die Reifenpaare sind nur für 20″ und 21″ angegeben.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/rolls-royce-ghost.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

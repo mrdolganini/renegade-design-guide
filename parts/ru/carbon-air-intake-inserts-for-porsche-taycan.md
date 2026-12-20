@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-56c81d7b3e2d)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

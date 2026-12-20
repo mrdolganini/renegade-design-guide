@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/) · [Produktseite · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/) · [Produktseite · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/spoilers.md#part-rd-c711fe2b9e5d)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

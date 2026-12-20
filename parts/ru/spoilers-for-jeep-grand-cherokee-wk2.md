@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/spoilers/spoilers-for-jeep-grand-cherokee-wk2/) · [Карточка товара · EN](https://rng-t.com/accesories/spoilers/spoilers-for-jeep-grand-cherokee-wk2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/spoilers/spoilers-for-jeep-grand-cherokee-wk2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/spoilers.md#part-rd-b0ef1a3d4418)
+
 ## Материал и отделка
 
 **Грунтованный композит**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-77aaf85abf00)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

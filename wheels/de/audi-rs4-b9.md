@@ -6,6 +6,10 @@
 
 Die Winterzeile ändert die Felgenbreite bei gleichem Durchmesser. Die Saisonangabe gehört zum Maß.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/audi-rs4-b9.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

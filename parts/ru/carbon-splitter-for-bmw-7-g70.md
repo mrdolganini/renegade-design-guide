@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-splitter-for-bmw-7-g70/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-splitter-for-bmw-7-g70/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-splitter-for-bmw-7-g70/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-97fd9cc7cd5a)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-bmw-x6-g06/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-bmw-x6-g06/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-bmw-x6-g06/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-9f38f7a16ea3)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-rear-bumper-inserts-for-mercedes-benz-s63/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-rear-bumper-inserts-for-mercedes-benz-s63/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-rear-bumper-inserts-for-mercedes-benz-s63/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-babd8c609e7b)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

@@ -6,6 +6,10 @@
 
 The winter entry changes rim width at an existing diameter. Keep the seasonal designation with the dimensions.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-rs4-b9.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

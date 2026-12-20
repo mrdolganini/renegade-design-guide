@@ -6,6 +6,10 @@
 
 Select the Sport listing and provide the trim and current tyre markings for each axle.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/range-rover-sport.md)
+
 ## Renegade Design
 
 | Enquiry form only | PCD | Centre bore, mm |

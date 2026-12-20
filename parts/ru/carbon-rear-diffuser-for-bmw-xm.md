@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-diffuser-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-diffuser-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-diffuser-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-b07bff12b5b8)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-b716443eb378)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

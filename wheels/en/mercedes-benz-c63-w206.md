@@ -6,6 +6,10 @@
 
 Front and rear rims are both 9.5J. The difference between ET25 and ET61 is 36 mm at both diameters.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-c63-w206.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

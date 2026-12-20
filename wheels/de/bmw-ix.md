@@ -6,6 +6,10 @@
 
 Die 22″-Zeile nennt die Seriengröße für M60 und M70. Vor dem Vergleich die Version prüfen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-ix.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

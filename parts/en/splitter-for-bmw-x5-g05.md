@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/splitter-for-bmw-x5-g05/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/splitter-for-bmw-x5-g05/) · [Product page · RU](https://rng-t.ru/accesories/splitters/splitter-for-bmw-x5-g05/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-c354df378f35)
+
 ## Material and finish
 
 **Composite · gloss black**

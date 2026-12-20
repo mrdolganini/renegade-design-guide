@@ -6,6 +6,10 @@
 
 Beide X7-Tabellen kombinieren 275/40 R22 und 315/35 R22. Nur beim LCI steht zusätzlich ein 23″-Paar.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-x7-lci.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

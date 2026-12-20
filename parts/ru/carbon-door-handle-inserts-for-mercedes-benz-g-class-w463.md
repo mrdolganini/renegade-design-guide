@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-b716443eb378)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/) · [Product page · DE](https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/) · [Product page · RU](https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-toyota-land-cruiser-300/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/brake-kits.md#part-rd-65eab0ce4fa7)
+
 ## Material and finish
 
 **Cast aluminium calipers · two-piece discs**

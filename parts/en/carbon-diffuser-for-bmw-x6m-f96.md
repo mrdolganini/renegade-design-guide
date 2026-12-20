@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-bmw-x6m-f96/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-bmw-x6m-f96/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-bmw-x6m-f96/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-1a0b10b9541b)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

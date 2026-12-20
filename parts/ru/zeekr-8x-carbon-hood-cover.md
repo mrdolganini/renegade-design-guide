@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/zeekr-8x-carbon-hood-cover/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/zeekr-8x-carbon-hood-cover/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/zeekr-8x-carbon-hood-cover/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-7f047bf58ba6)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -6,6 +6,10 @@
 
 У GT 43/53 и GT 63 S различаются вылеты обеих осей. Укажите точную версию.
 
+## Подбор дисков
+
+[Что сверить для точной спецификации?](../../knowledge/wheel-selection/ru/mercedes-benz-amg-gt.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

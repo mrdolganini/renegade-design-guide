@@ -6,6 +6,10 @@
 
 Identify the generation and wheelbase before requesting both axle specifications. Range Rover Sport has a separate listing.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/range-rover.md)
+
 ## Renegade Design
 
 | Enquiry form only | PCD | Centre bore, mm |

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-b71fba0cb6ff)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

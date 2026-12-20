@@ -6,6 +6,10 @@
 
 Vor der Anfrage Generation und Radstand angeben. Für den Range Rover Sport gibt es einen eigenen Eintrag.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/range-rover.md)
+
 ## Renegade Design
 
 | Nur Anfrageformular | PCD | Mittenloch, mm |

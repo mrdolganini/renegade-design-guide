@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/side-skirts/karbonovye-porogi-dlya-bmw-x6-g06-x6m-f96/) · [Карточка товара · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/side-skirts.md#part-rd-53109bb831b0)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

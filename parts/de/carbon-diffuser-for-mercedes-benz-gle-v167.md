@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-ce77947274fc)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

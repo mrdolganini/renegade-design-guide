@@ -10,6 +10,10 @@
 
 Nur eine regionale Quelle. Die beiden anderen Titel sind redaktionelle Übersetzungen.
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-8df4d009d40a)
+
 ## Material und Oberfläche
 
 **Carbon · klassisch oder Forged Carbon**

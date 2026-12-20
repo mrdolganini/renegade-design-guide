@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-bmw-5-g60/) · [Product page · DE](https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-bmw-5-g60/) · [Product page · RU](https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-bmw-5-g60/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/splitters.md#part-rd-9e7e4dfb500f)
+
 ## Material and finish
 
 **Composite · gloss black**

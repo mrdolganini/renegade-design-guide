@@ -28,6 +28,10 @@ Years refer to the product FAQ. A plus sign marks an open range at review. Check
 
 38 of 53 reports are linked by component type to 118 catalogue entries. Read the report for the documented configuration. A blank cell means no link was assigned. Only named components are considered. Suggested products below a report are excluded.
 
+## Choosing separate parts
+
+[Choosing separate parts](../../knowledge/part-selection/en/README.md)
+
 ## Compare parts
 
 | Part | Catalogue scope | Material and finish |

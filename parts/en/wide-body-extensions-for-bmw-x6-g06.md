@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/) · [Product page · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/) · [Product page · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/wide-body-elements.md#part-rd-5b1a8be55853)
+
 ## Material and finish
 
 **Primed composite**

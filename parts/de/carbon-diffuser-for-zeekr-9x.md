@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-zeekr-9x/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-zeekr-9x/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-zeekr-9x/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-03bae560ea22)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

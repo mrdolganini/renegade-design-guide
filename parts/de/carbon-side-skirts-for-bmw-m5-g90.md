@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-bmw-m5-g90/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-bmw-m5-g90/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-bmw-m5-g90/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-da9f4dc602d9)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

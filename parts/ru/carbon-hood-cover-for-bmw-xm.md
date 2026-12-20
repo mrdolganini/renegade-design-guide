@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/hood-covers.md#part-rd-07736a7a788c)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-karosserieverbreiterungen-fuer-mercedes-benz-g-klasse-w463/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-wide-body-extensions-for-mercedes-benz-g-class-w463/) · [Produktseite · RU](https://rng-t.ru/accesories/other/karbonovye-rasshireniya-kuzova-dlya-mercedes-benz-g-class-w463/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-8f967d95b9bd)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

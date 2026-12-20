@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/front-grille/front-grille-gt-for-mercedes-benz-gls-x167/) · [Карточка товара · EN](https://rng-t.com/accesories/front-grille/front-grille-gt-for-mercedes-benz-gls-x167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/front-grille/front-grille-gt-for-mercedes-benz-gls-x167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/front-grille.md#part-rd-2447e960b14b)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

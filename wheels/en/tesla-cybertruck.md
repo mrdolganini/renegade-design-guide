@@ -6,6 +6,10 @@
 
 Seoul documents a special 26″ set for the widened body. The programme table stops at 24″.
 
+## Wheel selection
+
+[What does the Seoul 26-inch project establish?](../../knowledge/wheel-selection/en/tesla-cybertruck.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

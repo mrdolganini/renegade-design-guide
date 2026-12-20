@@ -6,6 +6,10 @@
 
 The TT and TT RS share the 19″ and 20″ entries here. The TT RS table starts at 19″.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-tt-rs.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

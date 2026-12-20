@@ -6,6 +6,10 @@
 
 The larger tyre option pairs 21″ with 22″. The 20″ and 21″ wheel offsets belong to the first pair only.
 
+## Wheel selection
+
+[How do I keep Revuelto and Temerario factory pairs separate?](../../knowledge/wheel-selection/en/lamborghini-revuelto.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

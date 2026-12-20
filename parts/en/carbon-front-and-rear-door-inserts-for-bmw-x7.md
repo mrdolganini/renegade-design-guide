@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-front-and-rear-door-inserts-for-bmw-x7/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-front-and-rear-door-inserts-for-bmw-x7/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-front-and-rear-door-inserts-for-bmw-x7/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-98f33104baab)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

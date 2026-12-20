@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-door-covers-for-bmw-xm/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-door-covers-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-door-covers-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-b63fc4f070ba)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

@@ -6,6 +6,10 @@
 
 При 8J×20 у LX600 и LC300 одинаковые шины. У Lexus указан ET55, у Toyota ET60. Разница составляет 5 мм.
 
+## Подбор дисков
+
+[Как сверить 20-дюймовую пару с LC300?](../../knowledge/wheel-selection/ru/lexus-lx600.md)
+
 ## Renegade Design
 
 | Диаметры RNG | PCD | ЦО, мм |

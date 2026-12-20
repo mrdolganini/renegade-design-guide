@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/hood-covers/hood-cover-for-bmw-xm/) · [Product page · DE](https://rng-t.com/de/accesories/hood-covers/hood-cover-for-bmw-xm/) · [Product page · RU](https://rng-t.ru/accesories/hood-covers/hood-cover-for-bmw-xm/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/hood-covers.md#part-rd-b81bdcad5789)
+
 ## Material and finish
 
 **Composite · gloss black**

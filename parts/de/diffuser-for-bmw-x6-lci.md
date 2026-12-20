@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x6-lci/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x6-lci/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x6-lci/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-4b045ca55f8a)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

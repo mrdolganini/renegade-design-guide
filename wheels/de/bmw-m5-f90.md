@@ -6,6 +6,10 @@
 
 Der F90 Competition fährt zweimal 20″, der G90 vorne 20″ und hinten 21″. Beide Beispiele haben ET28.
 
+## Felgenauswahl
+
+[Was ändert sich zwischen M5 F90 und G90?](../../knowledge/wheel-selection/de/bmw-m5-f90.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

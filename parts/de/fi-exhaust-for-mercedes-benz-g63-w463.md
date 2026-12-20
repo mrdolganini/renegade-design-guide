@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-g63-w463/) · [Produktseite · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-g63-w463/) · [Produktseite · RU](https://rng-t.ru/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-g63-w463/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/exhaust-system.md#part-rd-730e258d5d76)
+
 ## Material und Oberfläche
 
 **Edelstahl T304**

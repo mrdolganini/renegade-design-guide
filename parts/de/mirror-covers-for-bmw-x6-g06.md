@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x6-g06/) · [Produktseite · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x6-g06/) · [Produktseite · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x6-g06/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-b0bc6ec468ff)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

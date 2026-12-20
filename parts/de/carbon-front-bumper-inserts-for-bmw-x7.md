@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-inserts-for-bmw-x7/) · [Produktseite · EN](https://rng-t.com/accesories/other/carbon-front-bumper-inserts-for-bmw-x7/) · [Produktseite · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-inserts-for-bmw-x7/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-39e5219a374f)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

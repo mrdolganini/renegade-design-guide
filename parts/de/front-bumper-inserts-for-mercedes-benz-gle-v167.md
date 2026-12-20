@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/front-bumper-inserts-for-mercedes-benz-gle-v167/) · [Produktseite · EN](https://rng-t.com/accesories/other/front-bumper-inserts-for-mercedes-benz-gle-v167/) · [Produktseite · RU](https://rng-t.ru/accesories/other/front-bumper-inserts-for-mercedes-benz-gle-v167-2/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-13b3a339ed26)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

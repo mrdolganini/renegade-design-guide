@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/) · [Карточка товара · EN](https://rng-t.com/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/) · [Карточка товара · DE](https://rng-t.com/de/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/front-grille.md#part-rd-d1383dec7e39)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

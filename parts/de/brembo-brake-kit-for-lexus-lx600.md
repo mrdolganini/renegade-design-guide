@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Produktseite · EN](https://rng-t.com/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/) · [Produktseite · RU](https://rng-t.ru/accesories/brake-kits/brembo-brake-kit-for-lexus-lx600/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/brake-kits.md#part-rd-ff6f318610a8)
+
 ## Material und Oberfläche
 
 **Aluminiumgusssättel · zweiteilige Scheiben**

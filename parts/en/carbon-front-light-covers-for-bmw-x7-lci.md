@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-front-light-covers-for-bmw-x7-lci/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-front-light-covers-for-bmw-x7-lci/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-front-light-covers-for-bmw-x7-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-ce0267a4beb0)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

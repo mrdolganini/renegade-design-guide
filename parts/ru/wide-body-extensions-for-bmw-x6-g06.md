@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-5b1a8be55853)
+
 ## Материал и отделка
 
 **Грунтованный композит**

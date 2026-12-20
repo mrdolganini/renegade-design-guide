@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-zeekr-9x/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-zeekr-9x/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/carbon-wide-body-extensions-for-zeekr-9x/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-c442ccd0e8ae)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

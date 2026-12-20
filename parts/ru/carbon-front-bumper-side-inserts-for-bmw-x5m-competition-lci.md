@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-side-inserts-for-bmw-x5m-competition-lci/) · [Карточка товара · EN](https://rng-t.com/accesories/other/carbon-front-bumper-side-inserts-for-bmw-x5m-competition-lci/) · [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-side-inserts-for-bmw-x5m-competition-lci/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/other.md#part-rd-b5e5871e27ac)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

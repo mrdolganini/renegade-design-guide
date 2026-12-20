@@ -6,6 +6,10 @@
 
 The 20″ line gives tyres only. Keep the named Modena and Trofeo widths with their own rows.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/maserati-levante.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

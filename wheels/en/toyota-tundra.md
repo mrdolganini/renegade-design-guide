@@ -6,6 +6,10 @@
 
 The 18″ TRD Pro entry is 8.5J. Its offset is unlisted. The other 18″ row gives ET60 at 7.5J.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/toyota-tundra.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

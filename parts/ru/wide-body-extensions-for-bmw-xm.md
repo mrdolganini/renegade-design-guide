@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm-2/) · [Карточка товара · EN](https://rng-t.com/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm/) · [Карточка товара · DE](https://rng-t.com/de/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/wide-body-elements.md#part-rd-570740382821)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

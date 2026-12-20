@@ -10,6 +10,10 @@ PCD is the bolt pattern. ET is offset in mm. Each row is independent. A missing 
 
 Confirm the year, version, brakes, arch extensions, axle loads and tyres with RNG. Request a written front and rear specification before ordering.
 
+## Wheel selection
+
+[Wheel selection](../../knowledge/wheel-selection/en/README.md) · [Wheel designs](../../knowledge/wheel-selection/en/designs.md)
+
 ## Audi
 
 | Vehicle | RNG Ø | PCD | Centre bore, mm |

@@ -6,6 +6,10 @@
 
 Für 19″ gibt es zwei Hinterradbreiten. Vor dem ET-Vergleich die hintere Reifengröße prüfen.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/bmw-5-series-g60.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

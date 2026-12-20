@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/) · [Карточка товара · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-jeep-gc-wk2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/floor-mats.md#part-rd-5e46d6aa2a55)
+
 ## Материал и отделка
 
 **Экокожа**

@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-0b3308d76483)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

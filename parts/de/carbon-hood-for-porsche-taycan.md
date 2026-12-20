@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/carbon-hood-for-porsche-taycan/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/carbon-hood-for-porsche-taycan/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/carbon-hood-for-porsche-taycan/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-48949570eb03)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

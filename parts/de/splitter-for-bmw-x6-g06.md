@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/splitters/splitter-for-bmw-x6-g06/) · [Produktseite · EN](https://rng-t.com/accesories/splitters/splitter-for-bmw-x6-g06/) · [Produktseite · RU](https://rng-t.ru/accesories/splitters/splitter-for-bmw-x6-g06/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/splitters.md#part-rd-2fa93c1d5069)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

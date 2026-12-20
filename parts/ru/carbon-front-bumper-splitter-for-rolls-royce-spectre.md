@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-207394c5c8b7)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

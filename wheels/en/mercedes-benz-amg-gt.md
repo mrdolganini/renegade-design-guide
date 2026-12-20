@@ -6,6 +6,10 @@
 
 The GT 43/53 and GT 63 S lines use different offsets at each axle. Include the exact variant.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/mercedes-benz-amg-gt.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

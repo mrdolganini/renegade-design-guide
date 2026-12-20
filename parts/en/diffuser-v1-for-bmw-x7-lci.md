@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/diffusers/diffuser-v1-for-bmw-x7-lci/) · [Product page · DE](https://rng-t.com/de/accesories/diffusers/diffuser-v1-for-bmw-x7-lci/) · [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuser-v1-for-bmw-x7-lci/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/diffusers.md#part-rd-eef70536ef69)
+
 ## Material and finish
 
 **Composite · gloss black**

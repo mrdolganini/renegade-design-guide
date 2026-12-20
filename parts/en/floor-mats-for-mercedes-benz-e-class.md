@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/) · [Product page · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/) · [Product page · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-mercedes-benz-e-class/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/floor-mats.md#part-rd-36dc474c06fc)
+
 ## Material and finish
 
 **Synthetic leather**

@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-g-class-w463/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-g-class-w463/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-g-class-w463/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-7294c3d431c2)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

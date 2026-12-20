@@ -6,6 +6,10 @@
 
 Der Escalade-V hat größere Bremsen. Für den Escalade IQ führt RNG eine eigene Plattform außerhalb dieser Tabelle.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/cadillac-escalade.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

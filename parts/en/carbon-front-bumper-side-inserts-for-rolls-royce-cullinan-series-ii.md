@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/other/carbon-front-bumper-side-inserts-for-rolls-royce-cullinan-series-ii/) · [Product page · DE](https://rng-t.com/de/accesories/other/carbon-front-bumper-side-inserts-for-rolls-royce-cullinan-series-ii/) · [Product page · RU](https://rng-t.ru/accesories/other/carbon-front-bumper-side-inserts-for-rolls-royce-cullinan-series-ii/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-65f48943f454)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

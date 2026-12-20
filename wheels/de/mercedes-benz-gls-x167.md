@@ -6,6 +6,10 @@
 
 Bei 20″ haben beide Felgen 8,5J, die ET-Werte liegen 27 mm auseinander. In London waren die Felgen geplant.
 
+## Felgenauswahl
+
+[Was belegt das GLS-Projekt in London?](../../knowledge/wheel-selection/de/mercedes-benz-gls-x167.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

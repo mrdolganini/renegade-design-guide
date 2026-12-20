@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/floor-mats/audi-rs5/) · [Product page · DE](https://rng-t.com/de/accesories/floor-mats/audi-rs5/) · [Product page · RU](https://rng-t.ru/accesories/floor-mats/audi-rs5/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/floor-mats.md#part-rd-4fff86725a43)
+
 ## Material and finish
 
 **Synthetic leather**

@@ -10,6 +10,10 @@
 
 Single regional source. Titles in the other two languages are editorial translations.
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/other.md#part-rd-8df4d009d40a)
+
 ## Material and finish
 
 **Carbon · classic or forged**

@@ -6,6 +6,10 @@
 
 Two 21″ tyre widths share the same 9J rim entry. The 17″ entry specifies 50 TDI.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/audi-a8-d5.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

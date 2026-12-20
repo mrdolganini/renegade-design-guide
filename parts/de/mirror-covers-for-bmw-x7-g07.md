@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/mirror-covers-for-bmw-x7-g07/) · [Produktseite · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x7-g07/) · [Produktseite · RU](https://rng-t.ru/accesories/other/mirror-covers-for-bmw-x7-g07/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-36422bfebeab)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

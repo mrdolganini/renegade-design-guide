@@ -6,6 +6,10 @@
 
 The 24″ entry is specific to Denali Ultimate from 2025. Its offset is left open.
 
+## Wheel selection
+
+[What goes into the exact specification?](../../knowledge/wheel-selection/en/gmc-yukon.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

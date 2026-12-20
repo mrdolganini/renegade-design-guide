@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/) · [Produktseite · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/) · [Produktseite · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-mercedes-benz-glc/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/floor-mats.md#part-rd-befa1037efa6)
+
 ## Material und Oberfläche
 
 **Kunstleder**

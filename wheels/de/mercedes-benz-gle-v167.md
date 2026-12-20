@@ -6,6 +6,10 @@
 
 Im Titel steht W167, in der Tabelle V167. Bei 20″ beträgt die ET-Differenz trotz gleicher Breite 13,5 mm.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-gle-v167.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

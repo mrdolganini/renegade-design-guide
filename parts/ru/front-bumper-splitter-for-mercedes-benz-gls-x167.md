@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/splitters/front-bumper-insert-for-mercedes-benz-gls-x167/) · [Карточка товара · EN](https://rng-t.com/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-x167/) · [Карточка товара · DE](https://rng-t.com/de/accesories/splitters/front-bumper-insert-for-mercedes-benz-gls-x167/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/splitters.md#part-rd-4f3343281ccb)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

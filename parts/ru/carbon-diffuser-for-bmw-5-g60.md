@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-bmw-5-g60/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-bmw-5-g60/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-bmw-5-g60/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-a598f494350e)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

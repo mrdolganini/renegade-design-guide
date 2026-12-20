@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/floor-mats/floor-mats-for-bmw-xm/) · [Produktseite · EN](https://rng-t.com/accesories/floor-mats/floor-mats-for-bmw-xm/) · [Produktseite · RU](https://rng-t.ru/accesories/floor-mats/floor-mats-for-bmw-xm/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/floor-mats.md#part-rd-dee2c3310c52)
+
 ## Material und Oberfläche
 
 **Kunstleder**

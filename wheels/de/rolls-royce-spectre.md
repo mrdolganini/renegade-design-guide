@@ -6,6 +6,10 @@
 
 Die vordere Felge ist angegeben. Hinten steht nur die Reifengröße. Die Nabenmaße am Fahrzeug klären.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/rolls-royce-spectre.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

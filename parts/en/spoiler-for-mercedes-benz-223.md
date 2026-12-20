@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Product page · DE](https://rng-t.com/de/accesories/spoilers/spoiler-for-mercedes-benz-223/) · [Product page · RU](https://rng-t.ru/accesories/spoilers/spoiler-for-mercedes-benz-223/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/spoilers.md#part-rd-61f312f282b8)
+
 ## Material and finish
 
 **Composite · gloss black**

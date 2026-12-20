@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/hood-covers/hood-for-toyota-tundra/) · [Produktseite · EN](https://rng-t.com/accesories/hood-covers/hood-for-toyota-tundra/) · [Produktseite · RU](https://rng-t.ru/accesories/hood-covers/hood-for-toyota-tundra/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/hood-covers.md#part-rd-cdcb3e8a13ad)
+
 ## Material und Oberfläche
 
 **Grundierter Verbundwerkstoff**

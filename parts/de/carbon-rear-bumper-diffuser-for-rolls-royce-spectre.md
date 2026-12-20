@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-d0bcf2b77641)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

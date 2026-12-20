@@ -6,6 +6,10 @@
 
 Hinten bleibt ET48 in allen drei Zeilen. Vorne wechselt die ET von 31,5 auf 34.
 
+## Felgenauswahl
+
+[Was gehört in die genaue Spezifikation?](../../knowledge/wheel-selection/de/mercedes-benz-s223.md)
+
 ## Renegade Design
 
 | RNG-Durchmesser | PCD | Mittenloch, mm |

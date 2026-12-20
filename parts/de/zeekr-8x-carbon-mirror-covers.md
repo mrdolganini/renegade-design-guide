@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/other/zeekr-8x-carbon-mirror-covers/) · [Produktseite · EN](https://rng-t.com/accesories/other/zeekr-8x-carbon-mirror-covers/) · [Produktseite · RU](https://rng-t.ru/accesories/other/zeekr-8x-carbon-mirror-covers/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/other.md#part-rd-17a220e9fe36)
+
 ## Material und Oberfläche
 
 **Sichtcarbon · klassisch oder Forged Carbon**

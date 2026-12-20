@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/rear-bumper-diffuser-with-stoplights-for-rolls-royce-series-ii/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/carbon-rear-bumper-diffuser-with-stoplights-for-rolls-royce-cullinan-series-ii/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/rear-bumper-diffuser-with-stoplights-for-rolls-royce-series-ii/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-d32720f6daa0)
+
 ## Материал и отделка
 
 **Видимый карбон · классический или кованый**

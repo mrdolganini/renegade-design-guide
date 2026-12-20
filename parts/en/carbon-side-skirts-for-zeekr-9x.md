@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/) · [Product page · DE](https://rng-t.com/de/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/) · [Product page · RU](https://rng-t.ru/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/side-skirts.md#part-rd-3220c3be78bf)
+
 ## Material and finish
 
 **Visible carbon · classic or forged**

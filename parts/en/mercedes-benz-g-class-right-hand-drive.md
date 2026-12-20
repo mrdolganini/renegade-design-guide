@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/) · [Product page · DE](https://rng-t.com/de/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/) · [Product page · RU](https://rng-t.ru/accesories/floor-mats/mercedes-benz-g-class-right-hand-drive/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/floor-mats.md#part-rd-6ed39c197c7b)
+
 ## Material and finish
 
 **Synthetic leather**

@@ -6,6 +6,10 @@
 
 At 8J×20 the LX600 and LC300 list the same tyre. The offsets differ by 5 mm, ET55 on the Lexus and ET60 on the Toyota.
 
+## Wheel selection
+
+[How do I compare the 20-inch LX600 and LC300 references?](../../knowledge/wheel-selection/en/lexus-lx600.md)
+
 ## Renegade Design
 
 | RNG diameter range | PCD | Centre bore, mm |

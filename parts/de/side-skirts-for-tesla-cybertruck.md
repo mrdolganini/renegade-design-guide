@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/side-skirts/side-skirts-for-tesla-cybertruck/) · [Produktseite · EN](https://rng-t.com/accesories/side-skirts/side-skirts-for-tesla-cybertruck/) · [Produktseite · RU](https://rng-t.ru/accesories/side-skirts/side-skirts-for-tesla-cybertruck/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/side-skirts.md#part-rd-7c2a39fe2b83)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**

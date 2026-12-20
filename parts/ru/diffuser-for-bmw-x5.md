@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-bmw-x5/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/diffuser-for-bmw-x5/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-bmw-x5/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-4e8a142be301)
+
 ## Материал и отделка
 
 **Расхождение в описаниях глянца и карбона**

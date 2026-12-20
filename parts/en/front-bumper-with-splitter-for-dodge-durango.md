@@ -8,6 +8,10 @@
 
 [Product page · EN](https://rng-t.com/accesories/bumpers/front-bumper-with-splitter-for-dodge-durango/) · [Product page · DE](https://rng-t.com/de/accesories/bumpers/front-bumper-with-splitter-for-dodge-durango/) · [Product page · RU](https://rng-t.ru/accesories/bumpers/front-bumper-with-splitter-for-dodge-durango/)
 
+## Choosing separate parts
+
+[Open the part selection note](../../knowledge/part-selection/en/bumpers.md#part-rd-5633d39dc8fb)
+
 ## Material and finish
 
 **Primed composite**

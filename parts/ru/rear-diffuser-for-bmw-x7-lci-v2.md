@@ -8,6 +8,10 @@
 
 [Карточка товара · RU](https://rng-t.ru/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/) · [Карточка товара · EN](https://rng-t.com/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/) · [Карточка товара · DE](https://rng-t.com/de/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/)
 
+## Подбор отдельных деталей
+
+[Открыть памятку по этой детали](../../knowledge/part-selection/ru/diffusers.md#part-rd-2e8039a27a5d)
+
 ## Материал и отделка
 
 **Композит · чёрный глянец**

@@ -8,6 +8,10 @@
 
 [Produktseite · DE](https://rng-t.com/de/accesories/diffusers/diffuser-for-audi-rs7/) · [Produktseite · EN](https://rng-t.com/accesories/diffusers/diffuser-for-audi-rs7/) · [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuser-for-audi-rs7/)
 
+## Auswahl von Einzelteilen
+
+[Auswahlhinweis zum Teil öffnen](../../knowledge/part-selection/de/diffusers.md#part-rd-af1b440dd249)
+
 ## Material und Oberfläche
 
 **Verbundwerkstoff · Schwarz glänzend**
