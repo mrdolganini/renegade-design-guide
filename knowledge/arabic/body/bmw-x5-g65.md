@@ -10,6 +10,6 @@
 
 حدّد الطراز وباقة المصنع والقطع والتشطيب وأرفق صور المقدمة والخلفية أو بيان التجهيز من الوكيل. توثّق المصادر طلباً مسبقاً وتصريح المصنّع بالتوافق من دون دليل تركيب.
 
-[المصدر · EN](https://rng-t.com/body_kit/bmw/bmw-x5-g65-body-kit/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
+[المصدر · AR](https://rng-t.com/ar/product/54792/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
 
 - [غطاء كامل أم كسوة أم إضافات جانبية؟](../chapters/carbon.panels.md)
