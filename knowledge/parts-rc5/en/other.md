@@ -956,6 +956,8 @@ Two listings refer to the GLS X167 mirror. Confirm the fixing design and number 
 
 [Product page · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-2/)
 
+[Check the part and photo](https://rng-kit-planner-32bca4.gitlab.io/library/parts/#rd-8df4d009d40a)
+
 <a name="p-rd-9a1ef9a7124c"></a>
 
 ## Carbon mirror covers for Mercedes-Benz GLS X167

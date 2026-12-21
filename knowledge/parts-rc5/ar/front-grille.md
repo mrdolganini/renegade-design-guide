@@ -255,3 +255,5 @@
 تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/front-grille/front-grille-for-mercedes-benz-223/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-9ee9b61e100f)

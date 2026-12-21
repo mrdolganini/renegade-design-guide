@@ -416,6 +416,8 @@
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
 
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-2482db5d30d3)
+
 <a name="p-rd-0f82d0587dc8"></a>
 
 ## دفيوزر خلفي مع أطراف العادم وضوء الفرامل لسيارة Dodge Durango
@@ -427,6 +429,8 @@
 حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب. قد تشير الصفحتان إلى القطعة نفسها. تأكّد من رقم القطعة قبل الطلب.
 
 [صفحة المنتج · RU](https://rng-t.ru/accesories/diffusers/diffuzer-with-nozzles-for-dodge-durango/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-0f82d0587dc8)
 
 <a name="p-rd-23aa28d68410"></a>
 
@@ -559,6 +563,8 @@
 حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-1c56fdb54f24)
 
 <a name="p-rd-1d9b43fadb46"></a>
 

@@ -125,3 +125,12 @@
 - [جناح سقف من ألياف الكربون لسيارة BMW 7 G70](https://rng-t.com/ar/product/11427/)
 - [عتبات جانبية لسيارة BMW 7 G70](https://rng-t.com/ar/product/19192/)
 - [جناح خلفي لسيارة BMW 7 G70](https://rng-t.com/ar/product/14875/)
+
+## أسئلة عن التجهيزات والتوافق
+
+- [أي جناح خلفي أطلب لسيارة BMW X5 F15 أو X5 M F85؟](https://rng-kit-planner-32bca4.gitlab.io/library/f15-spoiler-ar.html)
+- [كيف أعرف أن عرض سعر BMW X5 G05 يشمل توسعة الهيكل؟](https://rng-kit-planner-32bca4.gitlab.io/library/g05-wide-ar.html)
+- [هل تكفي صورة M5 G90 لاختيار شفّة أمامية لسيارة BMW G60؟](https://rng-kit-planner-32bca4.gitlab.io/library/g60-splitter-ar.html)
+- [هل يمكن الاحتفاظ بصدامات M الأصلية في BMW X5 G05 قبل التحديث؟](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers-ar.html)
+- [ما الفرق بين باقتَي Ultimate وEssential لسيارة Audi RS7 C8؟](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims-ar.html)
+- [هل تأتي توسعات الرفارف مع باقة Widebody Essential لتويوتا تندرا؟](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options-ar.html)

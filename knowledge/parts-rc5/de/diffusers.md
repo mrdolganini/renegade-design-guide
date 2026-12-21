@@ -428,6 +428,8 @@ Zwei Einträge nennen Endrohre und Bremslicht. Der russische Eintrag nennt SRT, 
 
 [Produktseite · RU](https://rng-t.ru/accesories/diffusers/diffuzer-with-nozzles-for-dodge-durango/)
 
+[Teil und Foto prüfen](https://rng-kit-planner-32bca4.gitlab.io/library/parts/de.html#rd-0f82d0587dc8)
+
 <a name="p-rd-23aa28d68410"></a>
 
 ## Heckdiffusor für Jeep Grand Cherokee SRT/Trackhawk

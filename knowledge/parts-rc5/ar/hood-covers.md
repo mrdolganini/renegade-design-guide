@@ -122,6 +122,8 @@
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x5-g05-f95/)
 
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-ce494f68250b)
+
 <a name="p-rd-64778397df01"></a>
 
 ## غطاء المحرك لسيارة BMW X5 G05 / F95 v2
@@ -345,6 +347,8 @@
 حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/hood-covers/hood-for-mercedes-benz-g63/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-347a003c1a9c)
 
 <a name="p-rd-ae33512e6ac9"></a>
 
