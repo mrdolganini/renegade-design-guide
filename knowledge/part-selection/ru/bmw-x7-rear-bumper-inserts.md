@@ -1,6 +1,6 @@
 # Центральные и боковые карбоновые вставки BMW X7
 
-[EN](../en/bmw-x7-rear-bumper-inserts.md) · [DE](../de/bmw-x7-rear-bumper-inserts.md) · [Все руководства по подбору](README.md)
+[EN](../en/bmw-x7-rear-bumper-inserts.md) · [DE](../de/bmw-x7-rear-bumper-inserts.md) · [Все руководства по подбору](README.md) · [العربية](../ar/bmw-x7-rear-bumper-inserts.md)
 
 У RNG две отдельные карточки для нижней части заднего бампера BMW X7 G07. Центральные вставки располагаются посередине, боковые — по внешним краям зоны диффузора.
 

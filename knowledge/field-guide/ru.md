@@ -1,0 +1,95 @@
+# Подбор деталей и кованых дисков
+
+[EN](en.md) · [DE](de.md) · [AR](ar.md)
+
+- [Как выбрать задний диффузор для BMW X5 G05](../part-selection/ru/bmw-x5-g05-rear-diffuser.md)
+- [Центральные и боковые карбоновые вставки BMW X7](../part-selection/ru/bmw-x7-rear-bumper-inserts.md)
+- [Задний диффузор Zeekr 8X со стоп-сигналом и программа Shadow Edition](../part-selection/ru/zeekr-8x-diffuser-stop-light.md)
+- [Диски для Cullinan Series II со штатными или расширенными арками](../wheel-selection/ru/cullinan-series-ii-wheels.md)
+- [Tesla Cybertruck на дисках 24″ и 26″: что показывают проекты RNG](../wheel-selection/ru/tesla-cybertruck-24-26-inch-wheels.md)
+- [Диски для Tesla Model S Plaid с Track Package](../wheel-selection/ru/tesla-model-s-plaid-track-package.md)
+
+## Что проверить перед заказом
+
+Диаметры из каталога RNG не подтверждают совместимость. Проверьте ширину, ET, нагрузку и зазоры на каждой оси. Параметры относятся только к указанной версии. Подберите диски по документам автомобиля.
+
+- [Audi A5 F5 · 2019–2024](https://rng-t.ru/wheels/forged-wheels-for-audi-a5/) — Строка модели · 20″, 21″ · Сравните ширину обода при одинаковом ET.
+- [Audi A6 C8](https://rng-t.ru/wheels/forged-wheels-for-audi-a6/) — Строка модели · 20″, 21″, 22″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Audi A7 4K](https://rng-t.ru/wheels/forged-wheels-for-audi-a7/) — Строка модели · 21″, 22″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Audi A8 D5 / A8 L D5](https://rng-t.ru/wheels/forged-wheels-for-audi-a8-d5/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте маркировку задней шины до выбора ширины обода.
+- [Audi Q5 GU · 2024+](https://rng-t.ru/wheels/forged-wheels-for-audi-q5/) — Строка модели · 21″, 22″, 23″, 24″ · Запросите недостающий ET для выбранной комплектации.
+- [Audi Q7 4M · 2015+](https://rng-t.ru/wheels/forged-wheels-for-audi-q7/) — Строка модели · 21″, 22″, 23″, 24″ · Уточните вариант тормозов и запросите шаблон суппорта.
+- [Audi Q8 4M · 2018+](https://rng-t.ru/wheels/forged-wheels-for-audi-q8-4m/) — Строка модели · 21″, 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Audi R8 4S · 2015–2024](https://rng-t.ru/wheels/forged-wheels-for-audi-r8/) — Строка модели · 20″, 21″, 22″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Audi R8 Coupé V10 GT RWD · 2023](https://rng-t.ru/wheels/forged-wheels-for-audi-r8-gt/) — Строка модели · 20″, 21″ · Уточните вариант тормозов и запросите шаблон суппорта.
+- [Audi RS4 Avant B9](https://rng-t.ru/wheels/forged-wheels-for-audi-rs4-b9/) — Строка модели · 20″, 21″ · Отделите зимнюю строку от летней и сверьте ширину и ET.
+- [Audi RS6 Avant C8](https://rng-t.ru/wheels/forged-wheels-for-audi-rs6-c8/) — Строка модели · 21″, 22″, 23″ · Отделите зимнюю строку от летней и сверьте ширину и ET.
+- [Audi RS7 Sportback 4K](https://rng-t.ru/wheels/forged-wheels-for-audi-rs7-4k/) — Строка модели · 21″, 22″, 23″ · Отделите зимнюю строку от летней и сверьте ширину и ET.
+- [Audi RS Q8 · 2020+](https://rng-t.ru/wheels/forged-wheels-for-audi-rsq8/) — Строка модели · 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Audi SQ7 4M · 2016+](https://rng-t.ru/wheels/forged-wheels-for-audi-sq7/) — Строка модели · 21″, 22″, 23″, 24″ · Уточните вариант тормозов и запросите шаблон суппорта.
+- [Audi TT 8S · 2014–2023](https://rng-t.ru/wheels/forged-wheels-for-audi-tt-8s/) — Строка модели · 19″, 20″, 21″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Audi TT RS 8S · 2016–2023](https://rng-t.ru/wheels/forged-wheels-for-audi-tt-rs/) — Строка модели · 20″, 21″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [BMW 5 Series G60 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-bmw-5-series-g60/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте маркировку задней шины до выбора ширины обода.
+- [BMW 7 Series G70 · 2022–LCI](https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70/) — Строка модели · 21″, 22″, 23″, 24″ · Уточните дату выпуска и отделите проекты G70 от каталога LCI.
+- [BMW 7 Series G70 LCI · 07/2026+](https://rng-t.ru/wheels/forged-wheels-for-bmw-7-series-g70-lci/) — Строка модели · 21″, 22″, 23″, 24″ · Для G70 LCI запросите ширину и ET по осям. Проверьте пакет M Sport Professional.
+- [BMW M2 G87 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-bmw-m2-g87/) — Строка модели · 19″, 20″, 21″ · Сравните ширину обода при одинаковом ET.
+- [BMW M3 G80](https://rng-t.ru/wheels/forged-wheels-for-bmw-m3-g80/) — Строка модели · 19″, 20″, 21″ · Сравните ширину обода при одинаковом ET.
+- [BMW M4 G82 · 2021+](https://rng-t.ru/wheels/forged-wheels-for-bmw-m3-g82/) — Строка модели · 19″, 20″, 21″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [BMW M4 G83 Competition xDrive · 2021+](https://rng-t.ru/wheels/forged-wheels-for-bmw-m4-g83/) — Строка модели · 19″, 20″, 21″ · Сравните ширину обода при одинаковом ET.
+- [BMW M5 F90 · 2017–2023](https://rng-t.ru/wheels/forged-wheels-for-bmw-m5-f90/) — Строка модели · 20″, 21″, 22″ · Сверьте пару диаметров по осям до сравнения вылетов.
+- [BMW M5 G90 · 2024+](https://rng-t.ru/wheels/forged-wheels-for-bmw-m5-g90/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте пару диаметров по осям до сравнения вылетов.
+- [BMW M8 F91 / F92 / F93 · 2019+](https://rng-t.ru/wheels/forged-wheels-for-bmw-m8/) — Строка модели · 20″, 21″, 22″ · Проверьте профиль и ширину шин отдельно для каждой оси.
+- [BMW X5 G05 · 2018–2023](https://rng-t.ru/wheels/forged-wheels-for-bmw-x5-g05/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте маркировку задней шины до выбора ширины обода.
+- [BMW X5 G05 LCI · 2023+](https://rng-t.ru/wheels/forged-wheels-for-bmw-x5-lci/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте маркировку задней шины до выбора ширины обода.
+- [BMW X5 M F95 · 2019+](https://rng-t.ru/wheels/forged-wheels-for-bmw-x5m-f95/) — Строка модели · 21″, 22″, 23″, 24″ · Отделите зимнюю строку от летней и сверьте ширину и ET.
+- [BMW X6 G06 · 2019–2023](https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-g06/) — Строка модели · 21″, 22″, 23″, 24″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [BMW X6 G06 LCI · 2023+](https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-lci/) — Строка модели · 21″, 22″, 23″, 24″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [BMW X6 M F96 · 2019+](https://rng-t.ru/wheels/forged-wheels-for-bmw-x6m-f96/) — Строка модели · 21″, 22″, 23″, 24″ · Отделите зимнюю строку от летней и сверьте ширину и ET.
+- [BMW X7 G07 · 2018–2022](https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-g07/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте профиль и ширину шин отдельно для каждой оси.
+- [BMW X7 G07 LCI · 2022+](https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-lci/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте профиль и ширину шин отдельно для каждой оси.
+- [BMW XM G09 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-bmw-xm/) — Строка модели · 22″, 23″, 24″ · Разделите размеры из проектов XM и заводские данные ET по осям.
+- [BMW iX I20 · 2021+](https://rng-t.ru/wheels/forged-wheels-for-bmw-ix/) — Строка модели · 21″, 22″, 23″, 24″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [Bentley Bentayga · 2020+](https://rng-t.ru/wheels/forged-wheels-for-bentley-bentayga/) — Строка модели · 22″, 23″, 24″ · При смене диаметра заново проверьте задний ET.
+- [Cadillac Escalade / ESV · 2021+](https://rng-t.ru/wheels/forged-wheels-for-cadillac-escalade/) — Строка модели · 21″, 22″, 23″, 24″ · Уточните вариант тормозов и запросите шаблон суппорта.
+- [Dodge Durango SRT 392 / SRT Hellcat · 2018+](https://rng-t.ru/wheels/forged-wheels-for-dodge-durango/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Ferrari Purosangue · 2023+](https://rng-t.ru/wheels/forged-wheels-for-ferrari-purosangue/) — Строка модели · 22″, 23″, 24″ · В отчёте из Майами нет диаметра ковки. Запросите спецификацию комплекта для своего Purosangue.
+- [Ferrari SF90 Stradale · 2019+](https://rng-t.ru/wheels/forged-wheels-for-ferrari-sf90-stradale/) — Строка модели · 20″, 21″, 22″ · Сохраните дробные значения ET при сравнении осей.
+- [GMC Yukon / Yukon XL · 2021+](https://rng-t.ru/wheels/forged-wheels-for-gmc-yukon/) — Строка модели · 21″, 22″, 23″, 24″ · Запросите недостающий ET для выбранной комплектации.
+- [Jeep Grand Cherokee WK2 SRT8 / SRT · 2012–2021](https://rng-t.ru/wheels/forged-wheels-for-jeep-srt-wk2/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Jeep Grand Cherokee WK2 Trackhawk · 2018–2021](https://rng-t.ru/wheels/forged-wheels-for-jeep-trackhawk/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Lamborghini Revuelto LB744 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-lamborghini-revuelto/) — Строка модели · 20″, 21″, 22″ · Сверьте пару диаметров по осям до сравнения вылетов.
+- [Lamborghini Temerario LB634 · 2024+](https://rng-t.ru/wheels/forged-wheels-for-lamborghini-temerario/) — Строка модели · 20″, 21″, 22″ · Запросите параметры ступицы и заднего обода. Одного размера шины недостаточно.
+- [Lamborghini Urus · 2018+](https://rng-t.ru/wheels/forged-wheels-for-lamborghini-urus/) — Строка модели · 22″, 23″, 24″ · Укажите поколение, версию и маркировку обеих пар шин.
+- [Land Rover Defender](https://rng-t.ru/wheels/forged-wheels-for-land-rover-defender/) — Только запрос · — · Уточните вариант тормозов и запросите шаблон суппорта.
+- [Range Rover](https://rng-t.ru/wheels/forged-wheels-for-range-rover/) — Только запрос · — · Укажите поколение, версию и маркировку обеих пар шин.
+- [Range Rover Sport](https://rng-t.ru/wheels/forged-wheels-for-range-rover-sport/) — Только запрос · — · Укажите поколение, версию и маркировку обеих пар шин.
+- [Lexus LX600 · 2022+](https://rng-t.ru/wheels/forged-wheels-for-lexus-lx600/) — Строка модели · 21″, 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Maserati Levante M161 · 2021–2024](https://rng-t.ru/wheels/forged-wheels-for-maserati-levante/) — Строка модели · 21″, 22″, 23″, 24″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [Mercedes-AMG C63 S E Performance W206 / S206 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-c63-w206/) — Строка модели · 20″, 21″ · Даже при равной ширине ободов запишите ET отдельно по осям.
+- [Mercedes-AMG G63 W463 / W463A · 2018–2024](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w463/) — Строка модели · 21″, 22″, 23″, 24″ · Сверьте год и код W463 или W463A перед выбором таблицы.
+- [Mercedes-AMG G63 W465 · 2024+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-g63-w465/) — Строка модели · 21″, 22″, 23″, 24″ · Уточните арки и проставки. Условия пражского проекта относятся к его комплекту.
+- [Mercedes-AMG GT 4-Door X290 · 2018+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-amg-gt/) — Строка модели · 20″, 21″, 22″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [Mercedes-AMG S63 E Performance W223 / V223 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-s63/) — Строка модели · 21″, 22″, 23″, 24″ · Сохраните дробные значения ET при сравнении осей.
+- [Mercedes-AMG E63 S 4MATIC+ W213 / S213 · 2017–2023](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-e63-s/) — Строка модели · 20″, 21″, 22″ · Сравните ширину и ET обеих осей при одном диаметре.
+- [Mercedes-Benz GLE W167 / V167 · 2019+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/) — Строка модели · 21″, 22″, 23″, 24″ · Сохраните дробные значения ET при сравнении осей.
+- [Mercedes-Benz GLS X167 · 2019+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gls-x167/) — Строка модели · 21″, 22″, 23″, 24″ · Даже при равной ширине ободов запишите ET отдельно по осям.
+- [Mercedes-Benz S-Class W223 / V223 · 2020+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-s223/) — Строка модели · 21″, 22″, 23″, 24″ · При смене диаметра заново проверьте задний ET.
+- [Mercedes-Maybach GLS 600 4MATIC X167 · 2020+](https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-maybach-gls/) — Строка модели · 22″, 23″, 24″ · Проверьте профиль и ширину шин отдельно для каждой оси.
+- [Porsche 911 (992, 5×130) · 2019+](https://rng-t.ru/wheels/forged-wheels-for-porsche-911-992/) — Строка модели · 20″, 21″, 22″ · Уточните тип крепления. Для 992.2 запросите подтверждение заднего ET.
+- [Porsche Cayenne E3 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-porsche-cayenne/) — Строка модели · 21″, 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Porsche Cayenne Coupé E3 · 2023+](https://rng-t.ru/wheels/forged-wheels-for-porsche-cayenne-coupe/) — Строка модели · 21″, 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Porsche Panamera G3 · 2024+](https://rng-t.ru/wheels/forged-wheels-for-porsche-panamera/) — Строка модели · 21″, 22″, 23″ · При смене диаметра заново проверьте задний ET.
+- [Porsche Taycan J1 · 2024+](https://rng-t.ru/wheels/forged-wheels-for-porsche-taycan/) — Строка модели · 21″, 22″ · Сопоставьте обозначение двигателя и привода со строкой комплектации.
+- [Ram 1500 TRX · 2021–2024](https://rng-t.ru/wheels/forged-wheels-for-dodge-ram-1500-trx/) — Строка модели · 21″, 22″, 23″, 24″ · Различайте наружный диаметр шины и посадочный диаметр диска.
+- [Rolls-Royce Cullinan RR31](https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-cullinan/) — Строка модели · 23″ · Series II · Для Series II укажите тип арок и запросите отдельную пару параметров по осям.
+- [Rolls-Royce Ghost II · 2020+](https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-ghost/) — Строка модели · 21″, 22″, 23″, 24″ · Для Ghost Series II отдельно подтвердите шины для выбранного дизайна 22″.
+- [Rolls-Royce Spectre · 2023+](https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-spectre/) — Строка модели · 23″ / 24″ · Запросите параметры ступицы и заднего обода. Одного размера шины недостаточно.
+- [Rolls-Royce Wraith · 2013–2023](https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-wraith/) — Строка модели · 21″, 22″, 23″ · При смене диаметра заново проверьте задний ET.
+- [Tesla Cybertruck · 2024+](https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/) — Строка модели · 21″–24″ · Сверьте расширение кузова. Комплект 26″ из Сеула изготовлен для конкретного проекта.
+- [Tesla Model S Long Range / Dual Motor · 2021+](https://rng-t.ru/wheels/forged-wheels-for-tesla-model-s/) — Строка модели · 21″, 22″, 23″, 24″ · Проверьте точную модификацию до переноса размеров с родственной модели.
+- [Tesla Model S Plaid · 2021+](https://rng-t.ru/wheels/forged-wheels-for-tesla-model-s-plaid/) — Строка модели · 20″ / 21″ · Track Package · Для Track Package запросите чертёж зазора до суппорта. Совместимость 22″ не подтверждена.
+- [Tesla Model X Long Range / Plaid · 2021+](https://rng-t.ru/wheels/forged-wheels-for-tesla-model-x/) — Строка модели · 21″, 22″, 23″, 24″ · Сравните ширину обода при одинаковом ET.
+- [Toyota Land Cruiser 300 · 2021+](https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/) — Строка модели · 21″, 22″, 23″, 24″ · При одинаковом диаметре сравните ET именно этих двух версий.
+- [Toyota Tundra XK70 · 2022+](https://rng-t.ru/wheels/forged-wheels-for-toyota-tundra/) — Строка модели · 21″, 22″, 23″, 24″ · Запросите недостающий ET для выбранной комплектации.
+- [Zeekr 8X](https://rng-t.ru/wheels/forged-wheels-for-zeekr-8x/) — Строка модели · 22″, 23″, 24″ · Для Performance проверьте заднюю шину и ступицу конкретного 8X.
+- [Zeekr 9X · 2025+](https://rng-t.ru/wheels/forged-wheels-for-zeekr-9x/) — Строка модели · 21″, 22″, 23″, 24″ · Отделите план замены в Варшаве от фактически показанного комплекта 24″.

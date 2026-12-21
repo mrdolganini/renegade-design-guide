@@ -1,6 +1,6 @@
 # Tesla Cybertruck на дисках 24″ и 26″: что показывают проекты RNG
 
-[EN](../en/tesla-cybertruck-24-26-inch-wheels.md) · [DE](../de/tesla-cybertruck-24-26-inch-wheels.md) · [Все руководства по подбору](README.md)
+[EN](../en/tesla-cybertruck-24-26-inch-wheels.md) · [DE](../de/tesla-cybertruck-24-26-inch-wheels.md) · [Все руководства по подбору](README.md) · [العربية](../ar/tesla-cybertruck-24-26-inch-wheels.md)
 
 В руководстве Tesla для Cybertruck приведены заводские размеры 18″ и 20″, а для замены Tesla предписывает использовать одобренные ею колёса. В карточке кованых дисков RNG для Cybertruck указан каталожный диапазон 21–24″.
 

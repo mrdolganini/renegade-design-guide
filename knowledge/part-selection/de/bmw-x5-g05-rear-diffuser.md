@@ -1,6 +1,6 @@
 # Den passenden Heckdiffusor für den BMW X5 G05 wählen
 
-[RU](../ru/bmw-x5-g05-rear-diffuser.md) · [EN](../en/bmw-x5-g05-rear-diffuser.md) · [Alle Auswahlhilfen](README.md)
+[RU](../ru/bmw-x5-g05-rear-diffuser.md) · [EN](../en/bmw-x5-g05-rear-diffuser.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/bmw-x5-g05-rear-diffuser.md)
 
 RNG führt drei getrennte Produktseiten. Zwei betreffen den BMW X5 G05 in Schwarz glänzend beziehungsweise Carbon. Für den BMW X5 LCI gibt es eine eigene Produktseite. Bei der Anfrage den passenden Produktlink unten angeben.
 

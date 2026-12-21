@@ -1,6 +1,6 @@
 # Centre and side carbon rear bumper inserts for the BMW X7
 
-[RU](../ru/bmw-x7-rear-bumper-inserts.md) · [DE](../de/bmw-x7-rear-bumper-inserts.md) · [All selection guides](README.md)
+[RU](../ru/bmw-x7-rear-bumper-inserts.md) · [DE](../de/bmw-x7-rear-bumper-inserts.md) · [All selection guides](README.md) · [العربية](../ar/bmw-x7-rear-bumper-inserts.md)
 
 RNG has two separate listings for the lower rear bumper of the BMW X7 G07. The centre inserts sit in the middle. The side inserts sit at the outer edges of the diffuser area.
 

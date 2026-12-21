@@ -1,6 +1,6 @@
 # Wheels for the Tesla Model S Plaid with Track Package
 
-[RU](../ru/tesla-model-s-plaid-track-package.md) · [DE](../de/tesla-model-s-plaid-track-package.md) · [All selection guides](README.md)
+[RU](../ru/tesla-model-s-plaid-track-package.md) · [DE](../de/tesla-model-s-plaid-track-package.md) · [All selection guides](README.md) · [العربية](../ar/tesla-model-s-plaid-track-package.md)
 
 Tesla lists its 20-inch Zero-G and 21-inch Arachnid wheels as compatible with its carbon ceramic brake kit. The 19-inch Tempest wheels are incompatible with that kit. This guidance applies to the named Tesla wheel models.
 

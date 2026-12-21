@@ -1,6 +1,6 @@
 # Räder für das Tesla Model S Plaid mit Track-Paket
 
-[RU](../ru/tesla-model-s-plaid-track-package.md) · [EN](../en/tesla-model-s-plaid-track-package.md) · [Alle Auswahlhilfen](README.md)
+[RU](../ru/tesla-model-s-plaid-track-package.md) · [EN](../en/tesla-model-s-plaid-track-package.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/tesla-model-s-plaid-track-package.md)
 
 Tesla nennt die eigenen 20-Zoll-Zero-G- und 21-Zoll-Arachnid-Felgen als kompatibel mit dem Carbon-Keramik-Bremsensatz. Die 19-Zoll-Tempest-Felgen sind mit diesem Satz nicht kompatibel. Die Angabe gilt für die genannten Tesla-Felgen.
 
