@@ -1,5 +1,7 @@
 # Renegade Design · Handbuch für Schmiedefelgen
 
+[العربية](../ar/README.md)
+
 [Renegade Design](../../README.md) · [English](../en/README.md) · Deutsch · [Русский](../ru/README.md) · 2026-12-16
 
 [53 · Projektberichte](projects.md) · [JSON](../../data/wheel-reference.json)

@@ -1,5 +1,7 @@
 # Renegade Design · 80
 
+[العربية](ar/README.md)
+
 [Renegade Design](../README.md) · 2026-12-16 · [JSON](../data/wheel-reference.json)
 
 | 80 | 219 | 53 |
