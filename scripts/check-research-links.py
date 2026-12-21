@@ -10,15 +10,25 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "data/research-links"
 GROUPS = ("body-kits", "wheels", "parts")
-LANGUAGES = ("ru", "en", "de")
+RESEARCH_PREFIX = {
+    "ru": "https://rng-t.ru/research/",
+    "ar": "https://rng-t.com/ar/research/",
+    "de": "https://rng-t.com/de/research/",
+    "en": "https://rng-t.com/research/",
+}
+LANGUAGES = tuple(RESEARCH_PREFIX)
 SELECTION_SECTIONS = ("wheel-selection", "part-selection")
 SELECTION_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-SELECTION_LANGUAGE_LINK = re.compile(r"\[(RU|EN|DE)\]\(([^()\s]+)\)")
+LANGUAGE_LABELS = {label: label for label in map(str.upper, LANGUAGES)}
+LANGUAGE_LABELS.update({"Русский": "RU", "العربية": "AR", "Deutsch": "DE", "English": "EN"})
+LANGUAGE_CODES = "|".join(re.escape(label) for label in LANGUAGE_LABELS)
+SELECTION_LANGUAGE_LINK = re.compile(rf"\[({LANGUAGE_CODES})\]\(([^()\s]+)\)")
 INDEX_NAMES = {"README.md", "projects.md", "materials.md"}
 LINK = re.compile(r"\]\((https://[^\s)]+)\)")
-RESEARCH = re.compile(r"https://rng-t\.(?:ru|com)/(?:de/)?research/")
+RESEARCH = re.compile(r"https://rng-t\.(?:ru|com)/(?:(?:de|ar)/)?research/")
 HEADINGS = {
     "ru": "Исследования по этой позиции",
+    "ar": "أبحاث متعلقة بهذا المنتج",
     "en": "Research for this product",
     "de": "Research zu diesem Produkt",
 }
@@ -30,7 +40,7 @@ def read_csv(name):
 
 
 def check_selection_studies(errors):
-    """Check all three editions and the two language links in each edition."""
+    """Check every registered language edition and its reciprocal navigation."""
     studies = read_csv("selection-studies.csv")
     if not studies:
         errors.append("No registered selection studies")
@@ -64,7 +74,7 @@ def check_selection_studies(errors):
             )
             # Language switches are standalone links in the navigation paragraph.
             actual = Counter(
-                match.groups()
+                (LANGUAGE_LABELS[match[1]], match[2])
                 for item in navigation.split(" · ")
                 if (match := SELECTION_LANGUAGE_LINK.fullmatch(item.strip()))
             )
@@ -113,11 +123,7 @@ def main():
     errors.extend(f"Stale study entry: {path}" for path in sorted(study_paths - published_cards))
     expected = defaultdict(dict)
     for (study, language), row in index.items():
-        canonical_prefix = {
-            "ru": "https://rng-t.ru/research/",
-            "en": "https://rng-t.com/research/",
-            "de": "https://rng-t.com/de/research/",
-        }.get(language)
+        canonical_prefix = RESEARCH_PREFIX.get(language)
         url = row["research_url"]
         if not canonical_prefix or not url.startswith(canonical_prefix) or "?" in url or "#" in url:
             errors.append(f"Invalid Research locale or canonical URL: {study}/{language}")

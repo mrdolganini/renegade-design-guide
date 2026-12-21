@@ -6,6 +6,17 @@ from build import ROOT,read
 DIRECTORIES = {'https://rng-t.com/partners/', 'https://rng-t.com/de/partners/', 'https://rng-t.ru/partners/'}
 
 REFERENCES = {
+    'https://rng-t.com/ar/product/20381/',
+    'https://rng-t.com/ar/product/21280/',
+    'https://rng-t.com/ar/product/23048/',
+    'https://rng-t.com/ar/product/23160/',
+    'https://rng-t.com/ar/product/4091/',
+    'https://rng-t.com/ar/product/47508/',
+    'https://rng-t.com/ar/product/51591/',
+    'https://rng-t.com/ar/product/51839/',
+    'https://rng-t.com/ar/product/53672/',
+    'https://rng-t.com/ar/product/6306/',
+    'https://rng-t.com/ar/product/6522/',
     'https://rng-t.com/blog/10-years-of-the-jeep-grand-cherokee-srt-kit-the-worlds-first-tesla-cybertruck-in-carbon-by-renegade-design/',
     'https://rng-t.com/blog/tesla-cybertruck-in-south-korea-rng-design-forged-carbon-26-inch-wheels-and-an-exclusive-matte-gradient/',
     'https://rng-t.com/de/research/bmw-x5-m-lci-carbon-glanzschwarz/',
