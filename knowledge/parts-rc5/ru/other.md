@@ -956,6 +956,8 @@
 
 [Карточка товара · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-2/)
 
+[Сверить деталь по фото](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ru.html#rd-8df4d009d40a)
+
 <a name="p-rd-9a1ef9a7124c"></a>
 
 ## Карбоновые накладки на зеркала для Mercedes-Benz GLS X167

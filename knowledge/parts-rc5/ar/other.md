@@ -232,6 +232,8 @@
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x5-g05/)
 
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-8097b72e6d43)
+
 <a name="p-rd-4c468fe282a2"></a>
 
 ## إطارات مداخل الهواء من ألياف الكربون لسيارة BMW X5 LCI
@@ -955,6 +957,8 @@
 تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
 [صفحة المنتج · DE](https://rng-t.com/de/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-2/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-8df4d009d40a)
 
 <a name="p-rd-9a1ef9a7124c"></a>
 

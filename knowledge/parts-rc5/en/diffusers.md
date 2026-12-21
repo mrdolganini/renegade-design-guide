@@ -428,6 +428,8 @@ Two catalogue entries describe tips and a brake light. The Russian listing speci
 
 [Product page · RU](https://rng-t.ru/accesories/diffusers/diffuzer-with-nozzles-for-dodge-durango/)
 
+[Check the part and photo](https://rng-kit-planner-32bca4.gitlab.io/library/parts/#rd-0f82d0587dc8)
+
 <a name="p-rd-23aa28d68410"></a>
 
 ## Rear diffuser for Jeep Grand Cherokee SRT / Trackhawk

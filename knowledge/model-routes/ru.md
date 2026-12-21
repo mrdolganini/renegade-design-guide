@@ -125,3 +125,12 @@
 - [Карбоновый верхний спойлер для BMW 7 G70](https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-7-g70/)
 - [Пороги для BMW 7 G70](https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-7-g70/)
 - [Задний спойлер для BMW 7 G70](https://rng-t.ru/accesories/spoilers/rear-spoiler-for-bmw-7-g70/)
+
+## Вопросы по комплектациям
+
+- [Какой спойлер заказать для BMW X5 F15 или X5 M F85 — верхний или нижний?](https://rng-kit-planner-32bca4.gitlab.io/library/f15-spoiler.html)
+- [Как понять по смете, будет ли у BMW X5 G05 расширение кузова?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-wide.html)
+- [Можно ли выбрать переднюю губу для BMW G60 по фото M5 G90?](https://rng-kit-planner-32bca4.gitlab.io/library/g60-splitter.html)
+- [Можно ли оставить штатные M-бамперы на BMW X5 G05 до рестайлинга?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers.html)
+- [Чем Ultimate для Audi RS7 C8 отличается от Essential?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims.html)
+- [Входят ли расширители арок в Toyota Tundra Widebody Essential?](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options.html)

@@ -158,6 +158,8 @@
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/)
 
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-1e02add6960a)
+
 <a name="p-rd-41f050cea11a"></a>
 
 ## نظام عادم Fi لسيارة Mercedes-Benz GLE 63 S
@@ -169,3 +171,5 @@
 حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
 [صفحة المنتج · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/)
+
+[راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-41f050cea11a)

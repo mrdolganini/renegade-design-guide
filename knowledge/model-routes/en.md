@@ -125,3 +125,12 @@ To distinguish this version from LCI, include the production date and a front vi
 - [Carbon roof spoiler for BMW 7 G70](https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-7-g70/)
 - [Side skirts for BMW 7 G70](https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-7-g70/)
 - [Rear spoiler for BMW 7 G70](https://rng-t.com/accesories/spoilers/rear-spoiler-for-bmw-7-g70/)
+
+## Package and fitment questions
+
+- [Which rear spoiler do I need for a BMW X5 F15 or X5 M F85?](https://rng-kit-planner-32bca4.gitlab.io/library/f15-spoiler-en.html)
+- [How can I tell if a BMW X5 G05 quote includes a widebody conversion?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-wide-en.html)
+- [Can I choose a BMW G60 front lip from an M5 G90 photo?](https://rng-kit-planner-32bca4.gitlab.io/library/g60-splitter-en.html)
+- [Can I keep the factory M bumpers on a pre-facelift BMW X5 G05?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers-en.html)
+- [What does Ultimate add to the Audi RS7 C8 Essential kit?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims-en.html)
+- [Are fender flares included in the Toyota Tundra Widebody Essential kit?](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options-en.html)
