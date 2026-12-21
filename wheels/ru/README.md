@@ -1,5 +1,7 @@
 # Renegade Design · Справочник по кованым дискам
 
+[العربية](../ar/README.md)
+
 [Renegade Design](../../README.md) · [English](../en/README.md) · [Deutsch](../de/README.md) · Русский · 2026-12-16
 
 [53 · Отчёты о проектах](projects.md) · [JSON](../../data/wheel-reference.json)

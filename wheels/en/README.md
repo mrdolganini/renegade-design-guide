@@ -1,5 +1,7 @@
 # Renegade Design · Forged wheel reference
 
+[العربية](../ar/README.md)
+
 [Renegade Design](../../README.md) · English · [Deutsch](../de/README.md) · [Русский](../ru/README.md) · 2026-12-16
 
 [53 · Project evidence](projects.md) · [JSON](../../data/wheel-reference.json)
