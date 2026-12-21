@@ -1,5 +1,7 @@
 # Renegade Design Research
 
+[العربية · ٢٧ ملخّصًا وروابط المنتجات](ar/README.md)
+
 Engineering reading guide · [English](reading-en.md) · [Deutsch](reading-de.md) · [Русский](reading-ru.md)
 
 27 studies · [Machine-readable evidence and source URLs](studies.jsonl) · English, Deutsch, Русский
