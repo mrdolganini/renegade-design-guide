@@ -1,5 +1,7 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
+[Выбор по модели](knowledge/model-routes/ru.md) · [Choose by model](knowledge/model-routes/en.md) · [Auswahl nach Modell](knowledge/model-routes/de.md) · [الاختيار حسب الطراز](knowledge/model-routes/ar.md)
+
 [Каталог деталей](knowledge/parts-rc5/ru/README.md) · [Parts catalogue](knowledge/parts-rc5/en/README.md) · [Teilekatalog](knowledge/parts-rc5/de/README.md) · [دليل القطع](knowledge/parts-rc5/ar/README.md)
 
 [![2027 BMW 7 Series G70 LCI with the Renegade Design carbon body kit](assets/bmw-7-g70-lci.webp)](https://rng-t.com/body_kit/bmw/bmw-7-series-g70-lci-body-kit/)
