@@ -19,6 +19,13 @@ RESEARCH_PREFIX = {
 LANGUAGES = tuple(RESEARCH_PREFIX)
 SELECTION_SECTIONS = ("wheel-selection", "part-selection")
 SELECTION_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+SELECTION_INDEX_HEADINGS = {
+    "ru": "Подробные руководства по подбору",
+    "ar": "أدلة الاختيار المفصّلة",
+    "de": "Vertiefende Auswahlhilfen",
+    "en": "Detailed selection guides",
+}
+SELECTION_INDEX_ENTRY = re.compile(rf"- \[.+\]\(({SELECTION_SLUG.pattern})\.md\)")
 LANGUAGE_LABELS = {label: label for label in map(str.upper, LANGUAGES)}
 LANGUAGE_LABELS.update({"Русский": "RU", "العربية": "AR", "Deutsch": "DE", "English": "EN"})
 LANGUAGE_CODES = "|".join(re.escape(label) for label in LANGUAGE_LABELS)
@@ -37,6 +44,48 @@ HEADINGS = {
 def read_csv(name):
     with (CONFIG / name).open(encoding="utf-8-sig", newline="") as file:
         return list(csv.DictReader(file))
+
+
+def check_selection_indexes(registered, errors):
+    """Match the detailed guides list in every localized index to the registry."""
+    checked_indexes = 0
+    checked_links = 0
+    for section in SELECTION_SECTIONS:
+        wanted = {slug for group, slug in registered if group == section}
+        for language in LANGUAGES:
+            path = Path("knowledge") / section / language / "README.md"
+            file = ROOT / path
+            if not file.is_file():
+                errors.append(f"Missing selection study index: {path}")
+                continue
+
+            heading = f"\n## {SELECTION_INDEX_HEADINGS[language]}\n\n"
+            _, separator, content = file.read_text(encoding="utf-8").partition(heading)
+            if not separator:
+                errors.append(f"Missing detailed selection guide list: {path}")
+                continue
+
+            checked_indexes += 1
+            entries, _, _ = content.partition("\n\n")
+            listed = Counter()
+            for entry in entries.splitlines():
+                match = SELECTION_INDEX_ENTRY.fullmatch(entry)
+                if not match:
+                    errors.append(f"Invalid selection study index entry: {path} → {entry}")
+                    continue
+                listed[match[1]] += 1
+
+            for slug in sorted(listed.keys() - wanted):
+                errors.append(f"Unregistered selection study in index: {path} → {slug}.md")
+            for slug in sorted(wanted - listed.keys()):
+                errors.append(f"Registered selection study missing from index: {path} → {slug}.md")
+            for slug, count in sorted(listed.items()):
+                if count > 1:
+                    errors.append(f"Duplicate selection study in index: {path} → {slug}.md")
+            checked_links += len(wanted & listed.keys())
+
+    print(f"Selection study indexes checked: {checked_indexes}")
+    print(f"Selection study index links checked: {checked_links}")
 
 
 def check_selection_studies(errors):
@@ -84,6 +133,7 @@ def check_selection_studies(errors):
                 errors.append(f"Unexpected selection study language link: {path} → [{label}]({target})")
             checked_links += sum((actual & expected).values())
 
+    check_selection_indexes(seen, errors)
     print(f"Selection study articles checked: {checked_articles}")
     print(f"Selection study language links checked: {checked_links}")
 
