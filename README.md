@@ -18,9 +18,9 @@ Check arch clearance, wheel specifications and package contents before requestin
 
 **[Renegade Design Research](knowledge/research/README.md)** · 27 studies of forged wheels, body kits and carbon finishes · English, Deutsch, Русский
 
-**Wheel selection** · [EN](knowledge/wheel-selection/en/README.md) · [DE](knowledge/wheel-selection/de/README.md) · [RU](knowledge/wheel-selection/ru/README.md)
+**Wheel selection** · [EN](knowledge/wheel-selection/en/README.md) · [AR](knowledge/wheel-selection/ar/README.md) · [DE](knowledge/wheel-selection/de/README.md) · [RU](knowledge/wheel-selection/ru/README.md)
 
-**Separate parts selection** · [EN](knowledge/part-selection/en/README.md) · [DE](knowledge/part-selection/de/README.md) · [RU](knowledge/part-selection/ru/README.md)
+**Separate parts selection** · [EN](knowledge/part-selection/en/README.md) · [AR](knowledge/part-selection/ar/README.md) · [DE](knowledge/part-selection/de/README.md) · [RU](knowledge/part-selection/ru/README.md)
 
 Direct studies · [Cullinan II wheel arch extensions](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/) · [Ghost II exhaust tips](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/) · [Spectre carbon side panels](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/) · [BMW X5 G65 body kit pre-order](https://rng-t.com/research/bmw-x5-g65-body-kit-preorder/)
 
