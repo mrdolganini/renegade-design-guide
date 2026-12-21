@@ -1,0 +1,95 @@
+# Parts and forged wheel selection
+
+[RU](ru.md) · [DE](de.md) · [AR](ar.md)
+
+- [Choosing a rear diffuser for the BMW X5 G05](../part-selection/en/bmw-x5-g05-rear-diffuser.md)
+- [Centre and side carbon rear bumper inserts for the BMW X7](../part-selection/en/bmw-x7-rear-bumper-inserts.md)
+- [Zeekr 8X rear diffuser with brake light and the Shadow Edition programme](../part-selection/en/zeekr-8x-diffuser-stop-light.md)
+- [Wheels for the Cullinan Series II with standard or widened arches](../wheel-selection/en/cullinan-series-ii-wheels.md)
+- [Tesla Cybertruck on 24- and 26-inch wheels: what RNG’s builds show](../wheel-selection/en/tesla-cybertruck-24-26-inch-wheels.md)
+- [Wheels for the Tesla Model S Plaid with Track Package](../wheel-selection/en/tesla-model-s-plaid-track-package.md)
+
+## Before ordering
+
+RNG catalogue sizes do not establish fitment. Verify width, offset, load rating and clearances for each axle. References apply only to the named variant. Verify against the vehicle documentation.
+
+- [Audi A5 F5 · 2019–2024](https://rng-t.com/wheels/forged-wheels-for-audi-a5/) — Model listing · 20″, 21″ · Compare rim widths even when offsets match.
+- [Audi A6 C8](https://rng-t.com/wheels/forged-wheels-for-audi-a6/) — Model listing · 20″, 21″, 22″ · Compare offsets for the exact variants at the same diameter.
+- [Audi A7 4K](https://rng-t.com/wheels/forged-wheels-for-audi-a7/) — Model listing · 21″, 22″ · Compare offsets for the exact variants at the same diameter.
+- [Audi A8 D5 / A8 L D5](https://rng-t.com/wheels/forged-wheels-for-audi-a8-d5/) — Model listing · 21″, 22″, 23″, 24″ · Check the rear tyre marking before choosing rim width.
+- [Audi Q5 GU · 2024+](https://rng-t.com/wheels/forged-wheels-for-audi-q5/) — Model listing · 21″, 22″, 23″, 24″ · Request the missing offset for the selected trim.
+- [Audi Q7 4M · 2015+](https://rng-t.com/wheels/forged-wheels-for-audi-q7/) — Model listing · 21″, 22″, 23″, 24″ · Identify the brake package and request a caliper template.
+- [Audi Q8 4M · 2018+](https://rng-t.com/wheels/forged-wheels-for-audi-q8-4m/) — Model listing · 21″, 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Audi R8 4S · 2015–2024](https://rng-t.com/wheels/forged-wheels-for-audi-r8/) — Model listing · 20″, 21″, 22″ · Confirm the variant before using a related model as a reference.
+- [Audi R8 Coupé V10 GT RWD · 2023](https://rng-t.com/wheels/forged-wheels-for-audi-r8-gt/) — Model listing · 20″, 21″ · Identify the brake package and request a caliper template.
+- [Audi RS4 Avant B9](https://rng-t.com/wheels/forged-wheels-for-audi-rs4-b9/) — Model listing · 20″, 21″ · Separate winter and summer entries before comparing width and offset.
+- [Audi RS6 Avant C8](https://rng-t.com/wheels/forged-wheels-for-audi-rs6-c8/) — Model listing · 21″, 22″, 23″ · Separate winter and summer entries before comparing width and offset.
+- [Audi RS7 Sportback 4K](https://rng-t.com/wheels/forged-wheels-for-audi-rs7-4k/) — Model listing · 21″, 22″, 23″ · Separate winter and summer entries before comparing width and offset.
+- [Audi RS Q8 · 2020+](https://rng-t.com/wheels/forged-wheels-for-audi-rsq8/) — Model listing · 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Audi SQ7 4M · 2016+](https://rng-t.com/wheels/forged-wheels-for-audi-sq7/) — Model listing · 21″, 22″, 23″, 24″ · Identify the brake package and request a caliper template.
+- [Audi TT 8S · 2014–2023](https://rng-t.com/wheels/forged-wheels-for-audi-tt-8s/) — Model listing · 19″, 20″, 21″ · Confirm the variant before using a related model as a reference.
+- [Audi TT RS 8S · 2016–2023](https://rng-t.com/wheels/forged-wheels-for-audi-tt-rs/) — Model listing · 20″, 21″ · Confirm the variant before using a related model as a reference.
+- [BMW 5 Series G60 · 2023+](https://rng-t.com/wheels/forged-wheels-for-bmw-5-series-g60/) — Model listing · 21″, 22″, 23″, 24″ · Check the rear tyre marking before choosing rim width.
+- [BMW 7 Series G70 · 2022–LCI](https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70/) — Model listing · 21″, 22″, 23″, 24″ · Check the build date and distinguish G70 builds from the LCI listing.
+- [BMW 7 Series G70 LCI · 07/2026+](https://rng-t.com/wheels/forged-wheels-for-bmw-7-series-g70-lci/) — Model listing · 21″, 22″, 23″, 24″ · For the G70 LCI request both axle widths and offsets. Check M Sport Professional equipment.
+- [BMW M2 G87 · 2023+](https://rng-t.com/wheels/forged-wheels-for-bmw-m2-g87/) — Model listing · 19″, 20″, 21″ · Compare rim widths even when offsets match.
+- [BMW M3 G80](https://rng-t.com/wheels/forged-wheels-for-bmw-m3-g80/) — Model listing · 19″, 20″, 21″ · Compare rim widths even when offsets match.
+- [BMW M4 G82 · 2021+](https://rng-t.com/wheels/forged-wheels-for-bmw-m3-g82/) — Model listing · 19″, 20″, 21″ · Match the engine and drivetrain to the correct trim entry.
+- [BMW M4 G83 Competition xDrive · 2021+](https://rng-t.com/wheels/forged-wheels-for-bmw-m4-g83/) — Model listing · 19″, 20″, 21″ · Compare rim widths even when offsets match.
+- [BMW M5 F90 · 2017–2023](https://rng-t.com/wheels/forged-wheels-for-bmw-m5-f90/) — Model listing · 20″, 21″, 22″ · Verify the front and rear diameter pairing before comparing offsets.
+- [BMW M5 G90 · 2024+](https://rng-t.com/wheels/forged-wheels-for-bmw-m5-g90/) — Model listing · 21″, 22″, 23″, 24″ · Verify the front and rear diameter pairing before comparing offsets.
+- [BMW M8 F91 / F92 / F93 · 2019+](https://rng-t.com/wheels/forged-wheels-for-bmw-m8/) — Model listing · 20″, 21″, 22″ · Check tyre profile and section width on each axle.
+- [BMW X5 G05 · 2018–2023](https://rng-t.com/wheels/forged-wheels-for-bmw-x5-g05/) — Model listing · 21″, 22″, 23″, 24″ · Check the rear tyre marking before choosing rim width.
+- [BMW X5 G05 LCI · 2023+](https://rng-t.com/wheels/forged-wheels-for-bmw-x5-lci/) — Model listing · 21″, 22″, 23″, 24″ · Check the rear tyre marking before choosing rim width.
+- [BMW X5 M F95 · 2019+](https://rng-t.com/wheels/forged-wheels-for-bmw-x5m-f95/) — Model listing · 21″, 22″, 23″, 24″ · Separate winter and summer entries before comparing width and offset.
+- [BMW X6 G06 · 2019–2023](https://rng-t.com/wheels/forged-wheels-for-bmw-x6-g06/) — Model listing · 21″, 22″, 23″, 24″ · Match the engine and drivetrain to the correct trim entry.
+- [BMW X6 G06 LCI · 2023+](https://rng-t.com/wheels/forged-wheels-for-bmw-x6-lci/) — Model listing · 21″, 22″, 23″, 24″ · Match the engine and drivetrain to the correct trim entry.
+- [BMW X6 M F96 · 2019+](https://rng-t.com/wheels/forged-wheels-for-bmw-x6m-f96/) — Model listing · 21″, 22″, 23″, 24″ · Separate winter and summer entries before comparing width and offset.
+- [BMW X7 G07 · 2018–2022](https://rng-t.com/wheels/forged-wheels-for-bmw-x7-g07/) — Model listing · 21″, 22″, 23″, 24″ · Check tyre profile and section width on each axle.
+- [BMW X7 G07 LCI · 2022+](https://rng-t.com/wheels/forged-wheels-for-bmw-x7-lci/) — Model listing · 21″, 22″, 23″, 24″ · Check tyre profile and section width on each axle.
+- [BMW XM G09 · 2023+](https://rng-t.com/wheels/forged-wheels-for-bmw-xm/) — Model listing · 22″, 23″, 24″ · Separate XM project diameters from factory offsets for each axle.
+- [BMW iX I20 · 2021+](https://rng-t.com/wheels/forged-wheels-for-bmw-ix/) — Model listing · 21″, 22″, 23″, 24″ · Match the engine and drivetrain to the correct trim entry.
+- [Bentley Bentayga · 2020+](https://rng-t.com/wheels/forged-wheels-for-bentley-bentayga/) — Model listing · 22″, 23″, 24″ · Recheck rear offset when changing diameter.
+- [Cadillac Escalade / ESV · 2021+](https://rng-t.com/wheels/forged-wheels-for-cadillac-escalade/) — Model listing · 21″, 22″, 23″, 24″ · Identify the brake package and request a caliper template.
+- [Dodge Durango SRT 392 / SRT Hellcat · 2018+](https://rng-t.com/wheels/forged-wheels-for-dodge-durango/) — Model listing · 21″, 22″, 23″, 24″ · Confirm the variant before using a related model as a reference.
+- [Ferrari Purosangue · 2023+](https://rng-t.com/wheels/forged-wheels-for-ferrari-purosangue/) — Model listing · 22″, 23″, 24″ · The Miami report gives no forged rim diameter. Request a specification for your Purosangue.
+- [Ferrari SF90 Stradale · 2019+](https://rng-t.com/wheels/forged-wheels-for-ferrari-sf90-stradale/) — Model listing · 20″, 21″, 22″ · Keep fractional offsets when comparing axles.
+- [GMC Yukon / Yukon XL · 2021+](https://rng-t.com/wheels/forged-wheels-for-gmc-yukon/) — Model listing · 21″, 22″, 23″, 24″ · Request the missing offset for the selected trim.
+- [Jeep Grand Cherokee WK2 SRT8 / SRT · 2012–2021](https://rng-t.com/wheels/forged-wheels-for-jeep-srt-wk2/) — Model listing · 21″, 22″, 23″, 24″ · Confirm the variant before using a related model as a reference.
+- [Jeep Grand Cherokee WK2 Trackhawk · 2018–2021](https://rng-t.com/wheels/forged-wheels-for-jeep-trackhawk/) — Model listing · 21″, 22″, 23″, 24″ · Confirm the variant before using a related model as a reference.
+- [Lamborghini Revuelto LB744 · 2023+](https://rng-t.com/wheels/forged-wheels-for-lamborghini-revuelto/) — Model listing · 20″, 21″, 22″ · Verify the front and rear diameter pairing before comparing offsets.
+- [Lamborghini Temerario LB634 · 2024+](https://rng-t.com/wheels/forged-wheels-for-lamborghini-temerario/) — Model listing · 20″, 21″, 22″ · Request hub and rear rim measurements. Tyre size alone is insufficient.
+- [Lamborghini Urus · 2018+](https://rng-t.com/wheels/forged-wheels-for-lamborghini-urus/) — Model listing · 22″, 23″, 24″ · Provide generation, trim and both axle tyre markings.
+- [Land Rover Defender](https://rng-t.com/wheels/forged-wheels-for-land-rover-defender/) — Enquiry only · — · Identify the brake package and request a caliper template.
+- [Range Rover](https://rng-t.com/wheels/forged-wheels-for-range-rover/) — Enquiry only · — · Provide generation, trim and both axle tyre markings.
+- [Range Rover Sport](https://rng-t.com/wheels/forged-wheels-for-range-rover-sport/) — Enquiry only · — · Provide generation, trim and both axle tyre markings.
+- [Lexus LX600 · 2022+](https://rng-t.com/wheels/forged-wheels-for-lexus-lx600/) — Model listing · 21″, 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Maserati Levante M161 · 2021–2024](https://rng-t.com/wheels/forged-wheels-for-maserati-levante/) — Model listing · 21″, 22″, 23″, 24″ · Match the engine and drivetrain to the correct trim entry.
+- [Mercedes-AMG C63 S E Performance W206 / S206 · 2023+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-c63-w206/) — Model listing · 20″, 21″ · Record offset by axle even with equal rim widths.
+- [Mercedes-AMG G63 W463 / W463A · 2018–2024](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w463/) — Model listing · 21″, 22″, 23″, 24″ · Check year and W463 or W463A code before selecting the table.
+- [Mercedes-AMG G63 W465 · 2024+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-g63-w465/) — Model listing · 21″, 22″, 23″, 24″ · Confirm arches and spacers. The Prague setup is specific to that build.
+- [Mercedes-AMG GT 4-Door X290 · 2018+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-amg-gt/) — Model listing · 20″, 21″, 22″ · Match the engine and drivetrain to the correct trim entry.
+- [Mercedes-AMG S63 E Performance W223 / V223 · 2023+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-s63/) — Model listing · 21″, 22″, 23″, 24″ · Keep fractional offsets when comparing axles.
+- [Mercedes-AMG E63 S 4MATIC+ W213 / S213 · 2017–2023](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-e63-s/) — Model listing · 20″, 21″, 22″ · Compare both axle widths and offsets at the same diameter.
+- [Mercedes-Benz GLE W167 / V167 · 2019+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/) — Model listing · 21″, 22″, 23″, 24″ · Keep fractional offsets when comparing axles.
+- [Mercedes-Benz GLS X167 · 2019+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gls-x167/) — Model listing · 21″, 22″, 23″, 24″ · Record offset by axle even with equal rim widths.
+- [Mercedes-Benz S-Class W223 / V223 · 2020+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-s223/) — Model listing · 21″, 22″, 23″, 24″ · Recheck rear offset when changing diameter.
+- [Mercedes-Maybach GLS 600 4MATIC X167 · 2020+](https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-maybach-gls/) — Model listing · 22″, 23″, 24″ · Check tyre profile and section width on each axle.
+- [Porsche 911 (992, 5×130) · 2019+](https://rng-t.com/wheels/forged-wheels-for-porsche-911-992/) — Model listing · 20″, 21″, 22″ · Identify the mounting system. Confirm rear offset for 992.2.
+- [Porsche Cayenne E3 · 2023+](https://rng-t.com/wheels/forged-wheels-for-porsche-cayenne/) — Model listing · 21″, 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Porsche Cayenne Coupé E3 · 2023+](https://rng-t.com/wheels/forged-wheels-for-porsche-cayenne-coupe/) — Model listing · 21″, 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Porsche Panamera G3 · 2024+](https://rng-t.com/wheels/forged-wheels-for-porsche-panamera/) — Model listing · 21″, 22″, 23″ · Recheck rear offset when changing diameter.
+- [Porsche Taycan J1 · 2024+](https://rng-t.com/wheels/forged-wheels-for-porsche-taycan/) — Model listing · 21″, 22″ · Match the engine and drivetrain to the correct trim entry.
+- [Ram 1500 TRX · 2021–2024](https://rng-t.com/wheels/forged-wheels-for-dodge-ram-1500-trx/) — Model listing · 21″, 22″, 23″, 24″ · Distinguish overall tyre diameter from rim diameter.
+- [Rolls-Royce Cullinan RR31](https://rng-t.com/wheels/forged-wheels-for-rolls-royce-cullinan/) — Model listing · 23″ · Series II · For Series II specify arch type and request separate front and rear specifications.
+- [Rolls-Royce Ghost II · 2020+](https://rng-t.com/wheels/forged-wheels-for-rolls-royce-ghost/) — Model listing · 21″, 22″, 23″, 24″ · Confirm tyre sizes for the selected 22″ Ghost Series II design.
+- [Rolls-Royce Spectre · 2023+](https://rng-t.com/wheels/forged-wheels-for-rolls-royce-spectre/) — Model listing · 23″ / 24″ · Request hub and rear rim measurements. Tyre size alone is insufficient.
+- [Rolls-Royce Wraith · 2013–2023](https://rng-t.com/wheels/forged-wheels-for-rolls-royce-wraith/) — Model listing · 21″, 22″, 23″ · Recheck rear offset when changing diameter.
+- [Tesla Cybertruck · 2024+](https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/) — Model listing · 21″–24″ · Check the arch extensions. The Seoul 26-inch set was project-specific.
+- [Tesla Model S Long Range / Dual Motor · 2021+](https://rng-t.com/wheels/forged-wheels-for-tesla-model-s/) — Model listing · 21″, 22″, 23″, 24″ · Confirm the variant before using a related model as a reference.
+- [Tesla Model S Plaid · 2021+](https://rng-t.com/wheels/forged-wheels-for-tesla-model-s-plaid/) — Model listing · 20″ / 21″ · Track Package · Request a caliper clearance drawing for Track Package. 22-inch compatibility is unconfirmed.
+- [Tesla Model X Long Range / Plaid · 2021+](https://rng-t.com/wheels/forged-wheels-for-tesla-model-x/) — Model listing · 21″, 22″, 23″, 24″ · Compare rim widths even when offsets match.
+- [Toyota Land Cruiser 300 · 2021+](https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/) — Model listing · 21″, 22″, 23″, 24″ · Compare offsets for the exact variants at the same diameter.
+- [Toyota Tundra XK70 · 2022+](https://rng-t.com/wheels/forged-wheels-for-toyota-tundra/) — Model listing · 21″, 22″, 23″, 24″ · Request the missing offset for the selected trim.
+- [Zeekr 8X](https://rng-t.com/wheels/forged-wheels-for-zeekr-8x/) — Model listing · 22″, 23″, 24″ · For Performance check the rear tyre and hub on this 8X.
+- [Zeekr 9X · 2025+](https://rng-t.com/wheels/forged-wheels-for-zeekr-9x/) — Model listing · 21″, 22″, 23″, 24″ · Distinguish the Warsaw plan from the photographed 24-inch set.

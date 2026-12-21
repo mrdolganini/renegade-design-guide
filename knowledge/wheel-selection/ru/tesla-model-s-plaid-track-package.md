@@ -1,6 +1,6 @@
 # Диски для Tesla Model S Plaid с Track Package
 
-[EN](../en/tesla-model-s-plaid-track-package.md) · [DE](../de/tesla-model-s-plaid-track-package.md) · [Все руководства по подбору](README.md)
+[EN](../en/tesla-model-s-plaid-track-package.md) · [DE](../de/tesla-model-s-plaid-track-package.md) · [Все руководства по подбору](README.md) · [العربية](../ar/tesla-model-s-plaid-track-package.md)
 
 Tesla указывает, что её комплект карбон-керамических тормозов совместим с дисками Tesla Zero-G 20″ и Arachnid 21″. Диски Tempest 19″ с этим комплектом несовместимы. Эти сведения относятся к названным моделям дисков Tesla.
 

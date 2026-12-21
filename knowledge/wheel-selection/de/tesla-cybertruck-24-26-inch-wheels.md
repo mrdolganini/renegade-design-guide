@@ -1,6 +1,6 @@
 # Tesla Cybertruck auf 24- und 26-Zoll-Rädern: Was die RNG-Projekte belegen
 
-[RU](../ru/tesla-cybertruck-24-26-inch-wheels.md) · [EN](../en/tesla-cybertruck-24-26-inch-wheels.md) · [Alle Auswahlhilfen](README.md)
+[RU](../ru/tesla-cybertruck-24-26-inch-wheels.md) · [EN](../en/tesla-cybertruck-24-26-inch-wheels.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/tesla-cybertruck-24-26-inch-wheels.md)
 
 Im Cybertruck-Handbuch führt Tesla 18 und 20 Zoll als Serienmaße auf und verlangt für den Austausch von Tesla freigegebene Räder. In der Produktbeschreibung der RNG-Schmiedefelgen für den Cybertruck steht ein Katalogbereich von 21 bis 24 Zoll.
 

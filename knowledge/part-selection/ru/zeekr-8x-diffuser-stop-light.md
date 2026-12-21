@@ -1,6 +1,6 @@
 # Задний диффузор Zeekr 8X со стоп-сигналом и программа Shadow Edition
 
-[EN](../en/zeekr-8x-diffuser-stop-light.md) · [DE](../de/zeekr-8x-diffuser-stop-light.md) · [Все руководства по подбору](README.md)
+[EN](../en/zeekr-8x-diffuser-stop-light.md) · [DE](../de/zeekr-8x-diffuser-stop-light.md) · [Все руководства по подбору](README.md) · [العربية](../ar/zeekr-8x-diffuser-stop-light.md)
 
 Для Zeekr 8X Max, Ultra и Ultra+ RNG указывает отдельный карбоновый диффузор RNG-ZK8X-DIF-STOP. Встроенный светодиодный стоп-сигнал занимает место штатного нижнего фонаря и работает вместе с основными стоп-сигналами.
 

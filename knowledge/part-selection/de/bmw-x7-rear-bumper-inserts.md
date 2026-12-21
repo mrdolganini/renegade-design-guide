@@ -1,6 +1,6 @@
 # Mittlere und seitliche Carbon-Einsätze für den BMW X7
 
-[RU](../ru/bmw-x7-rear-bumper-inserts.md) · [EN](../en/bmw-x7-rear-bumper-inserts.md) · [Alle Auswahlhilfen](README.md)
+[RU](../ru/bmw-x7-rear-bumper-inserts.md) · [EN](../en/bmw-x7-rear-bumper-inserts.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/bmw-x7-rear-bumper-inserts.md)
 
 RNG führt zwei separate Angebote für den unteren Heckstoßfänger des BMW X7 G07. Die mittleren Einsätze sitzen in der Mitte. Die Seiteneinsätze sitzen außen am Diffusorbereich.
 

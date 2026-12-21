@@ -1,6 +1,6 @@
 # Räder für den Cullinan Series II mit serienmäßigen oder verbreiterten Radläufen
 
-[RU](../ru/cullinan-series-ii-wheels.md) · [EN](../en/cullinan-series-ii-wheels.md) · [Alle Auswahlhilfen](README.md)
+[RU](../ru/cullinan-series-ii-wheels.md) · [EN](../en/cullinan-series-ii-wheels.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/cullinan-series-ii-wheels.md)
 
 In der Modelltabelle von RNG für den Rolls-Royce Cullinan Series II steht eine 23-Zoll-Option. Michelin führt 23-Zoll-Referenzgrößen für den Cullinan auf. Die Angaben anhand der Unterlagen für das konkrete Fahrzeug abgleichen.
 

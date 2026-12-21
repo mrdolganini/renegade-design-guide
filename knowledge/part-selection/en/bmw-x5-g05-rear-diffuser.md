@@ -1,6 +1,6 @@
 # Choosing a rear diffuser for the BMW X5 G05
 
-[RU](../ru/bmw-x5-g05-rear-diffuser.md) · [DE](../de/bmw-x5-g05-rear-diffuser.md) · [All selection guides](README.md)
+[RU](../ru/bmw-x5-g05-rear-diffuser.md) · [DE](../de/bmw-x5-g05-rear-diffuser.md) · [All selection guides](README.md) · [العربية](../ar/bmw-x5-g05-rear-diffuser.md)
 
 RNG has three separate product listings. Two cover the BMW X5 G05, with gloss-black and carbon versions. The BMW X5 LCI has its own listing. Identify the product using one of the links below when requesting a quote.
 

@@ -1,6 +1,6 @@
 # Zeekr 8X rear diffuser with brake light and the Shadow Edition programme
 
-[RU](../ru/zeekr-8x-diffuser-stop-light.md) · [DE](../de/zeekr-8x-diffuser-stop-light.md) · [All selection guides](README.md)
+[RU](../ru/zeekr-8x-diffuser-stop-light.md) · [DE](../de/zeekr-8x-diffuser-stop-light.md) · [All selection guides](README.md) · [العربية](../ar/zeekr-8x-diffuser-stop-light.md)
 
 For the Zeekr 8X Max, Ultra and Ultra+, RNG lists the separate carbon diffuser RNG-ZK8X-DIF-STOP. Its integrated LED brake light replaces the factory lower brake light and operates alongside the main brake lights.
 
