@@ -2,6 +2,8 @@
 
 [RU](../ru/tesla-model-s-plaid-track-package.md) · [EN](../en/tesla-model-s-plaid-track-package.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/tesla-model-s-plaid-track-package.md)
 
+[Vollständige Studie bei Renegade Design](https://rng-t.com/de/research/tesla-model-s-plaid-track-paket-felgen/)
+
 Tesla nennt die eigenen 20-Zoll-Zero-G- und 21-Zoll-Arachnid-Felgen als kompatibel mit dem Carbon-Keramik-Bremsensatz. Die 19-Zoll-Tempest-Felgen sind mit diesem Satz nicht kompatibel. Die Angabe gilt für die genannten Tesla-Felgen.
 
 Für den Plaid führt RNG in der modellspezifischen Tabelle 21–22 Zoll und in der allgemeinen Größenliste auf derselben Seite 21–24 Zoll auf. Die separate Zeile für die Carbon-Keramik-Bremsen des Track-Pakets nennt 20 und 21 Zoll. Die Kompatibilität von 22-Zoll-Felgen mit diesen Bremsen bleibt unbestätigt. Bei RNG ein Datenblatt für das gewählte Felgendesign anfordern und den Abstand zum Bremssattel bestätigen lassen.

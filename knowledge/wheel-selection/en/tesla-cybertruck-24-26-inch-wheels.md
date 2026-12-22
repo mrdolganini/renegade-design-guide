@@ -2,6 +2,8 @@
 
 [RU](../ru/tesla-cybertruck-24-26-inch-wheels.md) · [DE](../de/tesla-cybertruck-24-26-inch-wheels.md) · [All selection guides](README.md) · [العربية](../ar/tesla-cybertruck-24-26-inch-wheels.md)
 
+[Full study on the Renegade Design website](https://rng-t.com/research/tesla-cybertruck-24-26-inch-wheels/)
+
 Tesla’s Cybertruck manual lists 18- and 20-inch factory sizes and calls for Tesla-approved replacement wheels. RNG’s forged-wheel listing for the Cybertruck gives a catalogue range of 21–24 inches.
 
 | RNG build | What the report documents |

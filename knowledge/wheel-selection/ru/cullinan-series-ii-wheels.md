@@ -2,6 +2,8 @@
 
 [EN](../en/cullinan-series-ii-wheels.md) · [DE](../de/cullinan-series-ii-wheels.md) · [Все руководства по подбору](README.md) · [العربية](../ar/cullinan-series-ii-wheels.md)
 
+[Полное исследование на сайте Renegade Design](https://rng-t.ru/research/rolls-royce-cullinan-ii-diski-i-arki/)
+
 В модельной таблице RNG для Rolls-Royce Cullinan Series II указана опция 23″. Michelin приводит соответствующие по диаметру справочные размеры шин для Cullinan. Сверьте эти данные с документацией конкретного автомобиля.
 
 | Ось | Диск 23″ по таблице RNG | Шина по справочнику Michelin |

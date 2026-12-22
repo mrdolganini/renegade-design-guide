@@ -2,6 +2,8 @@
 
 [RU](../ru/zeekr-8x-diffuser-stop-light.md) · [EN](../en/zeekr-8x-diffuser-stop-light.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/zeekr-8x-diffuser-stop-light.md)
 
+[Vollständige Studie bei Renegade Design](https://rng-t.com/de/research/zeekr-8x-heckdiffusor-bremslicht/)
+
 Für den Zeekr 8X Max, Ultra und Ultra+ führt RNG den separaten Carbon-Diffusor RNG-ZK8X-DIF-STOP. Das integrierte LED-Bremslicht ersetzt die untere Serienbremsleuchte und leuchtet zusammen mit den Hauptbremsleuchten.
 
 Für die Shadow Edition gibt es ein eigenes Vorbestellprogramm. RNG führt den Heckdiffusor im Essential-Paket und gibt an, dass die Komponenten einzeln bestellbar sind. Der Diffusorlink in der Einzelteilliste führt zum RNG-ZK8X-DIF-STOP für Max, Ultra und Ultra+. Für die Shadow Edition über die Programmseite ein Angebot für den Heckdiffusor aus dem Shadow-Essential-Paket anfragen.

@@ -2,6 +2,8 @@
 
 [RU](../ru/cullinan-series-ii-wheels.md) · [DE](../de/cullinan-series-ii-wheels.md) · [All selection guides](README.md) · [العربية](../ar/cullinan-series-ii-wheels.md)
 
+[Full study on the Renegade Design website](https://rng-t.com/research/rolls-royce-cullinan-ii-wheels-and-arches/)
+
 RNG’s Rolls-Royce Cullinan Series II fitment table lists a 23-inch option. Michelin lists 23-inch reference tyre sizes for the Cullinan. Check these references against the documentation for your vehicle.
 
 | Axle | 23-inch wheel in RNG’s table | Michelin reference tyre |

@@ -134,3 +134,6 @@
 - [هل يمكن الاحتفاظ بصدامات M الأصلية في BMW X5 G05 قبل التحديث؟](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers-ar.html)
 - [ما الفرق بين باقتَي Ultimate وEssential لسيارة Audi RS7 C8؟](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims-ar.html)
 - [هل تأتي توسعات الرفارف مع باقة Widebody Essential لتويوتا تندرا؟](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options-ar.html)
+- [كيف أتحقق من قدرة تحمّل جنوط BMW iX مقاس 22 بوصة؟](https://rng-kit-planner-32bca4.gitlab.io/library/ix-load-ar.html)
+- [هل يشمل طقم BMW X6 M F96 القطعة الوسطى؟](https://rng-kit-planner-32bca4.gitlab.io/library/f96-inserts-ar.html)
+- [هل يركب جناح سقف Audi RS6 Avant على RS7 Sportback؟](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-roof-ar.html)
