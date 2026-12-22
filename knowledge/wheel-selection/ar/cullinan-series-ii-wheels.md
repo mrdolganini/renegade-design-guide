@@ -2,6 +2,8 @@
 
 [Русский](../ru/cullinan-series-ii-wheels.md) · [English](../en/cullinan-series-ii-wheels.md) · [Deutsch](../de/cullinan-series-ii-wheels.md) · [فهرس الدراسات](../../field-guide/ar.md)
 
+[الدراسة الكاملة على موقع رينيغيد ديزاين](https://rng-t.com/ar/research/rolls-royce-cullinan-ii-wheels-and-arches/)
+
 يذكر جدول المقاسات لدى RNG خيار جنوط بقطر 23 بوصة لسيارة رولز رويس كولينان Series II. وتدرج ميشلان مقاسات إطارات مرجعية بقطر 23 بوصة لكولينان. طابق هذه البيانات مع وثائق سيارتك.
 
 | المحور | جنط 23 بوصة بحسب جدول RNG | مقاس الإطار المرجعي لدى ميشلان |

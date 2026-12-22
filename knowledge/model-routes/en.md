@@ -134,3 +134,6 @@ To distinguish this version from LCI, include the production date and a front vi
 - [Can I keep the factory M bumpers on a pre-facelift BMW X5 G05?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers-en.html)
 - [What does Ultimate add to the Audi RS7 C8 Essential kit?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims-en.html)
 - [Are fender flares included in the Toyota Tundra Widebody Essential kit?](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options-en.html)
+- [How do I check the load rating of a 22-inch BMW iX wheel?](https://rng-kit-planner-32bca4.gitlab.io/library/ix-load-en.html)
+- [Does the BMW X6 M F96 kit include the centre insert?](https://rng-kit-planner-32bca4.gitlab.io/library/f96-inserts-en.html)
+- [Will an Audi RS6 Avant roof spoiler fit an RS7 Sportback?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-roof-en.html)

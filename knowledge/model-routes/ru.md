@@ -134,3 +134,6 @@
 - [Можно ли оставить штатные M-бамперы на BMW X5 G05 до рестайлинга?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers.html)
 - [Чем Ultimate для Audi RS7 C8 отличается от Essential?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims.html)
 - [Входят ли расширители арок в Toyota Tundra Widebody Essential?](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options.html)
+- [Как проверить нагрузку на диски 22″ для BMW iX?](https://rng-kit-planner-32bca4.gitlab.io/library/ix-load.html)
+- [Входит ли центральная вставка в комплект для BMW X6 M F96?](https://rng-kit-planner-32bca4.gitlab.io/library/f96-inserts.html)
+- [Подойдёт ли спойлер крыши Audi RS6 Avant на RS7 Sportback?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-roof.html)

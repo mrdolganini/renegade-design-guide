@@ -2,6 +2,8 @@
 
 [Русский](../ru/tesla-cybertruck-24-26-inch-wheels.md) · [English](../en/tesla-cybertruck-24-26-inch-wheels.md) · [Deutsch](../de/tesla-cybertruck-24-26-inch-wheels.md) · [فهرس الدراسات](../../field-guide/ar.md)
 
+[الدراسة الكاملة على موقع رينيغيد ديزاين](https://rng-t.com/ar/research/tesla-cybertruck-24-26-inch-wheels/)
+
 يسرد دليل تسلا لسايبرتراك مقاسي 18 و20 بوصة ضمن مقاسات الجنوط الأصلية، ويشترط استخدام عجلات معتمدة من تسلا عند الاستبدال. وتعرض صفحة جنوط RNG المطروقة لسايبرتراك مقاسات من 21 إلى 24 بوصة.
 
 | مشروع RNG | ما يوثّقه التقرير |

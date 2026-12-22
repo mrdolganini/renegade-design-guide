@@ -2,6 +2,8 @@
 
 [RU](../ru/bmw-x5-g05-rear-diffuser.md) · [EN](../en/bmw-x5-g05-rear-diffuser.md) · [Alle Auswahlhilfen](README.md) · [العربية](../ar/bmw-x5-g05-rear-diffuser.md)
 
+[Vollständige Studie bei Renegade Design](https://rng-t.com/de/research/bmw-x5-g05-heckdiffusor/)
+
 RNG führt drei getrennte Produktseiten. Zwei betreffen den BMW X5 G05 in Schwarz glänzend beziehungsweise Carbon. Für den BMW X5 LCI gibt es eine eigene Produktseite. Bei der Anfrage den passenden Produktlink unten angeben.
 
 In der RealOEM-Zeichnung für den X5 G05 M50iX gehört 51128099114 zum serienmäßigen Unterteil des Heckstoßfängers (Position 03). 51128069247 bezeichnet die linke Halterung des Heckstoßfängers (Position 11). Für die Bestellung des RNG-Diffusors die entsprechende Produktseite verwenden.

@@ -2,6 +2,8 @@
 
 [Русский](../ru/zeekr-8x-diffuser-stop-light.md) · [English](../en/zeekr-8x-diffuser-stop-light.md) · [Deutsch](../de/zeekr-8x-diffuser-stop-light.md) · [فهرس الدراسات](../../field-guide/ar.md)
 
+[الدراسة الكاملة على موقع رينيغيد ديزاين](https://rng-t.com/ar/research/zeekr-8x-brake-light-diffuser/)
+
 تعرض RNG موزّع الهواء الخلفي الكربوني RNG-ZK8X-DIF-STOP لنسخ زيكر 8X Max وUltra وUltra+. يحل ضوء الفرامل المدمج بتقنية LED محل ضوء الفرامل السفلي الأصلي ويعمل بالتزامن مع أضواء الفرامل الرئيسية.
 
 لنسخة Shadow Edition برنامج طلب مسبق مستقل. تدرج RNG موزّع الهواء الخلفي ضمن حزمة Essential وتتيح طلب مكوّناتها بشكل منفصل. في الصفحة الإنجليزية للبرنامج، يفتح رابط الموزّع في قائمة القطع المنفردة صفحة RNG-ZK8X-DIF-STOP المخصّص لنسخ Max وUltra وUltra+. لطلب قطعة Shadow، اطلب عرض سعر من صفحة البرنامج واذكر صراحةً موزّع الهواء الخلفي ضمن حزمة Shadow Essential.

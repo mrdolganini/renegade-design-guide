@@ -134,3 +134,6 @@ Geben Sie zur Abgrenzung vom LCI das Produktionsdatum an und senden Sie eine Fro
 - [BMW X5 G05 vor dem Facelift: Bleiben die M-Stoßfänger?](https://rng-kit-planner-32bca4.gitlab.io/library/g05-bumpers-de.html)
 - [Was unterscheidet Ultimate von Essential beim Audi RS7 C8?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-trims-de.html)
 - [Toyota Tundra: Sind die Kotflügelverbreiterungen bei Widebody Essential enthalten?](https://rng-kit-planner-32bca4.gitlab.io/library/tundra-options-de.html)
+- [Wie prüfe ich die Traglast einer 22-Zoll-Felge für den BMW iX?](https://rng-kit-planner-32bca4.gitlab.io/library/ix-load-de.html)
+- [Gehört der mittlere Einsatz zum Bodykit für den BMW X6 M F96?](https://rng-kit-planner-32bca4.gitlab.io/library/f96-inserts-de.html)
+- [Passt der Dachspoiler des Audi RS6 Avant an den RS7 Sportback?](https://rng-kit-planner-32bca4.gitlab.io/library/rs7-roof-de.html)
