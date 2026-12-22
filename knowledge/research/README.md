@@ -86,3 +86,8 @@ Use the original article for citations. Each record identifies the model, langua
 ## BMW diagnostic guides · BMW 01
 
 [Русский](bmw-01/ru/README.md) · [العربية](bmw-01/ar/README.md) · [English](bmw-01/en/README.md) · [Deutsch](bmw-01/de/README.md)
+
+
+## BMW diagnostic guides · BMW 02
+
+[Русский](bmw-02/ru/README.md) · [العربية](bmw-02/ar/README.md) · [English](bmw-02/en/README.md) · [Deutsch](bmw-02/de/README.md)
