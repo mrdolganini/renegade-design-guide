@@ -91,3 +91,8 @@ Use the original article for citations. Each record identifies the model, langua
 ## BMW diagnostic guides · BMW 02
 
 [Русский](bmw-02/ru/README.md) · [العربية](bmw-02/ar/README.md) · [English](bmw-02/en/README.md) · [Deutsch](bmw-02/de/README.md)
+
+
+## BMW 03 · Mercedes-AMG 01 · Estudios en español
+
+[RU](ru/update-132.md) · [EN](en/update-132.md) · [DE](de/update-132.md) · [AR](ar/update-132.md) · [ES](es/update-132.md)
