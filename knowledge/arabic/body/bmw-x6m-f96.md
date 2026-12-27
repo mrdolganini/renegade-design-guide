@@ -20,6 +20,6 @@ Ultimate · عدد البنود 17 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/9217/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x6m-f96/)
 
 - [طقم تعديل الهيكل · BMW X6 M Competition F96 LCI · 2024+](../body/bmw-x6m-lci.md)

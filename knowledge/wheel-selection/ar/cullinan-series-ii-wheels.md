@@ -19,8 +19,8 @@
 
 ## المنتجات والملاءمة
 
-- [جنوط RNG المطروقة لسيارة رولز رويس كولينان (بالعربية)](https://rng-t.com/ar/product/21280/)
-- [توسعات أقواس العجلات الكربونية لكولينان Series II (بالعربية)](https://rng-t.com/ar/product/47508/)
+- [جنوط RNG المطروقة لسيارة رولز رويس كولينان (بالعربية)](https://rng-t.com/ar/wheels/forged-wheels-for-rolls-royce-cullinan/)
+- [توسعات أقواس العجلات الكربونية لكولينان Series II (بالعربية)](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/)
 
 ## المصادر والأبحاث ذات الصلة
 

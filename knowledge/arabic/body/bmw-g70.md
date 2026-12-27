@@ -20,7 +20,7 @@ Ultimate · عدد البنود 13 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/6978/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-7-g70/)
 
 - [مشروع بولندا · BMW M760e · B28](../projects/project-171b8c7ac6.md)
 

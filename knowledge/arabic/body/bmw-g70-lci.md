@@ -18,6 +18,6 @@ Essential · عدد البنود 3 · شفة الصدام الأمامي، نا�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/51158/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-7-g70-lci-grille-parts/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-7-series-g70-lci-body-kit/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-7-g70-lci-grille-parts/)
 
 - [طقم تعديل الهيكل · BMW 7 Series G70 / i7 · 2022+](../body/bmw-g70.md)

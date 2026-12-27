@@ -12,7 +12,7 @@
 
 يجمع التصميم بين الصدام والسبليتر السفلي لتحديد خط واحد لمقدمة السيارة. حدّد فئة التجهيز ومواضع الحساسات والكاميرات. اطلب قائمة بالقطع التي ستُنقل من الصدام الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3084/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/bumpers/front-bumper-with-splitter-for-dodge-durango/)
 
 <a name="p-rd-bdec9aa5c31f"></a>
 
@@ -24,7 +24,7 @@
 
 يحدّد الصدام الخلفي شكل المساحة أسفل الباب الخلفي وحول مخارج العادم. حدّد فئة التجهيز ومواضع الحساسات والكاميرات. اطلب قائمة بالقطع التي ستُنقل من الصدام الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3780/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/bumpers/rear-bumper-for-toyota-land-cruiser-300/)
 
 <a name="p-rd-ed29a422cf3b"></a>
 
@@ -36,7 +36,7 @@
 
 يغيّر الصدام الأمامي شكل مقدمة السيارة حول الشبك وفتحات الهواء. حدّد فئة التجهيز ومواضع الحساسات والكاميرات. اطلب قائمة بالقطع التي ستُنقل من الصدام الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3931/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/bumpers/front-bumper-for-toyota-land-cruiser-300/)
 
 <a name="p-rd-2b7b7f88c3ac"></a>
 
@@ -48,7 +48,7 @@
 
 يغيّر الصدام الأمامي شكل مقدمة السيارة حول الشبك وفتحات الهواء. حدّد فئة التجهيز ومواضع الحساسات والكاميرات. اطلب قائمة بالقطع التي ستُنقل من الصدام الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3870/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/bumpers/front-bumper-for-toyota-tundra/)
 
 <a name="p-rd-bc3ebb40746b"></a>
 
@@ -60,4 +60,4 @@
 
 يحدّد الصدام الخلفي شكل المساحة أسفل الباب الخلفي وحول مخارج العادم. حدّد فئة التجهيز ومواضع الحساسات والكاميرات. اطلب قائمة بالقطع التي ستُنقل من الصدام الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3902/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/bumpers/rear-bumper-for-toyota-tundra/)

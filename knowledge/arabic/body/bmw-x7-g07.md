@@ -20,6 +20,6 @@ Ultimate · عدد البنود 15 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/8085/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x7/)
 
 - [طقم تعديل الهيكل · BMW X7 G07 LCI · 2023+](../body/bmw-x7-lci.md)

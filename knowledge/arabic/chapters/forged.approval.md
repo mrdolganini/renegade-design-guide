@@ -24,7 +24,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/approval.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/) · [مرجع 2 · EN](https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/) · [مرجع 3 · EN](https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/) · [مرجع 4 · AR](https://rng-t.com/ar/product/53636/) · [مرجع 5 · AR](https://rng-t.com/ar/product/23748/) · [مرجع 6 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-toyota-land-cruiser-300/) · [مرجع 7 · AR](https://rng-t.com/ar/product/53645/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/approval.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/carbon-bmw-760i-from-dallas-tx/) · [مرجع 2 · EN](https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/) · [مرجع 3 · EN](https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70/) · [مرجع 5 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/) · [مرجع 6 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-toyota-land-cruiser-300/) · [مرجع 7 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/)
 
 - [مشروع برنو · Toyota Land Cruiser 300 · B10](../projects/project-b63672fb75.md)
 

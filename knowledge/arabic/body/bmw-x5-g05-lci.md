@@ -18,7 +18,7 @@ Ultimate · عدد البنود 11 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/7693/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x5-g05-facelift/)
 
 - [مشروع تورون · BMW X5 LCI · B51](../projects/project-8e60b27beb.md)
 

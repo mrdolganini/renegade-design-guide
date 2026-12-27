@@ -4,7 +4,7 @@
 
 <a name="p-rd-6ab6d4018655"></a>
 
-## Carbon diffuser for BMW 7 G70
+## Carbon fibre diffuser for BMW 7 G70
 
 ![BMW 7 G70](../images/a16cb2137d3056b79335d89ee560fdd242f9dd5661e73cd97d0ae34e99d736ba.jpg)
 
@@ -28,7 +28,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-ece9dd06e956"></a>
 
-## Carbon rear bumper diffuser for Ferrari Purosangue
+## Carbon fibre rear bumper diffuser for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/ba8812815741577a1d4127a48947271500a7cd22c58dce135f6ad5be1a98912d.jpg)
 
@@ -40,7 +40,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-d32720f6daa0"></a>
 
-## Carbon Rear Bumper Diffuser with Stoplights for Rolls-Royce Cullinan Series II
+## Carbon fibre rear diffuser with brake lights for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/4ac74790eb6e2ecc5ca11fa7c907b3ca6699f6a0f44bb82e9bee0f8ce01eb4c3.png)
 
@@ -52,7 +52,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-9d91a073d583"></a>
 
-## Carbon diffuser for Rolls-Royce Ghost
+## Carbon fibre rear diffuser for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 
@@ -66,7 +66,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-d0bcf2b77641"></a>
 
-## Carbon rear bumper diffuser for Rolls-Royce Spectre
+## Carbon fibre rear bumper diffuser for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/124f2c708a68430759ead52db20327de44943782e550f6ffc98b4e5bd125634c.jpg)
 
@@ -78,7 +78,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-aff1afc6eea7"></a>
 
-## Carbon rear bumper diffuser for Audi RS6 C8
+## Carbon fibre rear bumper diffuser for Audi RS6 C8
 
 ![Audi RS6 C8](../images/35f1f76b5aa3ceaf8bdec7e0ae8b62c7810e13283a64bebdd39b37e257df198e.jpg)
 
@@ -104,7 +104,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-ef5e60f03bd4"></a>
 
-## Carbon diffuser for Audi RS7
+## Carbon fibre diffuser for Audi RS7
 
 ![Audi RS7 4K](../images/a065b85964252ebf915550b50a194ac62117325be506a3ab068345dd1e62084e.jpg)
 
@@ -132,7 +132,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-a598f494350e"></a>
 
-## Carbon diffuser for BMW 5 G60
+## Carbon fibre diffuser for BMW 5 G60
 
 ![BMW 5 G60](../images/c29ecb73d3a2d494b0df1da7af9b17c62eaf6bdbed523c6497f7660fbebd701a.jpg)
 
@@ -160,7 +160,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-7f3ab0ecaf8f"></a>
 
-## Carbon diffuser for BMW M5 G90
+## Carbon fibre diffuser for BMW M5 G90
 
 ![BMW M5 G90](../images/c570dd85ff394d0f56955e88d430e62e2c861537dd18233ee3d5dbc05effb2e6.jpg)
 
@@ -188,7 +188,7 @@ Gloss black. Confirm the substrate. Carbon and LCI have separate listings. Check
 
 <a name="p-rd-6752651edce0"></a>
 
-## Carbon diffuser for BMW X5 G05
+## Carbon fibre diffuser for BMW X5 G05
 
 ![BMW X5 G05](../images/a96c0ef122c672ca62aba36866280097ea5cd9349792302d200c59659d5da31d.jpg)
 
@@ -216,7 +216,7 @@ LCI version. Check the facelift bumper profile. Compare the lower bumper profile
 
 <a name="p-rd-61d5d721607f"></a>
 
-## Carbon rear bumper diffuser for BMW X5M Competition LCI
+## Carbon fibre rear bumper diffuser for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/64dc9c7d53255d5e14b732898562a6effccd8bb37b2521258fa35cb3f922dadb.jpg)
 
@@ -228,7 +228,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-1bc3f9ae770b"></a>
 
-## Carbon diffuser for BMW X5M F95
+## Carbon fibre diffuser for BMW X5M F95
 
 ![BMW X5M F95](../images/950cbfa8570df68c767a5df876aba7d1b75dc2de29ee25897dac9a236ff3ed6d.jpg)
 
@@ -252,7 +252,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-0176826d32a0"></a>
 
-## Carbon diffuser for BMW X6 G06
+## Carbon fibre diffuser for BMW X6 G06
 
 ![BMW X6 G06](../images/aa0bab049cb23045eba278f57867ac6ceddfe608f70f6fced0f8b5b2377bbf1d.jpg)
 
@@ -288,7 +288,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-1a0b10b9541b"></a>
 
-## Carbon diffuser for BMW X6M F96
+## Carbon fibre diffuser for BMW X6M F96
 
 ![BMW X6M F96](../images/98e1640cca381299440e6b0815b08ddce369e5914c6f89a616d51bc9b511da38.jpg)
 
@@ -312,7 +312,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-40cc58552a4b"></a>
 
-## Carbon diffuser for BMW X7
+## Carbon fibre diffuser for BMW X7
 
 ![BMW X7 G07](../images/767f7343adf077ee36196fd185dcbdd24e5fdc16dbbbc6c9ba6f3b1f5cd3d94f.jpg)
 
@@ -324,7 +324,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-219ff5e6dcc5"></a>
 
-## Carbon diffuser V1 for BMW X7 LCI
+## Carbon fibre diffuser V1 for BMW X7 LCI
 
 ![BMW X7 G07 LCI · V1](../images/a60e8e23109c11cd688626b2090f9d14626fedb95a23acb471e13d25ef426bbe.jpg)
 
@@ -366,7 +366,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-c2f1cac6f661"></a>
 
-## Carbon diffuser V2 for BMW X7 LCI
+## Carbon fibre diffuser V2 for BMW X7 LCI
 
 ![BMW X7 G07 LCI · V2](../images/27913c0e55f742df93f7c595b3a4ef4c8d57bca86a9035c4e5542628f58fe162.jpg)
 
@@ -392,7 +392,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-b07bff12b5b8"></a>
 
-## Carbon rear diffuser for BMW XM
+## Carbon fibre rear diffuser for BMW XM
 
 ![BMW XM](../images/79a44b115669a43a0513ef7cd9705e956180c0e3e139836a8521da44299ed7f2.jpg)
 
@@ -456,7 +456,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-47066d17b8b2"></a>
 
-## Carbon rear bumper diffuser for Mercedes-Benz S63 W223
+## Carbon fibre rear bumper diffuser for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/29503aa84a200f3cbf94a6355d8dd2fd6b66fbd9967472413dabd0e6ff57c787.jpg)
 
@@ -468,7 +468,7 @@ Compare the lower bumper profile and outlet cut-outs. Confirm whether tips and a
 
 <a name="p-rd-7294c3d431c2"></a>
 
-## Carbon diffuser for Mercedes-Benz G-Class W463
+## Carbon fibre diffuser for Mercedes-Benz G-Class W463
 
 ![Mercedes-Benz G-Class W463](../images/2b642e72359f6bfbc8c67fa88f1a9f857872c5a54d9e61acaabc8f3ed50cea7c.jpg)
 
@@ -492,7 +492,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-cb6d29b8518a"></a>
 
-## Carbon diffuser for Mercedes-Benz GLE Coupe C167
+## Carbon fibre diffuser for Mercedes-benz GLE Coupe c167
 
 ![Mercedes-Benz GLE Coupé C167](../images/a651a8ace14f7564f14db9980fbc2450b6446c19bf292a5c43e13d0ce36bd49e.jpg)
 
@@ -516,7 +516,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-ce77947274fc"></a>
 
-## Carbon diffuser for Mercedes-Benz GLE V167
+## Carbon fibre diffuser for Mercedes-benz GLE V167
 
 ![Mercedes-Benz GLE SUV 167](../images/62778398efc3350af23320777a4f86f8267323574627998ac57f5cbb65fe5b35.jpg)
 
@@ -528,7 +528,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-5627f06921b7"></a>
 
-## Carbon diffuser for Mercedes-Benz GLS X167
+## Carbon fibre diffuser for Mercedes-benz GLS X167
 
 ![Mercedes-Benz GLS X167](../images/cf5ba0571872cca6f27cccf50517e4b46816e81f95894fec9d7559c62ed7334a.jpg)
 
@@ -564,7 +564,7 @@ Keep S63 and facelift variants separate until the exact trim is confirmed. Compa
 
 <a name="p-rd-1d9b43fadb46"></a>
 
-## Carbon diffuser for Porsche Taycan
+## Carbon fibre diffuser for Porsche Taycan
 
 ![Porsche Taycan](../images/082923004b913f982b49e044f2e1cbb9eb142940c496d515adbae507bc95fd55.jpg)
 
@@ -590,7 +590,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-d9dcf3e93731"></a>
 
-## Carbon rear bumper diffuser for Tesla Cybertruck
+## Carbon fibre rear bumper diffuser for Tesla Cybertruck
 
 ![Tesla Cybertruck](../images/257bff00dd0da65c8681268e270ea6b01138979285c8a7ad04095aa013ef1e6c.jpg)
 
@@ -604,7 +604,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-399f7e494011"></a>
 
-## Carbon rear bumper diffuser for Zeekr 8X
+## Carbon fibre rear bumper diffuser for Zeekr 8X
 
 ![Zeekr 8X Max / Ultra / Ultra+](../images/c45e4e205c29ba60254bcdf59bbc7595b5b49c9fbde627796b49921df031d928.jpg)
 
@@ -618,7 +618,7 @@ RNG-ZK8X-DIF-STOP with LED is listed for Max, Ultra and Ultra+. For Shadow, requ
 
 <a name="p-rd-03bae560ea22"></a>
 
-## Carbon Diffuser for Zeekr 9X
+## Carbon fibre Diffuser for Zeekr 9X
 
 ![Zeekr 9X](../images/698b2441231b6e8c935a96501aa1c4331b68c0aa49426bb99a25b5f6425b5b96.jpg)
 

@@ -20,7 +20,7 @@ Ultimate · عدد البنود 13 · إضافة إلى Signature — زخرفة
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/7336/) · [مرجع 1 · EN](https://rng-t.com/research/ferrari-purosangue-hood-vs-inserts/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/) · [مرجع 1 · EN](https://rng-t.com/research/ferrari-purosangue-hood-vs-inserts/)
 
 - [مشروع ميامي · Ferrari Purosangue · B24](../projects/project-a1af633302.md)
 

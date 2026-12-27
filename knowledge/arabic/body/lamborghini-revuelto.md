@@ -18,6 +18,6 @@ Essential · عدد البنود 4 · مقسّم هواء أمامي، جنيح�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/46654/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/lamborghini/lamborghini-revuelto-body-kit/)
 
 - [طقم تعديل الهيكل · Lamborghini Temerario · 2025+](../body/lamborghini-temerario.md)

@@ -18,7 +18,7 @@ Essential · عدد البنود 3 · مقسّم هواء أمامي بمصاب�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/51591/) · [مرجع 1 · EN](https://rng-t.com/research/zeekr-8x-vs-shadow-edition-body-kit/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/zeekr/zeekr-8x-shadow-edition-body-kit/) · [مرجع 1 · EN](https://rng-t.com/research/zeekr-8x-vs-shadow-edition-body-kit/)
 
 - [طقم تعديل الهيكل · Zeekr 8X Max / Ultra / Ultra+ · 2025+](../body/zeekr-8x.md)
 

@@ -16,7 +16,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-89bd038e0d1e"></a>
 
-## Carbon rear spoiler for BMW 7 G70
+## Carbon fibre rear spoiler for BMW 7 G70
 
 ![BMW 7 G70](../images/02c641bf1308c4be80087101d24e4403dad3f58039fd0b7604936fecaba1c17f.jpg)
 
@@ -28,7 +28,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-b3194dd99cfd"></a>
 
-## Carbon roof spoiler for BMW 7 G70
+## Carbon fibre roof spoiler for BMW 7 G70
 
 ![BMW 7 G70](../images/1e31e26057e76ef88351f16a78df34940538b603aa474b9a8dae53db2cf0bad9.jpg)
 
@@ -52,7 +52,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-83032c1e701a"></a>
 
-## Carbon rear spoiler for Ferrari Purosangue
+## Carbon fibre rear spoiler for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/e8ae2f27e22b91d53c161088a10b27723f3d8d2d793aca83f380362a68217039.jpg)
 
@@ -64,7 +64,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-fcd014b380dc"></a>
 
-## Carbon roof spoiler for Ferrari Purosangue
+## Carbon fibre roof spoiler for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/df1cbb2851ea0e0bb8a57f8111accceef3cdc12f94d6b962e44c58f8c76e4a52.jpg)
 
@@ -76,7 +76,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-d2afcc414c45"></a>
 
-## Carbon Rear spoiler for Rolls-Royce Cullinan Series II
+## Carbon fibre lower tailgate spoiler for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/c5b3c60607bdd40dc3849102ecc71b4c832a266c584076bc0b8ca8cd4c3eafec.jpg)
 
@@ -88,7 +88,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-df74a49d3265"></a>
 
-## Carbon Roof spoiler for Rolls-Royce Cullinan Series II
+## Carbon fibre roof spoiler for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/df1526c6ce6ca25c557ac82e2e1c567ed2053452711ff282ac47d905b1c12b7b.jpg)
 
@@ -100,7 +100,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-04b982562021"></a>
 
-## Carbon roof spoiler for Rolls-Royce Ghost
+## Carbon fibre roof spoiler for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 
@@ -114,7 +114,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-1ed6393f8bf5"></a>
 
-## Carbon rear spoiler for Rolls-Royce Ghost
+## Carbon fibre boot lid spoiler for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4e778fda4980a7253c3100d143b4584af0145eeecd7c0098d98f8b57757e7c33.jpg)
 
@@ -126,7 +126,7 @@ The FAQ starts at 2024. Verify Series II before referring to that kit. Mark the 
 
 <a name="p-rd-911e2d3621dc"></a>
 
-## Carbon rear spoiler for Rolls-Royce Spectre
+## Carbon fibre rear spoiler for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/727b004f06d82d023c900638b661946215337517c39b35627e770bd1ac7b8b45.jpg)
 
@@ -140,7 +140,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-a140424387cb"></a>
 
-## Carbon roof spoiler for Rolls-Royce Spectre
+## Carbon fibre roof spoiler for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/727b004f06d82d023c900638b661946215337517c39b35627e770bd1ac7b8b45.jpg)
 
@@ -154,7 +154,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-16f85f90c610"></a>
 
-## Carbon roof spoiler for Zeekr 8X
+## Carbon fibre roof spoiler for Zeekr 8X
 
 ![Zeekr 8X Max / Ultra / Ultra+](../images/316d6e142e7fa7a89978f6e87c25b35ec001a7a91bb784a1d4464807d2b740ee.jpg)
 
@@ -166,7 +166,7 @@ The listing directs Shadow Edition owners to a different part. Check the upper e
 
 <a name="p-rd-b6673e939280"></a>
 
-## Carbon mid spoiler for Zeekr 8X
+## Carbon fibre mid spoiler for Zeekr 8X
 
 ![Zeekr 8X Max / Ultra / Ultra+](../images/0131bf25b4e584e07af40381bdf01d5f50c1039045b7f2341c3886b7857bcd60.jpg)
 
@@ -178,7 +178,7 @@ The listing directs Shadow Edition owners to a different part. Mark the intended
 
 <a name="p-rd-369e62f781e1"></a>
 
-## Carbon roof spoiler for Audi RS6
+## Carbon fibre roof spoiler for Audi RS6
 
 ![Audi RS6 C8](../images/f602ab680fee8e3301298fd832dd8990a91a7b66682620f73f2200665f723aac.jpg)
 
@@ -206,7 +206,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-c711fe2b9e5d"></a>
 
-## Carbon rear mid spoiler for Audi RS6
+## Carbon fibre rear mid spoiler for Audi RS6
 
 ![Audi RS6 C8](../images/be2b8575ab7aa42105e9f17e5696f9987bf95b2bc06a05958624319c3cf1c08a.jpg)
 
@@ -248,7 +248,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-f6f1388abfa7"></a>
 
-## Carbon spoiler for BMW 5 G60
+## Carbon fibre spoiler for BMW 5 G60
 
 ![BMW 5 G60](../images/cae571f89d1bb08ba7874859b73fd7f82ef74d64a0708b3ef9d0168b0d493c9e.jpg)
 
@@ -262,7 +262,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-54f92199cf4f"></a>
 
-## Carbon spoiler for BMW M5 G90
+## Carbon fibre spoiler for BMW M5 G90
 
 ![BMW M5 G90](../images/43a3be7b8428881f39f434c2eada0cbf03dd87f08577dd7e24087a208fc7f570.jpg)
 
@@ -302,7 +302,7 @@ The title also names F95. The year range is for G05 only. Verify the M version i
 
 <a name="p-rd-63329c633d79"></a>
 
-## Carbon rear spoiler for BMW X5 G05 / F95
+## Carbon fibre rear spoiler for BMW X5 G05 / F95
 
 ![BMW X5 G05](../images/fff1db41bb520e981bf1200169f43a9172e7b443542e0962b2ea5984fdb9c75b.jpg)
 
@@ -326,7 +326,7 @@ The title also names F95. The year range is for G05 only. Verify the M version i
 
 <a name="p-rd-f1fb5eda1835"></a>
 
-## Carbon roof spoiler for BMW X5 G05
+## Carbon fibre roof spoiler for BMW X5 G05
 
 ![BMW X5 G05](../images/309b354a5178761df9542666b6ba3e35fa797479ab8bbe9cd9e2783d11152b8c.jpg)
 
@@ -352,7 +352,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-77aaf85abf00"></a>
 
-## Carbon rear mid spoiler for BMW X5 LCI
+## Carbon fibre rear mid spoiler for BMW X5 LCI
 
 ![BMW X5 G05 LCI](../images/bcf4a164b1e5df08969573eb3094274290230638d6758365cc535622e11ec06b.jpg)
 
@@ -378,7 +378,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-4ba2a9be5030"></a>
 
-## Carbon spoiler for BMW X5M Competition LCI
+## Carbon fibre spoiler for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/130335b4848ed0d57d7a5271fec177c30b335c71fc507029359ee7df92616274.jpg)
 
@@ -390,7 +390,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-cd377a1a31ff"></a>
 
-## Carbon roof spoiler for BMW X5M Competition LCI
+## Carbon fibre roof spoiler for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/b32b7f70daf32718c065d5b0760fb1c9ee121b2d426857a3e71c8f2552aa73cf.jpg)
 
@@ -402,7 +402,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-1e40470d20a0"></a>
 
-## Carbon roof spoiler for BMW X6 G06
+## Carbon fibre roof spoiler for BMW X6 G06
 
 ![BMW X6 G06](../images/2b985b863c6fd50407fcfaaafe417ec47d3e02e347f64059743292d92ba5fa4b.jpg)
 
@@ -414,7 +414,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-703fa6aac8dc"></a>
 
-## Carbon rear spoiler for BMW X6 G06
+## Carbon fibre rear spoiler for BMW X6 G06
 
 ![BMW X6 G06](../images/56c5576a6d650f866c57deb3eb6b827f75439aa70f9b0514c41bdfee4b5ee9f9.jpg)
 
@@ -426,7 +426,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-0bb20b70f736"></a>
 
-## Carbon rear spoiler for BMW X6M F96
+## Carbon fibre rear spoiler for BMW X6M F96
 
 ![BMW X6M F96](../images/96d3b89d4a3e77610433d804a8ba1a307853f994bee800b882fdd3c1cf2bda0b.jpg)
 
@@ -438,7 +438,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-2a5f40777490"></a>
 
-## Carbon roof spoiler for BMW X6M F96
+## Carbon fibre roof spoiler for BMW X6M F96
 
 ![BMW X6M F96](../images/d251bdd0a4e93e4e14b4774b42b473beae5303685e452bbd6942228e6e46d032.jpg)
 
@@ -474,7 +474,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-944ac5c80c9c"></a>
 
-## Carbon rear spoiler for BMW X7
+## Carbon fibre rear spoiler for BMW X7
 
 ![BMW X7 G07](../images/d2c9a034b76fe62744dbc1f0844d08de3c19ea058b6e659ca26dcc6f3c7aa181.jpg)
 
@@ -486,7 +486,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-a11786eeb115"></a>
 
-## Carbon roof spoiler for BMW X7
+## Carbon fibre roof spoiler for BMW X7
 
 ![BMW X7 G07](../images/ce6e063910b9332b4fc67b12aa6e0572eeca548e44db481900778c32f40ff006.jpg)
 
@@ -498,7 +498,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-26d37461360a"></a>
 
-## Carbon rear mid spoiler for BMW X7 LCI
+## Carbon fibre rear mid spoiler for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/1099a6c51d3791d21cb7fcad5feb08207e7c7c7c733ca6e2148ad9f527e14243.jpg)
 
@@ -526,7 +526,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-d6f162130b4b"></a>
 
-## Carbon roof spoiler for BMW X7 LCI
+## Carbon fibre roof spoiler for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/43087f52079525d77a842c461fa06624c1ee44e3ba0d650137b14f0df1a9e047.jpg)
 
@@ -580,7 +580,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-ec3e706c6f79"></a>
 
-## Carbon roof spoiler for BMW XM
+## Carbon fibre roof spoiler for BMW XM
 
 ![BMW XM](../images/d05a869b3f17af6e1a01485f0ac268c45f44bd5bed6f080f21338e966457108c.jpg)
 
@@ -594,7 +594,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-fbaf0d1f2b20"></a>
 
-## Carbon rear mid spoiler for BMW XM
+## Carbon fibre rear mid spoiler for BMW XM
 
 ![BMW XM](../images/7fe8c0af5e9e3b0c8ad01ede5c8f4ff50eb5fb39f1947eaf166b9791f79c5c9d.jpg)
 
@@ -678,7 +678,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-250eefffe3ea"></a>
 
-## Carbon roof spoiler for Mercedes-Benz S63 W223
+## Carbon fibre roof spoiler for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/5a06410dd36d791100954fac722b3959165b25ebd378efaa31c02512ea220bea.jpg)
 
@@ -690,7 +690,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-558caaa8d2ab"></a>
 
-## Carbon rear mid spoiler for Mercedes-Benz S63 W223
+## Carbon fibre rear mid spoiler for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/25237d198e03bbf972bab8a29b76fd3f25169a86dcf1307b2b23f6a064e0b607.jpg)
 
@@ -702,7 +702,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-c8c3b82a4718"></a>
 
-## Carbon spoiler for Mercedes-Benz G-Class W463
+## Carbon fibre spoiler for Mercedes-Benz G-Class W463
 
 ![Mercedes-Benz G-Class W463](../images/82b23e1b8219fe907f8a1404e4f1b6ac8b3a26fa3510bca4eb42f5cd6b7656dd.jpg)
 
@@ -738,7 +738,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-468ffb6ef8fc"></a>
 
-## Carbon rear spoiler for Mercedes-Benz GLE Coupe C167
+## Carbon fibre rear spoiler for Mercedes-Benz GLE Coupe C167
 
 ![Mercedes-Benz GLE Coupé C167](../images/e05ac2f583d8851e59900c5e39fbd3e80022934005d52bd41717b8dadec3da31.jpg)
 
@@ -750,7 +750,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-0976beb2dcce"></a>
 
-## Carbon rear spoiler for Mercedes-Benz GLE V167
+## Carbon fibre rear spoiler for Mercedes-Benz GLE V167
 
 ![Mercedes-Benz GLE SUV 167](../images/5737a9640cd47cbe256579b5fc76e37b682dbad70d0aeb0007ab6d958ff9c4bc.jpg)
 
@@ -786,7 +786,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-720c000dae69"></a>
 
-## Carbon roof spoiler for Mercedes-Benz GLE V167
+## Carbon fibre roof spoiler for Mercedes-Benz GLE V167
 
 ![Mercedes-Benz GLE V167](../images/4dbd2a83dc3983b8d05e81f36475da06c89ff146ee1a8177bfa9cb2422df0c0a.jpg)
 
@@ -798,7 +798,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-2ddef86db2f2"></a>
 
-## Carbon roof spoiler for Mercedes-Benz GLS X167
+## Carbon fibre roof spoiler for Mercedes-Benz GLS X167
 
 ![Mercedes-Benz GLS X167](../images/55a5dcd5a160530c51c113c91ef3f3701b9807bd5a317a8c2ff9b3c798b7c8b2.jpg)
 
@@ -810,7 +810,7 @@ Check the upper edge of the rear glass and the factory spoiler profile. Verify c
 
 <a name="p-rd-4ce04312f936"></a>
 
-## Carbon rear spoiler for Mercedes-Benz GLS X167
+## Carbon fibre rear spoiler for Mercedes-Benz GLS X167
 
 ![Mercedes-Benz GLS X167](../images/ef3335cf33643716b6c85dd51dfebefe2a52d648c5bde19e0bab590f06a39351.jpg)
 
@@ -858,7 +858,7 @@ Keep S63 and facelift variants separate until the exact trim is confirmed. Mark 
 
 <a name="p-rd-6d07779856f8"></a>
 
-## Carbon spoiler for Porsche Taycan
+## Carbon fibre spoiler for Porsche Taycan
 
 ![Porsche Taycan](../images/15e094e1254bd98ccfc4f0d70b94b522d182c46ff492a4c2aa6b427fb3a2dfa3.jpg)
 
@@ -870,7 +870,7 @@ Mark the intended position on a rear view. Check the lid contour, opening travel
 
 <a name="p-rd-499c0a2d3fa2"></a>
 
-## Carbon spoiler for Tesla Cybertruck
+## Carbon fibre spoiler for Tesla Cybertruck
 
 ![Tesla Cybertruck](../images/e31bbc526b94a754ca5bdbbb4b1d8141d2e353d321e2d4613a22ee76d72b3a9a.jpg)
 

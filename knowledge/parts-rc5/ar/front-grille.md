@@ -12,7 +12,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16364/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-trim-for-bmw-7-g70/)
 
 <a name="p-rd-84221704ac61"></a>
 
@@ -24,7 +24,7 @@
 
 يقع الشبك السفلي أسفل الشبك الرئيسي ويحدد شكل الفتحة السفلية في الصدام. قارن فتحة الصدام السفلية ومواضع الحساسات ومجاري الهواء مع التجهيز الأصلي. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13095/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-rear-bumper-inserts-for-bmw-7-g70/)
 
 <a name="p-rd-1fb9d15c1bb0"></a>
 
@@ -38,7 +38,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43739/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-for-rolls-royce-ghost/)
 
 <a name="p-rd-215be7de0ae4"></a>
 
@@ -50,7 +50,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13248/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-trim-for-bmw-5-g60/)
 
 <a name="p-rd-c93bc2aa8cde"></a>
 
@@ -62,7 +62,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14570/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-trim-for-bmw-m5-g90-2/)
 
 <a name="p-rd-d1383dec7e39"></a>
 
@@ -74,7 +74,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16311/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-for-bmw-x5-g05-f95/)
 
 <a name="p-rd-402b00cde853"></a>
 
@@ -86,7 +86,7 @@
 
 يحدّد الشبك ملامح الواجهة الأمامية حول الشعار ويغيّر توزيع الخطوط في منتصفها. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14609/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-c4a452891abc"></a>
 
@@ -98,7 +98,7 @@
 
 يقع الشبك السفلي أسفل الشبك الرئيسي ويحدد شكل الفتحة السفلية في الصدام. قارن فتحة الصدام السفلية ومواضع الحساسات ومجاري الهواء مع التجهيز الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14590/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-lower-grille-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-4b9bc24e55f2"></a>
 
@@ -110,7 +110,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16329/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-trim-for-bmw-x6m-f96/)
 
 <a name="p-rd-05cfd16be5e0"></a>
 
@@ -122,7 +122,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16271/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-front-grille-for-bmw-x7-g07/)
 
 <a name="p-rd-92bcd07535c1"></a>
 
@@ -134,7 +134,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13043/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-for-bmw-x7-lci/)
 
 <a name="p-rd-2f226f6ddfa3"></a>
 
@@ -146,7 +146,7 @@
 
 يقع الشبك السفلي أسفل الشبك الرئيسي ويحدد شكل الفتحة السفلية في الصدام. قارن فتحة الصدام السفلية ومواضع الحساسات ومجاري الهواء مع التجهيز الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13111/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-lower-grille-for-bmw-xm/)
 
 <a name="p-rd-542c9842fd58"></a>
 
@@ -158,7 +158,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14721/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-grille-trim-for-bmw-xm/)
 
 <a name="p-rd-c0c539b0d022"></a>
 
@@ -170,7 +170,7 @@
 
 تبرز الشرائح نمط الخطوط المتكررة في الشبك وتمنحه تبايناً مع الإطار الخارجي. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13131/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-lamellas-for-bmw-xm/)
 
 <a name="p-rd-0998dda33259"></a>
 
@@ -182,7 +182,7 @@
 
 يشغل هذا الشبك فتحة الصدام الأمامي ويبرز حدودها وسط تفاصيل الواجهة. قارن فتحة الصدام السفلية ومواضع الحساسات ومجاري الهواء مع التجهيز الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14698/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/carbon-front-bumper-grille-for-mercedes-benz-s63-w223/)
 
 <a name="p-rd-99b0350b0400"></a>
 
@@ -194,7 +194,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14634/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-for-mercedes-benz-gle-coupe-2024/)
 
 <a name="p-rd-f05350f0a965"></a>
 
@@ -206,7 +206,7 @@
 
 يبرز تصميم GT الخطوط الرأسية للشبك الأمامي حول الشعار. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16219/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-gt-for-mercedes-benz-gle-coupe-w167/)
 
 <a name="p-rd-c3a751a66264"></a>
 
@@ -218,7 +218,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14657/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-for-mercedes-benz-gle-suv-2024/)
 
 <a name="p-rd-2447e960b14b"></a>
 
@@ -230,7 +230,7 @@
 
 يبرز تصميم GT الخطوط الرأسية للشبك الأمامي حول الشعار. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16153/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-gt-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-7127669eee27"></a>
 
@@ -242,7 +242,7 @@
 
 يغيّر الشبك الأمامي توزيع الخطوط في منتصف الواجهة حول شعار السيارة. تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14675/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-for-mercedes-benz-gls-2024/)
 
 <a name="p-rd-9ee9b61e100f"></a>
 
@@ -254,6 +254,6 @@
 
 تحقق من شكل الشبك ومواقع الرادار والكاميرا والحساسات في الواجهة الأمامية.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/front-grille/front-grille-for-mercedes-benz-223/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/front-grille/front-grille-for-mercedes-benz-223/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-9ee9b61e100f)

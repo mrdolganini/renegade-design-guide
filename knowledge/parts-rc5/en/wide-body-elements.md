@@ -4,7 +4,7 @@
 
 <a name="p-rd-9008bb047fdb"></a>
 
-## Carbon wide body extensions for Ferrari Purosangue
+## Carbon fibre wide body extensions for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/fdfb3212c2576b8c9c1ad7c58a4a8048123be7fb0177bba9c7889b41c6fbc4f3.jpg)
 
@@ -16,7 +16,7 @@ Check the junctions with both bumpers and skirts. Ask which original mouldings s
 
 <a name="p-rd-cb1e2e41477c"></a>
 
-## Carbon wide body extensions for Zeekr 8X
+## Carbon fibre wide body extensions for Zeekr 8X
 
 ![Zeekr 8X Max / Ultra / Ultra+](../images/9aa33ab96f68f46443abc73960d975e23045307ed42ce72ee665702dd154e78e.jpg)
 
@@ -28,7 +28,7 @@ The listing directs Shadow Edition owners to a different part. Check the junctio
 
 <a name="p-rd-dbc306e021a0"></a>
 
-## Carbon wide body extensions for BMW X5M Competition LCI
+## Carbon fibre wide body extensions for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/7ee871df5758412941113672b49c6eeb5f6708005b70c2606c2a6bd2976b3047.jpg)
 
@@ -64,7 +64,7 @@ Check the junctions with both bumpers and skirts. Ask which original mouldings s
 
 <a name="p-rd-66c0381070f3"></a>
 
-## Carbon wide body extensions for BMW X6M F96
+## Carbon fibre wide body extensions for BMW X6M F96
 
 ![BMW X6M F96](../images/a2b9ac732f84f92722365618f631c9fe9b616ac6fc30a1453ceb1290a4c2e27b.jpg)
 
@@ -102,7 +102,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-62cae7439c1a"></a>
 
-## Carbon wide body extensions for BMW X7 LCI
+## Carbon fibre wide body extensions for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/a711b8f39cb8badcd932376375c24e6dd775bb7ae2a772c1a2ef2d3848736f91.jpg)
 
@@ -116,7 +116,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-52a430ad84e6"></a>
 
-## Carbon wide body extensions for BMW XM
+## Carbon fibre wide body extensions for BMW XM
 
 ![BMW XM](../images/d6c0f07031632d7096c701ff780b84cebd118a6c87808a43deeb012902d14f16.jpg)
 
@@ -182,7 +182,7 @@ Check the junctions with both bumpers and skirts. Ask which original mouldings s
 
 <a name="p-rd-1cbe0821465e"></a>
 
-## Carbon Wide body extensions for Rolls-Royce Cullinan Series II
+## Carbon fibre widebody extensions for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/f581e233f48dd16329ee935bed3f0dfeecead838dfc3a4e4d3f98b37145f3603.jpg)
 
@@ -212,7 +212,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-f65de4ca341d"></a>
 
-## Carbon wide body extensions for Tesla Cybertruck
+## Carbon fibre wide body extensions for Tesla Cybertruck
 
 ![Tesla Cybertruck](../images/abcceb85be1bae49cadc63116ca4672dc0f8382908a8a40ea2af30d0794b7a15.jpg)
 
@@ -264,7 +264,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-c442ccd0e8ae"></a>
 
-## Carbon Wide Body Extensions for Zeekr 9X
+## Carbon fibre Wide Body Extensions for Zeekr 9X
 
 ![Zeekr 9X](../images/45976b853f0e6c9c8fa283dde109fb064bb3eb2ebffb112492af090560e55cd6.jpg)
 

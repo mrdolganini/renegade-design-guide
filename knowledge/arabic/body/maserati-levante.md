@@ -16,6 +16,6 @@ Essential · عدد البنود 4 · شفة الصدام الأمامي، نا�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/17858/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/maserati/maserati-levante-tadellos/)
 
 - [الإضاءة والشبك وثلاثة خيارات للتوريد](../chapters/carbon.lights.md)

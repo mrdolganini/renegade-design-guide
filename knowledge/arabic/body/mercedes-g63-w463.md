@@ -20,7 +20,7 @@ Ultimate · عدد البنود 31 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/11062/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-g/)
 
 - [مشروع بروكسل · Mercedes-AMG G63 W463 · B13](../projects/project-4c6fcb9f14.md)
 

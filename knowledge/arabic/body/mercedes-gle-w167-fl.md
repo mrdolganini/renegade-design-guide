@@ -18,7 +18,7 @@ Ultimate · عدد البنود 9 · إضافة إلى Signature — جناح خ
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12880/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gle-w167-facelift/)
 
 - [مشروع بولندا · Mercedes-Benz GLE 2025 · B39](../projects/project-c0c0088561.md)
 

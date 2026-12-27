@@ -20,7 +20,7 @@
 
 <a name="p-rd-1b16d4a51633"></a>
 
-## Карбоновый капот для Rolls-Royce Ghost
+## Карбоновый капот для Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/b06b2e28445b358fee3f314e5165f39cd60b6b13f3c203cfab4e9af863e238a8.jpg)
 

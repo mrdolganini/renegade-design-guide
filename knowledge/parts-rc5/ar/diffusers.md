@@ -12,7 +12,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3210/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-7-g70/)
 
 <a name="p-rd-9f9a0dfa3a59"></a>
 
@@ -24,7 +24,7 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4190/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/rear-bumper-diffuser-for-bmw-7-g70/)
 
 <a name="p-rd-ece9dd06e956"></a>
 
@@ -36,7 +36,7 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4070/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-ferrari-purosangue/)
 
 <a name="p-rd-d32720f6daa0"></a>
 
@@ -48,11 +48,11 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47482/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-with-stoplights-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-9d91a073d583"></a>
 
-## دفيوزر من ألياف الكربون لسيارة Rolls-Royce Ghost
+## ناشر هواء خلفي من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 
@@ -62,7 +62,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43714/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-rolls-royce-ghost/)
 
 <a name="p-rd-d0bcf2b77641"></a>
 
@@ -74,7 +74,7 @@
 
 يمتد الدفيوزر على طول الحافة السفلية للصدام الخلفي ويبرز عرض السيارة. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4052/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-rolls-royce-spectre/)
 
 <a name="p-rd-aff1afc6eea7"></a>
 
@@ -86,7 +86,7 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4237/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-audi-rs6-c8/)
 
 <a name="p-rd-af1b440dd249"></a>
 
@@ -100,7 +100,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3146/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-audi-rs7/)
 
 <a name="p-rd-ef5e60f03bd4"></a>
 
@@ -114,7 +114,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4466/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-audi-rs7/)
 
 <a name="p-rd-5c259115e86b"></a>
 
@@ -128,7 +128,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4142/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-5-g60/)
 
 <a name="p-rd-a598f494350e"></a>
 
@@ -142,7 +142,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3973/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-5-g60/)
 
 <a name="p-rd-259745939824"></a>
 
@@ -156,7 +156,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4016/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-m5-g90/)
 
 <a name="p-rd-7f3ab0ecaf8f"></a>
 
@@ -170,7 +170,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3994/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-m5-g90/)
 
 <a name="p-rd-4e8a142be301"></a>
 
@@ -184,7 +184,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/bmw-x5-g05-rear-diffuser.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6522/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x5/)
 
 <a name="p-rd-6752651edce0"></a>
 
@@ -198,7 +198,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/bmw-x5-g05-rear-diffuser.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6306/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x5-g05/)
 
 <a name="p-rd-0653033b42af"></a>
 
@@ -212,7 +212,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/bmw-x5-g05-rear-diffuser.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4091/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x5-lci/)
 
 <a name="p-rd-61d5d721607f"></a>
 
@@ -224,7 +224,7 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4031/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-1bc3f9ae770b"></a>
 
@@ -236,7 +236,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6077/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x5m-f95/)
 
 <a name="p-rd-e19bd7d79cfe"></a>
 
@@ -248,7 +248,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6001/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x5m-f95/)
 
 <a name="p-rd-0176826d32a0"></a>
 
@@ -260,7 +260,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5827/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x6-g06/)
 
 <a name="p-rd-a749f46921ee"></a>
 
@@ -272,7 +272,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6418/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x6-g06/)
 
 <a name="p-rd-4b045ca55f8a"></a>
 
@@ -284,7 +284,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4167/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x6-lci/)
 
 <a name="p-rd-1a0b10b9541b"></a>
 
@@ -296,7 +296,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4301/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x6m-f96/)
 
 <a name="p-rd-043962fdca07"></a>
 
@@ -308,7 +308,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6605/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x7/)
 
 <a name="p-rd-40cc58552a4b"></a>
 
@@ -320,7 +320,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5770/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x7/)
 
 <a name="p-rd-219ff5e6dcc5"></a>
 
@@ -334,7 +334,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3103/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-v1-for-bmw-x7-lci/)
 
 <a name="p-rd-eef70536ef69"></a>
 
@@ -348,7 +348,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3938/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-v1-for-bmw-x7-lci/)
 
 <a name="p-rd-2e8039a27a5d"></a>
 
@@ -362,7 +362,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3182/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/rear-diffuser-for-bmw-x7-lci-v2/)
 
 <a name="p-rd-c2f1cac6f661"></a>
 
@@ -376,7 +376,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2997/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-v2-for-bmw-x7-lci/)
 
 <a name="p-rd-a3c116afa37b"></a>
 
@@ -388,7 +388,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3295/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-xm/)
 
 <a name="p-rd-b07bff12b5b8"></a>
 
@@ -400,7 +400,7 @@
 
 يبرز الدفيوزر الخلفي المسافة بين أطراف الصدام السفلية ويحيط بمنطقة مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/3248/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-diffuser-for-bmw-xm/)
 
 <a name="p-rd-2482db5d30d3"></a>
 
@@ -414,7 +414,7 @@
 
 [Research · EN](https://rng-t.com/research/dodge-durango-srt-hellcat-diffuser-tips/)
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-with-exhaust-tips-and-stoplight-for-dodge-durango/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-2482db5d30d3)
 
@@ -442,7 +442,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6667/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-jeep-grand-cherokee-srt-trackhawk/)
 
 <a name="p-rd-1bfdbd46ba97"></a>
 
@@ -454,7 +454,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6703/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-maserati-levante/)
 
 <a name="p-rd-47066d17b8b2"></a>
 
@@ -466,7 +466,7 @@
 
 يحيط الدفيوزر بالجزء السفلي من الصدام الخلفي ويحدد شكل المساحة بين مخارج العادم. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4121/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-mercedes-benz-s63/)
 
 <a name="p-rd-7294c3d431c2"></a>
 
@@ -478,7 +478,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4328/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-872e86991338"></a>
 
@@ -490,7 +490,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5922/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-mercedes-benz-gle-coupe-w167/)
 
 <a name="p-rd-cb6d29b8518a"></a>
 
@@ -502,7 +502,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5871/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-aca91d8f24b9"></a>
 
@@ -514,7 +514,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5951/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-mercedes-benz-gle-w167/)
 
 <a name="p-rd-ce77947274fc"></a>
 
@@ -526,7 +526,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4272/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-5627f06921b7"></a>
 
@@ -538,7 +538,7 @@
 
 يمتد الدفيوزر أسفل الصدام، ويختلف شكل طرفيه بحسب تصميم الواجهة الخلفية. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/5531/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-e0614991fff0"></a>
 
@@ -550,7 +550,7 @@
 
 يبرز الدفيوزر عرض الصدام عند النظر إلى السيارة من الخلف. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6024/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-1c56fdb54f24"></a>
 
@@ -562,7 +562,7 @@
 
 حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-mercedes-benz-223/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-1c56fdb54f24)
 
@@ -576,7 +576,7 @@
 
 تُظهر صورة الصدام من الخلف كيف يلتقي الدفيوزر بطرفي الصدام. حدّد نسخة الصدام الخلفي وشكل مخارج العادم. تأكد مما إذا كانت أطراف العادم وضوء الفرامل ضمن الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4383/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-porsche-taycan/)
 
 <a name="p-rd-934e693fe62e"></a>
 
@@ -590,7 +590,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2970/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/rear-bumper-diffuser-for-tesla-cybertruck/)
 
 <a name="p-rd-d9dcf3e93731"></a>
 
@@ -604,7 +604,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2960/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-rear-bumper-diffuser-for-tesla-cybertruck/)
 
 <a name="p-rd-399f7e494011"></a>
 
@@ -618,7 +618,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/zeekr-8x-diffuser-stop-light.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/51839/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/)
 
 <a name="p-rd-03bae560ea22"></a>
 
@@ -632,7 +632,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47805/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-zeekr-9x/)
 
 <a name="p-rd-73873c755ba9"></a>
 
@@ -646,4 +646,4 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47797/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/diffusers/diffuser-for-zeekr-9x/)

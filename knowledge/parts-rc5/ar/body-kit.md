@@ -12,4 +12,4 @@
 
 برنامج للطلب المسبق. أكّد نوع الصدامين وباقة M Sport ومحتويات الطقم بحسب المحرك.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/54792/)
+[صفحة المنتج · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x5-g65-body-kit/)

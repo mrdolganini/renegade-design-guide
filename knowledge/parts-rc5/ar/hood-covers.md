@@ -16,11 +16,11 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13225/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-ferrari-purosangue/)
 
 <a name="p-rd-1b16d4a51633"></a>
 
-## غطاء المحرك من ألياف الكربون لسيارة Rolls-Royce Ghost
+## غطاء المحرك من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/b06b2e28445b358fee3f314e5165f39cd60b6b13f3c203cfab4e9af863e238a8.jpg)
 
@@ -28,7 +28,7 @@
 
 يمتد الغطاء من أعلى الشبك إلى قاعدة الزجاج الأمامي. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43731/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-rolls-royce-ghost/)
 
 <a name="p-rd-5eb73bbd84a0"></a>
 
@@ -40,7 +40,7 @@
 
 لمقارنة تصميم الغطاء بالشكل الأصلي، تظهر الفروق بوضوح عند حواف الرفرفين. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13163/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-rolls-royce-spectre/)
 
 <a name="p-rd-7f047bf58ba6"></a>
 
@@ -52,7 +52,7 @@
 
 تُبرز الكسوة تفاصيل سطح غطاء المحرك مع الحفاظ على تمييزها عن الغطاء الكامل عند الطلب. تحقق من شكل السطح المقابل واسأل إن كانت القطعة غطاءً إضافيًا أم بديلًا للقطعة الأصلية. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/52095/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/zeekr-8x-carbon-hood-cover/)
 
 <a name="p-rd-51e30f9d3634"></a>
 
@@ -64,7 +64,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13036/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-5-g60/)
 
 <a name="p-rd-83a914fc0386"></a>
 
@@ -80,7 +80,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13136/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-m5-g90/)
 
 <a name="p-rd-931a0370f317"></a>
 
@@ -96,7 +96,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13050/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-m5-g90/)
 
 <a name="p-rd-86d9b65f68d3"></a>
 
@@ -108,7 +108,7 @@
 
 لمقارنة تصميم الغطاء بالشكل الأصلي، تظهر الفروق بوضوح عند حواف الرفرفين. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13653/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-x5-g05-f95/)
 
 <a name="p-rd-ce494f68250b"></a>
 
@@ -120,7 +120,7 @@
 
 حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/hood-covers/hood-for-bmw-x5-g05-f95/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x5-g05-f95/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-ce494f68250b)
 
@@ -134,7 +134,7 @@
 
 لمقارنة تصميم الغطاء بالشكل الأصلي، تظهر الفروق بوضوح عند حواف الرفرفين. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14192/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x5-g05-f95-v2/)
 
 <a name="p-rd-a0e8d9e9b609"></a>
 
@@ -146,7 +146,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13142/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-f4b3a210b998"></a>
 
@@ -158,7 +158,7 @@
 
 يمتد الغطاء من أعلى الشبك إلى قاعدة الزجاج الأمامي. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13983/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-x6-g06-f96/)
 
 <a name="p-rd-fc2eaa660ed9"></a>
 
@@ -170,7 +170,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13808/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x6-g06-f96/)
 
 <a name="p-rd-cdb58ca01380"></a>
 
@@ -182,7 +182,7 @@
 
 لمقارنة تصميم الغطاء بالشكل الأصلي، تظهر الفروق بوضوح عند حواف الرفرفين. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13471/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x6-lci/)
 
 <a name="p-rd-9fd0099b76d1"></a>
 
@@ -194,7 +194,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14129/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-x7/)
 
 <a name="p-rd-a3cb185a3e19"></a>
 
@@ -206,7 +206,7 @@
 
 يمتد الغطاء من أعلى الشبك إلى قاعدة الزجاج الأمامي. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13700/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x7/)
 
 <a name="p-rd-6a52c56f819d"></a>
 
@@ -220,7 +220,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13000/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-x7-lci/)
 
 <a name="p-rd-cb7eab553f5a"></a>
 
@@ -234,7 +234,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/10940/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-x7-lci/)
 
 <a name="p-rd-07736a7a788c"></a>
 
@@ -246,7 +246,7 @@
 
 تُبرز الكسوة تفاصيل سطح غطاء المحرك مع الحفاظ على تمييزها عن الغطاء الكامل عند الطلب. تحقق من شكل السطح المقابل واسأل إن كانت القطعة غطاءً إضافيًا أم بديلًا للقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13379/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-cover-for-bmw-xm/)
 
 <a name="p-rd-2103f76a4007"></a>
 
@@ -260,7 +260,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13347/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-bmw-xm-2/)
 
 <a name="p-rd-b81bdcad5789"></a>
 
@@ -272,7 +272,7 @@
 
 تُبرز الكسوة تفاصيل سطح غطاء المحرك مع الحفاظ على تمييزها عن الغطاء الكامل عند الطلب. تحقق من شكل السطح المقابل واسأل إن كانت القطعة غطاءً إضافيًا أم بديلًا للقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13412/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-cover-for-bmw-xm/)
 
 <a name="p-rd-ef9a28716b8d"></a>
 
@@ -286,7 +286,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13325/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-bmw-xm/)
 
 <a name="p-rd-322cd5a04909"></a>
 
@@ -298,7 +298,7 @@
 
 يمتد الغطاء من أعلى الشبك إلى قاعدة الزجاج الأمامي. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13516/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-jeep-grand-cherokee-wk2/)
 
 <a name="p-rd-9e7c4dbdd931"></a>
 
@@ -310,7 +310,7 @@
 
 يمنح تصميم Demon غطاء المحرك طابعاً مختلفاً، خصوصاً عند النظر إلى منتصف المقدمة من زاوية مائلة. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13605/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/demon-hood-for-jeep-grand-cherokee-wk2/)
 
 <a name="p-rd-71b1cca91308"></a>
 
@@ -322,7 +322,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13572/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-maserati-levante/)
 
 <a name="p-rd-f1738376427e"></a>
 
@@ -334,7 +334,7 @@
 
 يمتد الغطاء من أعلى الشبك إلى قاعدة الزجاج الأمامي. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14245/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-347a003c1a9c"></a>
 
@@ -346,7 +346,7 @@
 
 حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/hood-covers/hood-for-mercedes-benz-g63/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-mercedes-benz-g63/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-347a003c1a9c)
 
@@ -360,7 +360,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/51500/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/mercedes-g63-w465-carbon-hood/)
 
 <a name="p-rd-25b9ef94588e"></a>
 
@@ -374,7 +374,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13247/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-mercedes-benz-gls-167/)
 
 <a name="p-rd-d77aaac347b9"></a>
 
@@ -388,7 +388,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13310/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-mercedes-benz-gls-167/)
 
 <a name="p-rd-48949570eb03"></a>
 
@@ -400,7 +400,7 @@
 
 تبرز خطوط الغطاء عند النظر من زاوية أمامية تُظهر الرفرفين والشبك. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14335/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/carbon-hood-for-porsche-taycan/)
 
 <a name="p-rd-cdcb3e8a13ad"></a>
 
@@ -412,7 +412,7 @@
 
 لمقارنة تصميم الغطاء بالشكل الأصلي، تظهر الفروق بوضوح عند حواف الرفرفين. حدّد جيل السيارة وشكل غطاء المحرك. اسأل عن الأقفال والمفصلات والقطع التي تُنقل من الغطاء الأصلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13858/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-for-toyota-tundra/)
 
 <a name="p-rd-9f8148e2cf04"></a>
 
@@ -426,4 +426,4 @@
 
 [Research · EN](https://rng-t.com/research/zeekr-9x-body-kit-power-running-boards/)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47845/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/hood-covers/hood-cover-for-zeekr-9x/)

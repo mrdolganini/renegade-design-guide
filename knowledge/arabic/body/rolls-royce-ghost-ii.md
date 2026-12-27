@@ -20,6 +20,6 @@ Ultimate · عدد البنود 13 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/43547/) · [مرجع 1 · EN](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/) · [مرجع 1 · EN](https://rng-t.com/research/rolls-royce-ghost-ii-exhaust-tips/)
 
 - [طقم تعديل الهيكل · Rolls-Royce Cullinan Series II · 2024+](../body/rolls-royce-cullinan-ii.md)

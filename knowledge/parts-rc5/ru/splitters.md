@@ -66,7 +66,7 @@
 
 <a name="p-rd-ab0d87aae7f9"></a>
 
-## Карбоновый сплиттер бампера для Rolls-Royce Ghost
+## Карбоновая губа переднего бампера для Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4fa1cd03eace6f7d0d54144ad90a4cdd430b4f70ad796a9865e79b717e380cca.jpg)
 

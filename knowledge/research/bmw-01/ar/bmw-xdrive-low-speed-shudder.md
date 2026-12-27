@@ -16,4 +16,4 @@
 
 [RNG Research](https://rng-t.com/ar/research/bmw-xdrive-low-speed-shudder/)
 
-[جنوط مطروقة لسيارة BMW XM G09](https://rng-t.com/ar/product/23748/)
+[جنوط مطروقة لسيارة BMW XM G09](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/)

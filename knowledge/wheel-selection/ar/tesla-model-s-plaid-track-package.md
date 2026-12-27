@@ -16,7 +16,7 @@
 
 ## المنتجات والملاءمة
 
-- [جنوط RNG المطروقة لسيارة Model S Plaid (بالعربية)](https://rng-t.com/ar/product/20381/)
+- [جنوط RNG المطروقة لسيارة Model S Plaid (بالعربية)](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-model-s-plaid/)
 
 ## المصادر والأبحاث ذات الصلة
 

@@ -8,7 +8,7 @@
 
 يشمل طقم Wide Body Essential توسعة الرفارف والشفة الأمامية والعتبات والناشر. إضافات الرفارف الخلفية اختيارية.
 
-[طقم الهيكل](https://rng-t.com/ar/product/14242/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/rolls-royce/rolls-royce-cullinan/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/rolls-royce-cullinan-ii-widebody-arches/) · [EN](../en/cullinan-ii-arches.md) · [DE](../de/cullinan-ii-arches.md) · [RU](../ru/cullinan-ii-arches.md)
 
@@ -16,7 +16,7 @@
 
 يمكن إبقاء غطاء المحرك والشبك الأصليين. يشمل Essential مخارج من الفولاذ المقاوم للصدأ. لتعديل الخلف فقط اطلب تسعيراً منفصلاً للناشر والمخارج.
 
-[طقم الهيكل](https://rng-t.com/ar/product/43547/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/rolls-royce/rolls-royce-ghost-series-ii-body-kit/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/rolls-royce-ghost-ii-exhaust-tips/) · [EN](../en/ghost-ii-tips.md) · [DE](../de/ghost-ii-tips.md) · [RU](../ru/ghost-ii-tips.md)
 
@@ -24,7 +24,7 @@
 
 يشمل Ultimate ألواح الأعمدة الخلفية من الكربون. يمكن طلبها منفردة، وكذلك أغطية المرايا وألواح الرفارف الأمامية.
 
-[طقم الهيكل](https://rng-t.com/ar/product/12432/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/rolls-royce/rolls-royce-spectre/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/rolls-royce-spectre-carbon-side-panels/) · [EN](../en/spectre-side-panels.md) · [DE](../de/spectre-side-panels.md) · [RU](../ru/spectre-side-panels.md)
 
@@ -32,7 +32,7 @@
 
 تحقّق من صدامات M Sport أو M Sport Pro. تحتاج نسخة M60e إلى مراجعة خاصة للناشر ذي الفتحات الأربع. الصدام القياسي من دون M Sport خارج النطاق.
 
-[طقم الهيكل](https://rng-t.com/ar/product/54792/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/bmw-x5-g65-body-kit/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-x5-g65-body-kit-preorder/) · [EN](../en/x5-g65-preorder.md) · [DE](../de/x5-g65-preorder.md) · [RU](../ru/x5-g65-preorder.md)
 
@@ -40,7 +40,7 @@
 
 تخص أربع من أصل 13 خانة إطار الشبك والقطعة بين الشبكين وإضافات الشبك السفلي والشبك السفلي نفسه. جميعها اختيارية مع Essential.
 
-[طقم الهيكل](https://rng-t.com/ar/product/51158/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/bmw-7-series-g70-lci-body-kit/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-7-g70-lci-grille-parts/) · [EN](../en/g70-lci-grilles.md) · [DE](../de/g70-lci-grilles.md) · [RU](../ru/g70-lci-grilles.md)
 
@@ -48,7 +48,7 @@
 
 يتضمن طقم Ultimate غطاء محرك من الكربون، بينما لا يشمله Essential. يذكر مشروع الرياض إضافات جانبية للغطاء.
 
-[طقم الهيكل](https://rng-t.com/ar/product/7336/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/ferrari-body_kit/body-kit-for-ferrari-purosangue/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/ferrari-purosangue-hood-vs-inserts/) · [EN](../en/purosangue-hood.md) · [DE](../de/purosangue-hood.md) · [RU](../ru/purosangue-hood.md)
 
@@ -56,7 +56,7 @@
 
 تختلف الصدامات ولنسخة Shadow طقم مستقل. يضم كل جدول تسعة بنود، وتشابه أسماء القطع لا يثبت إمكانية تبادلها.
 
-[Shadow Edition](https://rng-t.com/ar/product/51591/) · [Max / Ultra / Ultra+](https://rng-t.com/ar/product/50793/)
+[Shadow Edition](https://rng-t.com/ar/body_kit/zeekr/zeekr-8x-shadow-edition-body-kit/) · [Max / Ultra / Ultra+](https://rng-t.com/ar/body_kit/zeekr/body-kit-for-zeekr-8x/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/zeekr-8x-vs-shadow-edition-body-kit/) · [EN](../en/8x-shadow.md) · [DE](../de/8x-shadow.md) · [RU](../ru/8x-shadow.md)
 
@@ -72,7 +72,7 @@
 
 تتضمن الأطقم الثلاثة غطاء المحرك والشبك والشفة الأمامية والجناح والناشر. يوثّق تقريران التركيب، بينما يؤكد الثالث التسليم فقط.
 
-[طقم الهيكل](https://rng-t.com/ar/product/3351/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-m5-g90/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-m5-g90-forged-carbon/) · [EN](../en/m5-carbon.md) · [DE](../de/m5-carbon.md) · [RU](../ru/m5-carbon.md)
 
@@ -80,7 +80,7 @@
 
 استُخدم قياس 23 بوصة في شيكاغو وسبليت و24 بوصة في صوفيا وأبلدورن. يفرّق جدول RNG بين خيار المصنع بقياس 23 وخيار التعديل بقياس 24.
 
-[الجنوط](https://rng-t.com/ar/product/23748/)
+[الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-xm-23-24-inch-wheels/) · [EN](../en/xm-wheels.md) · [DE](../de/xm-wheels.md) · [RU](../ru/xm-wheels.md)
 
@@ -88,7 +88,7 @@
 
 صُممت جنوط براغ المطروقة بقياس 23 بوصة لتناسب توسعة الرفارف في تلك السيارة. لم تحتج إلى فواصل، ويتطلب أي تركيب آخر قياساً مستقلاً.
 
-[الجنوط](https://rng-t.com/ar/product/53645/) · [طقم الهيكل](https://rng-t.com/ar/product/9204/)
+[الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/) · [طقم الهيكل](https://rng-t.com/ar/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/mercedes-amg-g63-w465-23-inch-wheels-without-spacers/) · [EN](../en/g63-w465-23.md) · [DE](../de/g63-w465-23.md) · [RU](../ru/g63-w465-23.md)
 
@@ -96,7 +96,7 @@
 
 تذكر ثلاثة من التقارير الأربعة جنوطاً مطروقة بقياس 22 بوصة لسيارات M760e و760i و740d. اطلب مواصفات كل محور على حدة.
 
-[الجنوط](https://rng-t.com/ar/product/53636/)
+[الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-7-series-g70-22-inch-forged-wheels/) · [EN](../en/g70-22.md) · [DE](../de/g70-22.md) · [RU](../ru/g70-22.md)
 
@@ -112,7 +112,7 @@
 
 احتفظت سيارة لاناكن بجنوط المصنع مع التوسعة. استُخدمت جنوط مطروقة في ماخلن مع مجموعات الهيكل الخمس نفسها.
 
-[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/bmw-xm/) · [الجنوط](https://rng-t.com/ar/product/23748/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/bmw-xm/) · [الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-xm-widebody-factory-wheels/) · [EN](../en/xm-stock.md) · [DE](../de/xm-stock.md) · [RU](../ru/xm-stock.md)
 
@@ -120,7 +120,7 @@
 
 يمكن طلب أجزاء المقدمة الثلاثة للنسخة المحدّثة بصورة منفصلة. جُمعت الشفة والشبك وإضافات الصدام بالأسود اللامع في بوزنان.
 
-[طقم الهيكل](https://rng-t.com/ar/product/10942/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/mercedes-gls-x167-front-body-kit/) · [EN](../en/gls-front.md) · [DE](../de/gls-front.md) · [RU](../ru/gls-front.md)
 
@@ -136,7 +136,7 @@
 
 يضم كل مشروع سبع مجموعات، تتطابق خمس منها في الوظيفة. تظهر ثلاث منها بالأسود اللامع في شيكاغو وبالكربون الظاهر في ريغا.
 
-[طقم الهيكل](https://rng-t.com/ar/product/6464/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-x5m-lci/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-x5-m-lci-carbon-gloss-black/) · [EN](../en/x5m-mix.md) · [DE](../de/x5m-mix.md) · [RU](../ru/x5m-mix.md)
 
@@ -144,7 +144,7 @@
 
 يشمل مشروع أثول خمس مجموعات من الكربون الكلاسيكي بنسيج 2×2 وجناحاً علوياً بلون الهيكل. لا يكفي وصف النسيج لتحديد عدد ألياف الحزمة.
 
-[طقم الهيكل](https://rng-t.com/ar/product/9311/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/mercedes-amg-s63-w223-2x2-carbon-kit/) · [EN](../en/s63-2x2.md) · [DE](../de/s63-2x2.md) · [RU](../ru/s63-2x2.md)
 
@@ -152,7 +152,7 @@
 
 يجمع مشروع RNG وA1 بين شبك كربوني وجنوط مطروقة بقياس 24 بوصة. الجنوط خيار في الكتالوج، ويحتاج الشبك إلى استفسار منفصل.
 
-[طقم الهيكل](https://rng-t.com/ar/body_kit/zeekr/body-kit-for-zeekr-9x/) · [الجنوط](https://rng-t.com/ar/product/53532/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/zeekr/body-kit-for-zeekr-9x/) · [الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-zeekr-9x/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/zeekr-9x-carbon-grille-24-inch-wheels/) · [EN](../en/9x-grille.md) · [DE](../de/9x-grille.md) · [RU](../ru/9x-grille.md)
 
@@ -192,7 +192,7 @@
 
 يمكن طلب الغطاء منفصلاً. يذكر أحد الوصفين ألياف الكربون ويذكر الآخر سطحاً مهيأً للطلاء. حدّد التشطيب المطلوب في عرض السعر.
 
-[طقم الهيكل](https://rng-t.com/ar/product/3351/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-m5-g90/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-m5-g90-hood-only/) · [EN](../en/m5-hood-scope.md) · [DE](../de/m5-hood-scope.md) · [RU](../ru/m5-hood-scope.md)
 
@@ -200,7 +200,7 @@
 
 بيع الجناح منفرداً متاح. وُثّق جناح أسود لامع في سكوتسديل. يضم المشروع البولندي خمس مجموعات، منها ثلاث ضمن Essential.
 
-[طقم الهيكل](https://rng-t.com/ar/product/12273/)
+[طقم الهيكل](https://rng-t.com/ar/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/tesla-cybertruck-spoiler-without-flares/) · [EN](../en/cybertruck-stages.md) · [DE](../de/cybertruck-stages.md) · [RU](../ru/cybertruck-stages.md)
 
@@ -208,7 +208,7 @@
 
 في مثال 21 بوصة يذكر الكتالوج ‎9.5J ET19‎ أماماً و‎10.5J ET42‎ خلفاً. الفارق بوصة في العرض و23 مم في الإزاحة.
 
-[الجنوط](https://rng-t.com/ar/product/23748/)
+[الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-xm-wheel-offset-by-axle/) · [EN](../en/xm-axles.md) · [DE](../de/xm-axles.md) · [RU](../ru/xm-axles.md)
 
@@ -216,6 +216,6 @@
 
 يتساوى العرض في المثال الأساسي بقياس 20 بوصة. أما خيار 22 بوصة فيذكر ‎9.5J ET32‎ أماماً و‎10.5J ET43‎ خلفاً.
 
-[الجنوط](https://rng-t.com/ar/product/23333/)
+[الجنوط](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x7-g07/)
 
 [الدراسة الكاملة بالعربية](https://rng-t.com/ar/research/bmw-x7-g07-22-inch-staggered-wheels/) · [EN](../en/x7-square.md) · [DE](../de/x7-square.md) · [RU](../ru/x7-square.md)

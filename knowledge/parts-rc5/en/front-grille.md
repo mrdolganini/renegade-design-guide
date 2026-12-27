@@ -4,7 +4,7 @@
 
 <a name="p-rd-7b1489e62e13"></a>
 
-## Carbon grille trim for BMW 7 G70
+## Carbon fibre grille trim for BMW 7 G70
 
 ![BMW 7 G70](../images/1f27bfaf49ea6742716447acef2e47de876ea03032684249cf03604d5259c057.jpg)
 
@@ -16,7 +16,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-84221704ac61"></a>
 
-## Carbon lower grille for BMW 7 G70
+## Carbon fibre lower grille for BMW 7 G70
 
 ![BMW 7 G70](../images/41f3b31ce5e9765eb7290a54f4e14ae62267266b02959b113a1fc23e85463995.jpg)
 
@@ -28,7 +28,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-1fb9d15c1bb0"></a>
 
-## Carbon grille for Rolls-Royce Ghost
+## Carbon fibre grille for Rolls-Royce Ghost
 
 ![Rolls-Royce Ghost](../images/7cb9c41439f05e402ce72b657a06740d09f91f931d63327c2ce323427216b43a.jpg)
 
@@ -42,7 +42,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-215be7de0ae4"></a>
 
-## Carbon grille trim for BMW 5 G60
+## Carbon fibre grille trim for BMW 5 G60
 
 ![BMW 5 G60](../images/b8c675578a72cf5615513012b1a14fcc98a167271ef57072c89e352f3f5f4f1b.jpg)
 
@@ -54,7 +54,7 @@ Photograph the existing grille surround. Establish whether the trim sits on the 
 
 <a name="p-rd-c93bc2aa8cde"></a>
 
-## Carbon grille trim for BMW M5 G90
+## Carbon fibre grille trim for BMW M5 G90
 
 ![BMW M5 G90](../images/9783d207c811cba35dc96c68bb24b23f07659555dd910d4e7e902ec538c8e43a.jpg)
 
@@ -66,7 +66,7 @@ Photograph the existing grille surround. Establish whether the trim sits on the 
 
 <a name="p-rd-d1383dec7e39"></a>
 
-## Carbon front grille for BMW X5 G05 / F95
+## Carbon fibre front grille for BMW X5 G05 / F95
 
 ![BMW X5 G05](../images/278a97c6bb77a2e4209b564c7c45c1bd442dd5d682423e696485455ced25cc32.jpg)
 
@@ -78,7 +78,7 @@ The title also names F95. The year range is for G05 only. Verify the M version i
 
 <a name="p-rd-402b00cde853"></a>
 
-## Carbon grille for BMW X5M Competition LCI
+## Carbon fibre grille for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/42fcb5b90a2d4d73ab1127ec58a12f982c4b3ba200d9a3f7a26f292c51d759b0.jpg)
 
@@ -90,7 +90,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-c4a452891abc"></a>
 
-## Carbon lower grille for BMW X5M Competition LCI
+## Carbon fibre lower grille for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/e9f02f9fe19b62bab30adc9a13ec7d153e40400b7517cf3a30f95a028f436b9f.jpg)
 
@@ -102,7 +102,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-4b9bc24e55f2"></a>
 
-## Carbon grille trim for BMW X6M F96
+## Carbon fibre grille trim for BMW X6M F96
 
 ![BMW X6M F96](../images/fc9e32eca30e8821e7d11f2730949b0e5650f8c8a2bdf9e6a4cb8915f384cefe.jpg)
 
@@ -114,7 +114,7 @@ Photograph the existing grille surround. Establish whether the trim sits on the 
 
 <a name="p-rd-05cfd16be5e0"></a>
 
-## Carbon front grille for BMW X7 G07
+## Carbon fibre front grille for BMW X7 G07
 
 ![BMW X7 G07](../images/db5a882a520cf20796a9f0736faead7f89666092ff3dc546fc0400c91929b699.jpg)
 
@@ -126,7 +126,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-92bcd07535c1"></a>
 
-## Carbon front grille for BMW X7 LCI
+## Carbon fibre front grille for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/ba02a6c7fd9c77a7447ea155614a953fb0ff7b4d00ceb04fb28107e085a89b60.jpg)
 
@@ -138,7 +138,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-2f226f6ddfa3"></a>
 
-## Carbon lower grille for BMW XM
+## Carbon fibre lower grille for BMW XM
 
 ![BMW XM](../images/0b5ab35275fb924ca6c33a6215e64b37b6637b1deb85a83ff1e080375a26f6c4.jpg)
 
@@ -150,7 +150,7 @@ Match the lower bumper opening, air guides and sensor positions. A main grille h
 
 <a name="p-rd-542c9842fd58"></a>
 
-## Carbon grille trim for BMW XM
+## Carbon fibre grille trim for BMW XM
 
 ![BMW XM](../images/25b6a4bb875dedf1068449fbb4850656b491be9925e17d4edeb33b7d96d97767.jpg)
 
@@ -162,7 +162,7 @@ Photograph the existing grille surround. Establish whether the trim sits on the 
 
 <a name="p-rd-c0c539b0d022"></a>
 
-## Carbon lamellas for BMW XM
+## Carbon fibre lamellas for BMW XM
 
 ![BMW XM](../images/dc0977d9a6b4b429b50cfb8802eee43d577df7d049830816304c9818c0702489.jpg)
 
@@ -174,7 +174,7 @@ Photograph the existing grille surround. Establish whether the trim sits on the 
 
 <a name="p-rd-0998dda33259"></a>
 
-## Carbon front bumper grille for Mercedes-Benz S63 W223
+## Carbon fibre front bumper grille for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/4cc12adad89dc5fb9587df2f4f7da09fc45603ace568ee0ba134923c9a47d788.jpg)
 

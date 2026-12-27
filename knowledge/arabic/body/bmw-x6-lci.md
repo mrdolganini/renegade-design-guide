@@ -20,6 +20,6 @@ Ultimate · عدد البنود 14 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/8834/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x6-g06-facelift/)
 
 - [طقم تعديل الهيكل · BMW X6 G06 · 2019–2023](../body/bmw-x6-g06.md)

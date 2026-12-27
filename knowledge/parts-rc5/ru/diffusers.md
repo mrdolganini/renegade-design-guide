@@ -52,7 +52,7 @@
 
 <a name="p-rd-9d91a073d583"></a>
 
-## Карбоновый диффузор для Rolls-Royce Ghost
+## Карбоновый задний диффузор для Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 

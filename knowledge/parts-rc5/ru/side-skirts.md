@@ -40,7 +40,7 @@
 
 <a name="p-rd-f0b8cc401513"></a>
 
-## Карбоновые пороги для Rolls-Royce Ghost
+## Карбоновые пороги для Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/5d4b0f54c3e29e3d7e9950607f5dfeab66fd74e44044656fdd87d0d8781b84c2.jpg)
 

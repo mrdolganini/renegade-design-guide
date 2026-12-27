@@ -16,9 +16,9 @@
 
 ## المنتجات والملاءمة
 
-- [موزّع الهواء لسيارة BMW X5 G05 (بالعربية)](https://rng-t.com/ar/product/6522/)
-- [موزّع الهواء الكربوني لسيارة BMW X5 G05 (بالعربية)](https://rng-t.com/ar/product/6306/)
-- [موزّع الهواء لسيارة BMW X5 LCI (بالعربية)](https://rng-t.com/ar/product/4091/)
+- [موزّع الهواء لسيارة BMW X5 G05 (بالعربية)](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x5/)
+- [موزّع الهواء الكربوني لسيارة BMW X5 G05 (بالعربية)](https://rng-t.com/ar/accesories/diffusers/carbon-diffuser-for-bmw-x5-g05/)
+- [موزّع الهواء لسيارة BMW X5 LCI (بالعربية)](https://rng-t.com/ar/accesories/diffusers/diffuser-for-bmw-x5-lci/)
 
 ## المصادر والأبحاث ذات الصلة
 

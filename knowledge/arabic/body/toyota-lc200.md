@@ -14,6 +14,6 @@ Essential · عدد البنود 6 · صدام أمامي بناشر، صدام 
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/17099/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/toyota/toyota-land-cruiser-200-warrior/)
 
 - [طقم تعديل الهيكل · Toyota Land Cruiser 300 · 2021+](../body/toyota-lc300.md)

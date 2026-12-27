@@ -12,7 +12,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16149/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-ferrari-purosangue/)
 
 <a name="p-rd-cb1e2e41477c"></a>
 
@@ -24,7 +24,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/51848/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/zeekr-8x-carbon-wide-body-extensions/)
 
 <a name="p-rd-dbc306e021a0"></a>
 
@@ -36,7 +36,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16125/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-5b1a8be55853"></a>
 
@@ -48,7 +48,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16549/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-g06/)
 
 <a name="p-rd-a36417900863"></a>
 
@@ -60,7 +60,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16522/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-bmw-x6-lci/)
 
 <a name="p-rd-66c0381070f3"></a>
 
@@ -72,7 +72,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16670/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x6m-f96/)
 
 <a name="p-rd-549fea970694"></a>
 
@@ -84,7 +84,7 @@
 
 تغيّر قطع توسعة الهيكل المظهر الجانبي للسيارة حول العجلات والرفارف. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16783/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-elements-for-bmw-x7/)
 
 <a name="p-rd-3e85477b1c8e"></a>
 
@@ -98,7 +98,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16428/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-bmw-x7-lci/)
 
 <a name="p-rd-62cae7439c1a"></a>
 
@@ -112,7 +112,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16100/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/)
 
 <a name="p-rd-52a430ad84e6"></a>
 
@@ -126,7 +126,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16622/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-xm/)
 
 <a name="p-rd-570740382821"></a>
 
@@ -140,7 +140,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16588/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-bmw-xm/)
 
 <a name="p-rd-b78edd023c9a"></a>
 
@@ -152,7 +152,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16030/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-dodge-durango/)
 
 <a name="p-rd-1f1c2c452f4a"></a>
 
@@ -166,7 +166,7 @@
 
 [Research · EN](https://rng-t.com/research/jeep-wk2-trackhawk-flares-vs-tyrannos-v3/)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16746/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-elements-for-jeep-gc-wk2/)
 
 <a name="p-rd-648f0be58bf6"></a>
 
@@ -178,7 +178,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16455/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-lexus-lx600/)
 
 <a name="p-rd-1cbe0821465e"></a>
 
@@ -192,7 +192,7 @@
 
 [Research · EN](https://rng-t.com/research/rolls-royce-cullinan-ii-widebody-arches/)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47508/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-4acb43d79aa3"></a>
 
@@ -208,7 +208,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16063/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-tesla-cybertruck/)
 
 <a name="p-rd-f65de4ca341d"></a>
 
@@ -222,7 +222,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16082/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-tesla-cybertruck/)
 
 <a name="p-rd-ee4c1a395934"></a>
 
@@ -234,7 +234,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16503/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-toyota-land-cruiser-300/)
 
 <a name="p-rd-a892d105e5ec"></a>
 
@@ -246,7 +246,7 @@
 
 تغيّر قطع توسعة الهيكل المظهر الجانبي للسيارة حول العجلات والرفارف. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16703/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-elements-for-toyota-tundra-2013/)
 
 <a name="p-rd-5884fe7aeffd"></a>
 
@@ -260,7 +260,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47829/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/wide-body-extensions-for-zeekr-9x/)
 
 <a name="p-rd-c442ccd0e8ae"></a>
 
@@ -274,4 +274,4 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47837/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/wide-body-elements/carbon-wide-body-extensions-for-zeekr-9x/)

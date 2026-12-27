@@ -18,6 +18,6 @@ Ultimate · عدد البنود 11 · إضافة إلى Signature — نهايا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12542/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gls-167/)
 
 - [طقم تعديل الهيكل · Mercedes-Benz GLS X167 · 2024+](../body/mercedes-gls-x167-fl.md)

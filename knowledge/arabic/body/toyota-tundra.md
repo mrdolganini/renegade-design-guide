@@ -16,6 +16,6 @@ Essential · عدد البنود 2 · صدام أمامي بشبك، صدام خ
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/17221/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/toyota/toyota-tundra/)
 
 - [غطاء كامل أم كسوة أم إضافات جانبية؟](../chapters/carbon.panels.md)

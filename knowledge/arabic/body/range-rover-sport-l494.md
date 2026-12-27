@@ -14,6 +14,6 @@ Essential · عدد البنود 5 · صدام أمامي بناشر، صدام 
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/20025/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/land-rover/range-rover-sport-2013-20-tornado/)
 
 - [طقم تعديل الهيكل · Range Rover L460 · 2022+](../body/range-rover-l460.md)

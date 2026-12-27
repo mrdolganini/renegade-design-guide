@@ -23,7 +23,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/diameter.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/) · [مرجع 2 · EN](https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/) · [مرجع 3 · AR](https://rng-t.com/ar/product/53636/) · [مرجع 4 · AR](https://rng-t.com/ar/product/53609/) · [مرجع 5 · AR](https://rng-t.com/ar/product/53672/) · [مرجع 6 · EN](https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/diameter.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/) · [مرجع 2 · EN](https://rng-t.com/our-clients/bmw-760i-with-gloss-black-kit-for-dreamworks-motorsports/) · [مرجع 3 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-ferrari-purosangue/) · [مرجع 5 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-cybertruck/) · [مرجع 6 · EN](https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/)
 
 - [مشروع ميامي · Ferrari Purosangue · B24](../projects/project-a1af633302.md)
 

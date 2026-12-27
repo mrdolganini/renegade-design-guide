@@ -4,7 +4,7 @@
 
 <a name="p-rd-95b9b024915b"></a>
 
-## Carbon side skirts for BMW 7 G70
+## Carbon fibre side skirts for BMW 7 G70
 
 ![BMW 7 G70](../images/a2e0335f7c64b82a780f6be977aa7dfc9e96a62bf7e305d9f9833ae7dabe5409.jpg)
 
@@ -28,7 +28,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-a0ee62857a9c"></a>
 
-## Carbon Side skirts for Rolls-Royce Cullinan Series II
+## Carbon fibre side skirts for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/f22aef66cbd6378bae99dbb1ee7cc263259803edd1af789e97c86018cb77b2e2.jpg)
 
@@ -40,7 +40,7 @@ Check sill length, door clearance and jacking point access. Identify any fixed o
 
 <a name="p-rd-f0b8cc401513"></a>
 
-## Carbon side skirts for Rolls-Royce Ghost
+## Carbon fibre side skirts for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/5d4b0f54c3e29e3d7e9950607f5dfeab66fd74e44044656fdd87d0d8781b84c2.jpg)
 
@@ -52,7 +52,7 @@ The FAQ starts at 2024. Verify Series II before referring to that kit. Check sil
 
 <a name="p-rd-7a05f4dbd0c5"></a>
 
-## Carbon side skirts for Rolls-Royce Spectre
+## Carbon fibre side skirts for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/d9f702871ee5dd007b4d3fa45b257a23b06af54dc565fb5718c9f0f80ab59902.jpg)
 
@@ -78,7 +78,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-eafe0bcae743"></a>
 
-## Carbon side skirts for BMW 5 G60
+## Carbon fibre side skirts for BMW 5 G60
 
 ![BMW 5 G60](../images/69a34ab295fc0b83b6f37b7ae980ebf602382006d666f6ad32fbcb7dcb14ff23.jpg)
 
@@ -106,7 +106,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-da9f4dc602d9"></a>
 
-## Carbon side skirts for BMW M5 G90
+## Carbon fibre side skirts for BMW M5 G90
 
 ![BMW M5 G90](../images/5cc67181139c0729549215db4f6a7de8b76d9a6e1f084a8691310c1fd2d3156a.jpg)
 
@@ -144,7 +144,7 @@ Check sill length, door clearance and jacking point access. Identify any fixed o
 
 <a name="p-rd-49a954524ce5"></a>
 
-## Carbon side skirts for BMW X5M Competition LCI
+## Carbon fibre side skirts for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/b705bf87bb88d6d72b4e740f4f303b1bea290d537d85660d3182ce9c88ebdc31.jpg)
 
@@ -168,7 +168,7 @@ Check sill length, door clearance and jacking point access. Identify any fixed o
 
 <a name="p-rd-c96e538d4f1a"></a>
 
-## Carbon side skirts for BMW X5M F95
+## Carbon fibre side skirts for BMW X5M F95
 
 ![BMW X5M F95](../images/f54b0abc71b39a0f16b08ced9fa457ae87f0900bedbcca3a30714042fafb3409.jpg)
 
@@ -180,7 +180,7 @@ Check sill length, door clearance and jacking point access. Identify any fixed o
 
 <a name="p-rd-53109bb831b0"></a>
 
-## Carbon side skirts for BMW X6 G06 / X6M F96
+## Carbon fibre side skirts for BMW X6 G06 / X6M F96
 
 ![BMW X6 G06](../images/44148c62e2c8e5002fb7c0c213aba04d099e139e00dccef489779b4d25da12a3.jpg)
 
@@ -242,7 +242,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-dde2be904c34"></a>
 
-## Carbon side skirts for BMW X7 LCI
+## Carbon fibre side skirts for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/4818d21c05a3841a5b897f72fef2b23869240c1744bb078da9029f282a441e3f.jpg)
 
@@ -270,7 +270,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-845866e7a7e9"></a>
 
-## Carbon side skirts for BMW XM
+## Carbon fibre side skirts for BMW XM
 
 ![BMW XM](../images/71de6eb9e911b9961f8ba107dcb8195d84717581d12129e040fe47b02ca91072.jpg)
 
@@ -284,7 +284,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-e3fe785a0883"></a>
 
-## Carbon side skirts for Mercedes-Benz S63 W223
+## Carbon fibre side skirts for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/1751b218fc0f61ee1342401cb0ceed147d3604860b47aa0498c75970f9601e16.jpg)
 
@@ -296,7 +296,7 @@ Check sill length, door clearance and jacking point access. Identify any fixed o
 
 <a name="p-rd-cac548a80fbc"></a>
 
-## Carbon side skirts for Mercedes-Benz G-Class W463
+## Carbon fibre side skirts for Mercedes-Benz G-Class W463
 
 ![Mercedes-Benz G-Class W463](../images/1efaabbfb9ee4aa82175c488a243b68abe7487eb59d12acf67ec0dbd051da9f2.jpg)
 
@@ -358,7 +358,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-b71fba0cb6ff"></a>
 
-## Carbon side skirts for Tesla Cybertruck
+## Carbon fibre side skirts for Tesla Cybertruck
 
 ![Tesla Cybertruck](../images/4bd71f53cb0dc753347cf10c9817a0517d0159f67c2acea75abc9f83d99ea980.jpg)
 
@@ -372,7 +372,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-3220c3be78bf"></a>
 
-## Carbon Side Skirts for Zeekr 9X
+## Carbon fibre Side Skirts for Zeekr 9X
 
 ![Zeekr 9X](../images/e90bb13049b18dbd4af13121cedaa48d84fd084daee52de1f670c4b7e30472bf.jpg)
 

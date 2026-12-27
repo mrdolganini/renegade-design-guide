@@ -12,7 +12,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14902/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-bmw-7-g70/)
 
 <a name="p-rd-89bd038e0d1e"></a>
 
@@ -24,7 +24,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14406/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-bmw-7-g70/)
 
 <a name="p-rd-b3194dd99cfd"></a>
 
@@ -36,7 +36,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11427/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-7-g70/)
 
 <a name="p-rd-ff2e9f505fa8"></a>
 
@@ -48,7 +48,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14875/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-bmw-7-g70/)
 
 <a name="p-rd-83032c1e701a"></a>
 
@@ -60,7 +60,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13810/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-ferrari-purosangue/)
 
 <a name="p-rd-fcd014b380dc"></a>
 
@@ -72,7 +72,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13859/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-ferrari-purosangue/)
 
 <a name="p-rd-d2afcc414c45"></a>
 
@@ -84,7 +84,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47527/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-df74a49d3265"></a>
 
@@ -96,11 +96,11 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47518/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-04b982562021"></a>
 
-## جناح سقف من ألياف الكربون لسيارة Rolls-Royce Ghost
+## جناح السقف من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 
@@ -110,11 +110,11 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43747/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-ghost/)
 
 <a name="p-rd-1ed6393f8bf5"></a>
 
-## جناح خلفي من ألياف الكربون لسيارة Rolls-Royce Ghost
+## جناح غطاء صندوق الأمتعة من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4e778fda4980a7253c3100d143b4584af0145eeecd7c0098d98f8b57757e7c33.jpg)
 
@@ -122,7 +122,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43755/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-ghost/)
 
 <a name="p-rd-911e2d3621dc"></a>
 
@@ -136,7 +136,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13783/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-rolls-royce-spectre/)
 
 <a name="p-rd-a140424387cb"></a>
 
@@ -150,7 +150,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13730/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-rolls-royce-spectre/)
 
 <a name="p-rd-16f85f90c610"></a>
 
@@ -162,7 +162,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/52060/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/)
 
 <a name="p-rd-b6673e939280"></a>
 
@@ -174,7 +174,7 @@
 
 يضيف الجناح الوسطي خطاً أفقياً إلى مؤخرة السيارة بين أعلى الباب الخلفي وحافته السفلية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/52086/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/zeekr-8x-carbon-mid-spoiler/)
 
 <a name="p-rd-369e62f781e1"></a>
 
@@ -188,7 +188,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15227/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-audi-rs6/)
 
 <a name="p-rd-7cf1f33bd4d0"></a>
 
@@ -202,7 +202,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15255/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-mid-spoiler-for-audi-rs6/)
 
 <a name="p-rd-c711fe2b9e5d"></a>
 
@@ -216,7 +216,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15249/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-audi-rs6/)
 
 <a name="p-rd-f920f707468b"></a>
 
@@ -230,7 +230,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15200/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-audi-rs6/)
 
 <a name="p-rd-6d4a0bd02972"></a>
 
@@ -244,7 +244,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14263/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoiler-for-bmw-5-g60/)
 
 <a name="p-rd-f6f1388abfa7"></a>
 
@@ -258,7 +258,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11468/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-bmw-5-g60/)
 
 <a name="p-rd-54f92199cf4f"></a>
 
@@ -272,7 +272,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13482/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-bmw-m5-g90/)
 
 <a name="p-rd-ff4895441844"></a>
 
@@ -286,7 +286,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13466/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoiler-for-bmw-m5-g90/)
 
 <a name="p-rd-1de9b0f089a0"></a>
 
@@ -298,7 +298,7 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15538/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoilers-for-bmw-x5-g06-f95/)
 
 <a name="p-rd-63329c633d79"></a>
 
@@ -310,7 +310,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15696/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-bmw-x5-g05-f95/)
 
 <a name="p-rd-d70e6f0ea5ea"></a>
 
@@ -322,7 +322,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15367/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-bmw-x5-g05-f95/)
 
 <a name="p-rd-f1fb5eda1835"></a>
 
@@ -334,7 +334,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15812/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5-g05/)
 
 <a name="p-rd-15b8ee738be9"></a>
 
@@ -348,7 +348,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14115/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-mid-spoiler-for-bmw-x5-lci/)
 
 <a name="p-rd-77aaf85abf00"></a>
 
@@ -362,7 +362,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14037/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/)
 
 <a name="p-rd-e20d93aa191c"></a>
 
@@ -374,7 +374,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13970/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-bmw-x5-lci/)
 
 <a name="p-rd-4ba2a9be5030"></a>
 
@@ -386,7 +386,7 @@
 
 يضيف الجناح حافة بارزة إلى مؤخرة السيارة ويغيّر شكلها عند النظر إليها من الجانب. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13521/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-cd377a1a31ff"></a>
 
@@ -398,7 +398,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13706/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-1e40470d20a0"></a>
 
@@ -410,7 +410,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15754/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x6-g06/)
 
 <a name="p-rd-703fa6aac8dc"></a>
 
@@ -422,7 +422,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15784/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-bmw-x6-g06/)
 
 <a name="p-rd-0bb20b70f736"></a>
 
@@ -434,7 +434,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15870/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-bmw-x6m-f96/)
 
 <a name="p-rd-2a5f40777490"></a>
 
@@ -446,7 +446,7 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15836/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x6m-f96/)
 
 <a name="p-rd-2ebd4d578867"></a>
 
@@ -458,7 +458,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15596/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoilers-for-bmw-x7/)
 
 <a name="p-rd-8b29b632e99b"></a>
 
@@ -470,7 +470,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15450/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-bmw-x7/)
 
 <a name="p-rd-944ac5c80c9c"></a>
 
@@ -482,7 +482,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15661/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-bmw-x7/)
 
 <a name="p-rd-a11786eeb115"></a>
 
@@ -494,7 +494,7 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15726/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x7/)
 
 <a name="p-rd-26d37461360a"></a>
 
@@ -508,7 +508,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11370/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x7-lci/)
 
 <a name="p-rd-4d524101ea8a"></a>
 
@@ -522,7 +522,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11403/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/mid-spoiler-for-bmw-x7-lci/)
 
 <a name="p-rd-d6f162130b4b"></a>
 
@@ -536,7 +536,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11342/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-x7-lci/)
 
 <a name="p-rd-a95f4284f100"></a>
 
@@ -550,7 +550,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14330/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-bmw-x7-lci-v2/)
 
 <a name="p-rd-006d7f33e6bf"></a>
 
@@ -564,7 +564,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14800/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-bmw-xm/)
 
 <a name="p-rd-43153f3a010d"></a>
 
@@ -576,7 +576,7 @@
 
 يقسم الجناح الوسطي المساحة الخلفية بخط بارز أسفل منطقة السقف. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14833/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-mid-spoiler-for-bmw-xm/)
 
 <a name="p-rd-ec3e706c6f79"></a>
 
@@ -590,7 +590,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14451/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/)
 
 <a name="p-rd-fbaf0d1f2b20"></a>
 
@@ -602,7 +602,7 @@
 
 يقسم الجناح الوسطي المساحة الخلفية بخط بارز أسفل منطقة السقف. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/11450/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-xm/)
 
 <a name="p-rd-139c7891fbf7"></a>
 
@@ -614,7 +614,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/10887/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-dodge-durango/)
 
 <a name="p-rd-780c78aad5e1"></a>
 
@@ -626,7 +626,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/10878/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-dodge-durango/)
 
 <a name="p-rd-b0ef1a3d4418"></a>
 
@@ -638,7 +638,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15631/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoilers-for-jeep-grand-cherokee-wk2/)
 
 <a name="p-rd-ffb64e926c74"></a>
 
@@ -650,7 +650,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15409/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-jeep-grand-cherokee-wk2/)
 
 <a name="p-rd-6499130e9f9b"></a>
 
@@ -662,7 +662,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15328/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-maserati-levante/)
 
 <a name="p-rd-9cc32374880b"></a>
 
@@ -674,7 +674,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15508/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/upper-spoiler-for-maserati-levante/)
 
 <a name="p-rd-250eefffe3ea"></a>
 
@@ -686,7 +686,7 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14180/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-s63-w223/)
 
 <a name="p-rd-558caaa8d2ab"></a>
 
@@ -698,7 +698,7 @@
 
 يقسم الجناح الوسطي المساحة الخلفية بخط بارز أسفل منطقة السقف. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14210/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-mercedes-benz-s63/)
 
 <a name="p-rd-c8c3b82a4718"></a>
 
@@ -710,7 +710,7 @@
 
 يضيف الجناح حافة بارزة إلى مؤخرة السيارة ويغيّر شكلها عند النظر إليها من الجانب. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15923/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-0aac6a5d6a1d"></a>
 
@@ -722,7 +722,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14935/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-39e1cd27c0d6"></a>
 
@@ -734,7 +734,7 @@
 
 يمتد الجناح على حافة الصندوق، ويظهر ارتفاعه في الصورة الجانبية. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15071/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-468ffb6ef8fc"></a>
 
@@ -746,7 +746,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/14972/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gle-coupe-w167/)
 
 <a name="p-rd-0976beb2dcce"></a>
 
@@ -758,7 +758,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15892/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-5976c0f3ed96"></a>
 
@@ -770,7 +770,7 @@
 
 يتبع الجناح الحافة العلوية للباب الخلفي في نسخة SUV. يختلف خط السقف في نسخة الكوبيه C167. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15950/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-f6d4c8022829"></a>
 
@@ -782,7 +782,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/13917/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-720c000dae69"></a>
 
@@ -794,7 +794,7 @@
 
 يظهر امتداد الجناح خلف سقف السيارة بوضوح عند النظر إليها من الجانب. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15126/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-2ddef86db2f2"></a>
 
@@ -806,7 +806,7 @@
 
 يقع هذا الجناح فوق الزجاج الخلفي ويختلف عن الجناح المثبّت على غطاء الصندوق. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15099/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-4ce04312f936"></a>
 
@@ -818,7 +818,7 @@
 
 يبرز الجناح انحناء الحافة الخلفية لغطاء الصندوق. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15161/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-rear-spoiler-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-adc37dc9abff"></a>
 
@@ -830,7 +830,7 @@
 
 يتبع الجناح خط السقف عند الحافة العلوية للزجاج الخلفي. قارن حافة السقف بالجناح الأصلي وتحقق من خلوص الباب الخلفي عند فتحه.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15024/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-b05109886a51"></a>
 
@@ -842,7 +842,7 @@
 
 يقع الجناح عند نهاية غطاء الصندوق، أسفل مستوى الزجاج الخلفي. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15301/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-61f312f282b8"></a>
 
@@ -854,7 +854,7 @@
 
 يضيف الجناح حافة بارزة إلى مؤخرة السيارة ويغيّر شكلها عند النظر إليها من الجانب. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/16011/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoiler-for-mercedes-benz-223/)
 
 <a name="p-rd-6d07779856f8"></a>
 
@@ -866,7 +866,7 @@
 
 يضيف الجناح حافة بارزة إلى مؤخرة السيارة ويغيّر شكلها عند النظر إليها من الجانب. قارن شكل الحافة الخلفية بموضع التثبيت وتحقق من حركة غطاء الصندوق قبل التركيب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/15983/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-porsche-taycan/)
 
 <a name="p-rd-499c0a2d3fa2"></a>
 
@@ -882,7 +882,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/10929/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/carbon-spoiler-for-tesla-cybertruck/)
 
 <a name="p-rd-7e82ec108de2"></a>
 
@@ -898,4 +898,4 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/10911/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/spoilers/spoiler-for-tesla-cybertruck/)

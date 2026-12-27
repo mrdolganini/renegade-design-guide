@@ -18,6 +18,6 @@ Essential · عدد البنود 3 · شفة الصدام الأمامي، نا�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/20235/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/land-rover/range-rover-vogue/)
 
 - [طقم تعديل الهيكل · Range Rover Sport L494 · 2013–2020](../body/range-rover-sport-l494.md)

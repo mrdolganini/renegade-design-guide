@@ -12,7 +12,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2802/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-audi-rs6-c8-avant/)
 
 <a name="p-rd-7cbe5ee4e643"></a>
 
@@ -24,7 +24,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2755/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-bmw-x5-g05-40i/)
 
 <a name="p-rd-473e90ed2ea7"></a>
 
@@ -36,7 +36,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2628/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-bmw-x5m-f95/)
 
 <a name="p-rd-3e3ac5fa1d95"></a>
 
@@ -48,7 +48,7 @@
 
 يعتمد اختيار نظام عادم أكرابوفيتش على نسخة المحرك وتوزيع المخارج الخلفية. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2836/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-x5m-f95-x6m-f96/)
 
 <a name="p-rd-f91825c02c1a"></a>
 
@@ -60,7 +60,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2551/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-bmw-x6m-f96/)
 
 <a name="p-rd-ac71fdaf7500"></a>
 
@@ -72,7 +72,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2673/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-bmw-x7-g07-40i/)
 
 <a name="p-rd-83c099ef4eb8"></a>
 
@@ -84,7 +84,7 @@
 
 يعتمد اختيار نظام عادم أكرابوفيتش على نسخة المحرك وتوزيع المخارج الخلفية. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/1828/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/akrapovic-exhaust-system-for-bmw-xm-g09/)
 
 <a name="p-rd-c1c5462cc52b"></a>
 
@@ -96,7 +96,7 @@
 
 يستخدم نظام كابريستو صمامات للتحكم في نغمة العادم وفق وضع التشغيل. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2719/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/capristo-exhaust-for-bmw-xm-g09/)
 
 <a name="p-rd-f5c21de5e1b1"></a>
 
@@ -108,7 +108,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2383/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-maserati-levante/)
 
 <a name="p-rd-b233da46065c"></a>
 
@@ -120,7 +120,7 @@
 
 يعتمد اختيار نظام عادم أكرابوفيتش على نسخة المحرك وتوزيع المخارج الخلفية. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2847/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/akrapovic-exhaust-system-for-akrapovic-for-mercedes-amg-w463a-g63/)
 
 <a name="p-rd-9ebfd1179c32"></a>
 
@@ -132,7 +132,7 @@
 
 يرتبط اختيار نظام العادم بنسخة المحرك وتوزيع الأنابيب عند الصدام الخلفي. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/1792/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/exhaust-system-for-mercedes-benz-s63-amg-w223/)
 
 <a name="p-rd-730e258d5d76"></a>
 
@@ -144,7 +144,7 @@
 
 يوفّر نظام Fi Exhaust خياراً لتعديل نغمة العادم مع مراعاة تجهيزات المحرك ومسار الأنابيب. حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/2420/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-g63-w463/)
 
 <a name="p-rd-1e02add6960a"></a>
 
@@ -156,7 +156,7 @@
 
 حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-167-450-53-amg/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-1e02add6960a)
 
@@ -170,6 +170,6 @@
 
 حدّد المحرك وسنة الصنع ونظام العادم الحالي. اطلب تأكيد رقم القطعة ونوع الوصلات قبل الطلب.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/exhaust-system/fi-exhaust-for-mercedes-benz-gle-63s/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-41f050cea11a)

@@ -20,7 +20,7 @@ Ultimate · عدد البنود 16 · إضافة إلى Signature — زوائد
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/9204/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-amg-g63-w465-23-inch-wheels-without-spacers/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/body-kit-for-mercedes-benz-g63-2025/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-amg-g63-w465-23-inch-wheels-without-spacers/)
 
 - [مشروع براغ · Mercedes-AMG G63 W465 · B17](../projects/project-41f9cb0bc0.md)
 

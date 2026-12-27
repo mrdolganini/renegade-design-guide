@@ -10,7 +10,7 @@
 
 ## Audi A5 F5 · 2019–2024
 
-[صفحة المنتج](https://rng-t.com/ar/product/24272/) · [RU](../ru/audi-a5.md) · [EN](../en/audi-a5.md) · [DE](../de/audi-a5.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-a5/) · [RU](../ru/audi-a5.md) · [EN](../en/audi-a5.md) · [DE](../de/audi-a5.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″‎. قارن عرض الجنط حتى لو تطابقت الإزاحة.
 
@@ -27,7 +27,7 @@
 
 ## Audi A6 C8
 
-[صفحة المنتج](https://rng-t.com/ar/product/24241/) · [RU](../ru/audi-a6.md) · [EN](../en/audi-a6.md) · [DE](../de/audi-a6.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-a6/) · [RU](../ru/audi-a6.md) · [EN](../en/audi-a6.md) · [DE](../de/audi-a6.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -45,7 +45,7 @@
 
 ## Audi A7 4K
 
-[صفحة المنتج](https://rng-t.com/ar/product/24198/) · [RU](../ru/audi-a7.md) · [EN](../en/audi-a7.md) · [DE](../de/audi-a7.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-a7/) · [RU](../ru/audi-a7.md) · [EN](../en/audi-a7.md) · [DE](../de/audi-a7.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -62,7 +62,7 @@
 
 ## Audi A8 D5 / A8 L D5
 
-[صفحة المنتج](https://rng-t.com/ar/product/24673/) · [RU](../ru/audi-a8-d5.md) · [EN](../en/audi-a8-d5.md) · [DE](../de/audi-a8-d5.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-a8-d5/) · [RU](../ru/audi-a8-d5.md) · [EN](../en/audi-a8-d5.md) · [DE](../de/audi-a8-d5.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اقرأ مقاس الإطار الخلفي قبل اختيار عرض الجنط.
 
@@ -81,7 +81,7 @@
 
 ## Audi Q5 GU · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24404/) · [RU](../ru/audi-q5.md) · [EN](../en/audi-q5.md) · [DE](../de/audi-q5.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-q5/) · [RU](../ru/audi-q5.md) · [EN](../en/audi-q5.md) · [DE](../de/audi-q5.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اطلب قيمة الإزاحة الناقصة لفئة السيارة المحددة.
 
@@ -96,7 +96,7 @@
 
 ## Audi Q7 4M · 2015+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24495/) · [RU](../ru/audi-q7.md) · [EN](../en/audi-q7.md) · [DE](../de/audi-q7.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-q7/) · [RU](../ru/audi-q7.md) · [EN](../en/audi-q7.md) · [DE](../de/audi-q7.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. حدّد نظام المكابح واطلب قالب قياس الكاليبر.
 
@@ -114,7 +114,7 @@
 
 ## Audi Q8 4M · 2018+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24549/) · [RU](../ru/audi-q8-4m.md) · [EN](../en/audi-q8-4m.md) · [DE](../de/audi-q8-4m.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-q8-4m/) · [RU](../ru/audi-q8-4m.md) · [EN](../en/audi-q8-4m.md) · [DE](../de/audi-q8-4m.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -131,7 +131,7 @@
 
 ## Audi R8 4S · 2015–2024
 
-[صفحة المنتج](https://rng-t.com/ar/product/24129/) · [RU](../ru/audi-r8.md) · [EN](../en/audi-r8.md) · [DE](../de/audi-r8.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-r8/) · [RU](../ru/audi-r8.md) · [EN](../en/audi-r8.md) · [DE](../de/audi-r8.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -146,7 +146,7 @@
 
 ## Audi R8 Coupé V10 GT RWD · 2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/24168/) · [RU](../ru/audi-r8-gt.md) · [EN](../en/audi-r8-gt.md) · [DE](../de/audi-r8-gt.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-r8-gt/) · [RU](../ru/audi-r8-gt.md) · [EN](../en/audi-r8-gt.md) · [DE](../de/audi-r8-gt.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″‎. حدّد نظام المكابح واطلب قالب قياس الكاليبر.
 
@@ -160,7 +160,7 @@
 
 ## Audi RS4 Avant B9
 
-[صفحة المنتج](https://rng-t.com/ar/product/24642/) · [RU](../ru/audi-rs4-b9.md) · [EN](../en/audi-rs4-b9.md) · [DE](../de/audi-rs4-b9.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-rs4-b9/) · [RU](../ru/audi-rs4-b9.md) · [EN](../en/audi-rs4-b9.md) · [DE](../de/audi-rs4-b9.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″‎. افصل مواصفات الشتاء عن الصيف عند مقارنة العرض والإزاحة.
 
@@ -176,7 +176,7 @@
 
 ## Audi RS6 Avant C8
 
-[صفحة المنتج](https://rng-t.com/ar/product/24579/) · [RU](../ru/audi-rs6-c8.md) · [EN](../en/audi-rs6-c8.md) · [DE](../de/audi-rs6-c8.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-rs6-c8/) · [RU](../ru/audi-rs6-c8.md) · [EN](../en/audi-rs6-c8.md) · [DE](../de/audi-rs6-c8.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″‎. افصل مواصفات الشتاء عن الصيف عند مقارنة العرض والإزاحة.
 
@@ -192,7 +192,7 @@
 
 ## Audi RS7 Sportback 4K
 
-[صفحة المنتج](https://rng-t.com/ar/product/24609/) · [RU](../ru/audi-rs7-4k.md) · [EN](../en/audi-rs7-4k.md) · [DE](../de/audi-rs7-4k.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-rs7-4k/) · [RU](../ru/audi-rs7-4k.md) · [EN](../en/audi-rs7-4k.md) · [DE](../de/audi-rs7-4k.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″‎. افصل مواصفات الشتاء عن الصيف عند مقارنة العرض والإزاحة.
 
@@ -208,7 +208,7 @@
 
 ## Audi RS Q8 · 2020+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24464/) · [RU](../ru/audi-rsq8.md) · [EN](../en/audi-rsq8.md) · [DE](../de/audi-rsq8.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-rsq8/) · [RU](../ru/audi-rsq8.md) · [EN](../en/audi-rsq8.md) · [DE](../de/audi-rsq8.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -223,7 +223,7 @@
 
 ## Audi SQ7 4M · 2016+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24434/) · [RU](../ru/audi-sq7.md) · [EN](../en/audi-sq7.md) · [DE](../de/audi-sq7.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-sq7/) · [RU](../ru/audi-sq7.md) · [EN](../en/audi-sq7.md) · [DE](../de/audi-sq7.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. حدّد نظام المكابح واطلب قالب قياس الكاليبر.
 
@@ -239,7 +239,7 @@
 
 ## Audi TT 8S · 2014–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/24374/) · [RU](../ru/audi-tt-8s.md) · [EN](../en/audi-tt-8s.md) · [DE](../de/audi-tt-8s.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-tt-8s/) · [RU](../ru/audi-tt-8s.md) · [EN](../en/audi-tt-8s.md) · [DE](../de/audi-tt-8s.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎19″, 20″, 21″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -256,7 +256,7 @@
 
 ## Audi TT RS 8S · 2016–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/24341/) · [RU](../ru/audi-tt-rs.md) · [EN](../en/audi-tt-rs.md) · [DE](../de/audi-tt-rs.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-audi-tt-rs/) · [RU](../ru/audi-tt-rs.md) · [EN](../en/audi-tt-rs.md) · [DE](../de/audi-tt-rs.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -271,7 +271,7 @@
 
 ## BMW 5 Series G60 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53627/) · [RU](../ru/bmw-5-series-g60.md) · [EN](../en/bmw-5-series-g60.md) · [DE](../de/bmw-5-series-g60.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-5-series-g60/) · [RU](../ru/bmw-5-series-g60.md) · [EN](../en/bmw-5-series-g60.md) · [DE](../de/bmw-5-series-g60.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اقرأ مقاس الإطار الخلفي قبل اختيار عرض الجنط.
 
@@ -289,7 +289,7 @@
 
 ## BMW 7 Series G70 · 2022–LCI
 
-[صفحة المنتج](https://rng-t.com/ar/product/53636/) · [RU](../ru/bmw-7-series-g70.md) · [EN](../en/bmw-7-series-g70.md) · [DE](../de/bmw-7-series-g70.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70/) · [RU](../ru/bmw-7-series-g70.md) · [EN](../en/bmw-7-series-g70.md) · [DE](../de/bmw-7-series-g70.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. راجع تاريخ الإنتاج وافصل مشاريع G70 عن قائمة LCI.
 
@@ -305,7 +305,7 @@
 
 ## BMW 7 Series G70 LCI · 07/2026+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53681/) · [RU](../ru/bmw-7-series-g70-lci.md) · [EN](../en/bmw-7-series-g70-lci.md) · [DE](../de/bmw-7-series-g70-lci.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70-lci/) · [RU](../ru/bmw-7-series-g70-lci.md) · [EN](../en/bmw-7-series-g70-lci.md) · [DE](../de/bmw-7-series-g70-lci.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. لطراز G70 LCI اطلب العرض والإزاحة لكل محور وتحقّق من حزمة M Sport Professional.
 
@@ -319,7 +319,7 @@
 
 ## BMW M2 G87 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/24087/) · [RU](../ru/bmw-m2-g87.md) · [EN](../en/bmw-m2-g87.md) · [DE](../de/bmw-m2-g87.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m2-g87/) · [RU](../ru/bmw-m2-g87.md) · [EN](../en/bmw-m2-g87.md) · [DE](../de/bmw-m2-g87.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎19″, 20″, 21″‎. قارن عرض الجنط حتى لو تطابقت الإزاحة.
 
@@ -333,7 +333,7 @@
 
 ## BMW M3 G80
 
-[صفحة المنتج](https://rng-t.com/ar/product/24023/) · [RU](../ru/bmw-m3-g80.md) · [EN](../en/bmw-m3-g80.md) · [DE](../de/bmw-m3-g80.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m3-g80/) · [RU](../ru/bmw-m3-g80.md) · [EN](../en/bmw-m3-g80.md) · [DE](../de/bmw-m3-g80.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎19″, 20″, 21″‎. قارن عرض الجنط حتى لو تطابقت الإزاحة.
 
@@ -348,7 +348,7 @@
 
 ## BMW M4 G82 · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23992/) · [RU](../ru/bmw-m4-g82.md) · [EN](../en/bmw-m4-g82.md) · [DE](../de/bmw-m4-g82.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m3-g82/) · [RU](../ru/bmw-m4-g82.md) · [EN](../en/bmw-m4-g82.md) · [DE](../de/bmw-m4-g82.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎19″, 20″, 21″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -363,7 +363,7 @@
 
 ## BMW M4 G83 Competition xDrive · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23950/) · [RU](../ru/bmw-m4-g83.md) · [EN](../en/bmw-m4-g83.md) · [DE](../de/bmw-m4-g83.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m4-g83/) · [RU](../ru/bmw-m4-g83.md) · [EN](../en/bmw-m4-g83.md) · [DE](../de/bmw-m4-g83.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎19″, 20″, 21″‎. قارن عرض الجنط حتى لو تطابقت الإزاحة.
 
@@ -378,7 +378,7 @@
 
 ## BMW M5 F90 · 2017–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/23879/) · [RU](../ru/bmw-m5-f90.md) · [EN](../en/bmw-m5-f90.md) · [DE](../de/bmw-m5-f90.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m5-f90/) · [RU](../ru/bmw-m5-f90.md) · [EN](../en/bmw-m5-f90.md) · [DE](../de/bmw-m5-f90.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. راجع قطري الجنوط الأمامية والخلفية قبل مقارنة الإزاحة.
 
@@ -393,7 +393,7 @@
 
 ## BMW M5 G90 · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53618/) · [RU](../ru/bmw-m5-g90.md) · [EN](../en/bmw-m5-g90.md) · [DE](../de/bmw-m5-g90.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m5-g90/) · [RU](../ru/bmw-m5-g90.md) · [EN](../en/bmw-m5-g90.md) · [DE](../de/bmw-m5-g90.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. راجع قطري الجنوط الأمامية والخلفية قبل مقارنة الإزاحة.
 
@@ -407,7 +407,7 @@
 
 ## BMW M8 F91 / F92 / F93 · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23678/) · [RU](../ru/bmw-m8.md) · [EN](../en/bmw-m8.md) · [DE](../de/bmw-m8.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m8/) · [RU](../ru/bmw-m8.md) · [EN](../en/bmw-m8.md) · [DE](../de/bmw-m8.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. راجع نسبة ارتفاع الإطار وعرضه لكل محور.
 
@@ -422,7 +422,7 @@
 
 ## BMW X5 G05 · 2018–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/23711/) · [RU](../ru/bmw-x5-g05.md) · [EN](../en/bmw-x5-g05.md) · [DE](../de/bmw-x5-g05.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x5-g05/) · [RU](../ru/bmw-x5-g05.md) · [EN](../en/bmw-x5-g05.md) · [DE](../de/bmw-x5-g05.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اقرأ مقاس الإطار الخلفي قبل اختيار عرض الجنط.
 
@@ -441,7 +441,7 @@
 
 ## BMW X5 G05 LCI · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23615/) · [RU](../ru/bmw-x5-lci.md) · [EN](../en/bmw-x5-lci.md) · [DE](../de/bmw-x5-lci.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x5-lci/) · [RU](../ru/bmw-x5-lci.md) · [EN](../en/bmw-x5-lci.md) · [DE](../de/bmw-x5-lci.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اقرأ مقاس الإطار الخلفي قبل اختيار عرض الجنط.
 
@@ -460,7 +460,7 @@
 
 ## BMW X5 M F95 · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23188/) · [RU](../ru/bmw-x5m-f95.md) · [EN](../en/bmw-x5m-f95.md) · [DE](../de/bmw-x5m-f95.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x5m-f95/) · [RU](../ru/bmw-x5m-f95.md) · [EN](../en/bmw-x5m-f95.md) · [DE](../de/bmw-x5m-f95.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. افصل مواصفات الشتاء عن الصيف عند مقارنة العرض والإزاحة.
 
@@ -476,7 +476,7 @@
 
 ## BMW X6 G06 · 2019–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/23644/) · [RU](../ru/bmw-x6-g06.md) · [EN](../en/bmw-x6-g06.md) · [DE](../de/bmw-x6-g06.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x6-g06/) · [RU](../ru/bmw-x6-g06.md) · [EN](../en/bmw-x6-g06.md) · [DE](../de/bmw-x6-g06.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -493,7 +493,7 @@
 
 ## BMW X6 G06 LCI · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23314/) · [RU](../ru/bmw-x6-lci.md) · [EN](../en/bmw-x6-lci.md) · [DE](../de/bmw-x6-lci.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x6-lci/) · [RU](../ru/bmw-x6-lci.md) · [EN](../en/bmw-x6-lci.md) · [DE](../de/bmw-x6-lci.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -510,7 +510,7 @@
 
 ## BMW X6 M F96 · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23268/) · [RU](../ru/bmw-x6m-f96.md) · [EN](../en/bmw-x6m-f96.md) · [DE](../de/bmw-x6m-f96.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x6m-f96/) · [RU](../ru/bmw-x6m-f96.md) · [EN](../en/bmw-x6m-f96.md) · [DE](../de/bmw-x6m-f96.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. افصل مواصفات الشتاء عن الصيف عند مقارنة العرض والإزاحة.
 
@@ -526,7 +526,7 @@
 
 ## BMW X7 G07 · 2018–2022
 
-[صفحة المنتج](https://rng-t.com/ar/product/23333/) · [RU](../ru/bmw-x7-g07.md) · [EN](../en/bmw-x7-g07.md) · [DE](../de/bmw-x7-g07.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x7-g07/) · [RU](../ru/bmw-x7-g07.md) · [EN](../en/bmw-x7-g07.md) · [DE](../de/bmw-x7-g07.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. راجع نسبة ارتفاع الإطار وعرضه لكل محور.
 
@@ -542,7 +542,7 @@
 
 ## BMW X7 G07 LCI · 2022+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23834/) · [RU](../ru/bmw-x7-lci.md) · [EN](../en/bmw-x7-lci.md) · [DE](../de/bmw-x7-lci.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x7-lci/) · [RU](../ru/bmw-x7-lci.md) · [EN](../en/bmw-x7-lci.md) · [DE](../de/bmw-x7-lci.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. راجع نسبة ارتفاع الإطار وعرضه لكل محور.
 
@@ -559,7 +559,7 @@
 
 ## BMW XM G09 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23748/) · [RU](../ru/bmw-xm.md) · [EN](../en/bmw-xm.md) · [DE](../de/bmw-xm.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/) · [RU](../ru/bmw-xm.md) · [EN](../en/bmw-xm.md) · [DE](../de/bmw-xm.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. ميّز بين أقطار مشاريع XM وإزاحة المصنع لكل محور.
 
@@ -575,7 +575,7 @@
 
 ## BMW iX I20 · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23794/) · [RU](../ru/bmw-ix.md) · [EN](../en/bmw-ix.md) · [DE](../de/bmw-ix.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-ix/) · [RU](../ru/bmw-ix.md) · [EN](../en/bmw-ix.md) · [DE](../de/bmw-ix.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -591,7 +591,7 @@
 
 ## Bentley Bentayga · 2020+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20689/) · [RU](../ru/bentley-bentayga.md) · [EN](../en/bentley-bentayga.md) · [DE](../de/bentley-bentayga.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-bentley-bentayga/) · [RU](../ru/bentley-bentayga.md) · [EN](../en/bentley-bentayga.md) · [DE](../de/bentley-bentayga.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. أعد التحقق من الإزاحة الخلفية عند تغيير القطر.
 
@@ -608,7 +608,7 @@
 
 ## Cadillac Escalade / ESV · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20599/) · [RU](../ru/cadillac-escalade.md) · [EN](../en/cadillac-escalade.md) · [DE](../de/cadillac-escalade.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-cadillac-escalade/) · [RU](../ru/cadillac-escalade.md) · [EN](../en/cadillac-escalade.md) · [DE](../de/cadillac-escalade.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. حدّد نظام المكابح واطلب قالب قياس الكاليبر.
 
@@ -625,7 +625,7 @@
 
 ## Dodge Durango SRT 392 / SRT Hellcat · 2018+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53600/) · [RU](../ru/dodge-durango.md) · [EN](../en/dodge-durango.md) · [DE](../de/dodge-durango.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-dodge-durango/) · [RU](../ru/dodge-durango.md) · [EN](../en/dodge-durango.md) · [DE](../de/dodge-durango.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -639,7 +639,7 @@
 
 ## Ferrari Purosangue · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53609/) · [RU](../ru/ferrari-purosangue.md) · [EN](../en/ferrari-purosangue.md) · [DE](../de/ferrari-purosangue.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-ferrari-purosangue/) · [RU](../ru/ferrari-purosangue.md) · [EN](../en/ferrari-purosangue.md) · [DE](../de/ferrari-purosangue.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. لا يذكر تقرير ميامي قطر الجنوط المطروقة. اطلب مواصفات خاصة بسيارتك Purosangue.
 
@@ -653,7 +653,7 @@
 
 ## Ferrari SF90 Stradale · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20488/) · [RU](../ru/ferrari-sf90-stradale.md) · [EN](../en/ferrari-sf90-stradale.md) · [DE](../de/ferrari-sf90-stradale.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-ferrari-sf90-stradale/) · [RU](../ru/ferrari-sf90-stradale.md) · [EN](../en/ferrari-sf90-stradale.md) · [DE](../de/ferrari-sf90-stradale.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. احتفظ بالكسور العشرية للإزاحة عند مقارنة المحورين.
 
@@ -667,7 +667,7 @@
 
 ## GMC Yukon / Yukon XL · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20569/) · [RU](../ru/gmc-yukon.md) · [EN](../en/gmc-yukon.md) · [DE](../de/gmc-yukon.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-gmc-yukon/) · [RU](../ru/gmc-yukon.md) · [EN](../en/gmc-yukon.md) · [DE](../de/gmc-yukon.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اطلب قيمة الإزاحة الناقصة لفئة السيارة المحددة.
 
@@ -685,7 +685,7 @@
 
 ## Jeep Grand Cherokee WK2 SRT8 / SRT · 2012–2021
 
-[صفحة المنتج](https://rng-t.com/ar/product/19868/) · [RU](../ru/jeep-srt-wk2.md) · [EN](../en/jeep-srt-wk2.md) · [DE](../de/jeep-srt-wk2.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-jeep-srt-wk2/) · [RU](../ru/jeep-srt-wk2.md) · [EN](../en/jeep-srt-wk2.md) · [DE](../de/jeep-srt-wk2.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -699,7 +699,7 @@
 
 ## Jeep Grand Cherokee WK2 Trackhawk · 2018–2021
 
-[صفحة المنتج](https://rng-t.com/ar/product/19636/) · [RU](../ru/jeep-trackhawk.md) · [EN](../en/jeep-trackhawk.md) · [DE](../de/jeep-trackhawk.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-jeep-trackhawk/) · [RU](../ru/jeep-trackhawk.md) · [EN](../en/jeep-trackhawk.md) · [DE](../de/jeep-trackhawk.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -713,7 +713,7 @@
 
 ## Lamborghini Revuelto LB744 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53690/) · [RU](../ru/lamborghini-revuelto.md) · [EN](../en/lamborghini-revuelto.md) · [DE](../de/lamborghini-revuelto.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-lamborghini-revuelto/) · [RU](../ru/lamborghini-revuelto.md) · [EN](../en/lamborghini-revuelto.md) · [DE](../de/lamborghini-revuelto.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. راجع قطري الجنوط الأمامية والخلفية قبل مقارنة الإزاحة.
 
@@ -728,7 +728,7 @@
 
 ## Lamborghini Temerario LB634 · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53654/) · [RU](../ru/lamborghini-temerario.md) · [EN](../en/lamborghini-temerario.md) · [DE](../de/lamborghini-temerario.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-lamborghini-temerario/) · [RU](../ru/lamborghini-temerario.md) · [EN](../en/lamborghini-temerario.md) · [DE](../de/lamborghini-temerario.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. اطلب أبعاد الصرة والجنط الخلفي. مقاس الإطار وحده لا يكفي.
 
@@ -742,7 +742,7 @@
 
 ## Lamborghini Urus · 2018+
 
-[صفحة المنتج](https://rng-t.com/ar/product/19248/) · [RU](../ru/lamborghini-urus.md) · [EN](../en/lamborghini-urus.md) · [DE](../de/lamborghini-urus.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-lamborghini-urus/) · [RU](../ru/lamborghini-urus.md) · [EN](../en/lamborghini-urus.md) · [DE](../de/lamborghini-urus.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. اذكر الجيل والفئة ومقاسات الإطارات على المحورين.
 
@@ -759,7 +759,7 @@
 
 ## Land Rover Defender
 
-[صفحة المنتج](https://rng-t.com/ar/product/20351/) · [RU](../ru/land-rover-defender.md) · [EN](../en/land-rover-defender.md) · [DE](../de/land-rover-defender.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-land-rover-defender/) · [RU](../ru/land-rover-defender.md) · [EN](../en/land-rover-defender.md) · [DE](../de/land-rover-defender.md)
 
 تُحدّد المقاسات بعد مراجعة مواصفات السيارة. حدّد نظام المكابح واطلب قالب قياس الكاليبر.
 
@@ -767,7 +767,7 @@
 
 ## Range Rover
 
-[صفحة المنتج](https://rng-t.com/ar/product/20155/) · [RU](../ru/range-rover.md) · [EN](../en/range-rover.md) · [DE](../de/range-rover.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-range-rover/) · [RU](../ru/range-rover.md) · [EN](../en/range-rover.md) · [DE](../de/range-rover.md)
 
 تُحدّد المقاسات بعد مراجعة مواصفات السيارة. اذكر الجيل والفئة ومقاسات الإطارات على المحورين.
 
@@ -775,7 +775,7 @@
 
 ## Range Rover Sport
 
-[صفحة المنتج](https://rng-t.com/ar/product/20012/) · [RU](../ru/range-rover-sport.md) · [EN](../en/range-rover-sport.md) · [DE](../de/range-rover-sport.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-range-rover-sport/) · [RU](../ru/range-rover-sport.md) · [EN](../en/range-rover-sport.md) · [DE](../de/range-rover-sport.md)
 
 تُحدّد المقاسات بعد مراجعة مواصفات السيارة. اذكر الجيل والفئة ومقاسات الإطارات على المحورين.
 
@@ -799,7 +799,7 @@
 
 ## Maserati Levante M161 · 2021–2024
 
-[صفحة المنتج](https://rng-t.com/ar/product/19512/) · [RU](../ru/maserati-levante.md) · [EN](../en/maserati-levante.md) · [DE](../de/maserati-levante.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-maserati-levante/) · [RU](../ru/maserati-levante.md) · [EN](../en/maserati-levante.md) · [DE](../de/maserati-levante.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -817,7 +817,7 @@
 
 ## Mercedes-AMG C63 S E Performance W206 / S206 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/13652/) · [RU](../ru/mercedes-benz-c63-w206.md) · [EN](../en/mercedes-benz-c63-w206.md) · [DE](../de/mercedes-benz-c63-w206.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-c63-w206/) · [RU](../ru/mercedes-benz-c63-w206.md) · [EN](../en/mercedes-benz-c63-w206.md) · [DE](../de/mercedes-benz-c63-w206.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″‎. سجّل الإزاحة لكل محور حتى مع تساوي عرض الجنوط.
 
@@ -832,7 +832,7 @@
 
 ## Mercedes-AMG G63 W463 / W463A · 2018–2024
 
-[صفحة المنتج](https://rng-t.com/ar/product/18974/) · [RU](../ru/mercedes-benz-g63-w463.md) · [EN](../en/mercedes-benz-g63-w463.md) · [DE](../de/mercedes-benz-g63-w463.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w463/) · [RU](../ru/mercedes-benz-g63-w463.md) · [EN](../en/mercedes-benz-g63-w463.md) · [DE](../de/mercedes-benz-g63-w463.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. راجع السنة والرمز W463 أو W463A قبل اختيار الجدول.
 
@@ -848,7 +848,7 @@
 
 ## Mercedes-AMG G63 W465 · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53645/) · [RU](../ru/mercedes-benz-g63-w465.md) · [EN](../en/mercedes-benz-g63-w465.md) · [DE](../de/mercedes-benz-g63-w465.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/) · [RU](../ru/mercedes-benz-g63-w465.md) · [EN](../en/mercedes-benz-g63-w465.md) · [DE](../de/mercedes-benz-g63-w465.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. تحقّق من توسعة الرفارف والفواصل. بيانات براغ خاصة بذلك الطقم.
 
@@ -864,7 +864,7 @@
 
 ## Mercedes-AMG GT 4-Door X290 · 2018+
 
-[صفحة المنتج](https://rng-t.com/ar/product/19048/) · [RU](../ru/mercedes-benz-amg-gt.md) · [EN](../en/mercedes-benz-amg-gt.md) · [DE](../de/mercedes-benz-amg-gt.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-amg-gt/) · [RU](../ru/mercedes-benz-amg-gt.md) · [EN](../en/mercedes-benz-amg-gt.md) · [DE](../de/mercedes-benz-amg-gt.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -880,7 +880,7 @@
 
 ## Mercedes-AMG S63 E Performance W223 / V223 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/18578/) · [RU](../ru/mercedes-benz-s63.md) · [EN](../en/mercedes-benz-s63.md) · [DE](../de/mercedes-benz-s63.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-s63/) · [RU](../ru/mercedes-benz-s63.md) · [EN](../en/mercedes-benz-s63.md) · [DE](../de/mercedes-benz-s63.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. احتفظ بالكسور العشرية للإزاحة عند مقارنة المحورين.
 
@@ -895,7 +895,7 @@
 
 ## Mercedes-AMG E63 S 4MATIC+ W213 / S213 · 2017–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/18540/) · [RU](../ru/mercedes-benz-e63-s.md) · [EN](../en/mercedes-benz-e63-s.md) · [DE](../de/mercedes-benz-e63-s.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-e63-s/) · [RU](../ru/mercedes-benz-e63-s.md) · [EN](../en/mercedes-benz-e63-s.md) · [DE](../de/mercedes-benz-e63-s.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. قارن العرض والإزاحة للمحورين عند القطر نفسه.
 
@@ -909,7 +909,7 @@
 
 ## Mercedes-Benz GLE W167 / V167 · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/18896/) · [RU](../ru/mercedes-benz-gle-v167.md) · [EN](../en/mercedes-benz-gle-v167.md) · [DE](../de/mercedes-benz-gle-v167.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-gle-v167/) · [RU](../ru/mercedes-benz-gle-v167.md) · [EN](../en/mercedes-benz-gle-v167.md) · [DE](../de/mercedes-benz-gle-v167.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. احتفظ بالكسور العشرية للإزاحة عند مقارنة المحورين.
 
@@ -925,7 +925,7 @@
 
 ## Mercedes-Benz GLS X167 · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/18888/) · [RU](../ru/mercedes-benz-gls-x167.md) · [EN](../en/mercedes-benz-gls-x167.md) · [DE](../de/mercedes-benz-gls-x167.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-gls-x167/) · [RU](../ru/mercedes-benz-gls-x167.md) · [EN](../en/mercedes-benz-gls-x167.md) · [DE](../de/mercedes-benz-gls-x167.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. سجّل الإزاحة لكل محور حتى مع تساوي عرض الجنوط.
 
@@ -942,7 +942,7 @@
 
 ## Mercedes-Benz S-Class W223 / V223 · 2020+
 
-[صفحة المنتج](https://rng-t.com/ar/product/18645/) · [RU](../ru/mercedes-benz-s223.md) · [EN](../en/mercedes-benz-s223.md) · [DE](../de/mercedes-benz-s223.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-s223/) · [RU](../ru/mercedes-benz-s223.md) · [EN](../en/mercedes-benz-s223.md) · [DE](../de/mercedes-benz-s223.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. أعد التحقق من الإزاحة الخلفية عند تغيير القطر.
 
@@ -958,7 +958,7 @@
 
 ## Mercedes-Maybach GLS 600 4MATIC X167 · 2020+
 
-[صفحة المنتج](https://rng-t.com/ar/product/18758/) · [RU](../ru/mercedes-benz-maybach-gls.md) · [EN](../en/mercedes-benz-maybach-gls.md) · [DE](../de/mercedes-benz-maybach-gls.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-maybach-gls/) · [RU](../ru/mercedes-benz-maybach-gls.md) · [EN](../en/mercedes-benz-maybach-gls.md) · [DE](../de/mercedes-benz-maybach-gls.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. راجع نسبة ارتفاع الإطار وعرضه لكل محور.
 
@@ -973,7 +973,7 @@
 
 ## Porsche 911 (992, 5×130) · 2019+
 
-[صفحة المنتج](https://rng-t.com/ar/product/23071/) · [RU](../ru/porsche-911-992.md) · [EN](../en/porsche-911-992.md) · [DE](../de/porsche-911-992.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-porsche-911-992/) · [RU](../ru/porsche-911-992.md) · [EN](../en/porsche-911-992.md) · [DE](../de/porsche-911-992.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″, 21″, 22″‎. حدّد نظام التثبيت واطلب تأكيد الإزاحة الخلفية لطراز 992.2.
 
@@ -989,7 +989,7 @@
 
 ## Porsche Cayenne E3 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/22926/) · [RU](../ru/porsche-cayenne.md) · [EN](../en/porsche-cayenne.md) · [DE](../de/porsche-cayenne.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-porsche-cayenne/) · [RU](../ru/porsche-cayenne.md) · [EN](../en/porsche-cayenne.md) · [DE](../de/porsche-cayenne.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -1005,7 +1005,7 @@
 
 ## Porsche Cayenne Coupé E3 · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/22988/) · [RU](../ru/porsche-cayenne-coupe.md) · [EN](../en/porsche-cayenne-coupe.md) · [DE](../de/porsche-cayenne-coupe.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-porsche-cayenne-coupe/) · [RU](../ru/porsche-cayenne-coupe.md) · [EN](../en/porsche-cayenne-coupe.md) · [DE](../de/porsche-cayenne-coupe.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. قارن الإزاحة بين النسختين عند القطر نفسه.
 
@@ -1021,7 +1021,7 @@
 
 ## Porsche Panamera G3 · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/22860/) · [RU](../ru/porsche-panamera.md) · [EN](../en/porsche-panamera.md) · [DE](../de/porsche-panamera.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-porsche-panamera/) · [RU](../ru/porsche-panamera.md) · [EN](../en/porsche-panamera.md) · [DE](../de/porsche-panamera.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″‎. أعد التحقق من الإزاحة الخلفية عند تغيير القطر.
 
@@ -1037,7 +1037,7 @@
 
 ## Porsche Taycan J1 · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/21341/) · [RU](../ru/porsche-taycan.md) · [EN](../en/porsche-taycan.md) · [DE](../de/porsche-taycan.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-porsche-taycan/) · [RU](../ru/porsche-taycan.md) · [EN](../en/porsche-taycan.md) · [DE](../de/porsche-taycan.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″‎. طابق المحرك ونظام الدفع مع فئة التجهيز الصحيحة.
 
@@ -1053,7 +1053,7 @@
 
 ## Ram 1500 TRX · 2021–2024
 
-[صفحة المنتج](https://rng-t.com/ar/product/20518/) · [RU](../ru/dodge-ram-1500-trx.md) · [EN](../en/dodge-ram-1500-trx.md) · [DE](../de/dodge-ram-1500-trx.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-dodge-ram-1500-trx/) · [RU](../ru/dodge-ram-1500-trx.md) · [EN](../en/dodge-ram-1500-trx.md) · [DE](../de/dodge-ram-1500-trx.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. ميّز بين القطر الخارجي للإطار وقطر الجنط.
 
@@ -1067,7 +1067,7 @@
 
 ## Rolls-Royce Cullinan RR31
 
-[صفحة المنتج](https://rng-t.com/ar/product/21280/) · [RU](../ru/rolls-royce-cullinan.md) · [EN](../en/rolls-royce-cullinan.md) · [DE](../de/rolls-royce-cullinan.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-rolls-royce-cullinan/) · [RU](../ru/rolls-royce-cullinan.md) · [EN](../en/rolls-royce-cullinan.md) · [DE](../de/rolls-royce-cullinan.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎23″ · Series II‎. لنسخة Series II حدّد نوع الرفارف واطلب مواصفات مستقلة لكل محور.
 
@@ -1085,7 +1085,7 @@
 
 ## Rolls-Royce Ghost II · 2020+
 
-[صفحة المنتج](https://rng-t.com/ar/product/21215/) · [RU](../ru/rolls-royce-ghost.md) · [EN](../en/rolls-royce-ghost.md) · [DE](../de/rolls-royce-ghost.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-rolls-royce-ghost/) · [RU](../ru/rolls-royce-ghost.md) · [EN](../en/rolls-royce-ghost.md) · [DE](../de/rolls-royce-ghost.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. لطراز Ghost Series II اطلب تأكيد مقاسات الإطارات لتصميم 22 بوصة المختار.
 
@@ -1100,7 +1100,7 @@
 
 ## Rolls-Royce Spectre · 2023+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53663/) · [RU](../ru/rolls-royce-spectre.md) · [EN](../en/rolls-royce-spectre.md) · [DE](../de/rolls-royce-spectre.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-rolls-royce-spectre/) · [RU](../ru/rolls-royce-spectre.md) · [EN](../en/rolls-royce-spectre.md) · [DE](../de/rolls-royce-spectre.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎23″ / 24″‎. اطلب أبعاد الصرة والجنط الخلفي. مقاس الإطار وحده لا يكفي.
 
@@ -1114,7 +1114,7 @@
 
 ## Rolls-Royce Wraith · 2013–2023
 
-[صفحة المنتج](https://rng-t.com/ar/product/21082/) · [RU](../ru/rolls-royce-wraith.md) · [EN](../en/rolls-royce-wraith.md) · [DE](../de/rolls-royce-wraith.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-rolls-royce-wraith/) · [RU](../ru/rolls-royce-wraith.md) · [EN](../en/rolls-royce-wraith.md) · [DE](../de/rolls-royce-wraith.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″‎. أعد التحقق من الإزاحة الخلفية عند تغيير القطر.
 
@@ -1130,7 +1130,7 @@
 
 ## Tesla Cybertruck · 2024+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53672/) · [RU](../ru/tesla-cybertruck.md) · [EN](../en/tesla-cybertruck.md) · [DE](../de/tesla-cybertruck.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-cybertruck/) · [RU](../ru/tesla-cybertruck.md) · [EN](../en/tesla-cybertruck.md) · [DE](../de/tesla-cybertruck.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″–24″‎. راجع توسعة الرفارف. طقم سيول بقياس 26 بوصة صُمّم خصيصاً لذلك المشروع.
 
@@ -1148,7 +1148,7 @@
 
 ## Tesla Model S Long Range / Dual Motor · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20452/) · [RU](../ru/tesla-model-s.md) · [EN](../en/tesla-model-s.md) · [DE](../de/tesla-model-s.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-model-s/) · [RU](../ru/tesla-model-s.md) · [EN](../en/tesla-model-s.md) · [DE](../de/tesla-model-s.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. تحقّق من الفئة قبل المقارنة بطراز مشابه.
 
@@ -1163,7 +1163,7 @@
 
 ## Tesla Model S Plaid · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20381/) · [RU](../ru/tesla-model-s-plaid.md) · [EN](../en/tesla-model-s-plaid.md) · [DE](../de/tesla-model-s-plaid.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-model-s-plaid/) · [RU](../ru/tesla-model-s-plaid.md) · [EN](../en/tesla-model-s-plaid.md) · [DE](../de/tesla-model-s-plaid.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎20″ / 21″ · Track Package‎. لحزمة Track Package اطلب رسماً لخلوص الكاليبر. توافق 22 بوصة غير مؤكد.
 
@@ -1182,7 +1182,7 @@
 
 ## Tesla Model X Long Range / Plaid · 2021+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20420/) · [RU](../ru/tesla-model-x.md) · [EN](../en/tesla-model-x.md) · [DE](../de/tesla-model-x.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-model-x/) · [RU](../ru/tesla-model-x.md) · [EN](../en/tesla-model-x.md) · [DE](../de/tesla-model-x.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. قارن عرض الجنط حتى لو تطابقت الإزاحة.
 
@@ -1212,7 +1212,7 @@
 
 ## Toyota Tundra XK70 · 2022+
 
-[صفحة المنتج](https://rng-t.com/ar/product/20836/) · [RU](../ru/toyota-tundra.md) · [EN](../en/toyota-tundra.md) · [DE](../de/toyota-tundra.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-toyota-tundra/) · [RU](../ru/toyota-tundra.md) · [EN](../en/toyota-tundra.md) · [DE](../de/toyota-tundra.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. اطلب قيمة الإزاحة الناقصة لفئة السيارة المحددة.
 
@@ -1229,7 +1229,7 @@
 
 ## Zeekr 8X
 
-[صفحة المنتج](https://rng-t.com/ar/product/53591/) · [RU](../ru/zeekr-8x.md) · [EN](../en/zeekr-8x.md) · [DE](../de/zeekr-8x.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-zeekr-8x/) · [RU](../ru/zeekr-8x.md) · [EN](../en/zeekr-8x.md) · [DE](../de/zeekr-8x.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎22″, 23″, 24″‎. لفئة Performance افحص الإطار الخلفي والصرة في سيارة 8X المعنية.
 
@@ -1246,7 +1246,7 @@
 
 ## Zeekr 9X · 2025+
 
-[صفحة المنتج](https://rng-t.com/ar/product/53532/) · [RU](../ru/zeekr-9x.md) · [EN](../en/zeekr-9x.md) · [DE](../de/zeekr-9x.md)
+[صفحة المنتج](https://rng-t.com/ar/wheels/forged-wheels-for-zeekr-9x/) · [RU](../ru/zeekr-9x.md) · [EN](../en/zeekr-9x.md) · [DE](../de/zeekr-9x.md)
 
 المقاسات الواردة في دليل الاختيار لهذا الطراز أو الفئة: ‎21″, 22″, 23″, 24″‎. ميّز بين خطة الاستبدال في وارسو وطقم 24 بوصة الظاهر في الصور.
 

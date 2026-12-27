@@ -28,7 +28,7 @@ Vor-Facelift oder LCI klären. G70 allein grenzt die Versionen nicht ab. Untere 
 
 <a name="p-rd-ece9dd06e956"></a>
 
-## Diffusor der hinteren Stoßstange aus Carbon für Ferrari Purosangue
+## Carbon-Heckdiffusor für Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/ba8812815741577a1d4127a48947271500a7cd22c58dce135f6ad5be1a98912d.jpg)
 
@@ -40,7 +40,7 @@ Untere Stoßfängerkontur und Ausschnitte vergleichen. Lieferumfang für Endrohr
 
 <a name="p-rd-d32720f6daa0"></a>
 
-## Carbon Heckstoßfänger Diffusor mit Bremslichtern Rolls-Royce Cullinan Series II
+## Carbon-Heckdiffusor mit Bremsleuchten für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/4ac74790eb6e2ecc5ca11fa7c907b3ca6699f6a0f44bb82e9bee0f8ce01eb4c3.png)
 
@@ -52,7 +52,7 @@ Untere Stoßfängerkontur und Ausschnitte vergleichen. Lieferumfang für Endrohr
 
 <a name="p-rd-9d91a073d583"></a>
 
-## Carbon-Heckdiffusor für Rolls-Royce Ghost
+## Carbon-Heckdiffusor für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 

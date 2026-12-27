@@ -4,7 +4,7 @@
 
 <a name="p-rd-207394c5c8b7"></a>
 
-## Carbon front bumper splitter for Rolls-Royce Spectre
+## Carbon fibre front bumper splitter for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/c8879efa10979ee390982e9d4c62aa79efa3f2a23a5ec16ea89eac6b653478a2.jpg)
 
@@ -16,7 +16,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-821126681692"></a>
 
-## Carbon front bumper splitter for Ferrari Purosangue
+## Carbon fibre front bumper splitter for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/b6e3dce86cc10cb58e89949597043953af030ec8f8c1ff27f183a80c4c45c1e0.jpg)
 
@@ -42,7 +42,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-97fd9cc7cd5a"></a>
 
-## Carbon splitter for BMW 7 G70
+## Carbon fibre splitter for BMW 7 G70
 
 ![BMW 7 G70](../images/de449a0a8957669df078318f188f7b9eeed9e7f7032a5dad07550211fd1a3adc.jpg)
 
@@ -54,7 +54,7 @@ Confirm pre-facelift or LCI. A G70 reference alone does not distinguish the two.
 
 <a name="p-rd-c1f43e8f33f3"></a>
 
-## Carbon Front Bumper Splitter with DRLs for Rolls-Royce Cullinan Series II
+## Carbon fibre front splitter with daytime running lights for Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/c6e85c9dfffd17572c98b647fe42ff8b4ce88e9f282c7f0642526fe09aa254da.jpg)
 
@@ -66,7 +66,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-ab0d87aae7f9"></a>
 
-## Carbon front bumper splitter for Rolls-Royce Ghost
+## Carbon fibre front lip for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4fa1cd03eace6f7d0d54144ad90a4cdd430b4f70ad796a9865e79b717e380cca.jpg)
 
@@ -78,7 +78,7 @@ The FAQ starts at 2024. Verify Series II before referring to that kit. Match the
 
 <a name="p-rd-bd9cea1fcce4"></a>
 
-## Carbon front splitter with DRLs for Zeekr 8X
+## Carbon fibre front splitter with DRLs for Zeekr 8X
 
 ![Zeekr 8X Max / Ultra / Ultra+](../images/d9c88e09c18c9a3893d554c7e11213d14801d0180540bc4dd3587a4aa2d67853.jpg)
 
@@ -90,7 +90,7 @@ The listing directs Shadow Edition owners to a different part. Match the undersi
 
 <a name="p-rd-7ec215eedfe5"></a>
 
-## Carbon front bumper splitter for Audi RS6 C8
+## Carbon fibre front bumper splitter for Audi RS6 C8
 
 ![Audi RS6 C8](../images/66c61d964f698683c06be54224df4bad0daa9515832d74a91d5bcabf5f9e2c94.jpg)
 
@@ -102,7 +102,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-14b0385359d9"></a>
 
-## Carbon front bumper splitter for Audi RS7
+## Carbon fibre front bumper splitter for Audi RS7
 
 ![Audi RS7 4K](../images/fd17a8a1126dcbef652f60b49d7dc7a71173c63b39f7dfaa79fd220f4422da3b.jpg)
 
@@ -130,7 +130,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-2ee63af40b6c"></a>
 
-## Carbon front splitter for BMW 5 G60
+## Carbon fibre front splitter for BMW 5 G60
 
 ![BMW 5 G60](../images/8def919b262189d18eb9ab2b478de2e5e1975a67715d7b499cd902294472f57c.jpg)
 
@@ -158,7 +158,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-5a39b55d4c43"></a>
 
-## Carbon front bumper splitter for BMW M5 G90
+## Carbon fibre front bumper splitter for BMW M5 G90
 
 ![BMW M5 G90](../images/687d0d304d677b48af818679acf7c8f2a6b5c46c08c2ac5cce4d43d816b7880b.jpg)
 
@@ -210,7 +210,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-68470bd76751"></a>
 
-## Carbon splitter for BMW X5M Competition LCI
+## Carbon fibre splitter for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/cd0e561418eb47b0b00523f9b5b0bf8e54bb4e435e41686625d3e505caeb43dc.jpg)
 
@@ -222,7 +222,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-7843fc56fb5b"></a>
 
-## Carbon splitter for BMW X5M F95
+## Carbon fibre splitter for BMW X5M F95
 
 ![BMW X5M F95](../images/01ed234d449eb21d1100627dea1ebae7d2f3371683e7e0a6fea9fd71faf80197.jpg)
 
@@ -270,7 +270,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-0853db3c343b"></a>
 
-## Carbon splitter for BMW X6M Competition LCI
+## Carbon fibre splitter for BMW X6M Competition LCI
 
 ![BMW X6M Competition LCI](../images/399f4799c2c425660691ad656676b9814fc8daa2446e86597210a0045001dc72.jpg)
 
@@ -294,7 +294,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-6a450a2bcce8"></a>
 
-## Carbon splitter for BMW X6M F96
+## Carbon fibre splitter for BMW X6M F96
 
 ![BMW X6M F96](../images/8b76b6a917717377dd92f583f43fcfabd33aa5288a686e06e78ec39c2f5b845c.jpg)
 
@@ -306,7 +306,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-a3947c0e6f8e"></a>
 
-## Carbon splitter for BMW X7
+## Carbon fibre splitter for BMW X7
 
 ![BMW X7 G07](../images/fb4e1da63493eb08bb625b254c96351346def050d762589344c04a4faa697e5d.jpg)
 
@@ -330,7 +330,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-7431277a819d"></a>
 
-## Carbon front splitter V1 for BMW X7 LCI
+## Carbon fibre front splitter V1 for BMW X7 LCI
 
 ![BMW X7 G07 LCI · V1](../images/c725e4ccd85af916b00ac73a245a43fd751827c2c47c97689e207ed792c4680b.jpg)
 
@@ -342,7 +342,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-a397c0e2b3cb"></a>
 
-## Carbon front splitter V2 for BMW X7 LCI
+## Carbon fibre front splitter V2 for BMW X7 LCI
 
 ![BMW X7 G07 LCI · V2](../images/2d8c7270649dcb57b12e4c0c4aab1c569f8d3c21a3cc7eb779b93c2bad6b2832.jpg)
 
@@ -382,7 +382,7 @@ Both X7 ranges include 2023. Identify the facelift from the car and match the ex
 
 <a name="p-rd-4395453ded35"></a>
 
-## Carbon front splitter for BMW XM
+## Carbon fibre front splitter for BMW XM
 
 ![BMW XM](../images/73fb831d5623c1cc6d341c14cfa15fa90945e21fc5915b9103b16d0902e0d4ab.jpg)
 
@@ -442,7 +442,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-4f6fd8dffe62"></a>
 
-## Carbon front bumper splitter for Mercedes-Benz S63 W223
+## Carbon fibre front bumper splitter for Mercedes-Benz S63 W223
 
 ![Mercedes-AMG S63 W223](../images/82c8cf24e7646fd9e1883d4d08d3304a9b19778aa54beec05d07cf3c919d9f95.jpg)
 
@@ -454,7 +454,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-0e2e58f5c072"></a>
 
-## Carbon front bumper splitter for Mercedes-Benz GLE Coupe 2024
+## Carbon fibre front bumper splitter for Mercedes-Benz GLE Coupe 2024
 
 ![Mercedes-Benz GLE Coupé C167](../images/1c506cada1ebc44b02f497d97eecc832c77ba6e0d33d0b27cd1ade79c2dd765b.jpg)
 
@@ -468,7 +468,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-909daa9c25f3"></a>
 
-## Carbon front bumper splitter for Mercedes-Benz GLE Coupe C167
+## Carbon fibre front bumper splitter for Mercedes-Benz GLE Coupe C167
 
 ![Mercedes-Benz GLE Coupé C167](../images/5380287fca0f5c7bfa5b711dc90e5084725d3e47d3d9cd1fbb7f06ec12c62b05.jpg)
 
@@ -530,7 +530,7 @@ Check SUV versus Coupé and the facelift. The V167 and W167 designations vary ac
 
 <a name="p-rd-f52cc362378a"></a>
 
-## Carbon front bumper insert for Mercedes-Benz GLE W167
+## Carbon fibre front bumper insert for Mercedes-Benz GLE W167
 
 ![Mercedes-Benz GLE SUV 167](../images/d52f011ee709a373065f5b9963c203dca9784926e0fb781f8ec4c78cebd998b8.jpg)
 
@@ -566,7 +566,7 @@ Match the underside of the bumper and the existing lower lip. Check ground clear
 
 <a name="p-rd-97567200439c"></a>
 
-## Carbon front bumper splitter for Mercedes-Benz GLS X167
+## Carbon fibre front bumper splitter for Mercedes-Benz GLS X167
 
 ![Mercedes-Benz GLS X167](../images/d36066cb9da2934473e6539ce76ef3726b87871471280bcaa45055e47ba57fb5.jpg)
 
@@ -590,7 +590,7 @@ Keep S63 and facelift variants separate until the exact trim is confirmed. Match
 
 <a name="p-rd-a9873729b61b"></a>
 
-## Carbon front lip for Porsche Taycan
+## Carbon fibre front lip for Porsche Taycan
 
 ![Porsche Taycan](../images/b42eb3535400f0a2a94a707772051b116ec19928fb6a64f62d4deadf6246f478.jpg)
 
@@ -616,7 +616,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-cb3bd39b85fa"></a>
 
-## Carbon front bumper splitter for Tesla Cybertruck
+## Carbon fibre front bumper splitter for Tesla Cybertruck
 
 ![Tesla Cybertruck](../images/82177054e85feb6ef2f5dcfea270eff665e2d8e5a44b4c563765b691f1d20ca1.jpg)
 
@@ -630,7 +630,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-356f3967e884"></a>
 
-## Carbon Front Splitter with DRLs for Zeekr 9X
+## Carbon fibre Front Splitter with DRLs for Zeekr 9X
 
 ![Zeekr 9X](../images/4545642bc7e0c3c69e1a807fa7d4949d32024831ee018dc27754d4045bdb0642.jpg)
 

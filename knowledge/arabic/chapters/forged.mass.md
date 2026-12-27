@@ -23,7 +23,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/mass.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/) · [مرجع 2 · EN](https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/) · [مرجع 3 · EN](https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/) · [مرجع 4 · AR](https://rng-t.com/ar/product/23748/) · [مرجع 5 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-toyota-land-cruiser-300/) · [مرجع 6 · AR](https://rng-t.com/ar/product/53645/) · [مرجع 7 · AR](https://rng-t.com/ar/product/53672/) · [مرجع 8 · EN](https://rng-t.com/category/wheels/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/mass.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/croatias-bmw-xm-with-limited-3-10-body-kit/) · [مرجع 2 · EN](https://rng-t.com/our-clients/lc300-reimagined-full-widebody-kit-23-forged-stance/) · [مرجع 3 · EN](https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/) · [مرجع 5 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-toyota-land-cruiser-300/) · [مرجع 6 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/) · [مرجع 7 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-cybertruck/) · [مرجع 8 · EN](https://rng-t.com/category/wheels/)
 
 - [مشروع سيول · Tesla Cybertruck · B3](../projects/project-1ce4548404.md)
 

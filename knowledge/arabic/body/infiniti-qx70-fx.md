@@ -14,6 +14,6 @@ Essential · عدد البنود 4 · صدام أمامي، صدام خلفي، 
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/18011/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/infiniti/infiniti-qx70-fx-s51-renegade/)
 
 - [من المسح إلى القالب وتطابق القطعة](../chapters/carbon.geometry.md)
