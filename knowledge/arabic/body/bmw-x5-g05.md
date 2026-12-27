@@ -16,6 +16,6 @@ Essential · عدد البنود 3 · صدام أمامي بمقسّم هواء�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/11023/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/bmw-x5-g05-punisher/)
 
 - [طقم تعديل الهيكل · BMW X5 G05 M Sport · 2018–2023](../body/bmw-x5-g05-m.md)

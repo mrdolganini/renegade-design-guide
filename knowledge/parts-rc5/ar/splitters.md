@@ -12,7 +12,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4696/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-spectre/)
 
 <a name="p-rd-821126681692"></a>
 
@@ -26,7 +26,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4738/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-ferrari-purosangue/)
 
 <a name="p-rd-7ff99d3d2c8b"></a>
 
@@ -38,7 +38,7 @@
 
 يحدّد السبليتر خط الصدام من الأسفل ويبرز عرض المقدّمة. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8035/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-bmw-7-g70/)
 
 <a name="p-rd-97fd9cc7cd5a"></a>
 
@@ -50,7 +50,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6836/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-7-g70/)
 
 <a name="p-rd-c1f43e8f33f3"></a>
 
@@ -62,11 +62,11 @@
 
 يحدّد السبليتر خط الصدام من الأسفل ويبرز عرض المقدّمة. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47471/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-with-drls-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-ab0d87aae7f9"></a>
 
-## سبليتر الصدام الأمامي من ألياف الكربون لسيارة Rolls-Royce Ghost
+## شفة الصدام الأمامي من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4fa1cd03eace6f7d0d54144ad90a4cdd430b4f70ad796a9865e79b717e380cca.jpg)
 
@@ -74,7 +74,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43705/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-rolls-royce-ghost/)
 
 <a name="p-rd-bd9cea1fcce4"></a>
 
@@ -86,7 +86,7 @@
 
 يمتد السبليتر أسفل الواجهة الأمامية ويبرز خط الصدام عند النظر إلى السيارة من الجانب. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/51830/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/zeekr-8x-carbon-front-lip-drl/)
 
 <a name="p-rd-7ec215eedfe5"></a>
 
@@ -98,7 +98,7 @@
 
 يتبع السبليتر الحافة السفلية للصدام الأمامي ويكمل خطوطها عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8078/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-audi-rs6-c8/)
 
 <a name="p-rd-14b0385359d9"></a>
 
@@ -112,7 +112,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6295/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-audi-rs7/)
 
 <a name="p-rd-5bdf03a51dae"></a>
 
@@ -126,7 +126,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6756/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-audi-rs7/)
 
 <a name="p-rd-2ee63af40b6c"></a>
 
@@ -140,7 +140,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4638/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-splitter-for-bmw-5-g60/)
 
 <a name="p-rd-9e7e4dfb500f"></a>
 
@@ -154,7 +154,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6266/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-bmw-5-g60/)
 
 <a name="p-rd-5a39b55d4c43"></a>
 
@@ -168,7 +168,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4657/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-bmw-m5-g90/)
 
 <a name="p-rd-977a49962a6e"></a>
 
@@ -182,7 +182,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4691/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-bmw-m5-g90/)
 
 <a name="p-rd-c354df378f35"></a>
 
@@ -194,7 +194,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8257/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-bmw-x5-g05/)
 
 <a name="p-rd-c675d7e11466"></a>
 
@@ -206,7 +206,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/7951/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/bmw-x5-lci-front-lip/)
 
 <a name="p-rd-68470bd76751"></a>
 
@@ -218,7 +218,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6877/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-7843fc56fb5b"></a>
 
@@ -230,7 +230,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8956/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-x5m-f95/)
 
 <a name="p-rd-b4e18ab202a5"></a>
 
@@ -242,7 +242,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8832/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-bmw-x5m-f95/)
 
 <a name="p-rd-2fa93c1d5069"></a>
 
@@ -254,7 +254,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8332/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-bmw-x6-g06/)
 
 <a name="p-rd-a0d38763d606"></a>
 
@@ -266,7 +266,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/7980/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/bmw-x6-lci-front-lip/)
 
 <a name="p-rd-0853db3c343b"></a>
 
@@ -278,7 +278,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6854/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-x6m-competiton-lci/)
 
 <a name="p-rd-3d133f334719"></a>
 
@@ -290,7 +290,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8103/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-lip-for-bmw-x6m-f96/)
 
 <a name="p-rd-6a450a2bcce8"></a>
 
@@ -302,7 +302,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/9143/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-x6m-f96/)
 
 <a name="p-rd-a3947c0e6f8e"></a>
 
@@ -314,7 +314,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8476/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-splitter-for-bmw-x7/)
 
 <a name="p-rd-3c44aeeb00d9"></a>
 
@@ -326,7 +326,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6972/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-lip-for-bmw-x7-lci/)
 
 <a name="p-rd-7431277a819d"></a>
 
@@ -338,7 +338,7 @@
 
 يمتد السبليتر أسفل الواجهة الأمامية ويبرز خط الصدام عند النظر إلى السيارة من الجانب. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4619/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-splitter-v1-for-bmw-x7-lci/)
 
 <a name="p-rd-a397c0e2b3cb"></a>
 
@@ -352,7 +352,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4602/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-splitter-v2-for-bmw-x7-lci/)
 
 <a name="p-rd-a39a7c752746"></a>
 
@@ -366,7 +366,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6797/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-splitter-for-bmw-x7-lci-v2/)
 
 <a name="p-rd-916ba579cb4a"></a>
 
@@ -378,7 +378,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/9106/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-bmw-x7-v2/)
 
 <a name="p-rd-4395453ded35"></a>
 
@@ -390,7 +390,7 @@
 
 يمتد السبليتر أسفل الواجهة الأمامية ويبرز خط الصدام عند النظر إلى السيارة من الجانب. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6925/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-splitter-for-bmw-xm/)
 
 <a name="p-rd-633f391a48b7"></a>
 
@@ -402,7 +402,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/7098/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-lip-for-bmw-xm/)
 
 <a name="p-rd-60eec3891520"></a>
 
@@ -414,7 +414,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4524/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-lip-for-dodge-durango/)
 
 <a name="p-rd-510ff7da6a89"></a>
 
@@ -426,7 +426,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8121/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-jeep-grand-cherokee-wk2/)
 
 <a name="p-rd-05a30edb9a9f"></a>
 
@@ -438,7 +438,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8188/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-insert-for-maserati-levante/)
 
 <a name="p-rd-4f6fd8dffe62"></a>
 
@@ -450,7 +450,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6240/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-s63/)
 
 <a name="p-rd-0e2e58f5c072"></a>
 
@@ -464,7 +464,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6121/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-mercedes-benz-gle-coupe-2024/)
 
 <a name="p-rd-909daa9c25f3"></a>
 
@@ -476,7 +476,7 @@
 
 يحدّد السبليتر خط الصدام من الأسفل ويبرز عرض المقدّمة. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8881/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-d12a8bd479f4"></a>
 
@@ -490,7 +490,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6214/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gle-coupe-2024/)
 
 <a name="p-rd-ffa205f34a01"></a>
 
@@ -502,7 +502,7 @@
 
 يحدّد السبليتر خط الصدام من الأسفل ويبرز عرض المقدّمة. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8634/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-insert-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-71facd06991c"></a>
 
@@ -514,7 +514,7 @@
 
 يحدّد السبليتر خط الصدام من الأسفل ويبرز عرض المقدّمة. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6191/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gle-suv-2024/)
 
 <a name="p-rd-b33132d1a0cd"></a>
 
@@ -526,7 +526,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/9036/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-insert-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-f52cc362378a"></a>
 
@@ -538,7 +538,7 @@
 
 يتبع السبليتر الحافة السفلية للصدام الأمامي ويكمل خطوطها عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8990/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-4f3343281ccb"></a>
 
@@ -550,7 +550,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8769/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-7be54c6d2403"></a>
 
@@ -562,7 +562,7 @@
 
 يظهر بروز السبليتر أمام الصدام من الجانب، بينما تُظهر الصورة الأمامية شكل طرفيه. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/6156/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-2024/)
 
 <a name="p-rd-97567200439c"></a>
 
@@ -574,7 +574,7 @@
 
 يتبع السبليتر الحافة السفلية للصدام الأمامي ويكمل خطوطها عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/8707/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-insert-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-773c8335ab7f"></a>
 
@@ -586,7 +586,7 @@
 
 يبرز السبليتر امتداد الحافة السفلية للصدام ويغيّر مظهر السيارة من الزاوية الأمامية. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/9163/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/splitter-for-mercedes-benz-223/)
 
 <a name="p-rd-a9873729b61b"></a>
 
@@ -598,7 +598,7 @@
 
 تتبع الشفة السفلية محيط الصدام الأمامي وتبرز امتداده عند الزوايا. قارن الحافة السفلية للصدام الأمامي بالقطعة الأصلية وتحقق من الخلوص عن الأرض عند ارتفاع السيارة الفعلي.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/7011/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-lip-for-porsche-taycan/)
 
 <a name="p-rd-5211029ef5bf"></a>
 
@@ -612,7 +612,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4549/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-bumper-splitter-for-tesla-cybertruck/)
 
 <a name="p-rd-cb3bd39b85fa"></a>
 
@@ -626,7 +626,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/4575/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-bumper-splitter-for-tesla-cybertruck/)
 
 <a name="p-rd-356f3967e884"></a>
 
@@ -640,7 +640,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47788/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/carbon-front-splitter-with-drls-for-zeekr-9x/)
 
 <a name="p-rd-bcf7aa72f030"></a>
 
@@ -654,4 +654,4 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47779/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/splitters/front-splitter-with-drls-for-zeekr-9x/)

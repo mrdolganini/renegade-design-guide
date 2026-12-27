@@ -4,7 +4,7 @@
 
 <a name="p-bmw-x5-g65"></a>
 
-## BMW X5 G65 body kit
+## Body kit for BMW X5 G65
 
 ![BMW X5 G65](../images/bc1b04051b9b2331fd860daafa63b1aa684200c1a5d7549493f88ff7ff418185.jpg)
 

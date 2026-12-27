@@ -20,7 +20,7 @@ Ultimate · عدد البنود 15 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/6464/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-x5-m-lci-carbon-gloss-black/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-x5m-lci/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-x5-m-lci-carbon-gloss-black/)
 
 - [مشروع ريغا · BMW X5 M Competition F95 LCI · B33](../projects/project-ba5595b3f0.md)
 

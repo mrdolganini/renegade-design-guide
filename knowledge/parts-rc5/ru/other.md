@@ -66,7 +66,7 @@
 
 <a name="p-rd-4ea46428436a"></a>
 
-## Карбоновые накладки переднего бампера для Rolls-Royce Cullinan Series II
+## Карбоновые воздуховоды переднего бампера для Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/e1b9617c046263b544ffe9599cc5698b81b0e947e84cae5d6dd479372e226851.jpg)
 
@@ -80,7 +80,7 @@
 
 <a name="p-rd-0b542860ccd4"></a>
 
-## Карбоновые накладки на зеркала для Rolls-Royce Ghost
+## Карбоновые накладки на зеркала для Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/7cb9c41439f05e402ce72b657a06740d09f91f931d63327c2ce323427216b43a.jpg)
 

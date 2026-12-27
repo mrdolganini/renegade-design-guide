@@ -18,6 +18,6 @@ Essential · عدد البنود 3 · مقسّم الهواء للصدام ال�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/32913/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167/)
 
 - [طقم تعديل الهيكل · Mercedes-Benz GLE Coupé C167 · 2024+](../body/mercedes-gle-c167-fl.md)

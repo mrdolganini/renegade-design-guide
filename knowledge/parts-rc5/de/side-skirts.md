@@ -28,7 +28,7 @@ Vor-Facelift oder LCI klären. G70 allein grenzt die Versionen nicht ab. Schwell
 
 <a name="p-rd-a0ee62857a9c"></a>
 
-## Carbon-Side Skirts für Rolls-Royce Cullinan Series II
+## Carbon-Seitenschweller für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/f22aef66cbd6378bae99dbb1ee7cc263259803edd1af789e97c86018cb77b2e2.jpg)
 
@@ -40,7 +40,7 @@ Schwellerlänge, Türfreigang und Zugang zu den Wagenheberaufnahmen prüfen. Fes
 
 <a name="p-rd-f0b8cc401513"></a>
 
-## Carbon-Seitenschweller für Rolls-Royce Ghost
+## Carbon-Seitenschweller für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/5d4b0f54c3e29e3d7e9950607f5dfeab66fd74e44044656fdd87d0d8781b84c2.jpg)
 

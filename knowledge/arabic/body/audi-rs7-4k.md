@@ -16,7 +16,7 @@ Ultimate · عدد البنود 4 · إضافة إلى Essential — إضافا�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/11728/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/audi/audi-rs7-4k/)
 
 - [مشروع أوليانوفسك · Audi RS7 C8 · N12](../projects/project-aabca8be11.md)
 

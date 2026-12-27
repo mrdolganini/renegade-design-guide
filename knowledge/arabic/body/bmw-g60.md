@@ -18,6 +18,6 @@ Ultimate · عدد البنود 11 · إضافة إلى Signature — إضافا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/3593/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-5-g60/)
 
 - [مشروع باريس · BMW 5 Series G60 Hybrid · B52](../projects/project-1e11599e47.md)

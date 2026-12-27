@@ -4,7 +4,7 @@
 
 <a name="p-rd-eca60dd67514"></a>
 
-## Carbon hood for Ferrari Purosangue
+## Carbon fibre hood for Ferrari Purosangue
 
 ![Ferrari Purosangue](../images/b6e3dce86cc10cb58e89949597043953af030ec8f8c1ff27f183a80c4c45c1e0.jpg)
 
@@ -20,7 +20,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-1b16d4a51633"></a>
 
-## Carbon hood for Rolls-Royce Ghost
+## Carbon fibre hood for Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/b06b2e28445b358fee3f314e5165f39cd60b6b13f3c203cfab4e9af863e238a8.jpg)
 
@@ -32,7 +32,7 @@ The FAQ starts at 2024. Verify Series II before referring to that kit. Confirm a
 
 <a name="p-rd-5eb73bbd84a0"></a>
 
-## Carbon hood for Rolls-Royce Spectre
+## Carbon fibre hood for Rolls-Royce Spectre
 
 ![Rolls-Royce Spectre](../images/8c76bf8b5f8e38f93826c3ddd1d1b1851e298eef890e468a3401475a8ebef245.jpg)
 
@@ -44,7 +44,7 @@ Confirm a complete bonnet or a skin, then check hinges, latch, washer fittings a
 
 <a name="p-rd-7f047bf58ba6"></a>
 
-## Carbon hood cover for Zeekr 8X
+## Carbon fibre hood cover for Zeekr 8X
 
 ![Zeekr 8X](../images/58d9c4e7867f664c93d8b888ebd4c75ddabed45cbbe74a6456eb48c18ac4bc74.jpg)
 
@@ -56,7 +56,7 @@ The manufacturer lists all 8X versions for this overlay. That scope applies to t
 
 <a name="p-rd-51e30f9d3634"></a>
 
-## Carbon hood for BMW 5 G60
+## Carbon fibre hood for BMW 5 G60
 
 ![BMW 5 G60](../images/e2ae56ac24e9acbb286ef5c3f0a57c8e8cd1ebeae885699bfe677ac086cc1f88.jpg)
 
@@ -84,7 +84,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-931a0370f317"></a>
 
-## Carbon hood for BMW M5 G90
+## Carbon fibre hood for BMW M5 G90
 
 ![BMW M5 G90](../images/25218b09351124f52bb732960913bd1e092070b840898363a77c6ffb67366ab3.jpg)
 
@@ -100,7 +100,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-86d9b65f68d3"></a>
 
-## Carbon hood for BMW X5 G05 / F95
+## Carbon fibre hood for BMW X5 G05 / F95
 
 ![BMW X5 G05](../images/fd8d307d15bf474a3aab2e3147e96ad80aabde41b31f8d338b74f01bf08522fe.jpg)
 
@@ -136,7 +136,7 @@ The title also names F95. The year range is for G05 only. Verify the M version i
 
 <a name="p-rd-a0e8d9e9b609"></a>
 
-## Carbon hood for BMW X5M Competition LCI
+## Carbon fibre hood for BMW X5M Competition LCI
 
 ![BMW X5M Competition LCI](../images/a5810fd3f15019659656cc503366abea522e3206fba8f814e1b31c2ff4f3857c.jpg)
 
@@ -148,7 +148,7 @@ Check Competition LCI against the original bumper and trim. Keep the earlier F95
 
 <a name="p-rd-f4b3a210b998"></a>
 
-## Carbon hood for BMW X6 G06 / F96
+## Carbon fibre hood for BMW X6 G06 / F96
 
 ![BMW X6 G06](../images/0173ab51745143e62b4ac03d38878ae26d6542a0134f73a9c012e1610f8ab34c.jpg)
 
@@ -184,7 +184,7 @@ Confirm a complete bonnet or a skin, then check hinges, latch, washer fittings a
 
 <a name="p-rd-9fd0099b76d1"></a>
 
-## Carbon hood for BMW X7
+## Carbon fibre hood for BMW X7
 
 ![BMW X7 G07](../images/71eee039e592a1fcfe81b01ee941255a3f8bb5c423fa511a375b082f37dae7d9.jpg)
 
@@ -222,7 +222,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-cb7eab553f5a"></a>
 
-## Carbon hood for BMW X7 LCI
+## Carbon fibre hood for BMW X7 LCI
 
 ![BMW X7 G07 LCI](../images/ae859a73350d2f2932ba5dc756668605623d27dafd90025ece819837072c550b.jpg)
 
@@ -236,7 +236,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-07736a7a788c"></a>
 
-## Carbon hood cover for BMW XM
+## Carbon fibre hood cover for BMW XM
 
 ![BMW XM](../images/204c5402fe22c7304121bcef0972854fb9705b15ba1357ddc8b0fc0235f60ad7.jpg)
 
@@ -248,7 +248,7 @@ XM has separate listings for bonnets and overlays. Specify whether the original 
 
 <a name="p-rd-2103f76a4007"></a>
 
-## Carbon hood for BMW XM
+## Carbon fibre hood for BMW XM
 
 ![BMW XM](../images/b5eb22c506d3dacdf9842467365e3a85521050eace37a7cd6674e6e5e3e40927.jpg)
 
@@ -324,7 +324,7 @@ Confirm a complete bonnet or a skin, then check hinges, latch, washer fittings a
 
 <a name="p-rd-f1738376427e"></a>
 
-## Carbon hood for Mercedes-Benz G-Class W463
+## Carbon fibre hood for Mercedes-Benz G-Class W463
 
 ![Mercedes-Benz G-Class W463](../images/6b7be9c11fcc0b3805d82fcd5b5d1aa99a698aa6f657d867c19952dd22765655.jpg)
 
@@ -348,7 +348,7 @@ The text mentions W463 and W465, the FAQ specifies W465. Confirm by VIN and a ph
 
 <a name="p-rd-ae33512e6ac9"></a>
 
-## Carbon hood for Mercedes-Benz G63 W465
+## Carbon fibre hood for Mercedes-Benz G63 W465
 
 ![Mercedes-Benz G63 W465](../images/c8487c47cb23a3c654db27cefee22331fb6c8d0b8c0da858e4add87591b2dc32.jpg)
 
@@ -360,7 +360,7 @@ The W465 listing also names W463A and a combined 2018–2026 range. Check whethe
 
 <a name="p-rd-25b9ef94588e"></a>
 
-## Carbon hood for Mercedes-Benz GLS 167
+## Carbon fibre hood for Mercedes-Benz GLS 167
 
 ![Mercedes-Benz GLS X167](../images/1084458fe9745ea54b1cf4481cb7b00d2ce6f0e653d617f37cb97e614c8d27f2.jpg)
 
@@ -388,7 +388,7 @@ Image shared by several variants. Confirm material.
 
 <a name="p-rd-48949570eb03"></a>
 
-## Carbon hood for Porsche Taycan
+## Carbon fibre hood for Porsche Taycan
 
 ![Porsche Taycan](../images/1da6d44650a7d397e43154ff4acbda0a460e373af6bdd5e76760640a7a857ade.jpg)
 

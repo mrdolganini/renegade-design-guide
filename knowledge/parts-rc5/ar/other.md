@@ -14,7 +14,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47535/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-side-inserts-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-1f0e2a9ad2c3"></a>
 
@@ -26,7 +26,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21047/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-7-g70/)
 
 <a name="p-rd-438e4ab31573"></a>
 
@@ -38,7 +38,7 @@
 
 تصل قطعة التزيين بصرياً بين المصباحين الخلفيين على امتداد غطاء الصندوق. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20899/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-trim-between-rear-lights-for-bmw-7-g70/)
 
 <a name="p-rd-ace3bcf7fc08"></a>
 
@@ -50,7 +50,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22014/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-7-g70/)
 
 <a name="p-rd-2b8d4c2b5bc7"></a>
 
@@ -62,7 +62,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47726/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-4ea46428436a"></a>
 
@@ -76,11 +76,11 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47546/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-covers-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-0b542860ccd4"></a>
 
-## أغطية المرايا من ألياف الكربون لسيارة Rolls-Royce Ghost
+## أغطية المرايا الجانبية من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/7cb9c41439f05e402ce72b657a06740d09f91f931d63327c2ce323427216b43a.jpg)
 
@@ -90,7 +90,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43764/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-rolls-royce-ghost/)
 
 <a name="p-rd-17a220e9fe36"></a>
 
@@ -102,7 +102,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/52104/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/zeekr-8x-carbon-mirror-covers/)
 
 <a name="p-rd-9467a8e76271"></a>
 
@@ -114,7 +114,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها. تحقق من ملاءمة القطعة لفئة Shadow بشكل مستقل.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/51859/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/zeekr-8x-carbon-front-bumper-inserts/)
 
 <a name="p-rd-00e418b21cce"></a>
 
@@ -126,7 +126,7 @@
 
 تبرز قطع التزيين امتداد حواف الزجاج الخلفي على جانبي السيارة. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22072/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-window-inserts-for-audi-rs6-c8/)
 
 <a name="p-rd-044030cf560d"></a>
 
@@ -140,7 +140,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21990/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-inserts-for-bmw-5-g60/)
 
 <a name="p-rd-2d9afba824da"></a>
 
@@ -152,7 +152,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21360/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-5-g60/)
 
 <a name="p-rd-531788e59602"></a>
 
@@ -164,7 +164,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21423/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-5-g60/)
 
 <a name="p-rd-eb946658f5a2"></a>
 
@@ -178,7 +178,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21379/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-5-g60/)
 
 <a name="p-rd-0b3308d76483"></a>
 
@@ -190,7 +190,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21441/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-m5-g90/)
 
 <a name="p-rd-19dc5b1d6927"></a>
 
@@ -204,7 +204,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21480/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-side-inserts-for-bmw-m5-g90/)
 
 <a name="p-rd-eae5f21ca6ee"></a>
 
@@ -218,7 +218,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21459/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-m5-g90/)
 
 <a name="p-rd-8097b72e6d43"></a>
 
@@ -230,7 +230,7 @@
 
 تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · EN](https://rng-t.com/accesories/other/mirror-covers-for-bmw-x5-g05/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/mirror-covers-for-bmw-x5-g05/)
 
 [راجع صورة القطعة ومواصفاتها](https://rng-kit-planner-32bca4.gitlab.io/library/parts/ar.html#rd-8097b72e6d43)
 
@@ -244,7 +244,7 @@
 
 تُبرز الإطارات حواف مداخل الهواء وتفصل فتحاتها عن الأسطح المحيطة بها. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21831/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-air-intake-inserts-for-bmw-x5-lci/)
 
 <a name="p-rd-8662d85ecc39"></a>
 
@@ -256,7 +256,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21887/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-fro-bmw-x5-lci/)
 
 <a name="p-rd-9f9e09727bc0"></a>
 
@@ -268,7 +268,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21859/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/)
 
 <a name="p-rd-185683ea5adf"></a>
 
@@ -280,7 +280,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21534/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-8169458ced40"></a>
 
@@ -292,7 +292,7 @@
 
 تضيف هذه القطع تفاصيل على طرفي الصدام الخلفي عند التقائهما بجانبي السيارة. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21516/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-b5e5871e27ac"></a>
 
@@ -304,7 +304,7 @@
 
 تلفت الإضافات الجانبية النظر إلى طرفي الصدام الأمامي وتبرز عرض المقدمة. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21564/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-side-inserts-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-1eea44c67850"></a>
 
@@ -316,7 +316,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22661/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-x5m-f95/)
 
 <a name="p-rd-fa248be28551"></a>
 
@@ -328,7 +328,7 @@
 
 تحيط هذه القطع بفتحات تهوية الصدام وتفصلها بصرياً عن بقية الواجهة. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22575/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-air-vents-inserts-for-bmw-x5m-f95/)
 
 <a name="p-rd-016dfe9fd10e"></a>
 
@@ -340,7 +340,7 @@
 
 تُبرز قطع التزيين تفاصيل الصدام الخلفي حول الحواف والفتحات. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22484/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-x6-g06/)
 
 <a name="p-rd-9f38f7a16ea3"></a>
 
@@ -352,7 +352,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22430/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-x6-g06/)
 
 <a name="p-rd-b0bc6ec468ff"></a>
 
@@ -364,7 +364,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22721/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/mirror-covers-for-bmw-x6-g06/)
 
 <a name="p-rd-e2b6a0a9b0a4"></a>
 
@@ -376,7 +376,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22460/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-x6-g06/)
 
 <a name="p-rd-172cdaec7526"></a>
 
@@ -388,7 +388,7 @@
 
 تبرز قطع التزيين امتداد حواف الزجاج الخلفي على جانبي السيارة. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22289/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-window-inserts-for-bmw-x6m-f96/)
 
 <a name="p-rd-672ba49d1e01"></a>
 
@@ -400,7 +400,7 @@
 
 تُبرز قطع التزيين تفاصيل الصدام الخلفي حول الحواف والفتحات. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22313/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-x6m-f96/)
 
 <a name="p-rd-9d78ecba544d"></a>
 
@@ -412,7 +412,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22262/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-x6m-f96/)
 
 <a name="p-rd-c73bfae1ed31"></a>
 
@@ -424,7 +424,7 @@
 
 تبرز القطعة الوسطية الجزء الفاصل بين جانبي الصدام الأمامي. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22337/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-central-insert-for-bmw-x6m-f96/)
 
 <a name="p-rd-07337afa8979"></a>
 
@@ -438,7 +438,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/bmw-x7-rear-bumper-inserts.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/23048/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/)
 
 <a name="p-rd-22c7f383fbfe"></a>
 
@@ -450,7 +450,7 @@
 
 تضيف هذه القطعة خطاً بارزاً على غطاء الصندوق الخلفي بين عناصر الواجهة الخلفية. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/23067/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-trunk-insert-for-bmw-x7/)
 
 <a name="p-rd-36422bfebeab"></a>
 
@@ -462,7 +462,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22752/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/mirror-covers-for-bmw-x7-g07/)
 
 <a name="p-rd-39e5219a374f"></a>
 
@@ -474,7 +474,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/23224/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-x7/)
 
 <a name="p-rd-906ad105a9f6"></a>
 
@@ -486,7 +486,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/23184/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-x7/)
 
 <a name="p-rd-98f33104baab"></a>
 
@@ -498,7 +498,7 @@
 
 تمتد قطع التزيين على الأبواب الأمامية والخلفية لتكوين خط متصل على جانب السيارة. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22855/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-and-rear-door-inserts-for-bmw-x7/)
 
 <a name="p-rd-bad88186b950"></a>
 
@@ -512,7 +512,7 @@
 
 [Research · AR](https://github.com/mrdolganini/renegade-design-guide/blob/239cae9481a6415e3fd1627f5e9e90931724022a/knowledge/part-selection/ar/bmw-x7-rear-bumper-inserts.md)
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/23160/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/)
 
 <a name="p-rd-1a1da63b96bb"></a>
 
@@ -524,7 +524,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20838/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-x7-lci/)
 
 <a name="p-rd-729383dbf5ab"></a>
 
@@ -536,7 +536,7 @@
 
 تضيف الأغطية لمسة مميزة حول مداخل الهواء في مقدمة السيارة. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20793/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-air-intake-covers-for-bmw-x7-lci/)
 
 <a name="p-rd-ce0267a4beb0"></a>
 
@@ -548,7 +548,7 @@
 
 تتبع الأغطية حواف وحدات الإنارة الأمامية وتبرز شكلها ضمن الواجهة. حدّد موضع الإضاءة وشكل الوصلة الكهربائية ووظيفة المصباح الأصلي قبل اختيار القطعة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20813/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-light-covers-for-bmw-x7-lci/)
 
 <a name="p-rd-02b05175c3a8"></a>
 
@@ -562,7 +562,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21213/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/rear-bumper-side-inserts-for-bmw-xm/)
 
 <a name="p-rd-247350b11ce9"></a>
 
@@ -576,7 +576,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21074/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-xm/)
 
 <a name="p-rd-454a272c5ac8"></a>
 
@@ -588,7 +588,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22048/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-bmw-xm/)
 
 <a name="p-rd-74a7d082083c"></a>
 
@@ -602,7 +602,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21116/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-bmw-xm/)
 
 <a name="p-rd-a68e6f61201c"></a>
 
@@ -614,7 +614,7 @@
 
 تؤطّر هذه القطع مداخل الهواء الأمامية وتبرز عمق الفتحات في الصدام. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21153/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-air-intake-inserts-for-bmw-xm/)
 
 <a name="p-rd-b63fc4f070ba"></a>
 
@@ -626,7 +626,7 @@
 
 تغيّر أغطية الأبواب مظهر الأسطح الجانبية حول خطوط الهيكل. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21179/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-door-covers-for-bmw-xm/)
 
 <a name="p-rd-cf05d157ddaa"></a>
 
@@ -640,7 +640,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21256/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-side-inserts-for-bmw-xm/)
 
 <a name="p-rd-5946a0dfd6ab"></a>
 
@@ -652,7 +652,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21781/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-mercedes-benz-s63/)
 
 <a name="p-rd-a81e28905b18"></a>
 
@@ -664,7 +664,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21966/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-s63/)
 
 <a name="p-rd-a9bc71bfa8d1"></a>
 
@@ -676,7 +676,7 @@
 
 تظهر هذه القطع على الرفارف الأمامية بمحاذاة أقواس العجلات. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21921/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-mercedes-benz-s63/)
 
 <a name="p-rd-babd8c609e7b"></a>
 
@@ -688,7 +688,7 @@
 
 تُبرز قطع التزيين تفاصيل الصدام الخلفي حول الحواف والفتحات. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21941/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-mercedes-benz-s63/)
 
 <a name="p-rd-139ac203fa00"></a>
 
@@ -700,7 +700,7 @@
 
 تبرز هذه القطعة الخط الطولي أو الحافة المحددة للسقف بحسب تصميم السيارة. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22170/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-roof-trim-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-17d6165fc8d0"></a>
 
@@ -712,7 +712,7 @@
 
 تضع القطعة لمسة تباين على غطاء صندوق الأمتعة قرب الحافة الخلفية. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21712/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-trunk-insert-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-3c4e94b392fc"></a>
 
@@ -724,7 +724,7 @@
 
 تحدّد قنوات الهواء شكل المداخل والمسار الظاهر للفتحات في الهيكل. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21631/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-air-ducts-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-47be79523b85"></a>
 
@@ -736,7 +736,7 @@
 
 تضيف شرائط التزيين خطوطاً ممتدة على أسطح الهيكل وتبرز الفواصل بين أجزائه. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22359/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-moldings-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-53848f08499d"></a>
 
@@ -748,7 +748,7 @@
 
 يتخذ شريط الإضاءة موضعه على السقف ليظهر فوق خط الزجاج الأمامي. حدّد موضع الإضاءة وشكل الوصلة الكهربائية ووظيفة المصباح الأصلي قبل اختيار القطعة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22409/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-roof-light-bar-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-717f63007d01"></a>
 
@@ -760,7 +760,7 @@
 
 تحدّد الإطارات محيط النوافذ وتبرز الخط الفاصل بين الزجاج والهيكل. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21610/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-window-frames-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-767afbe83613"></a>
 
@@ -772,7 +772,7 @@
 
 تبرز هذه الزوائد أطراف الصدام وتضيف خطوطاً قصيرة وحادة إلى تصميمه. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22144/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/karbonovye-klyki-dlya-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-7f95d0a03b5a"></a>
 
@@ -784,7 +784,7 @@
 
 تضيف الأغطية إطاراً يبرز شكل المصابيح الأمامية عند طرفي غطاء المحرك. حدّد موضع الإضاءة وشكل الوصلة الكهربائية ووظيفة المصباح الأصلي قبل اختيار القطعة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21586/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-headlight-covers-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-84e4ecd40502"></a>
 
@@ -796,7 +796,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22387/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-89d3e185c211"></a>
 
@@ -808,7 +808,7 @@
 
 يحيط الإطار بالشبك ويبرز حدوده بالنسبة إلى غطاء المحرك والمصابيح. حدّد موضع الزخرفة والجهة المطلوبة وقارن نقاط التثبيت بالقطعة الأصلية.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22117/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/karbonovyj-kontur-reshetki-dlya-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-8f967d95b9bd"></a>
 
@@ -820,7 +820,7 @@
 
 توسّع هذه القطع حدود أقواس العجلات وتغيّر شكل الرفارف من الجانب. حدّد المحور والجهة ونقاط اتصال التوسعة بالصدام. تحقّق من خلوص الإطار عند الالتفاف وانضغاط التعليق.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22210/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-wide-body-extensions-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-b716443eb378"></a>
 
@@ -832,7 +832,7 @@
 
 تبرز الإضافات محيط مقابض الأبواب وتمنحه لمسة مختلفة عن لون الهيكل. قارن خطوط اللوح وموقع الحواف مع صورة السيارة وحدّد القطع المجاورة التي ستبقى في مكانها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21733/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-door-handle-inserts-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-ce7ea6da2d16"></a>
 
@@ -844,7 +844,7 @@
 
 تحدّد القطعة العلوية الحافة الأقرب إلى الشبك في مقدمة الصدام. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21691/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-upper-insert-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-eb7b01490be3"></a>
 
@@ -856,7 +856,7 @@
 
 تحدّد الأغطية الإطار الخارجي للمصابيح الخلفية وتربطه بخط غطاء الصندوق. حدّد موضع الإضاءة وشكل الوصلة الكهربائية ووظيفة المصباح الأصلي قبل اختيار القطعة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21661/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-rear-lamp-covers-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-6154273e65c3"></a>
 
@@ -868,7 +868,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21902/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-coupe-2024/)
 
 <a name="p-rd-ceaa225857f2"></a>
 
@@ -880,7 +880,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22631/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-coupe-c167/)
 
 <a name="p-rd-13b3a339ed26"></a>
 
@@ -894,7 +894,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22545/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-inserts-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-ca79cee86a1f"></a>
 
@@ -906,7 +906,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22598/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-ced7a5f3fbaf"></a>
 
@@ -920,7 +920,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/48359/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-inserts-for-mercedes-benz-gle-v167-2/)
 
 <a name="p-rd-f26bf847537d"></a>
 
@@ -932,7 +932,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/21808/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-5df05afa068a"></a>
 
@@ -944,7 +944,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22831/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/front-bumper-inserts-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-8df4d009d40a"></a>
 
@@ -970,7 +970,7 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/39358/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-mercedes-benz-gls-x167-2/)
 
 <a name="p-rd-c398e406f660"></a>
 
@@ -982,7 +982,7 @@
 
 تُبرز هذه الإضافات تفاصيل الصدام الأمامي حول الفتحات والحواف. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22791/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-front-bumper-inserts-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-56c81d7b3e2d"></a>
 
@@ -994,7 +994,7 @@
 
 تُبرز الإطارات حواف مداخل الهواء وتفصل فتحاتها عن الأسطح المحيطة بها. أرسل صورة لموضع القطعة وحدّد الجهة وعدد القطع وشكل الفتحات المحيطة بها.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/22231/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-air-intake-inserts-for-porsche-taycan/)
 
 <a name="p-rd-21c14dc4d853"></a>
 
@@ -1006,4 +1006,4 @@
 
 تغيّر الأغطية مظهر الهيكل الخارجي للمرايا الجانبية وتظهر بوضوح من الأمام والجانب. تحقّق من شكل غطاء المرآة ووجود كاميرا أو إشارة انعطاف. اسأل إن كانت القطعة بديلة أم تُثبّت فوق الغطاء.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20732/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/other/carbon-mirror-covers-for-tesla-cybertruck/)

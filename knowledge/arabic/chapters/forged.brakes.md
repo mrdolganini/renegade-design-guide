@@ -22,7 +22,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/brakes.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/) · [مرجع 2 · EN](https://rng-t.com/our-clients/forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green/) · [مرجع 3 · AR](https://rng-t.com/ar/product/53609/) · [مرجع 4 · AR](https://rng-t.com/ar/product/53618/) · [مرجع 5 · AR](https://rng-t.com/ar/product/53645/) · [مرجع 6 · EN](https://rng-t.com/forged-wheels/rng-c02/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/bmw-m/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/brakes.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/) · [مرجع 2 · EN](https://rng-t.com/our-clients/forged-carbon-body-kit-for-bmw-m5-g90-in-isle-of-man-green/) · [مرجع 3 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-ferrari-purosangue/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-m5-g90/) · [مرجع 5 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/) · [مرجع 6 · EN](https://rng-t.com/forged-wheels/rng-c02/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/bmw-m/)
 
 - [مشروع دبي · BMW M5 G90 · B4](../projects/project-51b43169f3.md)
 

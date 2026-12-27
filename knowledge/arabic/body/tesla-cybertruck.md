@@ -18,7 +18,7 @@ Ultimate · عدد البنود 10 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12273/) · [مرجع 1 · EN](https://rng-t.com/research/tesla-cybertruck-spoiler-without-flares/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/tesla-cybertruck-body_kit/tesla-cybertruck/) · [مرجع 1 · EN](https://rng-t.com/research/tesla-cybertruck-spoiler-without-flares/)
 
 - [مشروع سيول · Tesla Cybertruck · B3](../projects/project-1ce4548404.md)
 

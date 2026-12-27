@@ -76,7 +76,7 @@ Obere Scheibenkante und Profil des Serienspoilers prüfen. Freigang bei voller �
 
 <a name="p-rd-d2afcc414c45"></a>
 
-## Carbon-Rear Spoiler für Rolls-Royce Cullinan Series II
+## Carbon-Heckklappenspoiler unten für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/c5b3c60607bdd40dc3849102ecc71b4c832a266c584076bc0b8ca8cd4c3eafec.jpg)
 
@@ -88,7 +88,7 @@ Position auf einer Heckansicht markieren. Kontur der Klappe, Öffnungsweg und Ab
 
 <a name="p-rd-df74a49d3265"></a>
 
-## Carbon-Roof Spoiler für Rolls-Royce Cullinan Series II
+## Carbon-Dachspoiler für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/df1526c6ce6ca25c557ac82e2e1c567ed2053452711ff282ac47d905b1c12b7b.jpg)
 
@@ -100,7 +100,7 @@ Obere Scheibenkante und Profil des Serienspoilers prüfen. Freigang bei voller �
 
 <a name="p-rd-04b982562021"></a>
 
-## Carbon-Dachspoiler für Rolls-Royce Ghost
+## Carbon-Dachspoiler für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/a5eee8afe340f8fa1bccfccf02ab700efe7913e9955927fd859cbd207bbe9c5e.jpg)
 
@@ -114,7 +114,7 @@ Bild für mehrere Varianten. Material bestätigen.
 
 <a name="p-rd-1ed6393f8bf5"></a>
 
-## Carbon-Heckspoiler für Rolls-Royce Ghost
+## Carbon-Heckspoiler für den Kofferraumdeckel für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4e778fda4980a7253c3100d143b4584af0145eeecd7c0098d98f8b57757e7c33.jpg)
 

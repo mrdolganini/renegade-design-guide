@@ -14,6 +14,6 @@ Essential · عدد البنود 5 · مقسّم الهواء للصدام ال�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12084/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/audi/audi-q7-anubis/)
 
 - [الطلاء والحواف الظاهرة وفيلم الحماية](../chapters/carbon.paint.md)

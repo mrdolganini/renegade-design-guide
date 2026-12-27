@@ -18,6 +18,6 @@ Essential وSignature بالأسود اللامع وUltimate بالكربون ا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/32666/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-223/)
 
 - [من المسح إلى القالب وتطابق القطعة](../chapters/carbon.geometry.md)

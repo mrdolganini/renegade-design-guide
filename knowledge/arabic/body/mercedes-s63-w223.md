@@ -20,7 +20,7 @@ Ultimate · عدد البنود 20 · إضافة إلى Signature — إضافا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/9311/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-amg-s63-w223-2x2-carbon-kit/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/body-kit-for-mercedes-benz-s63-w223/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-amg-s63-w223-2x2-carbon-kit/)
 
 - [مشروع أثول · Mercedes-AMG S63 W223 · B6](../projects/project-40c00882ba.md)
 

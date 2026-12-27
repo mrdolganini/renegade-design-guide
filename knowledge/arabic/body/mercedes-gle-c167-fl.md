@@ -18,6 +18,6 @@ Ultimate · عدد البنود 9 · إضافة إلى Signature — جناح خ
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12433/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gle-coupe-c167-facelift/)
 
 - [طقم تعديل الهيكل · Mercedes-Benz GLE Coupé C167 · 2020–2023](../body/mercedes-gle-c167.md)

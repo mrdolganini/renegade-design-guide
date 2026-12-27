@@ -16,8 +16,8 @@
 
 ## المنتجات والملاءمة
 
-- [موزّع الهواء مع ضوء فرامل لنسخ زيكر 8X Max وUltra وUltra+ (بالعربية)](https://rng-t.com/ar/product/51839/)
-- [صفحة برنامج زيكر 8X Shadow Edition لطلب عرض سعر (بالعربية)](https://rng-t.com/ar/product/51591/)
+- [موزّع الهواء مع ضوء فرامل لنسخ زيكر 8X Max وUltra وUltra+ (بالعربية)](https://rng-t.com/ar/accesories/diffusers/zeekr-8x-carbon-diffuser-stop-light/)
+- [صفحة برنامج زيكر 8X Shadow Edition لطلب عرض سعر (بالعربية)](https://rng-t.com/ar/body_kit/zeekr/zeekr-8x-shadow-edition-body-kit/)
 
 ## المصادر والأبحاث ذات الصلة
 

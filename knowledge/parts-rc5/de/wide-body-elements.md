@@ -182,7 +182,7 @@ Anschlüsse an beide Stoßfänger und Schweller prüfen. Verbleibende Serienleis
 
 <a name="p-rd-1cbe0821465e"></a>
 
-## Carbon-Wide Body Extensions für Rolls-Royce Cullinan Series II
+## Carbon-Karosserieverbreiterungen für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/f581e233f48dd16329ee935bed3f0dfeecead838dfc3a4e4d3f98b37145f3603.jpg)
 

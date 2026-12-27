@@ -18,7 +18,7 @@ Ultimate · عدد البنود 7 · إضافة إلى Signature — جناح أ
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/11881/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/audi/audi-rs6-c8/)
 
 - [مشروع أوليانوفسك · Audi RS6 C8 · N27](../projects/project-0e6d8ca743.md)
 

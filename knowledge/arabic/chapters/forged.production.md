@@ -23,7 +23,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/production.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/) · [مرجع 2 · EN](https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/) · [مرجع 3 · AR](https://rng-t.com/ar/product/23748/) · [مرجع 4 · AR](https://rng-t.com/ar/product/53645/) · [مرجع 5 · EN](https://rng-t.com/forged-wheels/rng-c02/) · [مرجع 6 · EN](https://rng-t.com/category/wheels/bmw-m/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/mercedes-amg/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/production.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/) · [مرجع 2 · EN](https://rng-t.com/our-clients/full-bmw-xm-kit-with-24-forged-wheels-from-bulgaria/) · [مرجع 3 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-xm/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/) · [مرجع 5 · EN](https://rng-t.com/forged-wheels/rng-c02/) · [مرجع 6 · EN](https://rng-t.com/category/wheels/bmw-m/) · [مرجع 7 · EN](https://rng-t.com/category/wheels/mercedes-amg/)
 
 - [مشروع براغ · Mercedes-AMG G63 W465 · B17](../projects/project-41f9cb0bc0.md)
 

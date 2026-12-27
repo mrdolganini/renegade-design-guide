@@ -20,7 +20,7 @@ Ultimate · عدد البنود 13 · إضافة إلى Signature — توسعا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/10324/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/tyuning-bmw-x6-g06-punisher-light/)
 
 - [طقم تعديل الهيكل · BMW X6 G06 LCI · 2024+](../body/bmw-x6-lci.md)
 

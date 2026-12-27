@@ -18,6 +18,6 @@ Ultimate · عدد البنود 7 · إضافة إلى Signature — إضافا�
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/17595/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/porsche/porsche-taycan/)
 
 - [الورنيش اللامع وغير اللامع والكربون الظاهر](../chapters/carbon.finishes.md)

@@ -22,7 +22,7 @@
 
 كل مثال يخصّ سيارة محددة. تعتمد الحسابات على الأبعاد الاسمية. اطلب تأكيداً خطياً للمركبة وإصدار الجنط وأحمال المحورين والإطارات والمكابح.
 
-[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/offset.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/) · [مرجع 2 · EN](https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/) · [مرجع 3 · AR](https://rng-t.com/ar/product/53636/) · [مرجع 4 · AR](https://rng-t.com/ar/product/53645/)
+[المصدر · EN](https://github.com/mrdolganini/renegade-design-guide/blob/d1a8deb185bb497708ee3cc870679991a8ad609e/forged/en/offset.md) · [مرجع 1 · EN](https://rng-t.com/our-clients/carbon-m760e-for-mr-fox-luxury-automotive-center/) · [مرجع 2 · EN](https://rng-t.com/our-clients/g63-w465-2025-carbon-23-forged-wheels/) · [مرجع 3 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-bmw-7-series-g70/) · [مرجع 4 · AR](https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-g63-w465/)
 
 - [مشروع براغ · Mercedes-AMG G63 W465 · B17](../projects/project-41f9cb0bc0.md)
 

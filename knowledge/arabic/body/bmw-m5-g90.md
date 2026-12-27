@@ -18,7 +18,7 @@ Ultimate · عدد البنود 10 · إضافة إلى Signature — إضافا
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/3351/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-m5-g90-forged-carbon/) · [مرجع 2 · EN](https://rng-t.com/research/bmw-m5-g90-hood-only/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/body-kit-for-bmw-m5-g90/) · [مرجع 1 · EN](https://rng-t.com/research/bmw-m5-g90-forged-carbon/) · [مرجع 2 · EN](https://rng-t.com/research/bmw-m5-g90-hood-only/)
 
 - [مشروع دبي · BMW M5 G90 · B4](../projects/project-51b43169f3.md)
 

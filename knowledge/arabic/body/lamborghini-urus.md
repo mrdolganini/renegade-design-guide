@@ -18,6 +18,6 @@ Essential · عدد البنود 6 · أغطية الصدام الأمامي، �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/17728/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/lamborghini/lamborghini-urus/)
 
 - [موضع العجلة داخل الرفرف الموسّع](../chapters/forged.widebody.md)

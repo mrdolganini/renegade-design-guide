@@ -20,7 +20,7 @@ Ultimate · عدد البنود 14 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/12432/) · [مرجع 1 · EN](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/rolls-royce/rolls-royce-spectre/) · [مرجع 1 · EN](https://rng-t.com/research/rolls-royce-spectre-carbon-side-panels/)
 
 - [مشروع دبي · Rolls-Royce Spectre · B7](../projects/project-9ff5decc9d.md)
 

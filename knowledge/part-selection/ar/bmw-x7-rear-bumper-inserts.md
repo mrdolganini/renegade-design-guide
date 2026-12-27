@@ -12,8 +12,8 @@
 
 ## المنتجات والملاءمة
 
-- [BMW X7 · القطع الوسطية للصدام الخلفي (بالعربية)](https://rng-t.com/ar/product/23160/)
-- [BMW X7 · القطع الجانبية للصدام الخلفي (بالعربية)](https://rng-t.com/ar/product/23048/)
+- [BMW X7 · القطع الوسطية للصدام الخلفي (بالعربية)](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/)
+- [BMW X7 · القطع الجانبية للصدام الخلفي (بالعربية)](https://rng-t.com/ar/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/)
 
 ## المصادر والأبحاث ذات الصلة
 

@@ -18,7 +18,7 @@ Ultimate · عدد البنود 9 · إضافة إلى Signature — جناح خ
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/10634/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/bmw/tyuning-bmw-x5-g05-punisher-light/)
 
 - [طقم تعديل الهيكل · BMW X5 G05 LCI · 2024+](../body/bmw-x5-g05-lci.md)
 

@@ -18,6 +18,6 @@ Ultimate · عدد البنود 10 · إضافة إلى Signature — جناح �
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/23557/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gle-167/)
 
 - [طقم تعديل الهيكل · Mercedes-Benz GLE W167 · 2024+](../body/mercedes-gle-w167-fl.md)

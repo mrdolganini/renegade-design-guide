@@ -4,7 +4,7 @@
 
 <a name="p-rd-65f48943f454"></a>
 
-## Seitliche Carbon-Einsätze im vorderen Stoßfänger für Rolls-Royce Cullinan Series II
+## Carbon-Seiteneinsätze für die Frontstoßstange des Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/e1b9617c046263b544ffe9599cc5698b81b0e947e84cae5d6dd479372e226851.jpg)
 
@@ -54,7 +54,7 @@ Vor-Facelift oder LCI klären. G70 allein grenzt die Versionen nicht ab. Gehäus
 
 <a name="p-rd-2b8d4c2b5bc7"></a>
 
-## Carbon-Mirror Covers für Rolls-Royce Cullinan Series II
+## Carbon-Spiegelkappen für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/a88a4841b178df575fc25fdcc909d720ad2eebc43a7677d58f3278bc49c69fb5.jpg)
 
@@ -66,7 +66,7 @@ Gehäuseform, Kameraöffnung und Blinker prüfen. Klären, ob die Kappen die Ser
 
 <a name="p-rd-4ea46428436a"></a>
 
-## Carbon-Frontstoßfänger-Verkleidungen für den Rolls-Royce Cullinan Series II
+## Carbon-Luftführungen für die Frontstoßstange des Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/e1b9617c046263b544ffe9599cc5698b81b0e947e84cae5d6dd479372e226851.jpg)
 
@@ -80,7 +80,7 @@ Bild für mehrere Varianten. Material bestätigen.
 
 <a name="p-rd-0b542860ccd4"></a>
 
-## Carbon-Spiegelkappen für Rolls-Royce Ghost
+## Carbon-Spiegelkappen für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/7cb9c41439f05e402ce72b657a06740d09f91f931d63327c2ce323427216b43a.jpg)
 

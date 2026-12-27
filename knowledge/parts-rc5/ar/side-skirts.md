@@ -12,7 +12,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19159/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-7-g70/)
 
 <a name="p-rd-f99fac03a4a4"></a>
 
@@ -24,7 +24,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد. تحقق من رقم الهيكل للتمييز بين G70 وG70 LCI.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19192/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-7-g70/)
 
 <a name="p-rd-a0ee62857a9c"></a>
 
@@ -36,11 +36,11 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47717/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-cullinan-series-ii/)
 
 <a name="p-rd-f0b8cc401513"></a>
 
-## عتبات جانبية من ألياف الكربون لسيارة Rolls-Royce Ghost
+## عتبات جانبية من ألياف الكربون لسيارة Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/5d4b0f54c3e29e3d7e9950607f5dfeab66fd74e44044656fdd87d0d8781b84c2.jpg)
 
@@ -48,7 +48,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/43723/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-ghost/)
 
 <a name="p-rd-7a05f4dbd0c5"></a>
 
@@ -60,7 +60,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19467/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-rolls-royce-spectre/)
 
 <a name="p-rd-a22a227002aa"></a>
 
@@ -74,7 +74,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19366/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-5-g60/)
 
 <a name="p-rd-eafe0bcae743"></a>
 
@@ -88,7 +88,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19381/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-5-g60/)
 
 <a name="p-rd-d95c06daf6a1"></a>
 
@@ -102,7 +102,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19427/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-m5-g90/)
 
 <a name="p-rd-da9f4dc602d9"></a>
 
@@ -116,7 +116,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19409/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-m5-g90/)
 
 <a name="p-rd-aab43289dd16"></a>
 
@@ -128,7 +128,7 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19822/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-x5-g05/)
 
 <a name="p-rd-c5f8357cac82"></a>
 
@@ -140,7 +140,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19502/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x5-lci/)
 
 <a name="p-rd-49a954524ce5"></a>
 
@@ -152,7 +152,7 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19448/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-competition-lci/)
 
 <a name="p-rd-52ef892eb1b6"></a>
 
@@ -164,7 +164,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20042/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x5m-f95/)
 
 <a name="p-rd-c96e538d4f1a"></a>
 
@@ -176,7 +176,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19865/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-x5m-f95/)
 
 <a name="p-rd-53109bb831b0"></a>
 
@@ -188,7 +188,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19904/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-x6-g06/)
 
 <a name="p-rd-c92a55b6fe3d"></a>
 
@@ -200,7 +200,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19610/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x6-lci/)
 
 <a name="p-rd-ca911637147b"></a>
 
@@ -212,7 +212,7 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19980/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x6m-f96/)
 
 <a name="p-rd-6a2b5152be37"></a>
 
@@ -224,7 +224,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/20008/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x7/)
 
 <a name="p-rd-5280aeaad78b"></a>
 
@@ -238,7 +238,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19135/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-x7-lci/)
 
 <a name="p-rd-dde2be904c34"></a>
 
@@ -252,7 +252,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19108/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-x7-lci/)
 
 <a name="p-rd-4df29a2407b3"></a>
 
@@ -266,7 +266,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19343/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-bmw-xm/)
 
 <a name="p-rd-845866e7a7e9"></a>
 
@@ -280,7 +280,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19222/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-bmw-xm/)
 
 <a name="p-rd-e3fe785a0883"></a>
 
@@ -292,7 +292,7 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19583/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-mercedes-benz-s63-w223/)
 
 <a name="p-rd-cac548a80fbc"></a>
 
@@ -304,7 +304,7 @@
 
 تمتد العتبات أسفل الأبواب بين الرفرفين الأمامي والخلفي. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19668/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-mercedes-benz-g-class-w463/)
 
 <a name="p-rd-91ed72b4cc9f"></a>
 
@@ -316,7 +316,7 @@
 
 يظهر بروز العتبات بوضوح عند النظر إلى أسفل الأبواب من زاوية أمامية مائلة. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19697/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-mercedes-benz-gle-v167/)
 
 <a name="p-rd-b8c3432e174c"></a>
 
@@ -328,7 +328,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19778/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-mercedes-benz-gls-x167/)
 
 <a name="p-rd-bbd38b61e809"></a>
 
@@ -340,7 +340,7 @@
 
 من الجانب، تصل العتبات بين قوسي العجلتين على طول الحافة السفلية للأبواب. تحقق من طول العتبة وشكل الكسوة الأصلية وتوافقها مع الدرج الجانبي إن وُجد.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/19628/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-mercedes-benz-223/)
 
 <a name="p-rd-7c2a39fe2b83"></a>
 
@@ -354,7 +354,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/17317/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-tesla-cybertruck/)
 
 <a name="p-rd-b71fba0cb6ff"></a>
 
@@ -368,7 +368,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/17332/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-tesla-cybertruck/)
 
 <a name="p-rd-3220c3be78bf"></a>
 
@@ -382,7 +382,7 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47821/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/carbon-side-skirts-for-zeekr-9x/)
 
 <a name="p-rd-c5734aa482b6"></a>
 
@@ -396,4 +396,4 @@
 
 الصورة مشتركة بين عدة إصدارات. تأكد من المادة.
 
-[صفحة المنتج · AR](https://rng-t.com/ar/product/47813/)
+[صفحة المنتج · AR](https://rng-t.com/ar/accesories/side-skirts/side-skirts-for-zeekr-9x/)

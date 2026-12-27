@@ -18,7 +18,7 @@ Ultimate · عدد البنود 11 · إضافة إلى Signature — مصباح
 
 تشير الأعداد إلى بنود الكتالوج. يلزم توثيق مستقل لإثبات التركيب على سيارة محددة.
 
-[المصدر · AR](https://rng-t.com/ar/product/10942/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-gls-x167-front-body-kit/)
+[المصدر · AR](https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gls-x167-facelift/) · [مرجع 1 · EN](https://rng-t.com/research/mercedes-gls-x167-front-body-kit/)
 
 - [مشروع لندن · Mercedes-Benz GLS X167 · B1](../projects/project-615ebecd16.md)
 

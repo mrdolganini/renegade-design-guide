@@ -54,7 +54,7 @@ Vor-Facelift oder LCI klären. G70 allein grenzt die Versionen nicht ab. Stoßf�
 
 <a name="p-rd-c1f43e8f33f3"></a>
 
-## Carbon Frontstoßfänger Splitter mit Tagfahrlichtern Rolls-Royce Cullinan Series II
+## Carbon-Frontsplitter mit Tagfahrlicht für Rolls-Royce Cullinan Series II
 
 ![Rolls-Royce Cullinan Series II](../images/c6e85c9dfffd17572c98b647fe42ff8b4ce88e9f282c7f0642526fe09aa254da.jpg)
 
@@ -66,7 +66,7 @@ Stoßfängerunterseite und vorhandene Lippe vergleichen. Bodenfreiheit mit dem v
 
 <a name="p-rd-ab0d87aae7f9"></a>
 
-## Carbon-Frontsplitter für Rolls-Royce Ghost
+## Carbon-Frontspoilerlippe für Rolls-Royce Ghost Series II
 
 ![Rolls-Royce Ghost](../images/4fa1cd03eace6f7d0d54144ad90a4cdd430b4f70ad796a9865e79b717e380cca.jpg)
 

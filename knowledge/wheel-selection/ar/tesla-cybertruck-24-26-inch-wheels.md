@@ -18,7 +18,7 @@
 
 ## المنتجات والملاءمة
 
-- [جنوط RNG المطروقة لتسلا سايبرتراك (بالعربية)](https://rng-t.com/ar/product/53672/)
+- [جنوط RNG المطروقة لتسلا سايبرتراك (بالعربية)](https://rng-t.com/ar/wheels/forged-wheels-for-tesla-cybertruck/)
 
 ## المصادر والأبحاث ذات الصلة
 
