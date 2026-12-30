@@ -1,5 +1,7 @@
 # Renegade Design · Forged wheels, body kits and carbon parts
 
+[RNG Research · 306 × 5](knowledge/research/library-306/README.md) · RU / EN / DE / AR / ES
+
 [Выбор по модели](knowledge/model-routes/ru.md) · [Choose by model](knowledge/model-routes/en.md) · [Auswahl nach Modell](knowledge/model-routes/de.md) · [الاختيار حسب الطراز](knowledge/model-routes/ar.md)
 
 [Каталог деталей](knowledge/parts-rc5/ru/README.md) · [Parts catalogue](knowledge/parts-rc5/en/README.md) · [Teilekatalog](knowledge/parts-rc5/de/README.md) · [دليل القطع](knowledge/parts-rc5/ar/README.md)
