@@ -1,5 +1,7 @@
 # Renegade Design Research
 
+[RNG Research · 306 × 5](library-306/README.md) · RU / EN / DE / AR / ES
+
 [العربية · ٢٧ ملخّصًا وروابط المنتجات](ar/README.md)
 
 Engineering reading guide · [English](reading-en.md) · [Deutsch](reading-de.md) · [Русский](reading-ru.md)
