@@ -17,3 +17,7 @@ Sources
 Mercedes-Benz LI54.10-P-071596
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179957-9999.pdf>
+
+## Further reading
+
+- [Mercedes-Benz SmartKey · The key is inside. Where is the marked spot the display refers to?](../../library-221/en/mercedes-smartkey-marked-position.md)

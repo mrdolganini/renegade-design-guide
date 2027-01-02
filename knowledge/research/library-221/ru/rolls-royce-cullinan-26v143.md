@@ -26,3 +26,8 @@ NHTSA · VIN
 
 - <https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V143-5446.pdf>
 - <https://www.nhtsa.gov/recalls>
+
+## Читайте также
+
+- [Руль Cullinan RR31 стал тяжелее. Виноват аккумулятор?](rolls-royce-cullinan-steering-4822e2.md)
+- [Верх багажника Cullinan открывается, а нижняя часть не двигается. Что проверить?](../../library-306/ru/cullinan-split-tailgate.md)

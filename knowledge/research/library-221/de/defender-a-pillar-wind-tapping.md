@@ -32,3 +32,7 @@ JLR N472
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180853-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180854-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185364-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Defender klappert auf Unebenheiten. Streift das Bodykit?](../../library-306/de/defender-body-kit-rattle.md)

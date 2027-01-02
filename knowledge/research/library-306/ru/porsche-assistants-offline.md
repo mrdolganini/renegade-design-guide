@@ -28,3 +28,8 @@ Porsche · 84/25 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029199-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037045-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025065-0001.pdf>
+
+## Читайте также
+
+- [Сразу несколько ассистентов Porsche недоступны. Зачем проверять VIN в памяти камеры?](../../library-221/ru/porsche-driver-assistance-zfas-vin.md)
+- [Porsche · При включении задней передачи часть картинки пропала, а остальные камеры работают. Это отзыв?](../../library-221/ru/porsche-rear-camera-partial-image-recall.md)

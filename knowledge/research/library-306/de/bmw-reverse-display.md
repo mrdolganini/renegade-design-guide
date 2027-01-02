@@ -17,3 +17,7 @@ Quellen
 BMW NA · SIB 66 31 19 · Rev. 2 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174318-9999.pdf>
+
+## Weitere Beiträge
+
+- [BMW · Beim Rückwärtsfahren erscheint die Draufsicht im falschen Feld. Stimmen die Linien?](../../library-221/de/bmw-reverse-camera-overhead-view.md)

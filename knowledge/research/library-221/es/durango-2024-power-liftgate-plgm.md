@@ -24,3 +24,8 @@ Stellantis · 08-448-26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031337-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11041111-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué no sube el portón del LX 600 tras conectar la batería?](lexus-lx600-liftgate-battery-reconnection.md)
+- [Mi Durango indica que el ACC no está disponible tras una reparación. ¿Qué significa C14A4-00?](../../library-306/es/durango-bumper-repair-assistants.md)

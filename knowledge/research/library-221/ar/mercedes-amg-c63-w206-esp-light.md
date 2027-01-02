@@ -22,3 +22,9 @@ Mercedes-AMG C Sedan · 2024 · 23–24 · C Sedan · 2024 · 536–537
 
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_AMG%20C%20Sedan%20Owners%20Manual.pdf#page=25>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_C%20Sedan%20Owners%20Manual.pdf#page=538>
+
+## اقرأ أيضًا
+
+- [ظهرت أعطال EBD وABS وESP معًا في مرسيدس والدواسة طبيعية. هل الفحص عاجل؟](mercedes-ebd-abs-esp-warning.md)
+- [لماذا توقفت سيارتي C 63 عن الشحن عند 30% بالضبط؟](mercedes-c63-charging-stops-30-percent.md)
+- [لماذا لا يعمل محرك البنزين في C 63 E Performance وهل بقي الدفع الكهربائي متاحًا؟](../../library-306/ar/mercedes-c63-e-performance-start.md)

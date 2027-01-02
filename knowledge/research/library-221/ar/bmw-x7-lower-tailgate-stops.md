@@ -24,3 +24,8 @@ BMW 51 02 22 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10201143-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238075-9999.pdf>
+
+## اقرأ أيضًا
+
+- [BMW · يوجد ملصق للفتح بالقدم، فلماذا لا يفتح الصندوق؟](../../library-306/ar/bmw-tailgate-kick-sensor.md)
+- [صندوق سيارتي BMW لا يفتح بالريموت ولا من زر باب السائق، ما الذي أفحصه؟](../../library-306/ar/bmw-tailgate-no-response.md)

@@ -19,3 +19,8 @@ Sources
 Rolls-Royce · 00 61 28 09 00
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022849-0001.pdf>
+
+## Further reading
+
+- [My Rolls-Royce Spectre trunk lid comes down but won’t latch. What should I check?](../../library-221/en/rolls-royce-spectre-trunk-latch.md)
+- [My Cullinan will not start. What should I ask before buying a battery?](../../library-221/en/rolls-royce-cullinan-no-start-battery.md)

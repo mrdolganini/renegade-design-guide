@@ -54,3 +54,8 @@ Ram 1500 MY24 US/CA · PDF 119
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=21>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=24>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=119>
+
+## Further reading
+
+- [Mercedes-Benz SmartKey · The key is inside. Where is the marked spot the display refers to?](mercedes-smartkey-marked-position.md)
+- [LX 600 / Levante · The key is in my pocket but the car won’t start. Which battery should I check?](../../library-306/en/lx600-levante-key-detection.md)

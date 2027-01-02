@@ -22,3 +22,7 @@ BMW 16 06 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025670-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247567-0001.pdf>
+
+## Читайте также
+
+- [Почему BMW перестала ехать, хотя двигатель работает? Можно ли оставить её в P?](../../library-221/ru/bmw-loss-of-drive-park-lock.md)

@@ -24,3 +24,7 @@ Porsche Cars North America · ATI 2001
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242111-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10183499-0001.pdf>
+
+## Further reading
+
+- [Why does my Porsche Panamera squeak when I open a rear door?](../../library-221/en/panamera-g3-rear-door-squeak.md)

@@ -22,3 +22,7 @@ BMW USA 64 11 26 Rev 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040185-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039087-0001.pdf>
+
+## Читайте также
+
+- [В BMW 7 серии G70 LCI сзади холоднее, чем выставлено на экране. Почему?](../../library-221/ru/bmw-g70-lci-rear-cabin-too-cold.md)

@@ -36,3 +36,7 @@ Audi of America · 2056386/11 · 1–4, 8–9
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025326-0001.pdf>
 - <https://rng-t.com/ar/research/audi-vibration-after-balancing/>
+
+## اقرأ أيضًا
+
+- [تآكل طرف الكفر الخلفي رغم تنفيذ 42L1. لماذا أراجع الوكيل مرة أخرى؟ · ⁦Audi RS 6 / RS 7 / Q8⁩](audi-rear-tire-wear-after-42l1.md)

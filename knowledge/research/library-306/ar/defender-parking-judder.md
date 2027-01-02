@@ -20,3 +20,8 @@ JLR SFCC 2023
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231448-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231372-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع طقطقة من الأمام عند ركن ديفندر ولف المقود؟](../../library-221/ar/land-rover-defender-steering-click-parking.md)
+- [لماذا أشعر بدقات متتابعة تحت قدمي عند الضغط على فرامل ديفندر؟](../../library-221/ar/land-rover-braking-floor-judder.md)

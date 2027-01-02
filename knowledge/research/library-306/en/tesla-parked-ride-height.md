@@ -23,3 +23,7 @@ Tesla Model X Long Range / Plaid · Air Suspension
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-52FD0453-C200-4757-AC74-8D9BC4F00937.html>
 - <https://www.tesla.com/ownersmanual/models/en_us/GUID-F1B6801A-8946-41AD-8CF9-7A963CDA38E4.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_us/GUID-F1B6801A-8946-41AD-8CF9-7A963CDA38E4.html>
+
+## Further reading
+
+- [My Tesla creaks at the front when I turn into a parking space. Is it the steering rack?](../../library-221/en/tesla-front-suspension-creak-while-steering.md)

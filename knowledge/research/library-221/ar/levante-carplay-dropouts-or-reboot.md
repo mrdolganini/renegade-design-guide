@@ -21,3 +21,8 @@ Maserati North America · MAS002199/A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178707-9999.pdf>
+
+## اقرأ أيضًا
+
+- [تجمّدت شاشة تسلا قبل توصيل الكابل. هل ينطبق الاستدعاء 22V-296؟](tesla-frozen-screen-recall-22v296.md)
+- [يعيد النظام التشغيل من تلقاء نفسه، فهل تشمل حملة 91MM سيارتي A5؟](../../library-306/ar/audi-mmi-restarts.md)

@@ -24,3 +24,9 @@ BMW 17 01 22 · 2022
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249425-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215751-9999.pdf>
+
+## اقرأ أيضًا
+
+- [تظهر حرارة 105 °C في BMW M3 أو M4. هل المحرك ساخن أكثر من اللازم؟](bmw-m3-m4-s58-temperature-105.md)
+- [تهتز BMW X7 حتى وهي متوقفة. لماذا ظهر تحذير البطارية أيضاً؟](bmw-x7-idle-vibration-battery-warning.md)
+- [ضعف تكييف BMW X7 وظهرت بقعة سائل تحت السيارة، فهل هناك علاقة؟](../../library-306/ar/bmw-x7-ac-fluid.md)

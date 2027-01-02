@@ -42,3 +42,9 @@ Transport Canada · 2022022
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V034-2777.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V034-4804.PDF>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2022022?wbdisable=true>
+
+## Further reading
+
+- [My Audi TT tire is wearing on one edge. Is one tread reading enough?](audi-tt-uneven-tire-wear-measurement.md)
+- [My Audi’s steering wheel sits off-centre after a tyre change. Do I need an alignment?](audi-steering-off-centre-after-tyre-change.md)
+- [My Audi still shakes at speed after balancing. What should the tyre shop check?](../../library-306/en/audi-vibration-after-balancing.md)

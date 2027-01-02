@@ -24,3 +24,7 @@ Audi 2079729/4 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038050-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039230-0001.pdf>
+
+## Читайте также
+
+- [На Audi Q5 загорелась жёлтая лампа пневмоподвески. Уже заказывать клапаны?](../../library-221/ru/audi-q5-gu-air-suspension-j1330.md)

@@ -21,3 +21,7 @@
 Audi of America 2069351/4
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242909-0001.pdf>
+
+## Читайте также
+
+- [На RS6 или RS7 загорелся красный значок охлаждения. Глушить двигатель?](../../library-221/ru/audi-rs6-rs7-red-coolant-warning.md)

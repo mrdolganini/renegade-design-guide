@@ -19,3 +19,7 @@
 BMW of North America · 12 30 19 rev. 3
 
 - <https://static.nhtsa.gov/odi/rcl/2019/RCRIT-19V883-6579.pdf>
+
+## اقرأ أيضًا
+
+- [ضعف عزم سيارتي ⁦BMW G70⁩ بمحرك ⁦S68T⁩ وظهر تحذير أصفر. ما الذي أذكره للورشة؟](../../library-221/ar/bmw-g70-s68t-power-loss.md)

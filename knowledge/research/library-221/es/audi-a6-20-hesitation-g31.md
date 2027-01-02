@@ -28,3 +28,8 @@ Audi USA · 2062323/2 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251498-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202577-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi muestra varios fallos de golpe y ha perdido potencia. ¿Por dónde empiezo?](audi-multiple-warnings-power-loss.md)
+- [Mi Audi R8 dejó de acelerar un instante. ¿Le afecta la campaña de la caja de cambios?](../../library-306/es/audi-r8-acceleration-loss.md)

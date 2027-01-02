@@ -32,3 +32,9 @@ Toyota JP · Overheating
 - <https://manual.toyota.jp/landcruiser/huselect/2310/hu/ja/html/home.html>
 - <https://manual.toyota.jp/landcruiser/navi/2310/cv/ja_JP/contents/vhch07se020403.php>
 - <https://manual.toyota.jp/landcruiser/navi/2310/cv/ja_JP/contents/vhch07se020410.php>
+
+## Further reading
+
+- [My LX 600 shows a high engine coolant temperature warning. Should I open the hood if I see steam?](../../library-221/en/lexus-lx600-high-coolant-temperature.md)
+- [Land Cruiser 300 · Does the request to visit my dealer mean the Australian service program applies?](../../library-221/en/toyota-land-cruiser-300-australia-dealer-message.md)
+- [Dodge Durango SRT · The gauge reached H. Do I shut the engine off immediately?](../../library-221/en/durango-srt-temperature-gauge-h.md)

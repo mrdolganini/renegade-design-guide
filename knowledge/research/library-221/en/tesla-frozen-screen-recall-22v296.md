@@ -31,3 +31,10 @@ Tesla · SB-22-00-009 · 1
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V296-9024.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V296-0832.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V296-0266.pdf>
+
+## Further reading
+
+- [Mercedes · Why do the instruments work while my GLE centre screen stays black?](gle-instruments-on-centre-screen-dark.md)
+- [Does my Tesla need a battery appointment or is it shutting down?](tesla-low-voltage-alerts-shutdown.md)
+- [CarPlay drops out on my 2019 Levante. Is that the same issue as a full reboot at high volume?](levante-carplay-dropouts-or-reboot.md)
+- [My Cybertruck screen restarted after an update. How can I check the timing?](cybertruck-display-restart-after-update.md)

@@ -29,3 +29,8 @@ BMW M · DE
 - <https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
 - <https://www.bmw-m.com/de/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
+
+## También te puede interesar
+
+- [¿Por qué mi BMW X7 pide refrigerante si el nivel en frío es correcto?](bmw-x7-coolant-level-message.md)
+- [Porsche · ¿Por qué mi 911 GTS avisa de un fallo de refrigeración de la batería cuando deja de enfriar el aire?](../../library-306/es/porsche-911-gts-cooling.md)

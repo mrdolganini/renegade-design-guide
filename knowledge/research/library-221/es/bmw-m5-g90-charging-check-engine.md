@@ -40,3 +40,8 @@ My BMW USA · Missing data
 - <https://faq.bmwusa.com/s/article/My-BMW-App-Charging-Charging-history-Information-on-charging-processes-Jp6TX>
 - <https://faq.bmwusa.com/s/article/My-BMW-App-Charging-Restart-charging-process-after-charging-interruption-F7AHR>
 - <https://faq.bmwusa.com/s/article/My-BMW-App-Charging-Charging-history-No-data-available-FR2dc>
+
+## También te puede interesar
+
+- [Tras la actualización de mi BMW M5 aparece un aviso de frenos. ¿Qué debe comprobar el taller?](bmw-m5-g90-brake-warning-after-update.md)
+- [Mi M5 G90 da un tirón al aparcar en eléctrico. ¿Sirve la potencia del cargador de casa para comprobar el boletín?](../../library-306/es/bmw-m5-g90-electric-parking-jerk.md)

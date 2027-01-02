@@ -23,3 +23,7 @@
 Porsche Cars North America · SY 86/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240406-0001.pdf>
+
+## Читайте также
+
+- [У Taycan 2025 года спереди стучит на мелких неровностях в городе. Как проверить применимость бюллетеня?](../../library-221/ru/taycan-front-clunk-1p8.md)

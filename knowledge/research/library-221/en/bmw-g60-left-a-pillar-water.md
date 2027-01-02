@@ -24,3 +24,9 @@ Sources
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027770-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015857-0001.pdf>
+
+## Further reading
+
+- [Why does my BMW G60 or M5 G90 creak near the windscreen in bends?](bmw-g60-g90-hood-hinge-creak.md)
+- [BMW · My roof whistles but the cabin stays dry in rain. Could there still be a gap?](bmw-roof-whistle-without-leak.md)
+- [The boot of my BMW X7 is wet after rain. Is the panoramic roof leaking?](../../library-306/en/bmw-x7-water-in-trunk.md)

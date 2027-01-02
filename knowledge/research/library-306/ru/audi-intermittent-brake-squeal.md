@@ -19,3 +19,7 @@
 Audi 2034181/24 · 1, 4–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242942-0001.pdf>
+
+## Читайте также
+
+- [При первом лёгком торможении на Ghost II или Cullinan слышен скрип. Менять диски?](../../library-221/ru/ghost-cullinan-brake-squeal-parking.md)

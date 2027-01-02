@@ -25,3 +25,8 @@ BMW USA · SIB 64 05 26 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040184-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum leuchtet die Motorkontrollleuchte, wenn BMW den Fehler 8013FE in der Klimaautomatik findet?](bmw-ihka-fault-8013fe.md)
+- [BMW · Die Klimaanlage brummt und kühlt kaum. Warum soll sie gespült werden?](../../library-306/de/bmw-ac-failure.md)

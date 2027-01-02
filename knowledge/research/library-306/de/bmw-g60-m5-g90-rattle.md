@@ -19,3 +19,7 @@ Quellen
 BMW 51 19 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027768-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum knarzt mein BMW G60 oder M5 G90 in Kurven an der A-Säule?](../../library-221/de/bmw-g60-g90-hood-hinge-creak.md)

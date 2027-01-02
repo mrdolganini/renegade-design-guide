@@ -26,3 +26,8 @@ Mercedes-Benz MC11017217
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10170525-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017217-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Mercedes pide que pare porque el refrigerante está demasiado caliente. ¿Puedo llegar al taller?](../../library-221/es/mercedes-stop-coolant-temperature.md)
+- [Mi GLS volvió a echar aire caliente después de la recarga. ¿Importa cuánto duró el frío?](../../library-221/es/gls-air-conditioning-warm-after-recharge.md)

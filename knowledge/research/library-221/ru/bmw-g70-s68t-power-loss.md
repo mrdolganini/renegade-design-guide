@@ -21,3 +21,8 @@ BMW USA 17 01 26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035398-0001.pdf>
+
+## Читайте также
+
+- [Появилось красное предупреждение, и мой BMW перестал разгоняться. Что делать прямо сейчас?](bmw-red-warning-loss-of-acceleration.md)
+- [BMW M8 потеряла тягу, а на панели появилась N. С чего начать?](../../library-306/ru/bmw-m8-power-loss.md)

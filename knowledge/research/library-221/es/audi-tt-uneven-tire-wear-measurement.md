@@ -47,3 +47,8 @@ Audi España · TT RS Coupé
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144682-9999.pdf>
 - <https://www.audi.es/es/servicios-cliente/accesorios-recambios/recambios-originales/neumaticos/>
 - <https://www.audi.es/es/modelos/tt/tt-rs-coupe/>
+
+## También te puede interesar
+
+- [Audi RS 6 / RS 7 / Q8 · Se gasta un borde del neumático trasero. ¿Por qué volver si ya hice la 42L1?](audi-rear-tire-wear-after-42l1.md)
+- [Audi · ¿Cómo saber si vibra la chapa protectora del freno en mi TT RS?](../../library-306/es/audi-tt-rs-metal-scrape.md)

@@ -39,3 +39,8 @@ Michelin UK · Alignment & balancing
 - <https://www.michelin.es/auto/consejos/elegir-neumaticos/neumaticos-con-marcado-desarrollados-por-michelin>
 - <https://www.michelin.co.uk/auto/advice/change-tyres/tyre-wear>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## Читайте также
+
+- [После работ с батареей 12 В багажник Purosangue открывается с брелока, а кнопкой на двери водителя нет. Что уточнить в сервисе?](purosangue-tailgate-after-battery-service.md)
+- [Как у Ferrari Purosangue сочетаются передние 22″ и больший тормоз?](../../library-306/ru/purosangue-staggered-wheels.md)

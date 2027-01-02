@@ -32,3 +32,7 @@ JLR N472
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180853-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180854-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185364-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقطقة أمامية فوق المطبات، فهل يحتك طقم الهيكل في ديفندر؟](../../library-306/ar/defender-body-kit-rattle.md)

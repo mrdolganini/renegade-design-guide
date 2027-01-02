@@ -55,3 +55,7 @@ Michelin UK · Балансировка колеса
 - <https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## Читайте также
+
+- [На моём X7 есть пакет M Sport. Как понять, поместится ли суппорт за спицами?](../../library-221/ru/bmw-x7-g07-m-sport-brake-clearance.md)

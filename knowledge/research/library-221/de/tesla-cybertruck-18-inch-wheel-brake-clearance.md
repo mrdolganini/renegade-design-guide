@@ -56,3 +56,7 @@ Unterlagen für eine bestimmte Schmiedefelgenausführung prüfen
 - <https://shop.tesla.com/product/cybertruck-20_-core-wheel-and-pirelli-winter-tire-package>
 - <https://rng-t.com/de/wheels/forged-wheels-for-tesla-cybertruck/>
 - <https://rng-t.com/de/research/forged-wheel-documents/>
+
+## Weitere Beiträge
+
+- [Tesla Cybertruck. Was bedeuten 30 mm pro Seite?](../../library-306/de/tesla-cybertruck-arch-width-30-mm.md)

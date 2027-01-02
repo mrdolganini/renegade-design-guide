@@ -25,3 +25,9 @@ Audi · 2023-01-19 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V861-2127.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V861-4994.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V861-9075.pdf>
+
+## اقرأ أيضًا
+
+- [أودي A6 بمحرك 2.0 تتقطّع أثناء السير. ما الذي تفحصه الورشة إذا ظهر الرمز ⁦P010600⁩ أو ⁦P023600⁩؟](audi-a6-20-hesitation-g31.md)
+- [ظهر تحذير نظام 48 فولت. هل أحتاج إلى تغيير مولّد التشغيل؟ · ⁦Audi A8 / Q8⁩](audi-a8-q8-48v-starter-generator.md)
+- [ظهر تحذير أصفر في A7 وذكر الفحص مصهر الجهد العالي. هل أبدّله؟](../../library-306/ar/audi-a7-yellow-warning-fuse.md)

@@ -19,3 +19,8 @@ Rolls-Royce · 00 12 53 05 00
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10188994-9999.pdf>
+
+## Читайте также
+
+- [Руль Cullinan RR31 стал тяжелее. Виноват аккумулятор?](rolls-royce-cullinan-steering-4822e2.md)
+- [Cullinan заперся, хотя ключ был внутри багажника. Такое возможно?](../../library-306/ru/cullinan-key-locked-in-trunk.md)

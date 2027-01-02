@@ -21,3 +21,7 @@ Fuentes
 Audi of America 2069351/4
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242909-0001.pdf>
+
+## También te puede interesar
+
+- [Se enciende el testigo rojo del refrigerante en mi RS6 o RS7. ¿Apago el motor?](../../library-221/es/audi-rs6-rs7-red-coolant-warning.md)

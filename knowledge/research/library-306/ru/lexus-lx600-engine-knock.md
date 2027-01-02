@@ -23,3 +23,8 @@ Toyota USA 2025-11-06
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V381-9460.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V767-5381.pdf>
 - <https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-and-lexus-gx-and-lx-vehicles/>
+
+## Читайте также
+
+- [Мой LX 600 ползёт в нейтрали. Это отзыв из-за потери тяги?](../../library-221/ru/lexus-lx600-neutral-creep-recalls.md)
+- [На LX 600 предупреждение о высокой температуре охлаждающей жидкости двигателя. Открывать капот, если идёт пар?](../../library-221/ru/lexus-lx600-high-coolant-temperature.md)

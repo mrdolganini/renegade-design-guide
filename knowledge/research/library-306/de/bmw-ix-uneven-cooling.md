@@ -17,3 +17,8 @@ Quellen
 BMW USA 64 08 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10228439-9999.pdf>
+
+## Weitere Beiträge
+
+- [Warum leuchtet die Motorkontrollleuchte, wenn BMW den Fehler 8013FE in der Klimaautomatik findet?](../../library-221/de/bmw-ihka-fault-8013fe.md)
+- [Mein BMW iX heizt kaum und unter dem Auto ist eine Pfütze. Ist die Heizung defekt?](../../library-221/de/bmw-ix-weak-heating-coolant-leak.md)

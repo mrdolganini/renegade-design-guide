@@ -25,3 +25,9 @@ Mercedes-Benz LI83.30-P-077763 v29
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040070-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تطلب مني مرسيدس التوقف لأن سائل التبريد ساخن جدًا. هل أصل إلى الورشة؟](mercedes-stop-coolant-temperature.md)
+- [عاد مكيف كولينان ينفخ هواءً دافئًا. أين يذهب غاز التبريد؟](rolls-royce-cullinan-ac-refrigerant-leak.md)
+- [مرسيدس · لماذا يبدأ مكيف GLE بالتدفئة بعد التشغيل؟](../../library-306/ar/mercedes-gle-ac.md)

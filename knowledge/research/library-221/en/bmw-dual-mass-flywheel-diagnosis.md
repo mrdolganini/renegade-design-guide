@@ -21,3 +21,8 @@ BMW USA 11 09 24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013112-0001.pdf>
+
+## Further reading
+
+- [My 911 Carrera with PDK vibrates. Does grease near the flywheel mean it needs replacing?](porsche-911-992-pdk-flywheel-vibration.md)
+- [A red warning appeared and my BMW stopped accelerating. What do I do now?](bmw-red-warning-loss-of-acceleration.md)

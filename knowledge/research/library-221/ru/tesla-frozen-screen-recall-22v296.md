@@ -31,3 +31,10 @@ Tesla · SB-22-00-009 · 1
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V296-9024.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V296-0832.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V296-0266.pdf>
+
+## Читайте также
+
+- [Mercedes · Почему в GLE приборы работают, а экран посередине остаётся чёрным?](gle-instruments-on-centre-screen-dark.md)
+- [Tesla просит заменить батарею или предупреждает об отключении. Как отличить одно от другого?](tesla-low-voltage-alerts-shutdown.md)
+- [На Levante 2019 года отваливается CarPlay. Это то же самое, что перезагрузка экрана на большой громкости?](levante-carplay-dropouts-or-reboot.md)
+- [Экран Cybertruck перезагрузился после обновления. Как проверить совпадение по времени?](cybertruck-display-restart-after-update.md)

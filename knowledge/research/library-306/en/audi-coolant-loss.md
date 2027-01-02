@@ -32,3 +32,7 @@ Audi 2070349/6 · V6 TFSI · 1–5
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249580-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030999-0001.pdf>
+
+## Further reading
+
+- [My RS6 or RS7 shows a red coolant symbol. Should I switch off the engine?](../../library-221/en/audi-rs6-rs7-red-coolant-warning.md)

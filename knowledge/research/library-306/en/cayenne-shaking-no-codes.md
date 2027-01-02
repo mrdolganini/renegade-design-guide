@@ -19,3 +19,7 @@ Sources
 Porsche 41/21 · 2021-04-23
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10191746-0001.pdf>
+
+## Further reading
+
+- [My Urus runs rough but the check engine light is off. Can it still be misfiring?](../../library-221/en/lamborghini-urus-rough-running-no-mil.md)

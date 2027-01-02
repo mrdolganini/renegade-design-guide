@@ -17,3 +17,7 @@
 Audi USA · 2079214/6 · 1–3, 6–7
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040570-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تسلا · يفتح الصندوق من الشاشة لكن الزر الخارجي لا يعمل. هل الخلل في القفل؟](../../library-221/ar/tesla-exterior-trunk-switch.md)

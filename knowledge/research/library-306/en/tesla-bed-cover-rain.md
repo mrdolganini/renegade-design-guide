@@ -17,3 +17,7 @@ Sources
 Tesla Cybertruck · Cargo Bed
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-F46A4E66-35C3-4F4E-B587-4D11A164A734.html>
+
+## Further reading
+
+- [Tesla · The touchscreen opens the trunk but the outside switch does nothing. Is the latch faulty?](../../library-221/en/tesla-exterior-trunk-switch.md)

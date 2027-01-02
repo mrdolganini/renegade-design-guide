@@ -28,3 +28,8 @@ Porsche ATI 2212
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037055-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034602-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213069-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Porsche sube al abrir la puerta. ¿Ha bajado la suspensión durante la noche?](../../library-221/es/porsche-suspension-rise-door-opening.md)
+- [Mi Taycan de 2025 da un golpe delante al pasar por pequeños baches en ciudad. ¿Cómo compruebo si entra en el boletín?](../../library-221/es/taycan-front-clunk-1p8.md)

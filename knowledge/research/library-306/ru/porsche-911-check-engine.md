@@ -23,3 +23,7 @@ P047500 и P049F00 указывают на электрическую неисп
 Porsche · 76/25
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024069-0001.pdf>
+
+## Читайте также
+
+- [На 911 Carrera с PDK появилась вибрация. Надо ли менять маховик из-за следов смазки?](../../library-221/ru/porsche-911-992-pdk-flywheel-vibration.md)

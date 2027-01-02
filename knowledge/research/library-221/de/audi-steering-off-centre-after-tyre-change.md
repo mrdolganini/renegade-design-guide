@@ -36,3 +36,7 @@ Wenn der Audi nach dem Auswuchten weiter vibriert
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025326-0001.pdf>
 - <https://rng-t.com/de/research/audi-vibration-after-balancing/>
+
+## Weitere Beiträge
+
+- [Audi RS 6 / RS 7 / Q8 · Hinten ist ein Reifen einseitig abgefahren. Warum nach 42L1 erneut zur Werkstatt?](audi-rear-tire-wear-after-42l1.md)

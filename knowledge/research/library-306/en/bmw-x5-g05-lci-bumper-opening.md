@@ -29,3 +29,7 @@ Body kit for BMW X5 G05 LCI (2024+ facelift)
 - <https://rng-t.com/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/>
 - <https://rng-t.com/accesories/splitters/bmw-x5-lci-front-lip/>
 - <https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## Further reading
+
+- [BMW X5 G05 LCI roof spoiler or mid tailgate spoiler?](../../library-221/en/bmw-x5-g05-lci-roof-or-tailgate-spoiler.md)

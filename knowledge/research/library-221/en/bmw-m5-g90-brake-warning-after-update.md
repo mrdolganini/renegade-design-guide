@@ -23,3 +23,10 @@ BMW USA · SIB 34 10 25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020910-0001.pdf>
+
+## Further reading
+
+- [The check engine light came on when I plugged in my BMW M5 G90. How can I tell whether it actually charged?](bmw-m5-g90-charging-check-engine.md)
+- [Why do the rear brakes on my BMW M5 G90 sound like a turbine?](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [My Rolls-Royce Spectre shows a brake warning. How do I check for a recall?](rolls-royce-spectre-brake-warning.md)
+- [My BMW M5 says I can’t drive after an update. Is it the ABS?](../../library-306/en/bmw-m5-after-update.md)

@@ -60,3 +60,9 @@ Subtracting the standalone flare price from Cullinan Series II Essential does no
 - <https://rng-t.ru/body_kit/rolls-royce/rolls-royce-cullinan/>
 - <https://rng-t.ru/body_kit/rolls-royce/obves-rolls-royce-ghost-series-ii/>
 - <https://rng-t.ru/body_kit/rolls-royce/rolls-royce-spectre/>
+
+## Further reading
+
+- [Lamborghini Urus body kit at standard width or Widebody?](../../library-221/en/lamborghini-urus-standard-width-or-widebody.md)
+- [Rolls-Royce Cullinan Series II — Is the air duct the same part as the insert inside it?](../../library-221/en/02_02-4B-CULL.md)
+- [Rolls-Royce Cullinan Series II — Which trim goes around the side repeater?](../../library-221/en/02_02-Q-189.md)

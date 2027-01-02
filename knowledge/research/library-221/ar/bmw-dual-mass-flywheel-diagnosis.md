@@ -21,3 +21,8 @@ BMW USA 11 09 24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013112-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أشعر برجّة في بورشه 911 كاريرا مع PDK. هل آثار الشحم تعني ضرورة تغيير دولاب الموازنة؟](porsche-911-992-pdk-flywheel-vibration.md)
+- [ظهر تحذير أحمر ولم تعد سيارتي BMW تتسارع. ماذا أفعل الآن؟](bmw-red-warning-loss-of-acceleration.md)

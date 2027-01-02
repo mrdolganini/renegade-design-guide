@@ -22,3 +22,9 @@ Audi 2073284/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251623-0001.pdf>
 - <https://rng-t.com/ar/research/audi-no-start-dark-cluster/>
+
+## اقرأ أيضًا
+
+- [لم تعمل أودي صباحًا وقالت الورشة إن البطارية فارغة، ماذا أسأل قبل استبدالها؟](audi-overnight-battery-discharge.md)
+- [ظهرت عدة أعطال معًا وضعف عزم سيارتي أودي. من أين أبدأ؟](audi-multiple-warnings-power-loss.md)
+- [اشتريت أودي مستوردة من أستراليا. هل يشملها استدعاء مولّد بدء التشغيل؟](../../library-306/ar/audi-australia-starter-generator-recall.md)

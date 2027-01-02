@@ -25,3 +25,8 @@ Mercedes-Benz · LI77.21-P-079102 · 2025-04-21 · 1–2, 4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017205-0001.pdf>
+
+## Читайте также
+
+- [Mercedes · На скорости свистит у передней двери GLE. Как проверить зеркало?](gle-front-door-mirror-whistle.md)
+- [Mercedes · Почему на кочках скрипит над задней дверью GLE или GLS?](../../library-306/ru/mercedes-roof-creak.md)

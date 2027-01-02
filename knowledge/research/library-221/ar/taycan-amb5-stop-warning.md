@@ -33,3 +33,8 @@ Porsche · 106/21 · MY 2021
 - <https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V486-3851.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-0387.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-2543.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · لماذا انتقلت تايكان تلقائيًا إلى N أو P عند التوقف؟](taycan-shifts-to-neutral-at-stop.md)
+- [يتوقف الشحن قبل النسبة المطلوبة في الحر. هل ارتفعت حرارة البطارية؟ · ⁦Porsche Taycan⁩](../../library-306/ar/taycan-charging-in-heat.md)

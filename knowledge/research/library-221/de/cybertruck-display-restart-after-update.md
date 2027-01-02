@@ -27,3 +27,9 @@ Mehr zu diesem Modell · Mein Cybertruck zeigt die Menüs, aber kein Rückfahrbi
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-9A3B88F2-55FA-46C7-9ACA-6236EB8487F8.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html>
 - <https://rng-t.com/de/research/cybertruck-reverse-camera-image-missing/>
+
+## Weitere Beiträge
+
+- [In der Anzeige Off-Road Vitals meines Cybertruck ist ein Temperaturwert gelb oder rot. Gehört er zum Motor oder zum Akku?](cybertruck-off-road-vitals-temperature.md)
+- [Tesla · Der Bildschirm hängt schon vor dem Laden. Passt der Rückruf 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [Mein Cybertruck erreicht das Ladelimit nicht. Hat er überhaupt geladen?](cybertruck-charge-limit-not-reached.md)

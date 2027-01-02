@@ -22,3 +22,8 @@ FCA 66B · rev. 3
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V436-2884.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V436-8166.pdf>
+
+## Further reading
+
+- [My 2017 Grand Cherokee shows a blue screen in reverse. What should the report say before I approve a camera?](grand-cherokee-2017-blue-reverse-screen.md)
+- [My Durango says ACC is unavailable after bumper work. What does C14A4-00 mean?](../../library-306/en/durango-bumper-repair-assistants.md)

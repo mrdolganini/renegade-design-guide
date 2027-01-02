@@ -17,3 +17,7 @@
 BMW SIB 24 01 26 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031572-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أضاءت لمبة المحرك في BMW M5 G90 بعد توصيل الشاحن. هل انقطع الشحن فعلاً؟](../../library-221/ar/bmw-m5-g90-charging-check-engine.md)

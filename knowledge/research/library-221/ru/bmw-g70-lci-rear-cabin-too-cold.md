@@ -25,3 +25,8 @@ BMW USA · SIB 64 05 26 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040184-0001.pdf>
+
+## Читайте также
+
+- [На BMW горит Check Engine, а ошибка 8013FE записана в климате. Почему?](bmw-ihka-fault-8013fe.md)
+- [В BMW перестал холодить кондиционер и появился гул. Почему говорят о промывке?](../../library-306/ru/bmw-ac-failure.md)

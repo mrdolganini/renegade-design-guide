@@ -28,3 +28,9 @@ BMW NA · 34 06 25 · 2025-05-02
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013041-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## También te puede interesar
+
+- [Tras la actualización de mi BMW M5 aparece un aviso de frenos. ¿Qué debe comprobar el taller?](bmw-m5-g90-brake-warning-after-update.md)
+- [¿Por qué vibra el volante de mi BMW M al frenar y luego oigo un zumbido?](bmw-m-compound-brake-hum.md)
+- [Mi BMW M5 o M8 chirría justo antes de pararse. ¿Se han gastado las pastillas?](../../library-306/es/bmw-m5-m8-brake-squeal.md)

@@ -26,3 +26,7 @@ Body kit for BMW X5 G05 LCI (2024+ facelift)
 - <https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/accesories/spoilers/roof-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## Further reading
+
+- [BMW X5 G05 LCI — What trim do I need around the opening below the light?](../../library-306/en/bmw-x5-g05-lci-bumper-opening.md)

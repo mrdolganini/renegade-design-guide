@@ -22,3 +22,7 @@ BMW 16 06 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025670-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247567-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW fährt trotz laufendem Motor nicht mehr. Hält die Stellung P das Auto fest?](../../library-221/de/bmw-loss-of-drive-park-lock.md)

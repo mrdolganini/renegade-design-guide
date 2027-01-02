@@ -22,3 +22,9 @@ WNQ2 • 208/20 · WNQ2 • 24.02.2023
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10232438-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10232590-0001.pdf>
+
+## Further reading
+
+- [Porsche Taycan saloon body kit from Essential to Ultimate](porsche-taycan-saloon-essential-ultimate.md)
+- [My Taycan whistles near the windscreen at speed. Do I need new glass?](taycan-windscreen-whistle.md)
+- [My Cayenne tailgate squeaks when closed. Do I need a new lock?](../../library-306/en/cayenne-tailgate-creak.md)

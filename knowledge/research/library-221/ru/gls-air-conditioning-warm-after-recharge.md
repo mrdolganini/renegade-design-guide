@@ -25,3 +25,9 @@ Mercedes-Benz LI83.30-P-077763 v29
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040070-0001.pdf>
+
+## Читайте также
+
+- [На экране Mercedes предупреждение о перегреве охлаждающей жидкости. Можно доехать до сервиса?](mercedes-stop-coolant-temperature.md)
+- [Кондиционер в Cullinan снова дует тёплым. Куда уходит хладагент?](rolls-royce-cullinan-ac-refrigerant-leak.md)
+- [Mercedes · Почему кондиционер GLE вдруг начинает греть после запуска?](../../library-306/ru/mercedes-gle-ac.md)

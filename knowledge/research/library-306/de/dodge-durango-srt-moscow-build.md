@@ -64,3 +64,7 @@ Katalog · Dodge Durango (RU · Essential)
 - <https://rng-t.com/de/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/>
 - <https://rng-t.ru/our-clients/dodge-durango-body-kit-by-rng-design/>
 - <https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/>
+
+## Weitere Beiträge
+
+- [Beide Durango fahren 295/45 ZR20. Passt derselbe Felgensatz?](../../library-221/de/dodge-durango-srt-hellcat-wheel-fitment.md)

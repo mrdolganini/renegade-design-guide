@@ -31,3 +31,8 @@ Bodykit für BMW XM
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030306-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238077-9999.pdf>
 - <https://rng-t.com/de/body_kit/bmw/bmw-xm/>
+
+## Weitere Beiträge
+
+- [BMW · Das Dach pfeift, bleibt bei Regen aber trocken. Kann ein Spalt vorliegen?](bmw-roof-whistle-without-leak.md)
+- [BMW · Seit der Türreparatur pfeift es an der B-Säule. Warum prüft die Werkstatt den Spiegel?](../../library-306/de/bmw-wind-noise-after-door-work.md)

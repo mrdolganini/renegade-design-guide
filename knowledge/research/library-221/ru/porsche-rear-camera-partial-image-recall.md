@@ -23,3 +23,9 @@ Taycan 34/25 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V896-2258.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11033365-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024108-0001.pdf>
+
+## Читайте также
+
+- [Включаю заднюю передачу на LX 600 и вижу другую картинку. Камера сломалась?](lexus-lx600-reverse-camera-switching.md)
+- [Сразу несколько ассистентов Porsche недоступны. Зачем проверять VIN в памяти камеры?](porsche-driver-assistance-zfas-vin.md)
+- [На Porsche отключились ассистенты, а после запуска всё вернулось. Менять блок?](../../library-306/ru/porsche-assistants-offline.md)

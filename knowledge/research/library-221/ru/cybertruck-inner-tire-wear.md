@@ -20,3 +20,8 @@ Tesla US · Checking Tire Tread Depth
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-80958DFC-1AD8-4BF9-AD23-929F4AD3F8BB.html>
 - <https://service.tesla.com/docs/Public/diy/cybertruck/en_us/GUID-B277C6AC-90A2-40DB-A6D9-B467972E051E.html>
+
+## Читайте также
+
+- [На парковке поворачиваю руль и слышу скрип спереди Tesla. Это рулевая рейка?](tesla-front-suspension-creak-while-steering.md)
+- [Tesla Cybertruck. Что означают 30 мм на каждой арке](../../library-306/ru/tesla-cybertruck-shirina-arok-30-mm.md)

@@ -63,3 +63,7 @@ BMW XM · Cape York Green (RU)
 - <https://rng-t.ru/our-clients/non-wide-body-kit-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
 - <https://rng-t.ru/our-clients/zelenyj-bmw-xm-s-glyanczevym-chernym-komplektom-v-niderlandah/>
+
+## اقرأ أيضًا
+
+- [⁦BMW XM G09⁩ — كيف أميّز بين حلية الصدام وحلية الباب الخارجية؟](../../library-221/ar/bmw-xm-g09-bumper-inserts-or-door-trims.md)

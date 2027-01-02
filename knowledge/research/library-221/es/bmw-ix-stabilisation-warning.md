@@ -21,3 +21,8 @@ BMW · SIB 61 01 26 · Rev. 2 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034462-0001.pdf>
+
+## También te puede interesar
+
+- [Mi BMW iX pierde las ayudas en invierno. ¿Cómo compruebo la calefacción de la parrilla?](../../library-306/es/bmw-ix-winter-assistants.md)
+- [Mi BMW iX da un golpe en los baches y cruje al aparcar. ¿Es la misma avería?](../../library-306/es/bmw-ix-front-knock.md)

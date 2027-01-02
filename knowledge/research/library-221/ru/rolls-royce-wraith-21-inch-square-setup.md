@@ -43,3 +43,9 @@ RealOEM 36_2351 · XZ02
 - <https://www.bremboparts.com/america/en/catalogue/rolls-royce-wraith-rr5-v12/000139294-1>
 - <https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0340875EN?language=en>
 - <https://www.realoem.com/bmw/enUS/showparts?diagId=36_2351&id=XZ02-EUR-02_2013_RR5_Rolls_Royce_Wraith>
+
+## Читайте также
+
+- [Для Spectre предлагают четыре диска 9J ET34. Что проверить сзади?](rolls-royce-spectre-9j-et34-rear-axle.md)
+- [На Mercedes-Maybach GLS 600 для США 2026 модельного года стоят диски 22″. Можно заказать четыре одинаковых?](mercedes-maybach-22-inch-square-setup.md)
+- [У Ghost Series II два варианта 22″. Какой размер шин заказывать?](../../library-306/ru/ghost-series-ii-22-inch-wheels.md)

@@ -21,3 +21,10 @@ Porsche 11/14 • 22.01.2024
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249879-0001.pdf>
+
+## También te puede interesar
+
+- [Mi BMW vibra. ¿Cómo sé si le corresponde cambiar el volante bimasa?](bmw-dual-mass-flywheel-diagnosis.md)
+- [Mi Porsche 911 traquetea por detrás en los baches. ¿Son los soportes del motor?](porsche-911-992-rear-knock-engine-mounts.md)
+- [¿Por qué mi Porsche 911 Turbo no sube a segunda con la leva?](porsche-992-turbo-pdk-second-gear.md)
+- [Porsche · Se enciende el testigo del motor y mi 911 pierde potencia. ¿Por qué revisar el escape?](../../library-306/es/porsche-911-check-engine.md)

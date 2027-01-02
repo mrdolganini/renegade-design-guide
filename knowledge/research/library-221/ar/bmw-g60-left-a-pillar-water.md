@@ -24,3 +24,9 @@
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027770-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015857-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع صريرًا عند العمود الأمامي في منعطفات الطريق بسيارة BMW G60 أو M5 G90؟](bmw-g60-g90-hood-hinge-creak.md)
+- [BMW · أسمع صفيرًا من السقف والمقصورة جافة بعد المطر، فهل توجد فجوة؟](bmw-roof-whistle-without-leak.md)
+- [وجدت ماءً في صندوق الأمتعة بسيارتي BMW X7 بعد المطر. هل يتسرّب من السقف البانورامي؟](../../library-306/ar/bmw-x7-water-in-trunk.md)

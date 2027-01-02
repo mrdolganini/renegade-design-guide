@@ -15,3 +15,7 @@ Sources
 Porsche 06/26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035930-0001.pdf>
+
+## Further reading
+
+- [My Cullinan blows warm air again. Where is the refrigerant going?](../../library-221/en/rolls-royce-cullinan-ac-refrigerant-leak.md)

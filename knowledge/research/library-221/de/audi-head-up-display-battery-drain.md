@@ -21,3 +21,8 @@ Audi 2069055/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231072-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Audi springt morgens nicht an. Die Batterie sei leer. Was sollte ich vor dem Tausch fragen?](audi-overnight-battery-discharge.md)
+- [Mein Audi springt nicht an und die Instrumente bleiben dunkel. Ist die Batterie leer?](../../library-306/de/audi-no-start-dark-cluster.md)

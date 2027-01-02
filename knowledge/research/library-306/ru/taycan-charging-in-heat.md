@@ -17,3 +17,8 @@
 Porsche 126/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10248240-0001.pdf>
+
+## Читайте также
+
+- [Taycan попросил остановиться и перестал разгоняться. Что проверить после остановки?](../../library-221/ru/taycan-amb5-stop-warning.md)
+- [После обновления мой Taycan показывает меньше километров. Стал ли он расходовать больше?](../../library-221/ru/taycan-range-after-update.md)

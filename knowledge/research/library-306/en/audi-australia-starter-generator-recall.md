@@ -20,3 +20,7 @@ Australia · REC-000026
 
 - <https://www.vehiclerecalls.gov.au/recalls/rec-000026>
 - <https://www.vehiclerecalls.gov.au/sites/default/files/recall-files/REC-000026-VIN-List-1.pdf>
+
+## Further reading
+
+- [Audi A8 / Q8 · The 48 V warning came on. Do I need a new starter-generator?](../../library-221/en/audi-a8-q8-48v-starter-generator.md)

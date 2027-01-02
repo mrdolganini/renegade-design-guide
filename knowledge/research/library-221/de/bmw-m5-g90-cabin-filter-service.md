@@ -23,3 +23,8 @@ BMW USA · 64 04 25 · rev. 3 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021112-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum leuchtet die Motorkontrollleuchte, wenn BMW den Fehler 8013FE in der Klimaautomatik findet?](bmw-ihka-fault-8013fe.md)
+- [BMW · Warum wird die Luft während der Fahrt ohne Änderung der Einstellung warm?](../../library-306/de/bmw-ac-sudden-warm-air.md)

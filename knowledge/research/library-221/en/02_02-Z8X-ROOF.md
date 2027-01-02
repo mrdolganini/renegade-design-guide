@@ -22,3 +22,7 @@ More on this model · Carbon fibre lower tailgate spoiler for ZEEKR 8X
 
 - <https://rng-t.com/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/>
 - <https://rng-t.com/research/zeekr-8x-lower-carbon-spoiler/>
+
+## Further reading
+
+- [ZEEKR 8X Shadow / Dawn — What is the strip with the ZEEKR lettering called?](02_02-R2-8REAR.md)

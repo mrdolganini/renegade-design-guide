@@ -19,3 +19,8 @@ Maserati · 2024 → Levante → United States → Owner’s Manual → English 
 ---
 
 - <https://ownerdocumentation.maserati.com/>
+
+## Further reading
+
+- [My Audi AC barely cools or rattles under the hood. Do I need a whole compressor?](../../library-306/en/audi-ac-noise-poor-cooling.md)
+- [My Defender blows warm air or sometimes no air at all. Does it need a recharge?](../../library-306/en/defender-climate-airflow.md)

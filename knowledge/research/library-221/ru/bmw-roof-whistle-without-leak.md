@@ -29,3 +29,9 @@ X7 LCI — свист после замены наружной детали
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
 - <https://rng-t.ru/research/bmw-x5-x6-x7-lci-wind-noise/>
+
+## Читайте также
+
+- [На BMW XM G09 или M5 F90 разошёлся стык уплотнителя двери. Менять уплотнитель целиком?](bmw-xm-m5-door-seal-joint.md)
+- [На BMW G60 2024 года мокнет обивка левой передней стойки. Как узнать, нужно ли проверить дренаж люка?](bmw-g60-left-a-pillar-water.md)
+- [На трассе в BMW X7 свистит у лобового стекла. Почему мастер спрашивает, снизу или сбоку?](../../library-306/ru/bmw-x7-windshield-whistle.md)

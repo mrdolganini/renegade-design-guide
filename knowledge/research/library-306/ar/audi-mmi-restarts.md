@@ -25,3 +25,7 @@ Audi USA 2060524/1
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022659-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022661-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179124-0001.pdf>
+
+## اقرأ أيضًا
+
+- [في ليفانتي 2019 يفصل كاربلاي. هل هذا نفس عطل إعادة تشغيل الشاشة عند رفع الصوت؟](../../library-221/ar/levante-carplay-dropouts-or-reboot.md)

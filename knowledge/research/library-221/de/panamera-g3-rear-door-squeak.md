@@ -23,3 +23,8 @@ Porsche North America · 100/24 · 2024-07-17 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005766-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Cayenne-Sitz klopft oder jault beim Vorfahren. Ist ein neues Gestell nötig?](../../library-306/de/cayenne-seat-noise.md)
+- [Warum lässt sich die Tür am Maserati Levante bei Kälte so schwer öffnen?](levante-soft-close-cold-weather.md)

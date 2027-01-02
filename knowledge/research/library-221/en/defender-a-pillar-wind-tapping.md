@@ -32,3 +32,7 @@ JLR N472
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180853-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180854-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185364-0001.pdf>
+
+## Further reading
+
+- [My Defender rattles over bumps. Is the body kit touching something?](../../library-306/en/defender-body-kit-rattle.md)

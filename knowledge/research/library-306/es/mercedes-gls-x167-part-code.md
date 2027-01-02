@@ -29,3 +29,7 @@ Kit de carrocería para Mercedes-Benz GLS X167
 - <https://rng-t.com/es/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/es/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/es/body_kit/mercedes-benz/mercedes-benz-gls-167/>
+
+## También te puede interesar
+
+- [GLS X167 antes y después de la actualización – el frontal](../../library-221/es/mercedes-gls-x167-front-kit-comparison.md)

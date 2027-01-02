@@ -30,3 +30,8 @@ BMW NA · 26 04 26 · AWD
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير أحمر ولم تعد سيارتي BMW تتسارع. ماذا أفعل الآن؟](bmw-red-warning-loss-of-acceleration.md)
+- [بعد الوقوف يدور السلف في BMW X6 أو X7 ولا يعمل المحرك. هل تعطلت مضخة الوقود؟](../../library-306/ar/bmw-x6-x7-cranks-no-start.md)

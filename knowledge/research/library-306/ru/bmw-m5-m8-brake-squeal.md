@@ -19,3 +19,8 @@
 BMW 34 07 14 R3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244237-0001.pdf>
+
+## Читайте также
+
+- [Почему при торможении BMW M5 G90 сзади гудит как турбина?](../../library-221/ru/bmw-m5-g90-rear-brake-turbine-noise.md)
+- [При торможении на BMW M дрожит руль, затем появляется гул. Что проверить?](../../library-221/ru/bmw-m-compound-brake-hum.md)

@@ -31,3 +31,7 @@ Más sobre este modelo · Mi Levante silba junto a la puerta al circular. ¿Se d
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194136-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187434-9999.pdf>
 - <https://rng-t.com/es/research/levante-door-trim-wind-noise/>
+
+## También te puede interesar
+
+- [¿Por qué chirría la puerta trasera de mi Porsche Panamera al abrirla?](panamera-g3-rear-door-squeak.md)

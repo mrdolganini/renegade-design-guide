@@ -25,3 +25,8 @@ Mercedes-Benz LI88.70-P-071478 v1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178739-9999.pdf>
+
+## Читайте также
+
+- [На неровностях сзади в потолке GLE Coupé что-то щёлкает. Это шторка?](mercedes-gle-coupe-c167-roof-rattle.md)
+- [Mercedes · Почему на кочках скрипит над задней дверью GLE или GLS?](../../library-306/ru/mercedes-roof-creak.md)

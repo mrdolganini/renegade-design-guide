@@ -20,3 +20,8 @@ Durango MY24 · PDF 251
 
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=250>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=251>
+
+## Читайте также
+
+- [На Durango SRT 392 2020 года пропадает тяга и мигает молния. Что искать в отчёте сканера?](durango-srt-392-etc-power-loss.md)
+- [Что делать, если на Land Cruiser 300 загорелся индикатор высокой температуры?](../../library-306/ru/land-cruiser-300-temperature-warning.md)

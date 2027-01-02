@@ -33,3 +33,7 @@ Body kit for BMW XM
 - <https://rng-t.com/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/>
 - <https://rng-t.com/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-xm/>
 - <https://rng-t.com/body_kit/bmw/bmw-xm/>
+
+## Further reading
+
+- [BMW XM G09 — bumper inserts or door trims?](../../library-221/en/bmw-xm-g09-bumper-inserts-or-door-trims.md)

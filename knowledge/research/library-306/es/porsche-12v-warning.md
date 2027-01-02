@@ -30,3 +30,7 @@ Porsche USA 31/20 rev. 8
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186492-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178003-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024155-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan de 2021 estaba enchufado y por la mañana no respondía. ¿Sirve la captura del último proceso de carga?](../../library-221/es/taycan-12v-last-charge-session.md)

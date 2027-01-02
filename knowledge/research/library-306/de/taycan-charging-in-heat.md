@@ -17,3 +17,8 @@ Quellen
 Porsche 126/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10248240-0001.pdf>
+
+## Weitere Beiträge
+
+- [Der Taycan fordert zum Anhalten auf und zieht nicht mehr. Was jetzt?](../../library-221/de/taycan-amb5-stop-warning.md)
+- [Mein Taycan zeigt nach dem Update weniger Kilometer an. Verbraucht er jetzt mehr?](../../library-221/de/taycan-range-after-update.md)

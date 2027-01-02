@@ -26,3 +26,8 @@ Dodge Durango MY2020 · PDF 87
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10212410-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=87>
+
+## Further reading
+
+- [My Durango SRT 392 showed ABS and ESC lights. What should I report?](../../library-221/en/dodge-durango-srt-392-abs-esc-warning.md)
+- [Durango / Ram 1500 / Grand Cherokee · All four tires were inflated. Why does the truck still pull left?](../../library-221/en/durango-ram-grand-cherokee-pulling-after-tire-change.md)

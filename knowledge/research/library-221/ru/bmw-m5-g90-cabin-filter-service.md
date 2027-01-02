@@ -23,3 +23,8 @@ BMW USA · 64 04 25 · rev. 3 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021112-0001.pdf>
+
+## Читайте также
+
+- [На BMW горит Check Engine, а ошибка 8013FE записана в климате. Почему?](bmw-ihka-fault-8013fe.md)
+- [BMW · Почему вместо холодного воздуха внезапно идёт тёплый даже на ходу?](../../library-306/ru/bmw-ac-sudden-warm-air.md)

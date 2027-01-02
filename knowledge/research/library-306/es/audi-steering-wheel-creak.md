@@ -19,3 +19,8 @@ Fuentes
 Audi 2080117/3 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040577-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi TT de 2020 cruje al girar el volante en parado. ¿Qué cambia si solo oigo un clic al empezar a moverme marcha atrás?](../../library-221/es/audi-tt-steering-creak-while-parked.md)
+- [Mi Wraith cruje justo detrás del volante al girar. ¿Hay que cambiar el módulo?](../../library-221/es/rolls-royce-wraith-steering-wheel-creak.md)

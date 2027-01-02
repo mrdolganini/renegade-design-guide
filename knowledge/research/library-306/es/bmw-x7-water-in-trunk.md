@@ -28,3 +28,7 @@ BMW 54 11 19 · 7 · 18, 20–21, 24
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
+
+## También te puede interesar
+
+- [En mi BMW G60 de 2024 hay humedad en el pilar delantero izquierdo. ¿Cómo sé si me corresponde la revisión del desagüe del techo solar?](../../library-221/es/bmw-g60-left-a-pillar-water.md)

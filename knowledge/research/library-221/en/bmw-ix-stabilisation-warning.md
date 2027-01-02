@@ -21,3 +21,8 @@ BMW · SIB 61 01 26 · Rev. 2 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034462-0001.pdf>
+
+## Further reading
+
+- [My BMW iX loses driver assistance in winter. How can I check the heated grille?](../../library-306/en/bmw-ix-winter-assistants.md)
+- [My BMW iX thumps over bumps and cracks when I park. Are the sounds related?](../../library-306/en/bmw-ix-front-knock.md)

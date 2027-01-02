@@ -19,3 +19,8 @@ Sources
 BMW 34 07 14 R3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244237-0001.pdf>
+
+## Further reading
+
+- [Why do the rear brakes on my BMW M5 G90 sound like a turbine?](../../library-221/en/bmw-m5-g90-rear-brake-turbine-noise.md)
+- [Why does my BMW M steering wheel shake before I hear a drone when braking?](../../library-221/en/bmw-m-compound-brake-hum.md)

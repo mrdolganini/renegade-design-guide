@@ -29,3 +29,7 @@ Kit de carrocería para BMW X5 G05 LCI (restyling 2024+)
 - <https://rng-t.com/es/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/>
 - <https://rng-t.com/es/accesories/splitters/bmw-x5-lci-front-lip/>
 - <https://rng-t.com/es/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## También te puede interesar
+
+- [¿Alerón de techo o de portón para el BMW X5 G05 LCI?](../../library-221/es/bmw-x5-g05-lci-roof-or-tailgate-spoiler.md)

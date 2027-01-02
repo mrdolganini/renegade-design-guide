@@ -17,3 +17,7 @@
 BMW NA · 51 17 23 Rev. 1 · 2024-02-16 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10250371-0001.pdf>
+
+## Читайте также
+
+- [На BMW XM G09 или M5 F90 разошёлся стык уплотнителя двери. Менять уплотнитель целиком?](../../library-221/ru/bmw-xm-m5-door-seal-joint.md)

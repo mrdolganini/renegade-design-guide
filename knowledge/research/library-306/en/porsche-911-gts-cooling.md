@@ -25,3 +25,7 @@ Sources
 Porsche · 119/25 · 10.02.2026 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029141-0001.pdf>
+
+## Further reading
+
+- [My BMW M3 or M4 shows 105 °C. Is the engine overheating?](../../library-221/en/bmw-m3-m4-s58-temperature-105.md)

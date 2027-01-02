@@ -26,3 +26,9 @@ Mercedes-Benz LI82.85-P-071623 v4
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026952-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240163-0001.pdf>
+
+## También te puede interesar
+
+- [Mercedes-Benz · USA MY2021 — Me sale un aviso de 12 V en marcha. ¿Apago el motor o lo dejo encendido?](03_03-MB-12V-MY21.md)
+- [¿Por qué hace clic la tapa de la cámara trasera de mi GLE a baja velocidad si la imagen se ve bien?](gle-rear-camera-cover-click.md)
+- [La pantalla se bloqueó antes de enchufar el Tesla. ¿Me afecta la campaña 22V-296?](tesla-frozen-screen-recall-22v296.md)

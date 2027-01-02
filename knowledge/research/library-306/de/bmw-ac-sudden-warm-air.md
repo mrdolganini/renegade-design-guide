@@ -22,3 +22,7 @@ BMW USA · X7 M50i · MY2020
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10239614-9999.pdf>
 - <https://newsroom.bmwgroup.com/americas/the-2020-bmw-x5-m50i-and-bmw-x7-m50i-sports-activity-vehicles>
+
+## Weitere Beiträge
+
+- [Beim M5 G90 steht der Innenraumfilter an. Was sollte zu 64 04 25 im Auftrag stehen?](../../library-221/de/bmw-m5-g90-cabin-filter-service.md)

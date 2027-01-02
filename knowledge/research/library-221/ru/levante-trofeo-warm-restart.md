@@ -33,3 +33,7 @@ Maserati Americas · MAS005327 · MTB 26-19
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039988-0001.pdf>
 - <https://ownerdocumentation.maserati.com/>
 - <https://rng-t.ru/research/maserati-levante-misfires-one-bank/>
+
+## Читайте также
+
+- [На ходу у Levante загорелся значок аккумулятора. Батарея отслужила своё?](levante-battery-warning-while-driving.md)

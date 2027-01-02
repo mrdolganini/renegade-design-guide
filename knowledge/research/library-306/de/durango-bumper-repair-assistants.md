@@ -30,3 +30,8 @@ Quellen
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036355-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036354-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036353-0001.pdf>
+
+## Weitere Beiträge
+
+- [Dodge Durango · Das Display läuft, aber im Rückwärtsgang fehlt das Kamerabild. Brauche ich eine neue Kamera?](../../library-221/de/durango-reverse-camera-screen.md)
+- [Das Heckklappenmodul meines Durango von 2024 erscheint im Diagnoseplan rot. Braucht es ein Update?](../../library-221/de/durango-2024-power-liftgate-plgm.md)

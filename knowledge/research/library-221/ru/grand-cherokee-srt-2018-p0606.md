@@ -21,3 +21,8 @@ FCA US · 18-084-23 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243231-9999.pdf>
+
+## Читайте также
+
+- [На Grand Cherokee 2020 года пропала тяга и записан P0606. Для сервиса важно, SRT это или Trackhawk?](../../library-306/ru/grand-cherokee-power-loss.md)
+- [Почему Jeep перестал переключаться после ограничения мощности?](../../library-306/ru/jeep-shifting-power-limit.md)

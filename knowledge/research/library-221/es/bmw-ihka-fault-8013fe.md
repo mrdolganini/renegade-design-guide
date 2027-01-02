@@ -21,3 +21,11 @@ BMW USA · SIB 64 13 25 · 2025-12-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026960-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué hace más frío detrás de lo que marca la pantalla de mi BMW Serie 7 G70 LCI?](bmw-g70-lci-rear-cabin-too-cold.md)
+- [¿Por qué noto un zumbido bajo los pies al encender el aire en mi M2?](bmw-m2-g87-air-conditioning-floor-buzz.md)
+- [Voy a cambiar el filtro del habitáculo de mi M5 G90. ¿Qué debe constar en la orden si está pendiente la acción 64 04 25?](bmw-m5-g90-cabin-filter-service.md)
+- [BMW · Mi iX apenas calienta y veo un charco debajo. ¿Falló el calefactor?](bmw-ix-weak-heating-coolant-leak.md)
+- [¿Por qué un lado del BMW iX sigue caliente?](../../library-306/es/bmw-ix-uneven-cooling.md)

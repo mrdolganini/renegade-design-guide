@@ -21,3 +21,7 @@ Sources
 Mopar · 11-001-13
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10128962-9999.pdf>
+
+## Further reading
+
+- [My 2014 Grand Cherokee SRT8 rattles behind the dash when I turn. Why ask about a 2013 build date?](../../library-221/en/jeep-grand-cherokee-srt8-steering-rattle.md)

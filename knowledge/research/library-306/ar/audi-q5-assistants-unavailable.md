@@ -24,3 +24,7 @@ Audi 2079729/4 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038050-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039230-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهرت رسالة صفراء عن التعليق الهوائي في أودي Q5. هل أغيّر الصمامات؟](../../library-221/ar/audi-q5-gu-air-suspension-j1330.md)

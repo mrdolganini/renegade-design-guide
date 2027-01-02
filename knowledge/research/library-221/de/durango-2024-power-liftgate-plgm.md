@@ -24,3 +24,8 @@ Stellantis · 08-448-26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031337-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11041111-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum öffnet sich die Heckklappe des LX 600 nach dem Anklemmen der Batterie nicht mehr?](lexus-lx600-liftgate-battery-reconnection.md)
+- [Seit der Stoßfängerreparatur fällt das ACC meines Durango aus. Was bedeutet C14A4-00?](../../library-306/de/durango-bumper-repair-assistants.md)

@@ -22,3 +22,8 @@ JLR SSM 75110
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245027-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182380-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لاند روفر · باب صندوق ديفندر لا يسحب نفسه للإغلاق. هل تعطلت خاصية الإغلاق الناعم؟](../../library-221/ar/defender-tail-door-soft-close.md)
+- [لاند روفر · أسمع طرقًا عند القائم الأمامي في ديفندر مع الهواء، هل السبب في الغطاء؟](../../library-221/ar/defender-a-pillar-wind-tapping.md)

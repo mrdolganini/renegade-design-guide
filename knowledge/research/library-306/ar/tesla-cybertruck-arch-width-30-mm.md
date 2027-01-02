@@ -53,3 +53,8 @@ Foundation Edition · بولندا. توسعات بلا قياس محدد
 - <https://rng-t.com/ar/our-clients/full-kit-for-tesla-cybertruck-in-poland/>
 - <https://rng-t.com/ar/our-clients/south-korean-cybertruck-transformed-by-rng-design/>
 - <https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/>
+
+## اقرأ أيضًا
+
+- [وجدت جنوط 18 للسايبرتراك، ماذا أطلب قبل الدفع؟](../../library-221/ar/tesla-cybertruck-18-inch-wheel-brake-clearance.md)
+- [إطار سايبرتراك يتآكل من الداخل. كيف أحدد مكان الأثر للورشة؟](../../library-221/ar/cybertruck-inner-tire-wear.md)

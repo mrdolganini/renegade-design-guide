@@ -31,3 +31,7 @@ ER1 / ER2 · 4
 - <https://www.landrover.com/content/dam/lrdx/pdfs/xi/wltp/Land-Rover-Defender-TD-Insert-1L6632400000XXEN01P.pdf#page=16>
 - <https://files.pneu.jfnet.de/pdf/RZ-066164-A0-021/RZ-066164-A0-021-01~LR-5-120-72_5-ET32_BY-11023.pdf#page=1>
 - <https://files.pneu.jfnet.de/pdf/RZ-066164-A0-021/RZ-066164-A0-021-01~LR-5-120-72_5-ET32_BY-11023.pdf#page=4>
+
+## Читайте также
+
+- [Достаточно ли надписи Defender на сертификате диска 20″?](../../library-306/ru/defender-wheel-certificate.md)

@@ -21,3 +21,8 @@ BMW USA 17 01 26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035398-0001.pdf>
+
+## Further reading
+
+- [A red warning appeared and my BMW stopped accelerating. What do I do now?](bmw-red-warning-loss-of-acceleration.md)
+- [My BMW M8 lost drive and showed N. What should I check?](../../library-306/en/bmw-m8-power-loss.md)

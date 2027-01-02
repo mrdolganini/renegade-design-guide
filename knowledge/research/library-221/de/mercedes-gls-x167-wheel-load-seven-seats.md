@@ -47,3 +47,10 @@ Schmiedefelgen · Mercedes-Benz GLS X167
 - <https://media.mbusa.com/news/2020-mercedes-benz-gls-580-4matic-suv>
 - <https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/pdf/CFR-2024-title49-vol6-sec567-4.pdf#page=2>
 - <https://rng-t.com/de/wheels/forged-wheels-for-mercedes-benz-gls-x167/>
+
+## Weitere Beiträge
+
+- [GLS X167 vor und nach dem Facelift – die Front im Vergleich](mercedes-gls-x167-front-kit-comparison.md)
+- [Für GLE und GLS sind vorn Bremsscheiben mit 375 oder 400 mm angegeben. Welche Bremsschablone brauche ich?](gle-gls-375-400-brake-discs.md)
+- [Beim Beladen meines GLS von 2024 sank das Heck ab. Was bedeutet die Leuchte am Schalter im Gepäckraum?](gls-2024-rear-lowering-while-loading.md)
+- [Viermal 275/50 R20 am GLE – kann ich vier gleiche Felgen bestellen?](../../library-306/de/gle-275-50-r20-wheels.md)

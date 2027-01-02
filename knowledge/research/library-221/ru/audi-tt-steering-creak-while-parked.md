@@ -24,3 +24,8 @@ Audi USA 2047758/13
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015769-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025240-0001.pdf>
+
+## Читайте также
+
+- [На TT 2019 года при запуске загораются несколько ламп. Хватит фото предупреждения ABS?](audi-tt-2019-warning-lights-j500.md)
+- [Audi · Руль скрипит, когда беру его снизу. Это рулевая колонка?](../../library-306/ru/audi-steering-wheel-creak.md)

@@ -21,3 +21,8 @@ Audi 2069055/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231072-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لم تعمل أودي صباحًا وقالت الورشة إن البطارية فارغة، ماذا أسأل قبل استبدالها؟](audi-overnight-battery-discharge.md)
+- [سيارتي أودي لا تعمل ولوحة العدادات لا تضيء. هل نفدت شحنة البطارية؟](../../library-306/ar/audi-no-start-dark-cluster.md)

@@ -28,3 +28,7 @@ BMW 54 11 19 · 7 · 18, 20–21, 24
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
+
+## اقرأ أيضًا
+
+- [في ⁦BMW G60⁩ موديل 2024 بلل عند القائم الأمامي الأيسر. كيف أعرف إذا كان فحص تصريف فتحة السقف يشمل سيارتي؟](../../library-221/ar/bmw-g60-left-a-pillar-water.md)

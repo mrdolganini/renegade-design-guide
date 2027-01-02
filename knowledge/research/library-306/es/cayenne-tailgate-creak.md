@@ -23,3 +23,7 @@ Fuentes
 Porsche Cars North America · TI 62/24 · 2025-11-10
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026359-0001.pdf>
+
+## También te puede interesar
+
+- [Hay agua en el maletero trasero del Taycan después de llover. ¿Por qué revisar el alerón?](../../library-221/es/porsche-taycan-rear-trunk-water-spoiler.md)

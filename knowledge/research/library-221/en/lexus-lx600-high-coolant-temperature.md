@@ -22,3 +22,8 @@ LX 600 · 527–529
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=499>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=529>
+
+## Further reading
+
+- [My Lexus LX 600 knocks and hesitates. Which US recalls should I check?](../../library-306/en/lexus-lx600-engine-knock.md)
+- [What should I do if my Land Cruiser 300 shows a high coolant temperature warning?](../../library-306/en/land-cruiser-300-temperature-warning.md)

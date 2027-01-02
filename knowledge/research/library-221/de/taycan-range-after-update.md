@@ -27,3 +27,9 @@ Porsche · Taycan · 26
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10219660-0001.pdf#page=1>
 - <https://newsroom.porsche.com/en/2022/products/porsche-taycan-model-range-software-update-2023-model-year-29112.html>
 - <https://newsroom.porsche.com/dam/jcr%3A93483663-c12b-43ca-98f5-b1b8b845e321/PAG%20Taycan%20Technology%20PM%20EN.pdf.PDF#page=26>
+
+## Weitere Beiträge
+
+- [Mein BMW i5 zeigt nach dem Update weniger Kilometer an. Hat der Akku Kapazität verloren?](bmw-i5-range-after-update.md)
+- [Mein Taycan von 2021 hing am Ladekabel und reagierte morgens nicht. Hilft ein Bildschirmfoto des Ladevorgangs?](taycan-12v-last-charge-session.md)
+- [Porsche Taycan · Bei Hitze endet das Laden vor dem Ziel. Wird der Akku zu heiß?](../../library-306/de/taycan-charging-in-heat.md)

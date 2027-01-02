@@ -33,3 +33,8 @@ Ghost Series II · EN
 - <https://rng-t.com/wheels/forged-wheels-for-rolls-royce-ghost/>
 - <https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/common/brochures/eu-tyre-information/ghost/EU_Tyre_Information_Ghost.pdf>
 - <https://newsroom.rolls-roycemotorcars.com/ghost-series-ii-the-most-advanced-driver-focused-v12-rolls-royce-ever-created/>
+
+## Further reading
+
+- [Rolls-Royce Ghost Series II — How do I order just the boot lid spoiler?](../../library-221/en/02_02-Q-020.md)
+- [Four identical 21-inch wheels for a Rolls-Royce Wraith?](../../library-221/en/rolls-royce-wraith-21-inch-square-setup.md)

@@ -32,3 +32,9 @@ Tesla Model X · BMS_a068
 - <https://www.tesla.com/ownersmanual/models/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
+
+## También te puede interesar
+
+- [¿Tengo que pedir cita para cambiar la batería o se está apagando mi Tesla?](tesla-low-voltage-alerts-shutdown.md)
+- [Mi Cybertruck no llegó al límite. ¿Cómo distingo una sesión interrumpida de otra que nunca empezó?](cybertruck-charge-limit-not-reached.md)
+- [¿Vuelve el calor dos horas después de encender el aire desde el móvil?](../../library-306/es/tesla-remote-climate.md)

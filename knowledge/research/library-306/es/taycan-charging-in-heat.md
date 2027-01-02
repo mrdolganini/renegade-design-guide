@@ -17,3 +17,8 @@ Fuentes
 Porsche 126/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10248240-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan dejó de responder y pidió que parara. ¿Qué reviso al detenerme?](../../library-221/es/taycan-amb5-stop-warning.md)
+- [Mi Taycan marca menos kilómetros tras actualizar el software. ¿Ahora consume más?](../../library-221/es/taycan-range-after-update.md)

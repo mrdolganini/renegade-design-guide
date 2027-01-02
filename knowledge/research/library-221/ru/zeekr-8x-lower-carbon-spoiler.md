@@ -41,3 +41,7 @@
 - <https://rng-t.ru/accesories/spoilers/zeekr-8x-shadow-gloss-black-tailgate-spoiler/>
 - <https://rng-t.ru/accesories/spoilers/zeekr-8x-ultra-gloss-black-tailgate-spoiler/>
 - <https://rng-t.ru/research/zeekr-8x-roof-spoiler-position/>
+
+## Читайте также
+
+- [ZEEKR 8X Shadow / Dawn — как называется планка с надписью ZEEKR?](02_02-R2-8REAR.md)

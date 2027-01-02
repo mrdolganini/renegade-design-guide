@@ -25,3 +25,8 @@ Mercedes-Benz · LI77.21-P-079102 · 2025-04-21 · 1–2, 4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017205-0001.pdf>
+
+## Further reading
+
+- [Mercedes · Is the whistle near my GLE front door coming from the mirror?](gle-front-door-mirror-whistle.md)
+- [Mercedes · Why does my GLE or GLS creak by the rear grab handle over bumps?](../../library-306/en/mercedes-roof-creak.md)

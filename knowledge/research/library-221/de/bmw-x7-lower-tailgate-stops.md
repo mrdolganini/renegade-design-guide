@@ -24,3 +24,8 @@ BMW 51 02 22 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10201143-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238075-9999.pdf>
+
+## Weitere Beiträge
+
+- [BMW · Warum öffnet die Heckklappe trotz Aufkleber nicht per Fußbewegung?](../../library-306/de/bmw-tailgate-kick-sensor.md)
+- [Mein BMW reagiert weder auf den Schlüssel noch auf die Heckklappentaste in der Fahrertür. Was nun?](../../library-306/de/bmw-tailgate-no-response.md)

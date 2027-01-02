@@ -23,3 +23,7 @@ Quellen
 Porsche · 76/25
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024069-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein 911 Carrera mit PDK vibriert. Muss das Schwungrad wegen Fettspuren raus?](../../library-221/de/porsche-911-992-pdk-flywheel-vibration.md)

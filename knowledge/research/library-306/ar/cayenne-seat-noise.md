@@ -24,3 +24,7 @@ Porsche Cars North America · ATI 2001
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242111-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10183499-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع صريرًا عند العتبة حين أفتح أحد الأبواب الجانبية الخلفية في بورشه باناميرا؟](../../library-221/ar/panamera-g3-rear-door-squeak.md)

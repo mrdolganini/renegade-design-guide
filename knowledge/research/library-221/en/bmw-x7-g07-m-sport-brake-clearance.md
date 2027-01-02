@@ -37,3 +37,8 @@ For the X7 LCI — a separate spoke clearance check
 - <https://www.bmwpartsdeal.com/parts-list/2020-bmw-x7-m50i_g07/brakes_pedals/front_wheel_brake.html>
 - <https://rng-t.com/wheels/forged-wheels-for-bmw-x7-g07/>
 - <https://rng-t.com/research/wheel-brake-clearance/>
+
+## Further reading
+
+- [Should you choose 22 or 23-inch wheels for the BMW X7 LCI?](../../library-306/en/bmw-x7-lci-22-or-23-inch.md)
+- [What comes in a BMW X7 LCI wheel and tyre package?](../../library-306/en/bmw-x7-lci-wheel-package.md)

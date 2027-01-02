@@ -28,3 +28,9 @@ Porsche ATI 2001.1 · 2706 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202990-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202969-0001.pdf>
+
+## Читайте также
+
+- [После обновления мой Taycan показывает меньше километров. Стал ли он расходовать больше?](taycan-range-after-update.md)
+- [Porsche выдал предупреждение о питании 12 В. Аккумулятор уже под замену?](../../library-306/ru/porsche-12v-warning.md)
+- [На Taycan не работает зарядка. Зачем сервис предлагает блок меньшей мощности?](../../library-306/ru/taycan-charging-failure.md)

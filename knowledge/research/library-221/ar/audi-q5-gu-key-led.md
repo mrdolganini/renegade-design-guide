@@ -31,3 +31,7 @@ Audi USA · Q5 FAQ
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029381-0001.pdf>
 - <https://www.audiusa.com/en/support/help/video-tutorials/models/new-q5/layer/>
 - <https://rng-t.com/ar/research/audi-q5-gu-tailgate-click-key/>
+
+## اقرأ أيضًا
+
+- [أودي · استلمت مفتاحًا إلكترونيًا وشفرة منفصلة، فهل ضاع المفتاح الآخر؟](audi-rs6-avant-key-set-57i3.md)

@@ -22,3 +22,7 @@ BMW USA 64 11 26 Rev 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040185-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039087-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا يشعر ركاب الخلف في BMW الفئة السابعة G70 LCI بالبرد رغم ضبط الحرارة؟](../../library-221/ar/bmw-g70-lci-rear-cabin-too-cold.md)

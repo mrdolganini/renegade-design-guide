@@ -25,3 +25,9 @@ BMW USA · SIB 61 11 24 Rev. 1 · 2025-01-07
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013050-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بعد البرمجة يفتح الـ ⁦iX⁩ والجوال في جيبي، بس ما يجهز للمشي إلا إذا حطيته في الدرج. وش أقول للورشة؟](bmw-ix-digital-key-start-after-programming.md)
+- [لا يفتح باب BMW M3 أو M4 من المقبض ولا يعمل المحرك، فهل المشكلة في المفتاح؟](bmw-m3-m4-key-entry-and-start.md)
+- [حمّلت سيارتي BMW التحديث ولم يعد المحرك يعمل، هل بدأ التثبيت أصلًا؟](../../library-306/ar/bmw-update-no-start.md)

@@ -43,3 +43,8 @@ BMW España · i5 G60
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235197-9999.pdf>
 - <https://www.press.bmwgroup.com/asia/article/attachment/T0422286EN/588882#page=49>
 - <https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html>
+
+## اقرأ أيضًا
+
+- [تُظهر تايكان كيلومترات أقل بعد التحديث. هل زاد استهلاك الطاقة؟](taycan-range-after-update.md)
+- [سيارتا BMW i5 لهما جنط أمامي 8.5J × 19، هل أشتري طقم الفئة الأخرى؟](../../library-306/ar/bmw-i5-19-inch-wheels.md)

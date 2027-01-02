@@ -31,3 +31,8 @@ Body kit for BMW XM
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030306-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238077-9999.pdf>
 - <https://rng-t.com/body_kit/bmw/bmw-xm/>
+
+## Further reading
+
+- [BMW · My roof whistles but the cabin stays dry in rain. Could there still be a gap?](bmw-roof-whistle-without-leak.md)
+- [BMW · After door work I hear a whistle by the B-pillar. Why check the mirror?](../../library-306/en/bmw-wind-noise-after-door-work.md)

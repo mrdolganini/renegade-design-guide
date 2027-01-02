@@ -22,3 +22,8 @@ Porsche 26/25 rev. 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039066-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025134-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تايكان 2021 كانت موصولة بالشاحن والصبح ما استجابت. تفيد صورة آخر جلسة شحن؟](../../library-221/ar/taycan-12v-last-charge-session.md)
+- [توقف شحن رولز رويس Spectre عند 85٪. هل أنهت المحطة الجلسة؟](../../library-221/ar/rolls-royce-spectre-charging-85-percent.md)

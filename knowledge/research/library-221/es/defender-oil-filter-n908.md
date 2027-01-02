@@ -20,3 +20,8 @@ NHTSA · N908
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V450-8905.PDF#page=1>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V450-1441.pdf>
+
+## También te puede interesar
+
+- [Mi Defender avisó de sobrecalentamiento y la aguja volvió a bajar. ¿Puedo seguir?](../../library-306/es/defender-highway-overheat.md)
+- [¿Por qué mi Defender pide refrigerante si el depósito marca MAX?](../../library-306/es/defender-coolant-level-warning.md)

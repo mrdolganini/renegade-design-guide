@@ -23,3 +23,7 @@
 Porsche Cars North America · TI 62/24 · 2025-11-10
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026359-0001.pdf>
+
+## اقرأ أيضًا
+
+- [وجدت ماءً في صندوق تايكان الخلفي بعد المطر. لماذا يفحصون منطقة الجناح؟](../../library-221/ar/porsche-taycan-rear-trunk-water-spoiler.md)

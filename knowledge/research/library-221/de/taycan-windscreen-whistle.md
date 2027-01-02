@@ -21,3 +21,8 @@ Porsche SY 19/24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252570-0001.pdf>
+
+## Weitere Beiträge
+
+- [Wasser im hinteren Kofferraum des Taycan nach Regen – was prüft Porsche am Spoiler?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [Mein BMW X7 pfeift auf der Autobahn. Warum fragt die Werkstatt nach Unterkante oder Seite der Frontscheibe?](../../library-306/de/bmw-x7-windshield-whistle.md)

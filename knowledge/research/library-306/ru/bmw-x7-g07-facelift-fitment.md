@@ -44,3 +44,7 @@ G07 M50iX · 03, 07, 09
 - <https://rng-t.ru/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/>
 - <https://rng-t.ru/body_kit/bmw/bmw-x7/>
 - <https://rng-t.ru/body_kit/bmw/bmw-x7-lci/>
+
+## Читайте также
+
+- [BMW X7 G07 2023 года — как отличить LCI и выбрать обвес](../../library-221/ru/bmw-x7-g07-2023-lci-v1-v2.md)

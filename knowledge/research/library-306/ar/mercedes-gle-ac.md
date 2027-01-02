@@ -26,3 +26,8 @@ Mercedes-Benz MC11017217
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10170525-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017217-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تطلب مني مرسيدس التوقف لأن سائل التبريد ساخن جدًا. هل أصل إلى الورشة؟](../../library-221/ar/mercedes-stop-coolant-temperature.md)
+- [بعد تعبئة الفريون في ⁦GLS⁩ رجع المكيف يطلع هواء حار. يفرق كم يوم برّد؟](../../library-221/ar/gls-air-conditioning-warm-after-recharge.md)

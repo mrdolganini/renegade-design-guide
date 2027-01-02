@@ -30,3 +30,8 @@ Porsche · 37/26 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026391-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032436-0001.pdf>
+
+## Читайте также
+
+- [Porsche · При включении задней передачи часть картинки пропала, а остальные камеры работают. Это отзыв?](porsche-rear-camera-partial-image-recall.md)
+- [На Porsche отключились ассистенты, а после запуска всё вернулось. Менять блок?](../../library-306/ru/porsche-assistants-offline.md)

@@ -19,3 +19,7 @@
 BMW NA · SIB 51 15 23 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242881-0001.pdf>
+
+## اقرأ أيضًا
+
+- [باب الشنطة السفلي في ⁦X7⁩ يطن وما يكمل الفتح. تكفي سنة التسجيل 2021؟](../../library-221/ar/bmw-x7-lower-tailgate-stops.md)

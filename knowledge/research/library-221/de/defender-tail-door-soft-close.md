@@ -23,3 +23,8 @@ JLR · April 2022 · 35
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10211127-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum öffnet sich die Heckklappe des LX 600 nach dem Anklemmen der Batterie nicht mehr?](lexus-lx600-liftgate-battery-reconnection.md)
+- [Mein Defender klappert auf Unebenheiten. Streift das Bodykit?](../../library-306/de/defender-body-kit-rattle.md)

@@ -25,3 +25,9 @@ BMW USA · SIB 61 11 24 Rev. 1 · 2025-01-07
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013050-0001.pdf>
+
+## Further reading
+
+- [After programming, my BMW iX unlocks with my phone in my pocket. Why do I need to put it in the tray to drive?](bmw-ix-digital-key-start-after-programming.md)
+- [My BMW M3 or M4 won’t unlock at the handle or start. Is it the key?](bmw-m3-m4-key-entry-and-start.md)
+- [My BMW downloaded an update and won’t start. Did installation actually begin?](../../library-306/en/bmw-update-no-start.md)

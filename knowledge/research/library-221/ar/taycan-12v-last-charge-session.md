@@ -28,3 +28,9 @@ Porsche ATI 2001.1 · 2706 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202990-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202969-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تُظهر تايكان كيلومترات أقل بعد التحديث. هل زاد استهلاك الطاقة؟](taycan-range-after-update.md)
+- [ظهر تحذير 12 فولت في بورشه. هل انتهى عمر البطارية؟](../../library-306/ar/porsche-12v-warning.md)
+- [بورشه · تايكان لا تبدأ الشحن، فلماذا يقترح المركز شاحنًا بقدرة أقل؟](../../library-306/ar/taycan-charging-failure.md)

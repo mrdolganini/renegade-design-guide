@@ -25,3 +25,8 @@ Mercedes-Benz LI88.70-P-071478 v1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178739-9999.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقطقة فوق المقاعد الخلفية في GLE كوبيه عند المطبات. هل السبب الستارة؟](mercedes-gle-coupe-c167-roof-rattle.md)
+- [مرسيدس · لماذا أسمع صريرًا فوق الباب الخلفي في GLE أو GLS على المطبات؟](../../library-306/ar/mercedes-roof-creak.md)

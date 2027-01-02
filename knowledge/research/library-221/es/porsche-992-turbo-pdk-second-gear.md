@@ -23,3 +23,8 @@ Porsche · SY 24/23 · 2024-06-25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11003033-0001.pdf>
+
+## También te puede interesar
+
+- [Mi 911 Carrera con PDK vibra. ¿Hay que cambiar el volante bimasa por las marcas de grasa?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Porsche · ¿Por qué incluye el taller el colector de escape al cambiar el turbo de mi 911 Carrera?](../../library-306/es/porsche-911-power-loss.md)

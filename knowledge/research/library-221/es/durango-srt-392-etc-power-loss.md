@@ -33,3 +33,10 @@ FCA 18-083-23
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223791-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=88>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243229-9999.pdf>
+
+## También te puede interesar
+
+- [Se encendieron ABS y ESC en mi Durango SRT 392. ¿Qué digo en el taller?](dodge-durango-srt-392-abs-esc-warning.md)
+- [Con el motor en marcha sigue encendido el testigo de batería. ¿Tengo que cambiarla?](dodge-battery-warning-engine-running.md)
+- [Dodge Durango SRT · La aguja ha llegado a H. ¿Apago el motor enseguida?](durango-srt-temperature-gauge-h.md)
+- [En mi Durango Hellcat 2021 noto un golpe al cambiar con el aire puesto. ¿Sirve el boletín que me pasaron del 392?](../../library-306/es/durango-hellcat-shifting.md)

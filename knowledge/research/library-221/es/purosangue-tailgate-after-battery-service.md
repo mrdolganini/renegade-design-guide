@@ -23,3 +23,8 @@ Ferrari Purosangue · 12/2022 · 20, 22–25
 ---
 
 - <https://techinfo.ferrari.com/static/security/files/81>
+
+## También te puede interesar
+
+- [Mi Purosangue se desvía a la derecha tras cambiar los neumáticos delanteros. ¿Qué comparo con la factura?](ferrari-purosangue-pulls-after-new-front-tyres.md)
+- [En mi Purosangue el aviso de batería se repite a los dos minutos. ¿Qué tiempos le paso al taller?](../../library-306/es/ferrari-purosangue-battery-warning.md)

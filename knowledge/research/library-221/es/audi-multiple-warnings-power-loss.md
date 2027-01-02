@@ -25,3 +25,9 @@ Audi · 2023-01-19 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V861-2127.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V861-4994.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V861-9075.pdf>
+
+## También te puede interesar
+
+- [Mi Audi A6 2.0 da tirones en marcha. ¿Qué debe revisar el taller si aparece P010600 o P023600?](audi-a6-20-hesitation-g31.md)
+- [Audi A8 / Q8 · Me sale un aviso del sistema de 48 V. ¿Tengo que cambiar el alternador de arranque?](audi-a8-q8-48v-starter-generator.md)
+- [Mi A7 muestra un aviso amarillo y el diagnóstico menciona un fusible. ¿Hay que cambiarlo?](../../library-306/es/audi-a7-yellow-warning-fuse.md)

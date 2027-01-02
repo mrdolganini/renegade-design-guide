@@ -32,3 +32,8 @@ Mercedes-Benz 2024090014 · 3
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021821-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008081-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11023650-0001.pdf>
+
+## Further reading
+
+- [Why does the ESP light flash or stay on in my Mercedes-AMG C 63?](../../library-221/en/mercedes-amg-c63-w206-esp-light.md)
+- [Why did my C 63 stop charging at exactly 30%?](../../library-221/en/mercedes-c63-charging-stops-30-percent.md)

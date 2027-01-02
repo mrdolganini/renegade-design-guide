@@ -22,3 +22,8 @@ Porsche 26/25 rev. 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039066-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025134-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Taycan von 2021 hing am Ladekabel und reagierte morgens nicht. Hilft ein Bildschirmfoto des Ladevorgangs?](../../library-221/de/taycan-12v-last-charge-session.md)
+- [Mein Rolls-Royce Spectre lädt nur bis 85 %. Hat die Säule den Vorgang beendet?](../../library-221/de/rolls-royce-spectre-charging-85-percent.md)

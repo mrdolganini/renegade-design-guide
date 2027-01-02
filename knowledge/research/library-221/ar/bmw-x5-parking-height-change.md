@@ -26,3 +26,8 @@ BMW USA · 30.06.2026
 
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x5-and-ix5/>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-x5-g65-body-kit/>
+
+## اقرأ أيضًا
+
+- [ترتفع بورشه عند فتح الباب. هل هبط التعليق أثناء الليل؟](porsche-suspension-rise-door-opening.md)
+- [جراند شيروكي 2020 نزلت من جهة بعد الوقوف. وجود ⁦Quadra-Lift⁩ في الكتيّب يعني فيها تعليق هوائي؟](grand-cherokee-2020-overnight-sag.md)

@@ -31,3 +31,7 @@ JLR SSM76487
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020213-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037117-0001.pdf>
+
+## También te puede interesar
+
+- [Oigo el ventilador del Levante a tope. ¿Cómo explico si falla el caudal o el frío?](../../library-221/es/levante-blower-noise-or-low-airflow.md)

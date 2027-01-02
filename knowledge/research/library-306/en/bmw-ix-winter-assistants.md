@@ -24,3 +24,7 @@ BMW 66 10 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000507-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020947-0001.pdf>
+
+## Further reading
+
+- [BMW · My iX displays a stabilisation warning at startup. Which codes matter?](../../library-221/en/bmw-ix-stabilisation-warning.md)

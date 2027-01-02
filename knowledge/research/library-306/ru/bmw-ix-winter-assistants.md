@@ -24,3 +24,7 @@ BMW 66 10 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000507-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020947-0001.pdf>
+
+## Читайте также
+
+- [BMW · Сразу после запуска iX пишет про стабилизацию. Какие ошибки показать сервису?](../../library-221/ru/bmw-ix-stabilisation-warning.md)

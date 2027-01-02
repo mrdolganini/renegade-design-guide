@@ -17,3 +17,7 @@ Manufacturer documents
 Mercedes-Benz LI07.61-P-076754 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240156-0001.pdf>
+
+## Further reading
+
+- [Mercedes-Benz · USA MY2021 — A 12 V warning came on while driving. Should I switch the engine off or leave it running?](../../library-221/en/03_03-MB-12V-MY21.md)

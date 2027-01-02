@@ -22,3 +22,7 @@ BMW 16 06 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025670-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247567-0001.pdf>
+
+## اقرأ أيضًا
+
+- [توقفت سيارتي BMW عن الحركة والمحرك يعمل، فهل يكفي وضع P؟](../../library-221/ar/bmw-loss-of-drive-park-lock.md)

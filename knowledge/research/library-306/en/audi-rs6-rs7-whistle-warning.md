@@ -21,3 +21,7 @@ Sources
 Audi of America 2069351/4
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242909-0001.pdf>
+
+## Further reading
+
+- [My RS6 or RS7 shows a red coolant symbol. Should I switch off the engine?](../../library-221/en/audi-rs6-rs7-red-coolant-warning.md)

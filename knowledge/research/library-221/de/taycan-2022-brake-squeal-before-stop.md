@@ -25,3 +25,8 @@ ATI 2530 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225839-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11006857-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026378-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Taycan von 2025 poltert vorne auf kleinen Unebenheiten in der Stadt. Wie prüfe ich, ob der Hinweis passt?](taycan-front-clunk-1p8.md)
+- [Warum knarzt mein Cayenne E-Hybrid gelegentlich beim Treten des Bremspedals?](../../library-306/de/cayenne-hybrid-brake-squeak.md)

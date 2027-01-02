@@ -39,3 +39,9 @@ Audi 2069747/5 · 1–2,4–7
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245616-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أودي · اختفى العرض على الزجاج الأمامي وتفرغ البطارية أثناء الوقوف. هل هناك صلة؟](audi-head-up-display-battery-drain.md)
+- [ظهر تحذير نظام 48 فولت. هل أحتاج إلى تغيير مولّد التشغيل؟ · ⁦Audi A8 / Q8⁩](audi-a8-q8-48v-starter-generator.md)
+- [سيارتي أودي لا تعمل بعد الوقوف، هل يعني الرمز U300100 أنني بحاجة إلى وحدة تحكم جديدة؟](../../library-306/ar/audi-no-start-after-parking.md)

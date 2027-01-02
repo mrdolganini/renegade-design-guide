@@ -55,3 +55,7 @@ BMW XM Cape York Green: новый образ (RU)
 - <https://rng-t.ru/our-clients/bmw-xm-cape-york-green-fresh-look/>
 - <https://rng-t.ru/our-clients/non-wide-body-kit-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
+
+## Читайте также
+
+- [BMW XM G09 — как различить вставки бампера и накладки дверей?](../../library-221/ru/bmw-xm-g09-bumper-inserts-or-door-trims.md)

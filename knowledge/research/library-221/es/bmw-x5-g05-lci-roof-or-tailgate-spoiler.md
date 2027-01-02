@@ -26,3 +26,7 @@ Kit de carrocería para BMW X5 G05 LCI (restyling 2024+)
 - <https://rng-t.com/es/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/es/accesories/spoilers/roof-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/es/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## También te puede interesar
+
+- [BMW X5 G05 LCI — ¿Qué moldura rodea la abertura bajo el faro?](../../library-306/es/bmw-x5-g05-lci-bumper-opening.md)

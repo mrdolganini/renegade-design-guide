@@ -20,3 +20,8 @@ Tesla Model X Long Range / Plaid · Rear Trunk
 
 - <https://service.tesla.com/docs/Public/OwnersManual/models/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
 - <https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
+
+## اقرأ أيضًا
+
+- [باب صندوق أودي يفتح بالريموت ولا يستجيب للمقبض، هل أغيّر المحرك؟](../../library-306/ar/audi-tailgate-handle.md)
+- [تسلا · بعد المطر وجدت الأغراض مبللة والغطاء مغلق. هل فيه عيب؟](../../library-306/ar/tesla-bed-cover-rain.md)

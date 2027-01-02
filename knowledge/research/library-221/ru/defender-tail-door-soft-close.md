@@ -23,3 +23,8 @@ JLR · April 2022 · 35
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10211127-0001.pdf>
+
+## Читайте также
+
+- [Почему после подключения аккумулятора не поднимается дверь багажника LX 600?](lexus-lx600-liftgate-battery-reconnection.md)
+- [На кочках спереди гремит. Как понять, задевает ли обвес Defender?](../../library-306/ru/defender-body-kit-rattle.md)

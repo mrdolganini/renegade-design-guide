@@ -22,3 +22,8 @@ JLR SSM 75110
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245027-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182380-0001.pdf>
+
+## Читайте также
+
+- [Дверь багажника Defender не дотягивается до замка. Как узнать, есть ли доводчик?](../../library-221/ru/defender-tail-door-soft-close.md)
+- [У передней стойки Defender на ветру что-то постукивает. Это накладка?](../../library-221/ru/defender-a-pillar-wind-tapping.md)

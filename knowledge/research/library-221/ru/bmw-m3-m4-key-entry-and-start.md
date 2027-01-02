@@ -26,3 +26,8 @@ BMW · G80 · BMW · G82 · BMW · G83 US
 - <https://www.press.bmwgroup.com/global/article/detail/T0319930EN/production-start-for-iconic-sports-car-at-bmw-group%E2%80%99s-munich-plant?language=en>
 - <https://www.press.bmwgroup.com/deutschland/article/attachment/T0319883DE/464470#page=1>
 - <https://www.press.bmwgroup.com/usa/article/attachment/T0333478EN_US/480066#page=1>
+
+## Читайте также
+
+- [После обновления BMW хуже узнаёт ключ. Нужно ли менять брелок?](bmw-key-detection-after-software-update.md)
+- [BMW не открывается за ручку, а после нажатия кнопки ключ снова работает. Почему?](../../library-306/ru/bmw-door-handle-unresponsive.md)

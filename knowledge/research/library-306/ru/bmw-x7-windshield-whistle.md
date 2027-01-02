@@ -20,3 +20,8 @@ BMW 51 16 20
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214982-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10175279-9999.pdf>
+
+## Читайте также
+
+- [BMW · Слышен свист у крыши, а после дождя в салоне сухо. Может ли быть щель?](../../library-221/ru/bmw-roof-whistle-without-leak.md)
+- [На скорости свистит у лобового стекла Taycan. Нужно менять стекло?](../../library-221/ru/taycan-windscreen-whistle.md)

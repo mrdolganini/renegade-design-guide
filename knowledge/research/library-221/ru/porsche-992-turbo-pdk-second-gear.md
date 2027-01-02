@@ -23,3 +23,8 @@ Porsche · SY 24/23 · 2024-06-25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11003033-0001.pdf>
+
+## Читайте также
+
+- [На 911 Carrera с PDK появилась вибрация. Надо ли менять маховик из-за следов смазки?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Porsche · Почему при потере тяги у 911 Carrera сервис включил в смету выпускной коллектор?](../../library-306/ru/porsche-911-power-loss.md)

@@ -23,3 +23,7 @@ Fuentes
 BMW USA · SIB 61 07 22 · Rev. 1 · 2022-05-09 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214984-9999.pdf>
+
+## También te puede interesar
+
+- [Ha aparecido un aviso rojo y mi BMW ya no acelera. ¿Qué hago ahora?](../../library-221/es/bmw-red-warning-loss-of-acceleration.md)

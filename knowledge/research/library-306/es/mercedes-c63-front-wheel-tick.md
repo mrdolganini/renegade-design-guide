@@ -26,3 +26,7 @@ Mercedes-Benz LI01.00-P-078171 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027595-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11006540-0001.pdf>
+
+## También te puede interesar
+
+- [¿Son forjadas todas las llantas de 20″ del Mercedes-AMG C 63 S E PERFORMANCE?](../../library-221/es/amg-c63-s-e-performance-20-inch-wheels.md)

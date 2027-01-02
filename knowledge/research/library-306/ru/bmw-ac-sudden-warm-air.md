@@ -22,3 +22,7 @@ BMW USA · X7 M50i · MY2020
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10239614-9999.pdf>
 - <https://newsroom.bmwgroup.com/americas/the-2020-bmw-x5-m50i-and-bmw-x7-m50i-sports-activity-vehicles>
+
+## Читайте также
+
+- [Меняю салонный фильтр на M5 G90. Что попросить указать в заказ-наряде по акции 64 04 25?](../../library-221/ru/bmw-m5-g90-cabin-filter-service.md)

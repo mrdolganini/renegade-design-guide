@@ -32,3 +32,7 @@ Audi 2070349/6 · V6 TFSI · 1–5
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249580-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030999-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein RS6 oder RS7 zeigt das rote Kühlmittelsymbol. Soll ich den Motor abstellen?](../../library-221/de/audi-rs6-rs7-red-coolant-warning.md)

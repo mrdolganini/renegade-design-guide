@@ -26,3 +26,8 @@ BMW 35 01 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013115-0001.pdf>
+
+## Further reading
+
+- [Why does my BMW M steering wheel shake before I hear a drone when braking?](bmw-m-compound-brake-hum.md)
+- [Why does my BMW groan at the rear a second after it stops?](../../library-306/en/bmw-rear-knock-after-stop.md)

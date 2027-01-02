@@ -26,3 +26,7 @@ Mercedes-Benz LI77.21-P-072113
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034401-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10186145-9999.pdf>
+
+## Further reading
+
+- [My GLE 167 clicks on the right when I turn left. Which side should I report?](../../library-221/en/gle-167-click-on-opposite-side.md)

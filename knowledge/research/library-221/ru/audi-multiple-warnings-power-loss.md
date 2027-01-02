@@ -25,3 +25,9 @@ Audi · 2023-01-19 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V861-2127.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V861-4994.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V861-9075.pdf>
+
+## Читайте также
+
+- [Audi A6 2.0 дёргается на ходу. Что проверить при P010600 или P023600?](audi-a6-20-hesitation-g31.md)
+- [Audi A8 / Q8 · Ошибка электросистемы 48 В. Сразу менять стартер-генератор?](audi-a8-q8-48v-starter-generator.md)
+- [На A7 загорелось жёлтое предупреждение. В сервисе говорят про предохранитель. Его точно менять?](../../library-306/ru/audi-a7-yellow-warning-fuse.md)

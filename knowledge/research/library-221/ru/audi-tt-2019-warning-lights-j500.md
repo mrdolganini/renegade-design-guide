@@ -19,3 +19,9 @@ Audi USA 2063526/3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252002-0001.pdf>
+
+## Читайте также
+
+- [На Audi R8 погасла лампа ESC, а индикатор подушки безопасности всё ещё горит. Почему?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [На Audi TT 2020 года хрустит при повороте руля на месте. А если щелчок слышен только в начале движения назад?](audi-tt-steering-creak-while-parked.md)
+- [Audi · На TT RS появилось предупреждение о приводе, а ошибок в сервисе нет. Что проверять?](../../library-306/ru/audi-tt-rs-drive-warning.md)

@@ -25,3 +25,7 @@ Audi USA · 2074749/2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11007307-0001.pdf>
+
+## Further reading
+
+- [Audi Q8 quattro shudders in tight turns. What should the workshop check?](../../library-306/en/audi-q8-quattro-turn-vibration.md)

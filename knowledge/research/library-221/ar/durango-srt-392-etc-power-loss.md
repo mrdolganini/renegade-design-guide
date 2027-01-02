@@ -33,3 +33,10 @@ FCA 18-083-23
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223791-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=88>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243229-9999.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذيرا ABS وESC في Durango SRT 392، فماذا أذكر للورشة؟](dodge-durango-srt-392-abs-esc-warning.md)
+- [المحرك شغّال ولمبة البطارية ما زالت مضاءة. هل أغيّر البطارية؟](dodge-battery-warning-engine-running.md)
+- [وصل مؤشر الحرارة إلى H. هل أطفئ المحرك فورًا؟ · ⁦Dodge Durango SRT⁩](durango-srt-temperature-gauge-h.md)
+- [دورانجو هيلكات 2021 تدق مع النقلة والمكيّف شغّال. تنطبق عليها نشرة 392؟](../../library-306/ar/durango-hellcat-shifting.md)

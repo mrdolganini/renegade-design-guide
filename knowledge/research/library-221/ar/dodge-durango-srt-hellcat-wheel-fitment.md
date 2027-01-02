@@ -62,3 +62,8 @@ vehicleinfo.mopar.com · PDF 2
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Durango/5622870_23_WD_OM_EN_USC_DIGITAL_E3.pdf#page=244>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-dodge-durango/>
 - <https://rng-t.com/ar/research/tyre-markings/>
+
+## اقرأ أيضًا
+
+- [عندي جنوط SRT مقاس 20، هل تركب على تراك هوك؟](jeep-grand-cherokee-srt-trackhawk-wheels.md)
+- [خمس إضافات إلى طقم ⁦Dodge Durango SRT⁩ في موسكو](../../library-306/ar/dodge-durango-srt-moscow-build.md)

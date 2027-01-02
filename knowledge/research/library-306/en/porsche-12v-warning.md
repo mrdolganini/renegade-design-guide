@@ -30,3 +30,7 @@ Porsche USA 31/20 rev. 8
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186492-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178003-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024155-0001.pdf>
+
+## Further reading
+
+- [My 2021 Taycan was plugged in but wouldn’t respond in the morning. Is a screenshot of the last session useful?](../../library-221/en/taycan-12v-last-charge-session.md)

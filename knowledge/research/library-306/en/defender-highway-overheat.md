@@ -23,3 +23,7 @@ JLR SFCC 40
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10210034-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10210001-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10208479-0001.pdf>
+
+## Further reading
+
+- [Oil near the Defender filter. Does recall N908 apply?](../../library-221/en/defender-oil-filter-n908.md)

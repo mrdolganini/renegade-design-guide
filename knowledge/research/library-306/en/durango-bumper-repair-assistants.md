@@ -30,3 +30,8 @@ Sources
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036355-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036354-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036353-0001.pdf>
+
+## Further reading
+
+- [Dodge Durango · The screen works, but I get no rear view in Reverse. Do I need a camera?](../../library-221/en/durango-reverse-camera-screen.md)
+- [The liftgate module on my 2024 Durango shows up red on the scan. Does that confirm it needs a software update?](../../library-221/en/durango-2024-power-liftgate-plgm.md)

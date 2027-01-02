@@ -24,3 +24,7 @@ Audi 2059240/1 · TT
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036907-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10173908-0001.pdf>
+
+## اقرأ أيضًا
+
+- [يتآكل إطار أودي TT عند حافة واحدة. هل يكفي قياس واحد؟](../../library-221/ar/audi-tt-uneven-tire-wear-measurement.md)

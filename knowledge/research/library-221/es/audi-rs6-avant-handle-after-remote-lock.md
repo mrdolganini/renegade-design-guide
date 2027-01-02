@@ -25,3 +25,8 @@ Audi USA · 2072680/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249155-0001.pdf>
+
+## También te puede interesar
+
+- [Audi · Recibí un mando y un espadín suelto. ¿Se perdió la segunda llave?](audi-rs6-avant-key-set-57i3.md)
+- [El botón del portón de mi RS 6 Avant no responde. ¿Hay que cambiar el motor?](../../library-306/es/audi-rs6-avant-tailgate-button.md)

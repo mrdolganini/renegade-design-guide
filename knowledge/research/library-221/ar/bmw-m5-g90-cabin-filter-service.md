@@ -23,3 +23,8 @@ BMW USA · 64 04 25 · rev. 3 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021112-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تضيء لمبة المحرك في BMW ويظهر الرمز 8013FE في وحدة المكيّف؟](bmw-ihka-fault-8013fe.md)
+- [BMW · لماذا يخرج هواء دافئ أثناء السير رغم ثبات إعدادات المكيف؟](../../library-306/ar/bmw-ac-sudden-warm-air.md)

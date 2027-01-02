@@ -23,3 +23,9 @@ Taycan 34/25 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V896-2258.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11033365-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024108-0001.pdf>
+
+## También te puede interesar
+
+- [Al poner la marcha atrás en mi LX 600 cambia la imagen. ¿Ha fallado la cámara?](lexus-lx600-reverse-camera-switching.md)
+- [Varios asistentes de mi Porsche no están disponibles. ¿Por qué revisan el VIN del coche guardado en la cámara delantera?](porsche-driver-assistance-zfas-vin.md)
+- [Las ayudas de mi Porsche volvieron al arrancar de nuevo. ¿Cambio la centralita?](../../library-306/es/porsche-assistants-offline.md)

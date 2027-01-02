@@ -29,3 +29,8 @@ Porsche 92/26
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037830-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037832-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037848-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Porsche 911 klappert hinten auf Bodenwellen. Liegt es an den Motorlagern?](porsche-911-992-rear-knock-engine-mounts.md)
+- [Porsche · Warum steht beim Turboladertausch am 911 Carrera auch der Abgaskrümmer im Angebot?](../../library-306/de/porsche-911-power-loss.md)

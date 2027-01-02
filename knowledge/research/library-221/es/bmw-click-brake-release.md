@@ -26,3 +26,8 @@ BMW 35 01 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013115-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué vibra el volante de mi BMW M al frenar y luego oigo un zumbido?](bmw-m-compound-brake-hum.md)
+- [¿Por qué cruje mi BMW por detrás un segundo después de detenerse?](../../library-306/es/bmw-rear-knock-after-stop.md)

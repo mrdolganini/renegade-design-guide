@@ -37,3 +37,8 @@ Dónde se indica el diámetro de la llanta en el flanco del neumático
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx5m-bmwx6m.pdf.coredownload.pdf#page=9>
 - <https://rng-t.com/es/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://rng-t.com/es/research/tyre-markings/>
+
+## También te puede interesar
+
+- [BMW · ¿Puedo intercambiar las ruedas si los cuatro neumáticos son iguales?](../../library-306/es/bmw-equal-tyre-sizes.md)
+- [El anuncio del BMW X5 o X6 dice M Sport, ¿qué frenos lleva?](../../library-306/es/bmw-x5-x6-m-sport-wheels.md)

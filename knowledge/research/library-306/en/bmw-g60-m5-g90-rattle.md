@@ -19,3 +19,7 @@ Sources
 BMW 51 19 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027768-0001.pdf>
+
+## Further reading
+
+- [Why does my BMW G60 or M5 G90 creak near the windscreen in bends?](../../library-221/en/bmw-g60-g90-hood-hinge-creak.md)

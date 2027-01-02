@@ -24,3 +24,8 @@ Audi 2074303/12 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009929-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ينخفض مستوى سائل التبريد في سيارتي أودي. لماذا تفحص الورشة صماماً عند تغيير المضخة؟](../../library-306/ar/audi-coolant-loss.md)
+- [أسمع صفيرًا متقطعًا في RS 6 Avant أو RS 7، فلماذا تضيء لمبة المحرك؟](../../library-306/ar/audi-rs6-rs7-whistle-warning.md)

@@ -17,3 +17,7 @@ Fuentes
 Audi USA · 2079214/6 · 1–3, 6–7
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040570-0001.pdf>
+
+## También te puede interesar
+
+- [Tesla · El maletero abre desde la pantalla pero no desde fuera. ¿Falla la cerradura?](../../library-221/es/tesla-exterior-trunk-switch.md)

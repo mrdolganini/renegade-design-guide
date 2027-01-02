@@ -37,3 +37,8 @@ Für den X7 LCI – Freigängigkeit hinter den Speichen gesondert prüfen
 - <https://www.bmwpartsdeal.com/parts-list/2020-bmw-x7-m50i_g07/brakes_pedals/front_wheel_brake.html>
 - <https://rng-t.com/de/wheels/forged-wheels-for-bmw-x7-g07/>
 - <https://rng-t.com/de/research/wheel-brake-clearance/>
+
+## Weitere Beiträge
+
+- [BMW X7 LCI – passen 22 oder 23 Zoll besser zu Ihrem Alltag?](../../library-306/de/bmw-x7-lci-22-or-23-inch.md)
+- [Was gehört zu einem Komplettradsatz für den BMW X7 LCI?](../../library-306/de/bmw-x7-lci-wheel-package.md)

@@ -21,3 +21,7 @@ Audi · 2070152/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235335-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi R8 dejó de acelerar un instante. ¿Le afecta la campaña de la caja de cambios?](../../library-306/es/audi-r8-acceleration-loss.md)

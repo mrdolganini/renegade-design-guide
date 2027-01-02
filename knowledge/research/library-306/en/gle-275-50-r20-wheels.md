@@ -28,3 +28,9 @@ Mercedes-Benz A16740125007X45 · DE
 - <https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/>
 - <https://rng-t.com/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/>
 - <https://store.mercedes-benz.com/global/de/5-Doppelspeichen-Rad-50-8-cm-20-Zoll/A16740125007X45>
+
+## Further reading
+
+- [Can I order four identical 22-inch wheels for a Mercedes-Maybach GLS 600?](../../library-221/en/mercedes-maybach-22-inch-square-setup.md)
+- [GLE and GLS listings show 375 or 400 mm front brake discs. Which brake template should I request?](../../library-221/en/gle-gls-375-400-brake-discs.md)
+- [Can I use the plate pictured in the handbook to order wheels for my seven-seat GLS?](../../library-221/en/mercedes-gls-x167-wheel-load-seven-seats.md)

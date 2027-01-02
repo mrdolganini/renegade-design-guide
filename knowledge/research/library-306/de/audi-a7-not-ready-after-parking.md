@@ -25,3 +25,7 @@ Audi USA 2062953/4
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005964-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10204962-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10234553-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Audi A7 e quattro von 2021 ruckelt kurz nach dem Anfahren, wenn der Benziner anspringt. Ist die Ladeanzeige im roten Bereich wichtig?](../../library-221/de/audi-a7-e-quattro-engine-start-shudder.md)

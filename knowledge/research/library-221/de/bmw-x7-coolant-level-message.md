@@ -24,3 +24,9 @@ BMW 17 01 22 · 2022
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249425-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215751-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW M3 oder M4 zeigt 105 °C an. Wird der Motor zu heiß?](bmw-m3-m4-s58-temperature-105.md)
+- [Mein BMW X7 vibriert schon im Stand. Warum leuchtet auch die Batteriewarnung?](bmw-x7-idle-vibration-battery-warning.md)
+- [Mein BMW X7 kühlt kaum und unter dem Auto ist eine Pfütze. Hängt das zusammen?](../../library-306/de/bmw-x7-ac-fluid.md)

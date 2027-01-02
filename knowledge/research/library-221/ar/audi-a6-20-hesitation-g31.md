@@ -28,3 +28,8 @@ Audi USA · 2062323/2 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251498-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202577-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهرت عدة أعطال معًا وضعف عزم سيارتي أودي. من أين أبدأ؟](audi-multiple-warnings-power-loss.md)
+- [توقفت أودي R8 عن التسارع للحظات. هل يشملها استدعاء ناقل الحركة؟](../../library-306/ar/audi-r8-acceleration-loss.md)

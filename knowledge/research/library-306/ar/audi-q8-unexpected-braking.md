@@ -22,3 +22,8 @@ Audi USA 2063793/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10226251-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10198483-0001.pdf>
+
+## اقرأ أيضًا
+
+- [مرسيدس · ظهر تحذير بتقييد عمل مساعد الفرملة في GLE أو GLS، فهل أحتاج إلى تغيير الرادار؟](../../library-221/ar/mercedes-gle-gls-active-brake-assist.md)
+- [رجعت أنظمة المساعدة بعد إعادة التشغيل. هل يلزم فك الصدام مجددًا؟ · ⁦Audi RS Q8⁩](../../library-221/ar/audi-rs-q8-assist-systems-after-restart.md)

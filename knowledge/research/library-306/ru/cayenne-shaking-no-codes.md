@@ -19,3 +19,7 @@
 Porsche 41/21 · 2021-04-23
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10191746-0001.pdf>
+
+## Читайте также
+
+- [Urus работает неровно, но Check Engine не горит. Можно ли исключить пропуски?](../../library-221/ru/lamborghini-urus-rough-running-no-mil.md)

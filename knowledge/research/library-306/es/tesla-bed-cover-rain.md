@@ -17,3 +17,7 @@ Fuentes
 Tesla Cybertruck · Cargo Bed
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-F46A4E66-35C3-4F4E-B587-4D11A164A734.html>
+
+## También te puede interesar
+
+- [Tesla · El maletero abre desde la pantalla pero no desde fuera. ¿Falla la cerradura?](../../library-221/es/tesla-exterior-trunk-switch.md)

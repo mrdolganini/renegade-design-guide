@@ -23,3 +23,8 @@ Ferrari Purosangue · 12/2022 · 20, 22–25
 ---
 
 - <https://techinfo.ferrari.com/static/security/files/81>
+
+## اقرأ أيضًا
+
+- [بعد تغيير الإطارين الأماميين في بوروسانغوي تسحب السيارة يمينًا. ماذا أقارن بالفاتورة؟](ferrari-purosangue-pulls-after-new-front-tyres.md)
+- [في بوروسانغوي يتكرر تنبيه البطارية بعد دقيقتين. من متى أحسب الوقت؟](../../library-306/ar/ferrari-purosangue-battery-warning.md)

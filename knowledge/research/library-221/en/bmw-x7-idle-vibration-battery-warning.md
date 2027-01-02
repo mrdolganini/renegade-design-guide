@@ -23,3 +23,8 @@ BMW of North America B11 01 19 · 2019
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10163027-9999.pdf>
+
+## Further reading
+
+- [Why does my BMW X7 ask for coolant when the cold level looks fine?](bmw-x7-coolant-level-message.md)
+- [My X7 spent weeks on a 12 V maintainer. Why ask whether the hood was closed?](../../library-306/en/bmw-x7-12v-charging.md)

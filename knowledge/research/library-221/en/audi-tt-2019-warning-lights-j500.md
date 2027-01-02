@@ -19,3 +19,9 @@ Audi USA 2063526/3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252002-0001.pdf>
+
+## Further reading
+
+- [Why is the airbag light still on after the ESC light went out on my Audi R8?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [My 2020 Audi TT creaks when I turn the wheel while parked. What if I only hear one click as I start backing up?](audi-tt-steering-creak-while-parked.md)
+- [Audi · My TT RS showed a drive system warning but the scan was clear. What now?](../../library-306/en/audi-tt-rs-drive-warning.md)

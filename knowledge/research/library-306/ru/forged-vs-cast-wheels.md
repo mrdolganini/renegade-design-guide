@@ -39,3 +39,7 @@ OZ · Production
 - <https://rng-t.ru/category/wheels/>
 - <https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed>
 - <https://www.ozracing.com/world-of-oz/technology/production>
+
+## Читайте также
+
+- [Все ли 20-дюймовые диски Mercedes-AMG C 63 S E PERFORMANCE кованые?](../../library-221/ru/amg-c63-s-e-performance-20-inch-wheels.md)

@@ -23,3 +23,9 @@ BRAKE
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=195>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=198>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
+
+## Further reading
+
+- [My 2020 Durango SRT 392 loses power and the lightning bolt flashes. What should I look for on the scan report?](durango-srt-392-etc-power-loss.md)
+- [The brake lights on my 2016 Grand Cherokee stay on. Which two pedal readings should I request?](jeep-grand-cherokee-2016-brake-lights.md)
+- [My 2020 Durango clicks at the front on tight parking lot turns. Does it matter that it’s rolling?](../../library-306/en/durango-front-click.md)

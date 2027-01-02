@@ -21,3 +21,7 @@
 Mopar · 11-001-13
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10128962-9999.pdf>
+
+## اقرأ أيضًا
+
+- [جراند شيروكي ⁦SRT8⁩ موديل 2014 فيها خشخشة خلف الطبلون مع اللف. ليش يسألون عن إنتاج 2013؟](../../library-221/ar/jeep-grand-cherokee-srt8-steering-rattle.md)

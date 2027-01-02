@@ -19,3 +19,7 @@
 Porsche 41/21 · 2021-04-23
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10191746-0001.pdf>
+
+## اقرأ أيضًا
+
+- [محرك Urus يرتجف ولمبة المحرك مطفأة. هل يمكن استبعاد خلل الاحتراق؟](../../library-221/ar/lamborghini-urus-rough-running-no-mil.md)

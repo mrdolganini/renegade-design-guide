@@ -81,3 +81,8 @@ Para llantas forjadas — cómo comprobar la documentación de ambos ejes
 - <https://rng-t.com/es/wheels/forged-wheels-for-jeep-srt-wk2/>
 - <https://rng-t.com/es/wheels/forged-wheels-for-jeep-trackhawk/>
 - <https://rng-t.com/es/research/forged-wheel-documents/>
+
+## También te puede interesar
+
+- [Si ambas Durango llevan 295/45 ZR20, ¿puedo usar los mismos rines?](dodge-durango-srt-hellcat-wheel-fitment.md)
+- [¿Cuándo merece la pena comprar llantas para el invierno?](../../library-306/es/second-wheel-set.md)

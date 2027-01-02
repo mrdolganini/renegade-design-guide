@@ -26,3 +26,7 @@ FCA · 21-018-22 · TCM
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225283-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214643-9999.pdf>
+
+## Further reading
+
+- [My 2020 Durango SRT 392 loses power and the lightning bolt flashes. What should I look for on the scan report?](../../library-221/en/durango-srt-392-etc-power-loss.md)

@@ -25,3 +25,10 @@ Part 573 · 24V-039 · Rolls-Royce · 2024 · Transport Canada · 2024032
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V039-2530.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCONL-24V039-2357.pdf>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024032-bmw>
+
+## También te puede interesar
+
+- [Aparece un aviso de frenos en mi Rolls-Royce Spectre. ¿Cómo compruebo las campañas?](rolls-royce-spectre-brake-warning.md)
+- [Mi Rolls-Royce Spectre dejó de cargar al 85 %. ¿Fue la estación?](rolls-royce-spectre-charging-85-percent.md)
+- [La tapa del maletero de mi Rolls-Royce Spectre baja, pero no queda cerrada. ¿Qué debo pedir que revisen?](rolls-royce-spectre-trunk-latch.md)
+- [Mi Rolls-Royce Spectre hace mucho ruido y el aire ya no enfría. ¿Qué hago?](../../library-306/es/rolls-royce-spectre-cooling.md)

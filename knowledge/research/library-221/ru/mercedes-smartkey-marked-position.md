@@ -28,3 +28,7 @@ MBUSA GLS SUV MY21 p.170
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLE%20COUPE_OM.pdf#page=147>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLS_SUV_OManual.pdf#page=172>
 - <https://rng-t.ru/research/mercedes-gle-167-access/>
+
+## Читайте также
+
+- [Ключ в салоне, а машина пишет, что его нет. Как проверить брелок?](dodge-key-fob-not-detected.md)

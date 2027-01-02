@@ -25,3 +25,9 @@ Porsche SY 57/26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037056-0001.pdf>
+
+## Читайте также
+
+- [Taycan 2022 года пищит перед самой остановкой. Что сообщить сервису о тормозах?](taycan-2022-brake-squeal-before-stop.md)
+- [Почему Taycan гудит спереди, даже когда я стою на месте?](../../library-306/ru/taycan-front-hum.md)
+- [Почему на Taycan звук меняется вместе с высотой руля?](../../library-306/ru/taycan-ride-height-noise.md)

@@ -23,3 +23,8 @@ Porsche North America · 100/24 · 2024-07-17 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005766-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · أسمع طقطقة أو أزيزًا عند تقديم المقعد في كايين، هل أحتاج إلى إطار جديد؟](../../library-306/ar/cayenne-seat-noise.md)
+- [لماذا يصعب فتح باب مازيراتي ليفانتي في البرد؟](levante-soft-close-cold-weather.md)

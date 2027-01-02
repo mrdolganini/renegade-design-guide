@@ -42,3 +42,9 @@ Transport Canada · 2022022
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V034-2777.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V034-4804.PDF>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2022022?wbdisable=true>
+
+## اقرأ أيضًا
+
+- [يتآكل إطار أودي TT عند حافة واحدة. هل يكفي قياس واحد؟](audi-tt-uneven-tire-wear-measurement.md)
+- [بعد تغيير إطارات أودي صار المقود مائلًا. هل أحتاج إلى ضبط الزوايا؟](audi-steering-off-centre-after-tyre-change.md)
+- [رصّصت العجلات وما زالت أودي تهتز على الطريق، ماذا أطلب من الورشة؟](../../library-306/ar/audi-vibration-after-balancing.md)

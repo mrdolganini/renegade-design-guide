@@ -25,3 +25,10 @@ BMW · Part 573 · 2025-06-13
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-0855.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-7784.pdf#page=1>
+
+## اقرأ أيضًا
+
+- [توقفت سيارتي BMW عن الحركة والمحرك يعمل، فهل يكفي وضع P؟](bmw-loss-of-drive-park-lock.md)
+- [أشعر برجّة في سيارتي BMW، كيف أعرف إن كانت مشمولة بتغيير دولاب الموازنة؟](bmw-dual-mass-flywheel-diagnosis.md)
+- [ضعف عزم سيارتي ⁦BMW G70⁩ بمحرك ⁦S68T⁩ وظهر تحذير أصفر. ما الذي أذكره للورشة؟](bmw-g70-s68t-power-loss.md)
+- [لماذا تظهر رسالة أن المفتاح غير موجود ومحرك M8 يعمل؟](../../library-306/ar/bmw-m8-engine-running-warning.md)

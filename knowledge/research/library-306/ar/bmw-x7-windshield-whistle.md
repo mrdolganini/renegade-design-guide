@@ -20,3 +20,8 @@ BMW 51 16 20
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214982-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10175279-9999.pdf>
+
+## اقرأ أيضًا
+
+- [BMW · أسمع صفيرًا من السقف والمقصورة جافة بعد المطر، فهل توجد فجوة؟](../../library-221/ar/bmw-roof-whistle-without-leak.md)
+- [بورشه · أسمع صفيرًا قرب الزجاج الأمامي لتايكان عند السرعة، هل أغيّر الزجاج؟](../../library-221/ar/taycan-windscreen-whistle.md)

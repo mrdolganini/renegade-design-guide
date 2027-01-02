@@ -22,3 +22,7 @@ BMW USA 64 11 26 Rev 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040185-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039087-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué hace más frío detrás de lo que marca la pantalla de mi BMW Serie 7 G70 LCI?](../../library-221/es/bmw-g70-lci-rear-cabin-too-cold.md)

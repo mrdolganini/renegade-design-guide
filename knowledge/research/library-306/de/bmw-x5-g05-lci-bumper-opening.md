@@ -29,3 +29,7 @@ Bodykit für BMW X5 G05 LCI
 - <https://rng-t.com/de/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/>
 - <https://rng-t.com/de/accesories/splitters/bmw-x5-lci-front-lip/>
 - <https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## Weitere Beiträge
+
+- [Dachspoiler oder Heck-Mittelspoiler für den BMW X5 G05 LCI?](../../library-221/de/bmw-x5-g05-lci-roof-or-tailgate-spoiler.md)

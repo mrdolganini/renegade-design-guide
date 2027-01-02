@@ -22,3 +22,9 @@ Audi 2073284/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251623-0001.pdf>
 - <https://rng-t.ru/research/audi-no-start-dark-cluster/>
+
+## Читайте также
+
+- [После ночи Audi не заводится. В сервисе говорят, что батарея разряжена. Что спросить перед заменой?](audi-overnight-battery-discharge.md)
+- [На Audi одновременно загорелись ошибки разных систем и пропала тяга. С чего начать?](audi-multiple-warnings-power-loss.md)
+- [Купил Audi из Австралии. Как узнать, касается ли меня отзыв стартер-генератора?](../../library-306/ru/audi-australia-starter-generator-recall.md)

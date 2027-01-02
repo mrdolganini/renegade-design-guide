@@ -25,3 +25,9 @@ Mercedes-Benz LI83.30-P-077763 v29
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040070-0001.pdf>
+
+## Further reading
+
+- [My Mercedes tells me to stop because the coolant is too hot. Can I make it to the shop?](mercedes-stop-coolant-temperature.md)
+- [My Cullinan blows warm air again. Where is the refrigerant going?](rolls-royce-cullinan-ac-refrigerant-leak.md)
+- [Mercedes · Why does my GLE start blowing warm air after startup?](../../library-306/en/mercedes-gle-ac.md)

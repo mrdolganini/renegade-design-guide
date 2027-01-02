@@ -25,3 +25,8 @@ Audi USA · 2072680/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249155-0001.pdf>
+
+## Читайте также
+
+- [Audi · Машина досталась с одним брелоком и отдельным жалом. Второй ключ потеряли?](audi-rs6-avant-key-set-57i3.md)
+- [Багажник RS 6 Avant не реагирует на кнопку. Нужно менять привод?](../../library-306/ru/audi-rs6-avant-tailgate-button.md)

@@ -21,3 +21,7 @@
 Porsche Cars North America · SY 153/19
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10176842-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا لا يعمل وضع E-Power رغم بقاء شحن في بطارية كايين؟](../../library-221/ar/cayenne-e-hybrid-e-power-unavailable.md)

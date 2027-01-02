@@ -22,3 +22,7 @@ Audi 2054355/1 · J533
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180109-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10156501-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لم تعمل أودي صباحًا وقالت الورشة إن البطارية فارغة، ماذا أسأل قبل استبدالها؟](../../library-221/ar/audi-overnight-battery-discharge.md)

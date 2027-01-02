@@ -33,3 +33,7 @@
 - <https://rng-t.ru/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/>
 - <https://rng-t.ru/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
+
+## Читайте также
+
+- [BMW XM G09 — как различить вставки бампера и накладки дверей?](../../library-221/ru/bmw-xm-g09-bumper-inserts-or-door-trims.md)

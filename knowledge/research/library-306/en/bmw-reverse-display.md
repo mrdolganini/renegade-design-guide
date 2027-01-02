@@ -17,3 +17,7 @@ Sources
 BMW NA · SIB 66 31 19 · Rev. 2 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174318-9999.pdf>
+
+## Further reading
+
+- [BMW · I select reverse and see the overhead view in the wrong pane. Can I trust the lines?](../../library-221/en/bmw-reverse-camera-overhead-view.md)

@@ -17,3 +17,7 @@ Documentación del fabricante
 Mercedes-Benz LI07.61-P-076754 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240156-0001.pdf>
+
+## También te puede interesar
+
+- [Mercedes-Benz · USA MY2021 — Me sale un aviso de 12 V en marcha. ¿Apago el motor o lo dejo encendido?](../../library-221/es/03_03-MB-12V-MY21.md)

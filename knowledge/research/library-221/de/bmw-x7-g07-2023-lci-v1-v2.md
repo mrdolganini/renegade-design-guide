@@ -105,3 +105,7 @@ X7 G07 LCI – Frontlippe V2 oder Heckdiffusor V2?
 - <https://rng-t.com/de/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/>
 - <https://rng-t.com/de/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/>
 - <https://rng-t.com/de/research/bmw-x7-g07-lci-front-lip-v2/>
+
+## Weitere Beiträge
+
+- [BMW X7 G07 / G07 LCI — Gilt das Maß der Radläufe auch nach der Modellpflege?](../../library-306/de/bmw-x7-g07-facelift-fitment.md)

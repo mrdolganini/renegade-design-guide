@@ -29,3 +29,9 @@ BMW USA SIB 34 10 19 Rev. 4 • A2, A4 · Rhode Island DMV • ABS • 43 · M3 
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-x5-m-and-x6-m>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible/>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-gran-coupe-and-m8-gran-coupe-competition>
+
+## Weitere Beiträge
+
+- [Warum heulen die hinteren Bremsen meines BMW M5 G90 wie eine Turbine?](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [BMW G60 / G70 / G09 / I20 · Beim Lösen der Bremse knackt es. Sind es die Beläge?](bmw-click-brake-release.md)
+- [Mein BMW M5 oder M8 quietscht kurz vor dem Stillstand. Sind die Beläge verschlissen?](../../library-306/de/bmw-m5-m8-brake-squeal.md)

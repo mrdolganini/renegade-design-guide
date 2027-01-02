@@ -21,3 +21,7 @@ Audi · 2070152/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235335-0001.pdf>
+
+## Читайте также
+
+- [Audi R8 на мгновение перестала разгоняться. Как проверить отзыв коробки?](../../library-306/ru/audi-r8-acceleration-loss.md)

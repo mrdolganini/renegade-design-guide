@@ -33,3 +33,8 @@ Porsche · 106/21 · MY 2021
 - <https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V486-3851.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-0387.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-2543.pdf>
+
+## Weitere Beiträge
+
+- [Warum wechselt mein Taycan beim Anhalten von selbst in N oder P?](taycan-shifts-to-neutral-at-stop.md)
+- [Porsche Taycan · Bei Hitze endet das Laden vor dem Ziel. Wird der Akku zu heiß?](../../library-306/de/taycan-charging-in-heat.md)

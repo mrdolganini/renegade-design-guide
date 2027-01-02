@@ -22,3 +22,7 @@ Audi USA 2072288/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251649-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247134-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi RS6 Avant no abre al tocar la manilla tras arrancar con myAudi. ¿Falla la llave?](../../library-221/es/audi-rs6-avant-handle-after-remote-lock.md)

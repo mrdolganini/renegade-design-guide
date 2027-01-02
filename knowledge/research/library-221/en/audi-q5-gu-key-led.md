@@ -31,3 +31,7 @@ More on this model · My Audi Q5 tailgate clicks but won’t open with the key. 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029381-0001.pdf>
 - <https://www.audiusa.com/en/support/help/video-tutorials/models/new-q5/layer/>
 - <https://rng-t.com/research/audi-q5-gu-tailgate-click-key/>
+
+## Further reading
+
+- [My Audi came with one remote and a loose key blade. Was the other remote lost?](audi-rs6-avant-key-set-57i3.md)

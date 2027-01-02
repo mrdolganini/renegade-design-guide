@@ -31,3 +31,7 @@ Más sobre este modelo · El portón de mi Audi Q5 hace clic con el mando pero s
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029381-0001.pdf>
 - <https://www.audiusa.com/en/support/help/video-tutorials/models/new-q5/layer/>
 - <https://rng-t.com/es/research/audi-q5-gu-tailgate-click-key/>
+
+## También te puede interesar
+
+- [Audi · Recibí un mando y un espadín suelto. ¿Se perdió la segunda llave?](audi-rs6-avant-key-set-57i3.md)

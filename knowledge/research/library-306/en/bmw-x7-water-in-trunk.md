@@ -28,3 +28,7 @@ BMW 54 11 19 · 7 · 18, 20–21, 24
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
+
+## Further reading
+
+- [My 2024 G60 has a damp left A-pillar. How do I check whether the drain action covers my car?](../../library-221/en/bmw-g60-left-a-pillar-water.md)

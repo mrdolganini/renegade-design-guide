@@ -47,3 +47,8 @@ Audi España · TT RS Coupé
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144682-9999.pdf>
 - <https://www.audi.es/es/servicios-cliente/accesorios-recambios/recambios-originales/neumaticos/>
 - <https://www.audi.es/es/modelos/tt/tt-rs-coupe/>
+
+## اقرأ أيضًا
+
+- [تآكل طرف الكفر الخلفي رغم تنفيذ 42L1. لماذا أراجع الوكيل مرة أخرى؟ · ⁦Audi RS 6 / RS 7 / Q8⁩](audi-rear-tire-wear-after-42l1.md)
+- [أودي · كيف أعرف إن كان صوت الاحتكاك في TT RS من صفيحة الحماية؟](../../library-306/ar/audi-tt-rs-metal-scrape.md)

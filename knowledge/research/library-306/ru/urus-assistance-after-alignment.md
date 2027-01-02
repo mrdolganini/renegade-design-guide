@@ -21,3 +21,7 @@
 Lamborghini L636-A.07.19 · Rev.01 · 1–3
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10162699-9999.pdf>
+
+## Читайте также
+
+- [На Urus сразу пропало несколько ракурсов камеры. Что запросить до согласования замены блока?](../../library-221/ru/urus-camera-views-zfas.md)

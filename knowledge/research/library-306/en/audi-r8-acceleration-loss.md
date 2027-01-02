@@ -30,3 +30,8 @@ Audi of America · 22V225 · EN
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2852.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V225-5117.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2365.pdf>
+
+## Further reading
+
+- [My Audi A6 2.0 hesitates while driving. What should the shop check if it finds P010600 or P023600?](../../library-221/en/audi-a6-20-hesitation-g31.md)
+- [Why do I hear a metallic ringing sound as my Audi R8 accelerates through 2,000–2,500 rpm?](../../library-221/en/audi-r8-rattle-2000-2500-rpm.md)

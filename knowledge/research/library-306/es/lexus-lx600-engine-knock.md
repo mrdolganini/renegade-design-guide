@@ -23,3 +23,8 @@ Toyota USA 2025-11-06
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V381-9460.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V767-5381.pdf>
 - <https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-and-lexus-gx-and-lx-vehicles/>
+
+## También te puede interesar
+
+- [Mi LX 600 avanza en punto muerto. ¿Es la campaña por pérdida de propulsión?](../../library-221/es/lexus-lx600-neutral-creep-recalls.md)
+- [En mi LX 600 ha saltado el aviso de temperatura alta del refrigerante. ¿Abro el capó si veo vapor?](../../library-221/es/lexus-lx600-high-coolant-temperature.md)

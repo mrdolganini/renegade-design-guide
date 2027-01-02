@@ -19,3 +19,7 @@ Quellen
 Audi USA 2061277/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247498-0001.pdf>
+
+## Weitere Beiträge
+
+- [Das Gebläse im Levante ist laut. Wie beschreibe ich Luftmenge und Kühlleistung getrennt?](../../library-221/de/levante-blower-noise-or-low-airflow.md)

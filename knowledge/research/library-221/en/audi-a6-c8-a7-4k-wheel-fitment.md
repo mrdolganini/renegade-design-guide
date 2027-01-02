@@ -43,3 +43,7 @@ More on this model · Audi A6 C8 and A7 — is rotor diameter enough to choose w
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/826/file_en/70dc72176f74e5f1cd5bb1a80f5c8681a7949a84/eTD-Audi-A6-Sedan-45-TFSI-quattro-S_tronic-195kW-MHEV_240829.pdf?1725010886=#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/412/file_de/254de2212a5416c15a572087039c9786c22caa99/TD-Audi-A7-Sportback-45-TFSI-S_tronic-195kW-MHEV_240318.pdf?1711123681=#page=1>
 - <https://rng-t.com/research/audi-a6-a7-brake-pr-codes/>
+
+## Further reading
+
+- [Can I move a 21-inch set from an Audi RS 6 to an RS 7?](audi-rs6-rs7-21-inch-wheel-transfer.md)

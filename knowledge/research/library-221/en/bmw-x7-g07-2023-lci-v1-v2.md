@@ -105,3 +105,7 @@ X7 G07 LCI — V2 front lip or V2 rear diffuser?
 - <https://rng-t.com/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/>
 - <https://rng-t.com/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/>
 - <https://rng-t.com/research/bmw-x7-g07-lci-front-lip-v2/>
+
+## Further reading
+
+- [BMW X7 G07 / G07 LCI — Does the same arch width apply after the facelift?](../../library-306/en/bmw-x7-g07-facelift-fitment.md)

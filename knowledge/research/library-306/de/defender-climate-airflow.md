@@ -31,3 +31,7 @@ JLR SSM76487
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020213-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037117-0001.pdf>
+
+## Weitere Beiträge
+
+- [Das Gebläse im Levante ist laut. Wie beschreibe ich Luftmenge und Kühlleistung getrennt?](../../library-221/de/levante-blower-noise-or-low-airflow.md)

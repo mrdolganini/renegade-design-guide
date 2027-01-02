@@ -25,3 +25,10 @@ BMW · Part 573 · 2025-06-13
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-0855.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-7784.pdf#page=1>
+
+## Weitere Beiträge
+
+- [Mein BMW fährt trotz laufendem Motor nicht mehr. Hält die Stellung P das Auto fest?](bmw-loss-of-drive-park-lock.md)
+- [Mein BMW vibriert. Wie erfahre ich, ob das Schwungrad getauscht werden soll?](bmw-dual-mass-flywheel-diagnosis.md)
+- [Mein BMW 7er G70 mit S68T-Motor verliert Leistung und zeigt eine gelbe Warnung. Was sollte ich der Werkstatt mitteilen?](bmw-g70-s68t-power-loss.md)
+- [Der M8 läuft schon. Warum wird der Schlüssel nicht erkannt?](../../library-306/de/bmw-m8-engine-running-warning.md)

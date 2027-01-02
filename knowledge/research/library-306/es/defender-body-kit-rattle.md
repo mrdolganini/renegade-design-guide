@@ -22,3 +22,8 @@ JLR SSM 75110
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245027-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182380-0001.pdf>
+
+## También te puede interesar
+
+- [El portón de mi Defender no termina de cerrarse solo. ¿Se ha averiado el cierre asistido?](../../library-221/es/defender-tail-door-soft-close.md)
+- [Oigo golpecitos con el viento en el pilar delantero del Defender, ¿es la moldura?](../../library-221/es/defender-a-pillar-wind-tapping.md)

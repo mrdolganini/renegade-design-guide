@@ -22,3 +22,9 @@ Mercedes-AMG C Sedan · 2024 · 23–24 · C Sedan · 2024 · 536–537
 
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_AMG%20C%20Sedan%20Owners%20Manual.pdf#page=25>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_C%20Sedan%20Owners%20Manual.pdf#page=538>
+
+## Further reading
+
+- [My Mercedes reports EBD, ABS and ESP faults together. How urgent is it if the pedal feels normal?](mercedes-ebd-abs-esp-warning.md)
+- [Why did my C 63 stop charging at exactly 30%?](mercedes-c63-charging-stops-30-percent.md)
+- [My C 63 E Performance won’t start. Can it still move on electric power?](../../library-306/en/mercedes-c63-e-performance-start.md)

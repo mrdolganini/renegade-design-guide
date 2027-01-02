@@ -19,3 +19,7 @@
 BMW 51 19 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027768-0001.pdf>
+
+## Читайте также
+
+- [BMW G60 или M5 G90 скрипит в повороте. Почему звук слышен у стойки?](../../library-221/ru/bmw-g60-g90-hood-hinge-creak.md)

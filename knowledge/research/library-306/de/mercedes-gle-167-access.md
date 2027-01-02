@@ -17,3 +17,7 @@ Quellen
 Mercedes-Benz LI54.10-P-071596
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179957-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mercedes-Benz SmartKey · Der Schlüssel ist im Auto. Wo ist der markierte Ablageplatz?](../../library-221/de/mercedes-smartkey-marked-position.md)

@@ -24,3 +24,8 @@ Tesla · Off-Road Driving · While Off-Road Driving
 
 - <https://service.tesla.com/docs/Cybertruck/cybertruck_offroad_guide.pdf#page=4>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-1AD8BC96-CFD8-43B3-AF5F-9755BAAC8F3A.html>
+
+## Читайте также
+
+- [Cybertruck не достиг лимита. Зарядка прервалась или не началась?](cybertruck-charge-limit-not-reached.md)
+- [Экран Cybertruck перезагрузился после обновления. Как проверить совпадение по времени?](cybertruck-display-restart-after-update.md)

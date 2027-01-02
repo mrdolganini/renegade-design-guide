@@ -21,3 +21,8 @@ BMW · SIB 61 01 26 · Rev. 2 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034462-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تتعطل أنظمة المساعدة في BMW iX شتاءً. كيف أتحقق من تسخين الشبكة؟](../../library-306/ar/bmw-ix-winter-assistants.md)
+- [أسمع دقّة في BMW iX فوق المطبات وطقطقة عند الركن. هل السبب واحد؟](../../library-306/ar/bmw-ix-front-knock.md)

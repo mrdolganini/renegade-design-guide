@@ -28,3 +28,10 @@ Mercedes-Benz LI40.10-P-059248 v8
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035214-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024358-0001.pdf>
+
+## Further reading
+
+- [Why does the rear camera cover on my GLE keep clicking at low speed even though the picture is clear?](gle-rear-camera-cover-click.md)
+- [Why did my E-Class make one sharp click under hard braking?](mercedes-e-class-w213-single-brake-click.md)
+- [Mercedes · My GLE or GLS rattles over bumps. Could it be the active roll bar?](../../library-306/en/mercedes-gle-gls-underbody-noise.md)
+- [My 2020 GLE SUV shakes after a complete wheel swap. Is balancing the fronts enough?](../../library-306/en/gle-wheel-change-vibration.md)

@@ -50,3 +50,8 @@ Foundation Edition · Польша. Расширители указаны без
 - <https://rng-t.ru/our-clients/first-cybertruck-with-carbon-kit-by-rng-design-in-the-world/>
 - <https://rng-t.ru/our-clients/full-kit-for-tesla-cybertruck-in-poland/>
 - <https://rng-t.ru/our-clients/south-korean-cybertruck-transformed-by-rng-design/>
+
+## Читайте также
+
+- [Нашёл диски 18″ для Cybertruck. Что проверить перед оплатой?](../../library-221/ru/tesla-cybertruck-18-inch-wheel-brake-clearance.md)
+- [На Cybertruck шину съедает изнутри. Как показать место мастеру?](../../library-221/ru/cybertruck-inner-tire-wear.md)

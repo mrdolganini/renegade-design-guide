@@ -25,3 +25,9 @@ BMW USA · SIB 61 11 24 Rev. 1 · 2025-01-07
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013050-0001.pdf>
+
+## Weitere Beiträge
+
+- [Seit der Programmierung öffnet sich mein iX mit dem Handy in der Tasche. Warum muss es zum Losfahren in die Ablage?](bmw-ix-digital-key-start-after-programming.md)
+- [Mein BMW M3 oder M4 öffnet nicht am Türgriff und startet nicht. Liegt es am Schlüssel?](bmw-m3-m4-key-entry-and-start.md)
+- [Mein BMW hat das Update geladen und springt nicht an. Lief die Installation schon?](../../library-306/de/bmw-update-no-start.md)

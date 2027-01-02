@@ -40,3 +40,7 @@ AP Racing · EN
 - <https://rng-t.com/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-2024-bmw-x5-and-x6>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## Further reading
+
+- [My X6 listing pairs a 22-inch rear rim with R21. Which size should I buy?](../../library-221/en/bmw-x6-g06-lci-wheel-tire-size-mismatch.md)

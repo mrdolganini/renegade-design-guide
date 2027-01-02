@@ -26,3 +26,8 @@ BMW · G80 · BMW · G82 · BMW · G83 US
 - <https://www.press.bmwgroup.com/global/article/detail/T0319930EN/production-start-for-iconic-sports-car-at-bmw-group%E2%80%99s-munich-plant?language=en>
 - <https://www.press.bmwgroup.com/deutschland/article/attachment/T0319883DE/464470#page=1>
 - <https://www.press.bmwgroup.com/usa/article/attachment/T0333478EN_US/480066#page=1>
+
+## Weitere Beiträge
+
+- [BMW erkennt den Schlüssel nach dem Update nur gelegentlich. Brauche ich einen neuen?](bmw-key-detection-after-software-update.md)
+- [Mein BMW öffnet nicht am Türgriff. Nach einem Tastendruck funktioniert der Schlüssel wieder. Warum?](../../library-306/de/bmw-door-handle-unresponsive.md)

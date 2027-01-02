@@ -27,3 +27,7 @@ Jeep · 2015 Grand Cherokee SRT
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2015/Grand_Cherokee/241.pdf#page=537>
 - <https://static.nhtsa.gov/odi/tsbs/2015/SB-10058885-4809.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2015/Grand_Cherokee_SRT/177.pdf>
+
+## Further reading
+
+- [The brake lights on my 2016 Grand Cherokee stay on. Which two pedal readings should I request?](../../library-221/en/jeep-grand-cherokee-2016-brake-lights.md)

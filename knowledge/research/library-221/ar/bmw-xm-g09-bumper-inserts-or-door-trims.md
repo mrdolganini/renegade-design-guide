@@ -40,3 +40,7 @@
 - <https://rng-t.com/ar/accesories/other/carbon-door-covers-for-bmw-xm/>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-xm/>
 - <https://rng-t.com/ar/research/bmw-xm-kit-contents/>
+
+## اقرأ أيضًا
+
+- [BMW XM G09 — هل الجناح فوق الزجاج أم على الباب الخلفي؟](../../library-306/ar/bmw-xm-g09-roof-or-tailgate-spoiler.md)

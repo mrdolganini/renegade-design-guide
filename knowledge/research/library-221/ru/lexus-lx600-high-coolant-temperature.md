@@ -22,3 +22,8 @@ LX 600 · 527–529
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=499>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=529>
+
+## Читайте также
+
+- [В Lexus LX 600 стучит двигатель и пропадает тяга. Как проверить отзывы в США?](../../library-306/ru/lexus-lx600-engine-knock.md)
+- [Что делать, если на Land Cruiser 300 загорелся индикатор высокой температуры?](../../library-306/ru/land-cruiser-300-temperature-warning.md)

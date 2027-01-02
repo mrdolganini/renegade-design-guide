@@ -23,3 +23,10 @@ Audi 2075120/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036921-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أشعر بدقات متتابعة تحت قدمي عند الضغط على فرامل ديفندر؟](land-rover-braking-floor-judder.md)
+- [ظهرت لمبتا ABS وESC معًا في أودي، هل أغيّر الحساس؟](audi-abs-esc-wheel-speed-signal.md)
+- [أسمع صفيراً قبل الوقوف. لماذا تسألني الورشة إن كنت قد غيّرت الفحمات؟ · ⁦GLE / GLS · RS Q8⁩](../../library-306/ar/gle-gls-rs-q8-braking.md)
+- [أسمع طقطقة تحت قدمي عند الفرملة في أودي. هل السبب فحمات الفرامل؟](../../library-306/ar/audi-braking-crunch.md)

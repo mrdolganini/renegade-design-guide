@@ -25,3 +25,8 @@ BMW USA · SIB 64 05 26 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040184-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué se enciende el testigo del motor de mi BMW si el código 8013FE es del climatizador?](bmw-ihka-fault-8013fe.md)
+- [El aire de mi BMW apenas enfría y hace ruido. ¿Por qué lavar el circuito?](../../library-306/es/bmw-ac-failure.md)

@@ -33,3 +33,7 @@ Bodykit für BMW XM
 - <https://rng-t.com/de/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/>
 - <https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-xm/>
 - <https://rng-t.com/de/body_kit/bmw/bmw-xm/>
+
+## Weitere Beiträge
+
+- [BMW XM G09 — Stoßfängereinsatz oder äußere Türblende?](../../library-221/de/bmw-xm-g09-bumper-inserts-or-door-trims.md)

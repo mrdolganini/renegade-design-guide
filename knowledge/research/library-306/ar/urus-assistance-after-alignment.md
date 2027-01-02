@@ -21,3 +21,7 @@
 Lamborghini L636-A.07.19 · Rev.01 · 1–3
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10162699-9999.pdf>
+
+## اقرأ أيضًا
+
+- [اختفت أكثر من زاوية تصوير في الأوروس. وش أطلب قبل ما أوافق على تغيير وحدة التحكم؟](../../library-221/ar/urus-camera-views-zfas.md)

@@ -37,3 +37,8 @@ BMW USA MY2020 · X7 M50i (EN) · AP Racing (EN)
 - <https://www.bmwpartsdeal.com/parts-list/2020-bmw-x7-m50i_g07/brakes_pedals/front_wheel_brake.html>
 - <https://rng-t.ru/wheels/forged-wheels-for-bmw-x7-g07/>
 - <https://rng-t.ru/research/wheel-brake-clearance/>
+
+## Читайте также
+
+- [BMW X7 LCI — выбрать 22 или 23 дюйма?](../../library-306/ru/bmw-x7-lci-22-or-23-inch.md)
+- [Что входит в комплект колёс для BMW X7 LCI?](../../library-306/ru/bmw-x7-lci-wheel-package.md)

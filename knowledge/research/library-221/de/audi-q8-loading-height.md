@@ -21,3 +21,8 @@ Audi · 2059841/5 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249150-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Audi A8 oder Q8 meldet eine Störung der Luftfederung. Muss der Kompressor neu?](audi-a8-q8-air-suspension-j775.md)
+- [Die Heckklappe meines Q8 von 2020 öffnet per Funk, aber nicht per Fußbewegung. Was kläre ich vor dem Sensorkauf?](../../library-306/de/audi-q8-tailgate-key-only.md)

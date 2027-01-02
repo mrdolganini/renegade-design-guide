@@ -19,3 +19,7 @@
 BMW NA 61 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187478-9999.pdf>
+
+## اقرأ أيضًا
+
+- [تهتز BMW X7 حتى وهي متوقفة. لماذا ظهر تحذير البطارية أيضاً؟](../../library-221/ar/bmw-x7-idle-vibration-battery-warning.md)

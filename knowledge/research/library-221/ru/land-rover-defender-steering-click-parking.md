@@ -29,3 +29,7 @@ JLR · SSM75779 · 2022-07-05
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246414-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10217289-0001.pdf>
 - <https://rng-t.ru/research/defender-parking-judder/>
+
+## Читайте также
+
+- [Почему при нажатии на тормоз у Defender ритмично стучит под ногами?](land-rover-braking-floor-judder.md)

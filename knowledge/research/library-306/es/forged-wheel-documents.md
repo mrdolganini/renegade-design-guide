@@ -29,3 +29,8 @@ UN R124 · EN · Corrigendum · OJ L 70 · 09.03.2007 · Annex 10 · PDF 24–25
 - <https://rng-t.com/es/category/wheels/>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29#page=29>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29R%2801%29#page=24>
+
+## También te puede interesar
+
+- [Si los cuatro neumáticos del Audi RS 4 Avant son de la misma medida, ¿por qué me piden el límite de carga de cada eje?](../../library-221/es/audi-rs4-avant-axle-loads.md)
+- [¿Le sirven a mi Taycan unas llantas de 21 como las del Turbo GT con paquete Weissach?](../../library-221/es/taycan-turbo-gt-21-inch-wheel-approval.md)

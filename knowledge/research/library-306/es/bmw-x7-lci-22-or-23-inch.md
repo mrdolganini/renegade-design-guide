@@ -54,3 +54,7 @@ Michelin · Marcajes del neumático
 - <https://rng-t.com/es/research/bmw-x7-g07-22-inch-staggered-wheels/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained>
+
+## También te puede interesar
+
+- [Mi X7 lleva el paquete M Sport, ¿cómo sé si los radios libran la pinza?](../../library-221/es/bmw-x7-g07-m-sport-brake-clearance.md)

@@ -41,3 +41,8 @@ TÜV NORD · C36 8520 · DE · 1, 6–9
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/633/file_de/b07606be3f245e1b199726a58b573a9331dc4b21/TD-Audi-A8-50-TDI-quattro-tiptronic-210kW-MHEV_240613.pdf?1718609969=&disposition=attachment#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/635/file_en/6437716d525f0188efa866222a62fca9b9895458/eTD-Audi-A8L-50-TDI-quattro-tiptronic-210kW-MHEV_240613.pdf?1718610310=&disposition=attachment#page=1>
 - <https://felgen.jfnet.de/pdf/RA-001354-B0-233/RA-001354-B0-233-04~AU-5-112-66_5-ET34%2C6_C36_8520.pdf#page=7>
+
+## También te puede interesar
+
+- [¿Exigen la misma carga las llantas de 17″ del Audi A5 y del Q5?](audi-a5-q5-17-inch-load-rating.md)
+- [¿Comparten pinzas el Audi A8 D5 y el Q8 4M si llevan el mismo disco?](../../library-306/es/audi-a8-q8-brake-clearance.md)

@@ -42,3 +42,9 @@ Transport Canada · 2022022
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V034-2777.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V034-4804.PDF>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2022022?wbdisable=true>
+
+## También te puede interesar
+
+- [En mi Audi TT se gasta un solo borde del neumático. ¿Basta con medir el dibujo en un punto?](audi-tt-uneven-tire-wear-measurement.md)
+- [El volante de mi Audi ha quedado torcido al cambiar las ruedas. ¿Hace falta alinear?](audi-steering-off-centre-after-tyre-change.md)
+- [Ya equilibraron las ruedas y mi Audi sigue vibrando en carretera. ¿Qué pido al taller?](../../library-306/es/audi-vibration-after-balancing.md)

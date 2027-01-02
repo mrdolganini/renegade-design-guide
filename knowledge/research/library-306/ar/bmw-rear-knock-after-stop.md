@@ -17,3 +17,7 @@
 BMW · SIB 34 06 25 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقّة عند رفع قدمي عن الفرامل. هل السبب الفحمات؟ · ⁦BMW G60 / G70 / G09 / I20⁩](../../library-221/ar/bmw-click-brake-release.md)

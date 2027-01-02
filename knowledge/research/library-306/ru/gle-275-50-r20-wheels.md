@@ -28,3 +28,9 @@ Mercedes-Benz A16740125007X45 · DE
 - <https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gle-v167/>
 - <https://rng-t.ru/our-clients/mercedes-benz-gle-2025-dlya-kompanii-mr-fox-automotive/>
 - <https://store.mercedes-benz.com/global/de/5-Doppelspeichen-Rad-50-8-cm-20-Zoll/A16740125007X45>
+
+## Читайте также
+
+- [На Mercedes-Maybach GLS 600 для США 2026 модельного года стоят диски 22″. Можно заказать четыре одинаковых?](../../library-221/ru/mercedes-maybach-22-inch-square-setup.md)
+- [Для GLE и GLS указаны передние тормозные диски 375 или 400 мм. Какой шаблон запросить?](../../library-221/ru/gle-gls-375-400-brake-discs.md)
+- [Для заказа дисков на семиместный GLS хватит фотографии таблички из инструкции?](../../library-221/ru/mercedes-gls-x167-wheel-load-seven-seats.md)

@@ -25,3 +25,7 @@ Porsche ATI 1403.1
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10172030-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034602-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11011184-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقطقة خلفية في بورشه 911 على الطرق المتموجة. هل السبب قواعد المحرك؟](../../library-221/ar/porsche-911-992-rear-knock-engine-mounts.md)

@@ -20,3 +20,7 @@ Australia · REC-000026
 
 - <https://www.vehiclerecalls.gov.au/recalls/rec-000026>
 - <https://www.vehiclerecalls.gov.au/sites/default/files/recall-files/REC-000026-VIN-List-1.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير نظام 48 فولت. هل أحتاج إلى تغيير مولّد التشغيل؟ · ⁦Audi A8 / Q8⁩](../../library-221/ar/audi-a8-q8-48v-starter-generator.md)

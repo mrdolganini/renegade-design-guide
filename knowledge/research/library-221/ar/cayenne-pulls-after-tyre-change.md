@@ -23,3 +23,9 @@ Porsche Cars North America · 89/11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10209869-0001.pdf>
+
+## اقرأ أيضًا
+
+- [السيارة تسحب يمين وأحياناً أحس برجّة في الدركسون. هل أضبط الزوايا مباشرة؟ · ⁦Lexus LX 600⁩](lexus-lx600-steering-after-tyre-change.md)
+- [لماذا أشعر بالاهتزاز تحت قدمي عند الضغط برفق على دواسة الوقود؟](../../library-306/ar/cayenne-acceleration-vibration.md)
+- [بورشه · إطار كايين الخلفي يتآكل من الداخل. ماذا أراجع برقم الهيكل؟](../../library-306/ar/cayenne-inner-tyre-wear.md)

@@ -25,3 +25,8 @@ Sources
 Porsche Cars North America · 121/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182239-0001.pdf>
+
+## Further reading
+
+- [Why won’t my Porsche 911 Turbo shift into second with the paddle?](../../library-221/en/porsche-992-turbo-pdk-second-gear.md)
+- [My Porsche 911 whistles. Is it coming from the intake or the roof?](../../library-221/en/porsche-992-intake-or-wind-whistle.md)

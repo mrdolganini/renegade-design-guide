@@ -30,3 +30,8 @@ Porsche · 37/26 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026391-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032436-0001.pdf>
+
+## También te puede interesar
+
+- [Una cámara se queda en negro al poner la marcha atrás y las demás funcionan. ¿Entra mi Porsche en la campaña?](porsche-rear-camera-partial-image-recall.md)
+- [Las ayudas de mi Porsche volvieron al arrancar de nuevo. ¿Cambio la centralita?](../../library-306/es/porsche-assistants-offline.md)

@@ -22,3 +22,9 @@ Mercedes-AMG C Sedan · 2024 · 23–24 · C Sedan · 2024 · 536–537
 
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_AMG%20C%20Sedan%20Owners%20Manual.pdf#page=25>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_C%20Sedan%20Owners%20Manual.pdf#page=538>
+
+## Читайте также
+
+- [На Mercedes одновременно появились предупреждения EBD, ABS и ESP. Педаль ощущается как обычно. Насколько это срочно?](mercedes-ebd-abs-esp-warning.md)
+- [Почему зарядка C 63 остановилась ровно на 30%?](mercedes-c63-charging-stops-30-percent.md)
+- [C 63 E Performance не заводится. Работает ли электротяга?](../../library-306/ru/mercedes-c63-e-performance-start.md)

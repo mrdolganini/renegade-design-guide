@@ -23,3 +23,8 @@ Audi · 57i3 · 25.03.2022 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10209410-0001.pdf>
+
+## Further reading
+
+- [My Audi RS6 Avant won’t unlock at the handle after a myAudi start. Is the key working?](audi-rs6-avant-handle-after-remote-lock.md)
+- [The LED on my Audi Q5 key fob doesn’t flash. Is the fob battery flat?](audi-q5-gu-key-led.md)

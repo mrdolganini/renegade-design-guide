@@ -31,3 +31,8 @@ Kit de carrocería para BMW XM
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030306-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238077-9999.pdf>
 - <https://rng-t.com/es/body_kit/bmw/bmw-xm/>
+
+## También te puede interesar
+
+- [BMW · El techo silba pero no se moja el interior cuando llueve. ¿Puede haber una abertura?](bmw-roof-whistle-without-leak.md)
+- [BMW · Tras reparar la puerta oigo un silbido cerca del pilar central. ¿Por qué revisan el retrovisor?](../../library-306/es/bmw-wind-noise-after-door-work.md)

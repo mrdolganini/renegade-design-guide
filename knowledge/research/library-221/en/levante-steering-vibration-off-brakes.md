@@ -28,3 +28,7 @@ More on this model · My Levante pulls left after a tire change. Is checking the
 - <https://www.nhtsa.gov/vehicle-safety/tires>
 - <https://rng-t.com/research/wheel-fasteners/>
 - <https://rng-t.com/research/levante-pull-after-tire-change/>
+
+## Further reading
+
+- [My Levante creaks as I turn the wheel just when the engine restarts. Does it matter that I was stopped?](maserati-levante-steering-creak-engine-restart.md)

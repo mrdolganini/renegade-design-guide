@@ -29,3 +29,7 @@ Body kit for Mercedes-Benz GLS X167
 - <https://rng-t.com/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/body_kit/mercedes-benz/mercedes-benz-gls-167/>
+
+## Further reading
+
+- [GLS X167 body kits before and after the facelift](../../library-221/en/mercedes-gls-x167-front-kit-comparison.md)

@@ -29,3 +29,9 @@ X7 LCI wind noise after exterior work
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
 - <https://rng-t.com/research/bmw-x5-x6-x7-lci-wind-noise/>
+
+## Further reading
+
+- [The door seal on my BMW XM G09 or M5 F90 is coming apart at the joint. Do I need a whole new seal?](bmw-xm-m5-door-seal-joint.md)
+- [My 2024 G60 has a damp left A-pillar. How do I check whether the drain action covers my car?](bmw-g60-left-a-pillar-water.md)
+- [My BMW X7 whistles on the highway. Why does it matter whether it comes from the bottom or side of the windshield?](../../library-306/en/bmw-x7-windshield-whistle.md)

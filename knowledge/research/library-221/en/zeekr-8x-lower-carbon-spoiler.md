@@ -41,3 +41,7 @@ More on this model · Carbon fibre roof spoiler for ZEEKR 8X. How to select the 
 - <https://rng-t.com/accesories/spoilers/zeekr-8x-shadow-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/accesories/spoilers/zeekr-8x-ultra-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/research/zeekr-8x-roof-spoiler-position/>
+
+## Further reading
+
+- [ZEEKR 8X Shadow / Dawn — What is the strip with the ZEEKR lettering called?](02_02-R2-8REAR.md)

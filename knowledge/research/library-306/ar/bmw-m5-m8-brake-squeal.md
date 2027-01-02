@@ -19,3 +19,8 @@
 BMW 34 07 14 R3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244237-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع أزيزًا يشبه صوت التوربين عند فرملة BMW M5 G90؟](../../library-221/ar/bmw-m5-g90-rear-brake-turbine-noise.md)
+- [لماذا يهتز مقود BMW M عند الفرملة ثم أسمع طنينًا داخل السيارة؟](../../library-221/ar/bmw-m-compound-brake-hum.md)

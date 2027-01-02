@@ -24,3 +24,8 @@ Audi 2062052/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037485-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186555-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تظهر في كتالوج ⁦GLE⁩ و⁦GLS⁩ أقراص فرامل أمامية بقطر 375 أو 400 مم. أي قالب أطلب؟](../../library-221/ar/gle-gls-375-400-brake-discs.md)
+- [الـ Q8 موديل 2021 ترجّ بس وقت الفرملة. التقرير يقول فحصنا الهوبات. وش الأرقام اللي أطلبها؟](../../library-221/ar/audi-q8-vibration-under-braking.md)

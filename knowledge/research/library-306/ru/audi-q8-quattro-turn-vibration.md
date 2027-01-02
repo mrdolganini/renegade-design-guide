@@ -21,3 +21,8 @@
 Audi of America 2059129/6
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009332-0001.pdf>
+
+## Читайте также
+
+- [Почему Audi Q8 иногда трогается со второй передачи?](../../library-221/ru/audi-q8-second-gear-start.md)
+- [Ghost II или Cullinan дёргается в повороте без предупреждений на панели. Менять раздатку?](../../library-221/ru/ghost-cullinan-jerk-while-turning.md)

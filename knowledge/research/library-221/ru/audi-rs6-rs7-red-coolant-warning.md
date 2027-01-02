@@ -24,3 +24,8 @@ Audi 2074303/12 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009929-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
+
+## Читайте также
+
+- [На Audi падает уровень антифриза. Зачем при замене помпы проверять ещё и клапан?](../../library-306/ru/audi-coolant-loss.md)
+- [На RS 6 Avant или RS 7 иногда слышен свист. Что означает лампа двигателя?](../../library-306/ru/audi-rs6-rs7-whistle-warning.md)

@@ -25,3 +25,7 @@ Audi USA 2055188/14 · B200FFA
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249158-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002155-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025360-0001.pdf>
+
+## También te puede interesar
+
+- [Audi RS Q8 · Los asistentes vuelven al arrancar. ¿Hay que desmontar otra vez el paragolpes?](../../library-221/es/audi-rs-q8-assist-systems-after-restart.md)

@@ -19,3 +19,7 @@ Quellen
 BMW USA · 17 02 20 · 2022-08-24
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10224198-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW X7 verlangt Kühlmittel, obwohl der Stand bei kaltem Motor stimmt. Warum?](../../library-221/de/bmw-x7-coolant-level-message.md)

@@ -26,3 +26,8 @@ Tesla Cybertruck · Operating Climate Controls
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-CFA216A5-F2CC-416F-97E8-8560E0CC4161.html>
+
+## Weitere Beiträge
+
+- [Muss ich einen Batterietermin buchen oder schaltet sich mein Tesla gerade ab?](../../library-221/de/tesla-low-voltage-alerts-shutdown.md)
+- [Warum beschleunigt mein Tesla langsamer und lädt länger?](../../library-221/de/tesla-reduced-acceleration-slow-charging.md)

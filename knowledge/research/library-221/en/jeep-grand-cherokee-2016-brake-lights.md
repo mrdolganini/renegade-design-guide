@@ -30,3 +30,8 @@ Jeep SRT MY2017 · PDF 140, 167, 174
 
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10138851-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee_SRT/4405.pdf#page=140>
+
+## Further reading
+
+- [My Durango SRT 392 showed ABS and ESC lights. What should I report?](dodge-durango-srt-392-abs-esc-warning.md)
+- [My Grand Cherokee SRT squeals under braking, but only sometimes. Do I need pads?](../../library-306/en/grand-cherokee-srt-brake-whistle.md)

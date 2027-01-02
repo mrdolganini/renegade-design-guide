@@ -22,3 +22,7 @@ BMW 16 06 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025670-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247567-0001.pdf>
+
+## Further reading
+
+- [My BMW lost drive but the engine kept running. Will Park hold it?](../../library-221/en/bmw-loss-of-drive-park-lock.md)

@@ -64,3 +64,7 @@ Dodge Durango · RNG Design (RU)
 - <https://rng-t.com/ar/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/>
 - <https://rng-t.ru/our-clients/dodge-durango-body-kit-by-rng-design/>
 - <https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/>
+
+## اقرأ أيضًا
+
+- [فئتا دورانجو تستخدمان إطارات ⁦295/45 ZR20⁩. هل يركب طقم الجنوط نفسه على السيارتين؟](../../library-221/ar/dodge-durango-srt-hellcat-wheel-fitment.md)

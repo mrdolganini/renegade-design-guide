@@ -36,3 +36,8 @@ Audi · edition 25 years · 28.05.2024 · EN · 1–2
 
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/642/file_en/41b7885f3881fe9b4d455e343aa2679df188bdbe/eTD-Audi-RS4-Avant-TFSI-331kW_241016.pdf?1729075481=#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1386/file_en/550e8baa47e404406ae818185f80ae06ede1911c/eTD-Audi-RS4-Avant-edition-25-years_240528.pdf?1716906717=&disposition=attachment#page=1>
+
+## Weitere Beiträge
+
+- [Brauchen Audi A5 und Q5 bei 17 Zoll dieselbe Traglast?](audi-a5-q5-17-inch-load-rating.md)
+- [Welche Unterlagen sollten Sie für Schmiedefelgen anfordern?](../../library-306/de/forged-wheel-documents.md)

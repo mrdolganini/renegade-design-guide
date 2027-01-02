@@ -24,3 +24,8 @@ Stellantis · 08-448-26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031337-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11041111-0001.pdf>
+
+## Читайте также
+
+- [Почему после подключения аккумулятора не поднимается дверь багажника LX 600?](lexus-lx600-liftgate-battery-reconnection.md)
+- [После ремонта бампера на Durango недоступен круиз-контроль. Что значит C14A4-00?](../../library-306/ru/durango-bumper-repair-assistants.md)

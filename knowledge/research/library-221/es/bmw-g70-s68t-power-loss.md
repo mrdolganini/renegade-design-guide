@@ -21,3 +21,8 @@ BMW USA 17 01 26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035398-0001.pdf>
+
+## También te puede interesar
+
+- [Ha aparecido un aviso rojo y mi BMW ya no acelera. ¿Qué hago ahora?](bmw-red-warning-loss-of-acceleration.md)
+- [Mi BMW M8 dejó de acelerar y apareció la N. ¿Qué hago?](../../library-306/es/bmw-m8-power-loss.md)

@@ -44,3 +44,9 @@ AP Racing · Inner Wheel Clearance · EN
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/970/file_en/3929d8c79ac5796cab7777c7f0cf691d95d6ec56/eTD-Audi-A5-Coupe-40-TFSI-S_tronic-150kW-MHEV_240320.pdf?1711380888=&disposition=attachment#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1452/file_en/1f20ec6b2a7e7f74193b6d77c5513468059560e8/eTD-Audi-Q5-SUV-TFSI-S_tronic-150kW_250327.pdf?1743428500=&disposition=attachment#page=1>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## اقرأ أيضًا
+
+- [هل تحتاج أودي A8 L بمحرك 50 TDI إلى جنوط مختلفة عن A8؟](audi-a8-l-50-tdi-wheel-load.md)
+- [لماذا يلزم حد كل محور مع تطابق إطارات أودي RS 4 أفانت؟](audi-rs4-avant-axle-loads.md)
+- [هل تكفي قدرة 150 كيلوواط لاختيار جنوط ⁦Audi Q5 GU⁩؟](../../library-306/ar/audi-q5-gu-wheel-fit.md)

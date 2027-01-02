@@ -26,3 +26,7 @@ FCA · 21-018-22 · TCM
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225283-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214643-9999.pdf>
+
+## اقرأ أيضًا
+
+- [دورانجو ⁦SRT 392⁩ موديل 2020 عزمها يضعف وعلامة البرق تومض. وش أطلب في تقرير الفحص؟](../../library-221/ar/durango-srt-392-etc-power-loss.md)

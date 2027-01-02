@@ -29,3 +29,8 @@ Bei einer geschmiedeten Alternative die Ausführung anhand der Unterlagen prüfe
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw5er2026.pdf.coredownload.inline.pdf#page=14>
 - <https://rng-t.com/de/wheels/forged-wheels-for-bmw-5-series-g60/>
 - <https://rng-t.com/de/research/forged-wheel-documents/>
+
+## Weitere Beiträge
+
+- [Vorn zweimal 8,5J × 19 – passt der Radsatz des anderen BMW i5?](../../library-306/de/bmw-i5-19-inch-wheels.md)
+- [BMW G60 und i5 – Frontlippe und Teile für den Pariser Umbau](bmw-g60-i5-paris-vs-m5.md)

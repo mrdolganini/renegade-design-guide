@@ -22,3 +22,7 @@ BMW USA 64 11 26 Rev 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040185-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039087-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum ist es im Fond meines BMW 7er G70 LCI kälter als eingestellt?](../../library-221/de/bmw-g70-lci-rear-cabin-too-cold.md)

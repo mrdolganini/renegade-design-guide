@@ -21,3 +21,8 @@
 Porsche Cars North America · SY 171/21
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231393-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهرت رسالة PSM failed في كايين E-Hybrid. لماذا أصبحت دواسة الفرامل تنزل أكثر؟](../../library-221/ar/cayenne-e-hybrid-psm-wsc7.md)
+- [تايكان 2022 تصفّر قبل الوقوف مباشرة. وش أذكر للورشة عن الفرامل؟](../../library-221/ar/taycan-2022-brake-squeal-before-stop.md)

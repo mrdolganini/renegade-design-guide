@@ -17,3 +17,7 @@
 BMW NA · SIB 66 31 19 · Rev. 2 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174318-9999.pdf>
+
+## اقرأ أيضًا
+
+- [BMW · تظهر الرؤية العلوية مكان الصورة الخلفية، فهل أعتمد على الخطوط؟](../../library-221/ar/bmw-reverse-camera-overhead-view.md)

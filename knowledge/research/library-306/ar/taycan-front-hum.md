@@ -23,3 +23,7 @@
 Porsche Cars North America · SY 86/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240406-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تايكان 2025 تدق من قدّام على المطبات الصغيرة داخل المدينة. كيف أعرف إذا النشرة تشملها؟](../../library-221/ar/taycan-front-clunk-1p8.md)

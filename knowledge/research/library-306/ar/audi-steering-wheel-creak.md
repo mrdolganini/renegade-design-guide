@@ -19,3 +19,8 @@
 Audi 2080117/3 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040577-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقّة في أودي TT موديل 2020 وأنا ألف الدركسون والسيارة واقفة. يفرق إذا الصوت ما يطلع إلا أول ما أرجع للخلف؟](../../library-221/ar/audi-tt-steering-creak-while-parked.md)
+- [رولز رويس · أسمع صريرًا خلف المقود مباشرة عند لفه في رايث. هل أحتاج إلى تغيير الوحدة؟](../../library-221/ar/rolls-royce-wraith-steering-wheel-creak.md)

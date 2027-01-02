@@ -23,3 +23,9 @@ BRAKE
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=195>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=198>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
+
+## اقرأ أيضًا
+
+- [دورانجو ⁦SRT 392⁩ موديل 2020 عزمها يضعف وعلامة البرق تومض. وش أطلب في تقرير الفحص؟](durango-srt-392-etc-power-loss.md)
+- [أنوار الفرامل الخلفية في جراند شيروكي 2016 تظل شغالة بعد ما أرفع رجلي عن الدواسة. وش القراءتين اللي أطلبها من الوكالة؟](jeep-grand-cherokee-2016-brake-lights.md)
+- [دورانجو 2020 تطق من قدّام مع لفة ضيقة في المواقف. يفرق إذا السيارة تمشي؟](../../library-306/ar/durango-front-click.md)

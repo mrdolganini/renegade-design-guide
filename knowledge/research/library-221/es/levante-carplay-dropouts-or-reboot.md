@@ -21,3 +21,8 @@ Maserati North America · MAS002199/A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178707-9999.pdf>
+
+## También te puede interesar
+
+- [La pantalla se bloqueó antes de enchufar el Tesla. ¿Me afecta la campaña 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [El MMI se reinicia solo. ¿Está mi A5 incluido en la campaña 91MM?](../../library-306/es/audi-mmi-restarts.md)

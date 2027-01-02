@@ -23,3 +23,7 @@ Sources
 BMW USA · SIB 61 07 22 · Rev. 1 · 2022-05-09 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214984-9999.pdf>
+
+## Further reading
+
+- [A red warning appeared and my BMW stopped accelerating. What do I do now?](../../library-221/en/bmw-red-warning-loss-of-acceleration.md)

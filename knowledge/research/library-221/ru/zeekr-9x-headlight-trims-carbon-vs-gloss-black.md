@@ -34,3 +34,8 @@ ZEEKR 9X — накладки над и под решёткой
 - <https://rng-t.ru/accesories/other/zeekr-9x-headlight-trims-gloss-black/>
 - <https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/>
 - <https://rng-t.ru/research/zeekr-9x-trim-positions/>
+
+## Читайте также
+
+- [Карбоновые окантовки камер передних крыльев для ZEEKR 9X](02_02-Z9X-FCAM.md)
+- [ZEEKR 9X. Почему два московских обвеса отличаются не только отделкой](../../library-306/ru/zeekr-9x-moscow-body-kits.md)

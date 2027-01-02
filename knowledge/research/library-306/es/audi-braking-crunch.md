@@ -17,3 +17,7 @@ Fuentes
 Audi · 2062633/5 · 2–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11023741-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Q8 de 2021 vibra solo al frenar. El informe dice «discos comprobados». ¿Qué mediciones faltan?](../../library-221/es/audi-q8-vibration-under-braking.md)

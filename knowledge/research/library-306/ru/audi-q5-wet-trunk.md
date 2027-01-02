@@ -17,3 +17,7 @@
 Audi USA · 2081781/1 · 1–3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032200-0001.pdf>
+
+## Читайте также
+
+- [В G 63 W465 намокает боковина багажника. Серия 465 есть в бюллетене про стойку D?](../../library-221/ru/mercedes-g63-w465-d-pillar-water.md)

@@ -17,3 +17,7 @@ Fuentes
 BMW NA · SIB 66 31 19 · Rev. 2 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174318-9999.pdf>
+
+## También te puede interesar
+
+- [BMW · Al meter la marcha atrás aparece la vista cenital en otro recuadro. ¿Me fío de las líneas?](../../library-221/es/bmw-reverse-camera-overhead-view.md)

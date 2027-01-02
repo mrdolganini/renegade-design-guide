@@ -24,3 +24,8 @@ Audi 2062052/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037485-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186555-0001.pdf>
+
+## Читайте также
+
+- [Для GLE и GLS указаны передние тормозные диски 375 или 400 мм. Какой шаблон запросить?](../../library-221/ru/gle-gls-375-400-brake-discs.md)
+- [На Q8 2021 года вибрация только при торможении. В отчёте написали «диски проверены». Какие цифры запросить?](../../library-221/ru/audi-q8-vibration-under-braking.md)

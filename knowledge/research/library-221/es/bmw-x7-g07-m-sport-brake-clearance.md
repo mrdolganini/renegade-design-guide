@@ -37,3 +37,8 @@ Para el X7 LCI — comprobación específica del espacio detrás de los radios
 - <https://www.bmwpartsdeal.com/parts-list/2020-bmw-x7-m50i_g07/brakes_pedals/front_wheel_brake.html>
 - <https://rng-t.com/es/wheels/forged-wheels-for-bmw-x7-g07/>
 - <https://rng-t.com/es/research/wheel-brake-clearance/>
+
+## También te puede interesar
+
+- [¿Qué llantas elegir para el BMW X7 LCI, de 22 o de 23 pulgadas?](../../library-306/es/bmw-x7-lci-22-or-23-inch.md)
+- [¿Qué incluye un juego de ruedas completas para el BMW X7 LCI?](../../library-306/es/bmw-x7-lci-wheel-package.md)

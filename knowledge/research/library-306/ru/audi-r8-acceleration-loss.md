@@ -30,3 +30,8 @@ Audi of America · 22V225 · EN
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2852.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V225-5117.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2365.pdf>
+
+## Читайте также
+
+- [Audi A6 2.0 дёргается на ходу. Что проверить при P010600 или P023600?](../../library-221/ru/audi-a6-20-hesitation-g31.md)
+- [Почему Audi R8 звенит при разгоне на 2 000–2 500 об/мин?](../../library-221/ru/audi-r8-rattle-2000-2500-rpm.md)

@@ -20,3 +20,7 @@ ATI 2531 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231401-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026390-0001.pdf>
+
+## اقرأ أيضًا
+
+- [طقم بورشه Taycan سيدان بين Essential وUltimate](../../library-221/ar/porsche-taycan-saloon-essential-ultimate.md)

@@ -26,3 +26,8 @@ NHTSA · VIN
 
 - <https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V143-5446.pdf>
 - <https://www.nhtsa.gov/recalls>
+
+## También te puede interesar
+
+- [La dirección de mi Cullinan RR31 va más dura. ¿Es la batería?](rolls-royce-cullinan-steering-4822e2.md)
+- [Se abre la parte superior del maletero del Cullinan pero la inferior no se mueve. ¿Qué reviso?](../../library-306/es/cullinan-split-tailgate.md)

@@ -19,3 +19,7 @@
 BMW USA · 17 02 20 · 2022-08-24
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10224198-9999.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تطلب BMW X7 إضافة سائل تبريد مع أن المستوى طبيعي والمحرك بارد؟](../../library-221/ar/bmw-x7-coolant-level-message.md)

@@ -23,3 +23,8 @@ Ferrari Purosangue · 12/2022 · 20, 22–25
 ---
 
 - <https://techinfo.ferrari.com/static/security/files/81>
+
+## Читайте также
+
+- [Purosangue тянет вправо после замены передних шин. Что сверить со счётом?](ferrari-purosangue-pulls-after-new-front-tyres.md)
+- [На Purosangue предупреждение об аккумуляторе повторилось через две минуты. От чего считать время?](../../library-306/ru/ferrari-purosangue-battery-warning.md)

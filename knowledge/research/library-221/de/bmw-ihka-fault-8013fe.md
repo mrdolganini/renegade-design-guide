@@ -21,3 +21,11 @@ BMW USA · SIB 64 13 25 · 2025-12-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026960-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum ist es im Fond meines BMW 7er G70 LCI kälter als eingestellt?](bmw-g70-lci-rear-cabin-too-cold.md)
+- [Warum vibriert der Fahrerfußraum meines M2, wenn die Klimaanlage läuft?](bmw-m2-g87-air-conditioning-floor-buzz.md)
+- [Beim M5 G90 steht der Innenraumfilter an. Was sollte zu 64 04 25 im Auftrag stehen?](bmw-m5-g90-cabin-filter-service.md)
+- [Mein BMW iX heizt kaum und unter dem Auto ist eine Pfütze. Ist die Heizung defekt?](bmw-ix-weak-heating-coolant-leak.md)
+- [Warum bleibt es im BMW iX auf einer Seite warm?](../../library-306/de/bmw-ix-uneven-cooling.md)

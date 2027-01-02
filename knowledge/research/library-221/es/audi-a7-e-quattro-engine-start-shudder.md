@@ -23,3 +23,8 @@ Audi USA · 2071340/4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040561-0001.pdf>
+
+## También te puede interesar
+
+- [Mi A7 muestra un aviso amarillo y el diagnóstico menciona un fusible. ¿Hay que cambiarlo?](../../library-306/es/audi-a7-yellow-warning-fuse.md)
+- [Mi Audi A7 no queda listo para circular después de aparcar, ¿necesita otra batería de tracción?](../../library-306/es/audi-a7-not-ready-after-parking.md)

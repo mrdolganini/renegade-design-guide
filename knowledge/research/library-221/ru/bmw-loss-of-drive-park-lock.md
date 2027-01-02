@@ -30,3 +30,8 @@ BMW NA · 26 04 26 · AWD
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf>
+
+## Читайте также
+
+- [Появилось красное предупреждение, и мой BMW перестал разгоняться. Что делать прямо сейчас?](bmw-red-warning-loss-of-acceleration.md)
+- [После стоянки BMW X6 или X7 крутит стартером, но не заводится. Виноват насос?](../../library-306/ru/bmw-x6-x7-cranks-no-start.md)

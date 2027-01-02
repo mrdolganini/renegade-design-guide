@@ -25,3 +25,8 @@ Mercedes-Benz LI88.70-P-071478 v1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178739-9999.pdf>
+
+## Further reading
+
+- [My GLE Coupé ticks above the rear seats on bumps. Is it the sunblind?](mercedes-gle-coupe-c167-roof-rattle.md)
+- [Mercedes · Why does my GLE or GLS creak by the rear grab handle over bumps?](../../library-306/en/mercedes-roof-creak.md)

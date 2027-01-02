@@ -20,3 +20,8 @@ JLR SFCC 2023
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231448-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231372-0001.pdf>
+
+## Читайте также
+
+- [На парковке спереди щёлкает, когда выворачиваю руль Defender. Что проверить?](../../library-221/ru/land-rover-defender-steering-click-parking.md)
+- [Почему при нажатии на тормоз у Defender ритмично стучит под ногами?](../../library-221/ru/land-rover-braking-floor-judder.md)

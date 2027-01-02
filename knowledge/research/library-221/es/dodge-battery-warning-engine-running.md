@@ -29,3 +29,8 @@ Ram 1500 MY24 US/CA · PDF 109
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=99>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=109>
+
+## También te puede interesar
+
+- [Mi Durango SRT 392 modelo 2020 se queda sin fuerza y parpadea el rayito. ¿Qué debe decir el reporte del escáner?](durango-srt-392-etc-power-loss.md)
+- [El símbolo de batería de mi Levante se ha encendido en marcha. ¿Demuestra que la batería está agotada?](levante-battery-warning-while-driving.md)

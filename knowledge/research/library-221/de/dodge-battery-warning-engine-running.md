@@ -29,3 +29,8 @@ Ram 1500 MY24 US/CA · PDF 109
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=99>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=109>
+
+## Weitere Beiträge
+
+- [Mein Durango SRT 392 von 2020 verliert Leistung und das Blitzsymbol blinkt. Was ist im Fehlerspeicher wichtig?](durango-srt-392-etc-power-loss.md)
+- [Beim Fahren leuchtet im Levante das Batteriesymbol. Ist die Batterie verbraucht?](levante-battery-warning-while-driving.md)

@@ -66,3 +66,7 @@ Markieren Sie die gewünschten Teile unter den XM-Scheinwerfern auf einem Foto. 
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
 - <https://rng-t.ru/our-clients/zelenyj-bmw-xm-s-glyanczevym-chernym-komplektom-v-niderlandah/>
 - <https://rng-t.ru/our-clients/gloss-black-kit-4/>
+
+## Weitere Beiträge
+
+- [BMW XM G09 — Stoßfängereinsatz oder äußere Türblende?](../../library-221/de/bmw-xm-g09-bumper-inserts-or-door-trims.md)

@@ -95,3 +95,7 @@ Más sobre este modelo · Audi RS6 Avant C8 — ¿Qué piezas recorren los lados
 - <https://rng-t.com/es/accesories/diffusers/carbon-diffuser-for-audi-rs7/>
 - <https://rng-t.com/es/research/audi-rs7-4k-front-lip/>
 - <https://rng-t.com/es/research/audi-rs6-c8-rear-window-side-trims/>
+
+## También te puede interesar
+
+- [¿Sirven las llantas de 21″ del Audi RS 6 para el RS 7?](audi-rs6-rs7-21-inch-wheel-transfer.md)

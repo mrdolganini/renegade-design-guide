@@ -17,3 +17,8 @@ Sources
 Porsche 126/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10248240-0001.pdf>
+
+## Further reading
+
+- [My Taycan told me to stop and lost drive. What should I check once parked?](../../library-221/en/taycan-amb5-stop-warning.md)
+- [My Taycan shows fewer miles after the update. Is it using more energy?](../../library-221/en/taycan-range-after-update.md)

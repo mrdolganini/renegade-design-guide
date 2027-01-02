@@ -40,3 +40,7 @@ AP Racing · EN
 - <https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-2024-bmw-x5-and-x6>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## اقرأ أيضًا
+
+- [في مواصفات BMW X6 مكتوب أن مقاس الجنط الخلفي 22 بوصة والإطار R21. أي مقاس أطلب؟](../../library-221/ar/bmw-x6-g06-lci-wheel-tire-size-mismatch.md)

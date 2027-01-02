@@ -61,3 +61,10 @@ Audi · RS 7 performance · 26.04.2024
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1185/file_en/8e06a44da501d26d1aa26806c124c1e4b90d507f/eTD-Audi-RS7-Sportback-TFSI-441kW_240613.pdf?1718375697=>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1370/file_en/166de9727de38a5c299b6abc81e611a4b7b28256/eTD-Audi-RS6-Avant-performance-TFSI-463kW_241008.pdf?1728391653=&disposition=attachment#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1371/file_en/7aec02a9f1cabe15f8d39f349a157b591647bf7e/eTD-Audi-RS7-Sportback-Performance-TFSI_240426.pdf?1714120403=&disposition=attachment#page=1>
+
+## Читайте также
+
+- [На Audi R8 Spyder и GT одинаковая ширина обода. Что ещё меняется?](audi-r8-spyder-gt-rim-width.md)
+- [У Audi A8 D5 и Q8 4M один тормозной диск. Суппорты тоже одинаковые?](../../library-306/ru/audi-a8-q8-brake-clearance.md)
+- [Карбоновые обвесы для Audi RS6 Avant и RS7 Sportback — что меняется сзади](audi-rs6-avant-rs7-sportback.md)
+- [Можно ли переставить диски с Audi A6 C8 на A7 Sportback 4K?](audi-a6-c8-a7-4k-wheel-fitment.md)

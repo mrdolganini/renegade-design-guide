@@ -44,3 +44,7 @@ Body kit for BMW X7 LCI (G07 facelift)
 - <https://rng-t.com/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/>
 - <https://rng-t.com/body_kit/bmw/bmw-x7/>
 - <https://rng-t.com/body_kit/bmw/bmw-x7-lci/>
+
+## Further reading
+
+- [2023 BMW X7 G07 body kits and the LCI headlight check](../../library-221/en/bmw-x7-g07-2023-lci-v1-v2.md)

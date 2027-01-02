@@ -29,3 +29,9 @@ BMW USA SIB 34 10 19 Rev. 4 • A2, A4 · Rhode Island DMV • ABS • 43 · M3 
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-x5-m-and-x6-m>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible/>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-gran-coupe-and-m8-gran-coupe-competition>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع أزيزًا يشبه صوت التوربين عند فرملة BMW M5 G90؟](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [أسمع طقّة عند رفع قدمي عن الفرامل. هل السبب الفحمات؟ · ⁦BMW G60 / G70 / G09 / I20⁩](bmw-click-brake-release.md)
+- [أسمع صفيراً قبل أن تتوقف BMW M5 أو M8 تماماً. هل تآكلت فحمات الفرامل؟](../../library-306/ar/bmw-m5-m8-brake-squeal.md)

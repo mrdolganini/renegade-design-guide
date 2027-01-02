@@ -31,3 +31,7 @@ MAS002453 · 2021-01-05 · отменён
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194136-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187434-9999.pdf>
 - <https://rng-t.ru/research/levante-door-trim-wind-noise/>
+
+## Читайте также
+
+- [Почему при открывании задней боковой двери Porsche Panamera слышен скрип у порога?](panamera-g3-rear-door-squeak.md)

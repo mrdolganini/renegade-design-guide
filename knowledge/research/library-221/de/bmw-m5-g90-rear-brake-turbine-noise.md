@@ -28,3 +28,9 @@ BMW NA · 34 06 25 · 2025-05-02
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013041-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW M5 zeigt nach dem Update eine Bremswarnung an. Was sollte ich prüfen lassen?](bmw-m5-g90-brake-warning-after-update.md)
+- [Beim Bremsen im BMW M zittert erst das Lenkrad, dann dröhnt es im Auto. Warum?](bmw-m-compound-brake-hum.md)
+- [Mein BMW M5 oder M8 quietscht kurz vor dem Stillstand. Sind die Beläge verschlissen?](../../library-306/de/bmw-m5-m8-brake-squeal.md)

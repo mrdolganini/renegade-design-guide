@@ -31,3 +31,7 @@ Mehr zu diesem Modell · Seit dem Tausch der Leiste pfeift es an der Tür meines
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194136-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187434-9999.pdf>
 - <https://rng-t.com/de/research/levante-door-trim-wind-noise/>
+
+## Weitere Beiträge
+
+- [Warum quietscht die hintere Tür meines Porsche Panamera beim Öffnen?](panamera-g3-rear-door-squeak.md)

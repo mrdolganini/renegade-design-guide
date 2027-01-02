@@ -17,3 +17,7 @@ Sources
 Audi USA · 2081781/1 · 1–3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032200-0001.pdf>
+
+## Further reading
+
+- [The side of my G 63 W465 cargo area gets wet. Does the D-pillar bulletin list the 465 too?](../../library-221/en/mercedes-g63-w465-d-pillar-water.md)

@@ -24,3 +24,7 @@ BMW 66 10 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000507-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020947-0001.pdf>
+
+## اقرأ أيضًا
+
+- [BMW · تظهر في iX رسالة عن الثبات فور التشغيل. ما الرموز المهمة للورشة؟](../../library-221/ar/bmw-ix-stabilisation-warning.md)

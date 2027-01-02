@@ -23,3 +23,7 @@ Sources
 FCA 21-002-17 B
 
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10224747-9999.pdf>
+
+## Further reading
+
+- [My 2018 Grand Cherokee SRT 6.4 wouldn’t start. How can the shop tell whether P0606 relates to this attempt?](../../library-221/en/grand-cherokee-srt-2018-p0606.md)

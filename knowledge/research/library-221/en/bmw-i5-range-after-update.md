@@ -43,3 +43,8 @@ BMW España · i5 G60
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235197-9999.pdf>
 - <https://www.press.bmwgroup.com/asia/article/attachment/T0422286EN/588882#page=49>
 - <https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html>
+
+## Further reading
+
+- [My Taycan shows fewer miles after the update. Is it using more energy?](taycan-range-after-update.md)
+- [Both BMW i5s have 8.5J × 19 fronts. Can I buy the other version’s set?](../../library-306/en/bmw-i5-19-inch-wheels.md)

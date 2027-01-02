@@ -23,3 +23,8 @@ Porsche Cars North America · ATI 2209.1 · 2022-05-11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213072-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan dejó de responder y pidió que parara. ¿Qué reviso al detenerme?](taycan-amb5-stop-warning.md)
+- [Mi Taycan no se pone en marcha, ¿falló el cargador?](../../library-306/es/taycan-not-ready.md)

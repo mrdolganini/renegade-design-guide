@@ -26,3 +26,8 @@ BMW 35 01 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013115-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا يهتز مقود BMW M عند الفرملة ثم أسمع طنينًا داخل السيارة؟](bmw-m-compound-brake-hum.md)
+- [BMW · لماذا أسمع صوتًا خشنًا من الخلف بعد توقف سيارتي بثانية؟](../../library-306/ar/bmw-rear-knock-after-stop.md)

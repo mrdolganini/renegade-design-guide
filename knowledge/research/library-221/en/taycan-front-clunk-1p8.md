@@ -25,3 +25,9 @@ Porsche SY 57/26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037056-0001.pdf>
+
+## Further reading
+
+- [My 2022 Taycan squeals just before it stops. What brake details should I give the shop?](taycan-2022-brake-squeal-before-stop.md)
+- [Why does my Taycan buzz at the front even when parked?](../../library-306/en/taycan-front-hum.md)
+- [Why does the squeak change with steering wheel height in my Taycan?](../../library-306/en/taycan-ride-height-noise.md)

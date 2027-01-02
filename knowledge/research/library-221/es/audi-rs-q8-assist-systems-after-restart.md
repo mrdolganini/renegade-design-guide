@@ -17,3 +17,8 @@ Audi 2071958/1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244540-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi avisa de que los asistentes no están disponibles tras una reparación. ¿Hay que calibrarlos?](../../library-306/es/audi-assistance-after-repair.md)
+- [Mi Q8 pareció frenar solo en una salida. ¿Por qué no hay códigos de avería?](../../library-306/es/audi-q8-unexpected-braking.md)

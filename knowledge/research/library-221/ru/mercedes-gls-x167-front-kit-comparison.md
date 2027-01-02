@@ -76,3 +76,8 @@ RNG · Познань ↗
 - <https://rng-t.ru/accesories/splitters/front-bumper-insert-for-mercedes-benz-gls-x167/>
 - <https://rng-t.ru/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-2024/>
 - <https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gls-x167/>
+
+## Читайте также
+
+- [Для заказа дисков на семиместный GLS хватит фотографии таблички из инструкции?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [Mercedes-Benz GLS X167 — как прочитать код спойлера GLS?](../../library-306/ru/mercedes-gls-x167-part-code.md)

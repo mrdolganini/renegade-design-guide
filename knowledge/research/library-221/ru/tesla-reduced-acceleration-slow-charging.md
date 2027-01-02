@@ -32,3 +32,9 @@ Tesla Model X · BMS_a068
 - <https://www.tesla.com/ownersmanual/models/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
+
+## Читайте также
+
+- [Tesla просит заменить батарею или предупреждает об отключении. Как отличить одно от другого?](tesla-low-voltage-alerts-shutdown.md)
+- [Cybertruck не достиг лимита. Зарядка прервалась или не началась?](cybertruck-charge-limit-not-reached.md)
+- [Включили климат с телефона, а через два часа в салоне жарко?](../../library-306/ru/tesla-remote-climate.md)

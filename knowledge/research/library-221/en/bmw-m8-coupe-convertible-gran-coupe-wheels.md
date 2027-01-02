@@ -80,3 +80,8 @@ BMW · F91 / F92 · EN
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=1>
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=3>
 - <https://newsroom.bmwgroup.com/emea/the-bmw-m8-competition-coupe-and-bmw-m8-competition-convertible/>
+
+## Further reading
+
+- [Does a Driving Assistance warning on my BMW M8 mean I need both radars replaced?](../../library-306/en/bmw-m8-driving-assistance.md)
+- [Can one 19 and 20-inch wheel set fit a BMW M2, M3 and M4?](bmw-m2-m3-m4-19-20-axle-limits.md)

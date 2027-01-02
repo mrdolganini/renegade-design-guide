@@ -36,3 +36,7 @@ If your Audi still vibrates after balancing
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025326-0001.pdf>
 - <https://rng-t.com/research/audi-vibration-after-balancing/>
+
+## Further reading
+
+- [Audi RS 6 / RS 7 / Q8 · One edge of my rear tire is worn. Why go back after 42L1?](audi-rear-tire-wear-after-42l1.md)

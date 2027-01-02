@@ -27,3 +27,9 @@ Tesla · Software Updates · Viewing Release Notes
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-9A3B88F2-55FA-46C7-9ACA-6236EB8487F8.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html>
 - <https://rng-t.com/ar/research/cybertruck-reverse-camera-image-missing/>
+
+## اقرأ أيضًا
+
+- [في شاشة ⁦Off-Road Vitals⁩ في سايبرتراك ظهرت درجة الحرارة بالأصفر أو الأحمر. كيف أعرف إن كانت للمحرك أم للبطارية؟](cybertruck-off-road-vitals-temperature.md)
+- [تجمّدت شاشة تسلا قبل توصيل الكابل. هل ينطبق الاستدعاء 22V-296؟](tesla-frozen-screen-recall-22v296.md)
+- [لم تصل Cybertruck إلى حد الشحن. هل انقطع الشحن أم لم يبدأ أصلاً؟](cybertruck-charge-limit-not-reached.md)

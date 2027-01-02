@@ -50,3 +50,7 @@ To check fitment, share the model, year and trim. The linked product does not es
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_G_Wagon_OManual.pdf#page=359>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2020/Operators/2020_GLE_SUV_OM.pdf#page=494>
 - <https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gle-v167/>
+
+## Further reading
+
+- [My GLE 167 clicks on the right when I turn left. Which side should I report?](../../library-221/en/gle-167-click-on-opposite-side.md)

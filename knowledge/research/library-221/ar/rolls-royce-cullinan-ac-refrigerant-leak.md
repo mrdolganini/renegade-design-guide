@@ -21,3 +21,8 @@ Rolls-Royce · 65217845-01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194321-9999.pdf>
+
+## اقرأ أيضًا
+
+- [بعد تعبئة الفريون في ⁦GLS⁩ رجع المكيف يطلع هواء حار. يفرق كم يوم برّد؟](gls-air-conditioning-warm-after-recharge.md)
+- [يتحول الهواء إلى دافئ ثم يعود باردًا وحده. لماذا لا تظهر رموز أعطال؟ · ⁦Porsche Cayenne⁩](../../library-306/ar/cayenne-ac-warm-air.md)

@@ -22,3 +22,7 @@ BMW 66 19 19 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179824-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174317-9999.pdf>
+
+## اقرأ أيضًا
+
+- [لا يفتح باب BMW M3 أو M4 من المقبض ولا يعمل المحرك، فهل المشكلة في المفتاح؟](../../library-221/ar/bmw-m3-m4-key-entry-and-start.md)

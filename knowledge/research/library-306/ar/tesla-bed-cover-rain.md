@@ -17,3 +17,7 @@
 Tesla Cybertruck · Cargo Bed
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-F46A4E66-35C3-4F4E-B587-4D11A164A734.html>
+
+## اقرأ أيضًا
+
+- [تسلا · يفتح الصندوق من الشاشة لكن الزر الخارجي لا يعمل. هل الخلل في القفل؟](../../library-221/ar/tesla-exterior-trunk-switch.md)

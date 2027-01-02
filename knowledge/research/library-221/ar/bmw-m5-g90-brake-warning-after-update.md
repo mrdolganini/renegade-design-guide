@@ -23,3 +23,10 @@ BMW USA · SIB 34 10 25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020910-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أضاءت لمبة المحرك في BMW M5 G90 بعد توصيل الشاحن. هل انقطع الشحن فعلاً؟](bmw-m5-g90-charging-check-engine.md)
+- [لماذا أسمع أزيزًا يشبه صوت التوربين عند فرملة BMW M5 G90؟](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [ظهر تحذير الفرامل في رولز رويس سبيكتر. كيف أتحقق من الاستدعاء؟](rolls-royce-spectre-brake-warning.md)
+- [تظهر في BMW M5 رسالة تمنع القيادة بعد التحديث. هل السبب نظام ABS؟](../../library-306/ar/bmw-m5-after-update.md)

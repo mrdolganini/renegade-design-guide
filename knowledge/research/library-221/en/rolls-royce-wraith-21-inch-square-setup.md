@@ -43,3 +43,9 @@ RealOEM 36_2351 · XZ02
 - <https://www.bremboparts.com/america/en/catalogue/rolls-royce-wraith-rr5-v12/000139294-1>
 - <https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0340875EN?language=en>
 - <https://www.realoem.com/bmw/enUS/showparts?diagId=36_2351&id=XZ02-EUR-02_2013_RR5_Rolls_Royce_Wraith>
+
+## Further reading
+
+- [Four 9J ET34 wheels for my Spectre. What should the rear line say?](rolls-royce-spectre-9j-et34-rear-axle.md)
+- [Can I order four identical 22-inch wheels for a Mercedes-Maybach GLS 600?](mercedes-maybach-22-inch-square-setup.md)
+- [Which tyres go with the two 22-inch Ghost Series II wheels?](../../library-306/en/ghost-series-ii-22-inch-wheels.md)

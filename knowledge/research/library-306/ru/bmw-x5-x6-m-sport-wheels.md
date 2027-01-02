@@ -40,3 +40,7 @@ AP Racing · EN
 - <https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-2024-bmw-x5-and-x6>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## Читайте также
+
+- [В описании заднего колеса X6 указан обод 22″ и шина R21. Что заказать?](../../library-221/ru/bmw-x6-g06-lci-wheel-tire-size-mismatch.md)

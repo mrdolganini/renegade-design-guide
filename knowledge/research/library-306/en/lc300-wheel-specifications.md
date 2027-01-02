@@ -38,3 +38,7 @@ AP Racing · EN
 - <https://toyota.jp/pages/contents/faq/2.0/pdf/228/0196271.pdf#page=1>
 - <https://rng-t.com/wheels/forged-wheels-for-toyota-land-cruiser-300/>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## Further reading
+
+- [How much sidewall do I give up going from 18s to 20s on a 300 Series?](../../library-221/en/toyota-lc300-tire-sidewall-18-vs-20.md)

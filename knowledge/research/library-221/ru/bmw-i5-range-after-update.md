@@ -43,3 +43,8 @@ BMW España · i5 G60
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235197-9999.pdf>
 - <https://www.press.bmwgroup.com/asia/article/attachment/T0422286EN/588882#page=49>
 - <https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html>
+
+## Читайте также
+
+- [После обновления мой Taycan показывает меньше километров. Стал ли он расходовать больше?](taycan-range-after-update.md)
+- [У двух BMW i5 спереди 8,5J × 19. Можно взять комплект от другой версии?](../../library-306/ru/bmw-i5-19-inch-wheels.md)

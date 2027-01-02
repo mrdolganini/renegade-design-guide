@@ -28,3 +28,9 @@ BMW NA · 34 06 25 · 2025-05-02
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013041-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير الفرامل في BMW M5 بعد تحديث البرمجيات. ما الذي ينبغي أن تفحصه الورشة؟](bmw-m5-g90-brake-warning-after-update.md)
+- [لماذا يهتز مقود BMW M عند الفرملة ثم أسمع طنينًا داخل السيارة؟](bmw-m-compound-brake-hum.md)
+- [أسمع صفيراً قبل أن تتوقف BMW M5 أو M8 تماماً. هل تآكلت فحمات الفرامل؟](../../library-306/ar/bmw-m5-m8-brake-squeal.md)

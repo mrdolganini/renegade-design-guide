@@ -21,3 +21,7 @@ Sources
 Audi USA 2058555/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10171813-0001.pdf>
+
+## Further reading
+
+- [Why won’t my Audi Q8 always lower the rear for loading?](../../library-221/en/audi-q8-loading-height.md)

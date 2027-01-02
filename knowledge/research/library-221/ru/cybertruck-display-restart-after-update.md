@@ -27,3 +27,9 @@ Tesla · Software Updates · Viewing Release Notes
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-9A3B88F2-55FA-46C7-9ACA-6236EB8487F8.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html>
 - <https://rng-t.ru/research/cybertruck-reverse-camera-image-missing/>
+
+## Читайте также
+
+- [В Off-Road Vitals на Cybertruck температура выделена жёлтым или красным. Как понять, это мотор или батарея?](cybertruck-off-road-vitals-temperature.md)
+- [Экран Tesla завис ещё до подключения к быстрой зарядке. Подходит ли отзыв 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [Cybertruck не достиг лимита. Зарядка прервалась или не началась?](cybertruck-charge-limit-not-reached.md)

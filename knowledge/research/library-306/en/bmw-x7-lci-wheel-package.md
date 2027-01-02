@@ -55,3 +55,7 @@ Michelin UK · Wheel balancing
 - <https://rng-t.com/wheels/forged-wheels-for-bmw-x7-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## Further reading
+
+- [My X7 has M Sport trim. Will the front caliper clear the spokes?](../../library-221/en/bmw-x7-g07-m-sport-brake-clearance.md)

@@ -23,3 +23,9 @@ Porsche Cars North America · SY 183/21 · 2023-11-28 · 1, 5–6, 10–11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246448-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein 911 Carrera mit PDK vibriert. Muss das Schwungrad wegen Fettspuren raus?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Mein Porsche 911 pfeift. Kommt das Geräusch vom Ansaugtrakt oder vom Dach?](porsche-992-intake-or-wind-whistle.md)
+- [Porsche · Quietscht beim 911 das Lenkgetriebe oder die Lenkradblende?](../../library-306/de/porsche-911-steering-creak.md)

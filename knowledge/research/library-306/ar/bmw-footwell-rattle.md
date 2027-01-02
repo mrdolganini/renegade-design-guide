@@ -24,3 +24,7 @@ BMW 61 01 24 · 2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013049-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005233-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أشعر باهتزاز تحت قدمي عند تشغيل مكيف BMW M2؟](../../library-221/ar/bmw-m2-g87-air-conditioning-floor-buzz.md)

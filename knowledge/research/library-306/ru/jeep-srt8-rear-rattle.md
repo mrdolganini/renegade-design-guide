@@ -21,3 +21,7 @@
 Mopar · 11-001-13
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10128962-9999.pdf>
+
+## Читайте также
+
+- [На Grand Cherokee SRT8 2014 модельного года при повороте руля дребезжит за панелью. Зачем уточнять выпуск в 2013 году?](../../library-221/ru/jeep-grand-cherokee-srt8-steering-rattle.md)

@@ -21,3 +21,8 @@ Sources
 Mercedes-Benz LI77.21-P-072113 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10186145-9999.pdf>
+
+## Further reading
+
+- [Mercedes · Is the whistle near my GLE front door coming from the mirror?](../../library-221/en/gle-front-door-mirror-whistle.md)
+- [My GLE Coupé ticks above the rear seats on bumps. Is it the sunblind?](../../library-221/en/mercedes-gle-coupe-c167-roof-rattle.md)

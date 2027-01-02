@@ -47,3 +47,8 @@ Audi España · TT RS Coupé
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144682-9999.pdf>
 - <https://www.audi.es/es/servicios-cliente/accesorios-recambios/recambios-originales/neumaticos/>
 - <https://www.audi.es/es/modelos/tt/tt-rs-coupe/>
+
+## Читайте также
+
+- [Audi RS 6 / RS 7 / Q8 · Заднюю шину съело с одного края. Мне уже делали 42L1, зачем ехать снова?](audi-rear-tire-wear-after-42l1.md)
+- [Audi · На TT RS спереди скребёт металл. Как проверить версию со щитком?](../../library-306/ru/audi-tt-rs-metal-scrape.md)

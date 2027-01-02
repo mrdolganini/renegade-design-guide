@@ -25,3 +25,8 @@ Mopar · 19-001-13 Rev. A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10136893-9999.pdf>
+
+## También te puede interesar
+
+- [Durango / Ram 1500 / Grand Cherokee · Inflaron las cuatro ruedas y sigue yéndose a la izquierda. ¿Qué miro primero?](durango-ram-grand-cherokee-pulling-after-tire-change.md)
+- [Mi SRT8 traquetea por detrás en los baches pequeños. ¿Hay que cambiar los amortiguadores?](../../library-306/es/jeep-srt8-rear-rattle.md)

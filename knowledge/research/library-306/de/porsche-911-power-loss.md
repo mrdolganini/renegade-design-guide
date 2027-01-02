@@ -25,3 +25,8 @@ Quellen
 Porsche Cars North America · 121/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182239-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum nimmt mein Porsche 911 Turbo den zweiten Gang per Wippe nicht an?](../../library-221/de/porsche-992-turbo-pdk-second-gear.md)
+- [Mein Porsche 911 pfeift. Kommt das Geräusch vom Ansaugtrakt oder vom Dach?](../../library-221/de/porsche-992-intake-or-wind-whistle.md)

@@ -22,3 +22,7 @@ BMW NA 09 01 20 rev. 2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215750-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10190846-9999.pdf>
+
+## Further reading
+
+- [My BMW stopped recognising the key reliably after an update. Do I need a new fob?](../../library-221/en/bmw-key-detection-after-software-update.md)

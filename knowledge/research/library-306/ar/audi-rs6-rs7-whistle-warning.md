@@ -21,3 +21,7 @@
 Audi of America 2069351/4
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242909-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر رمز التبريد الأحمر في RS6 أو RS7، فهل أطفئ المحرك؟](../../library-221/ar/audi-rs6-rs7-red-coolant-warning.md)

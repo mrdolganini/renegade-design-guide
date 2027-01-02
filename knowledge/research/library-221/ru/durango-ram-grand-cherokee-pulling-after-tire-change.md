@@ -35,3 +35,9 @@ Grand Cherokee MY20 US/CA · 323, 325
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=292>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=383>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=325>
+
+## Читайте также
+
+- [На Grand Cherokee SRT8 2014 модельного года при повороте руля дребезжит за панелью. Зачем уточнять выпуск в 2013 году?](jeep-grand-cherokee-srt8-steering-rattle.md)
+- [Lexus LX 600 · После шиномонтажа LX 600 уводит вправо, иногда дрожит руль. Сразу ехать на сход-развал?](lexus-lx600-steering-after-tyre-change.md)
+- [На Durango 2020 года спереди щёлкает на тесном развороте. Важно, что машина уже катится?](../../library-306/ru/durango-front-click.md)

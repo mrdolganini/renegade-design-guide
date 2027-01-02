@@ -41,3 +41,7 @@ Mehr zu diesem Modell · Carbon-Dachspoiler für ZEEKR 8X. Das obere Teil auswä
 - <https://rng-t.com/de/accesories/spoilers/zeekr-8x-shadow-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/de/accesories/spoilers/zeekr-8x-ultra-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/de/research/zeekr-8x-roof-spoiler-position/>
+
+## Weitere Beiträge
+
+- [ZEEKR 8X Shadow / Dawn – Wie heißt die Leiste mit dem ZEEKR-Schriftzug?](02_02-R2-8REAR.md)

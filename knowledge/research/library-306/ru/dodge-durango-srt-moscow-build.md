@@ -59,3 +59,7 @@ Essential + 2 · Спереди добавлены губа и ДХО
 - <https://rng-t.ru/accesories/spoilers/rear-spoiler-for-dodge-durango/>
 - <https://rng-t.ru/our-clients/dodge-durango-body-kit-by-rng-design/>
 - <https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/>
+
+## Читайте также
+
+- [У обоих Durango шины 295/45 ZR20. Можно купить один комплект дисков на любую версию?](../../library-221/ru/dodge-durango-srt-hellcat-wheel-fitment.md)

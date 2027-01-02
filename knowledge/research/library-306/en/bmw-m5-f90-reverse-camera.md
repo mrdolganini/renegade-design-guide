@@ -22,3 +22,7 @@ BMW 66 08 17 R5
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174316-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10171498-9999.pdf>
+
+## Further reading
+
+- [BMW · I select reverse and see the overhead view in the wrong pane. Can I trust the lines?](../../library-221/en/bmw-reverse-camera-overhead-view.md)

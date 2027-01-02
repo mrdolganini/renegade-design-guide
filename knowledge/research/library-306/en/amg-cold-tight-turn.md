@@ -23,3 +23,7 @@ Sources
 Mercedes-Benz MC11032751
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032751-0001.pdf>
+
+## Further reading
+
+- [My Mercedes reports EBD, ABS and ESP faults together. How urgent is it if the pedal feels normal?](../../library-221/en/mercedes-ebd-abs-esp-warning.md)

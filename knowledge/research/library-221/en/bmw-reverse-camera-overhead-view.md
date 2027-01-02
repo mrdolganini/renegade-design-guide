@@ -23,3 +23,8 @@ BMW SIB 66 17 20 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10184594-9999.pdf>
+
+## Further reading
+
+- [My BMW camera goes blank in reverse and works again after a restart. Should I replace it?](../../library-306/en/bmw-reverse-display.md)
+- [My BMW M5 F90 goes into reverse but the camera picture sometimes disappears. Do I need a new camera?](../../library-306/en/bmw-m5-f90-reverse-camera.md)

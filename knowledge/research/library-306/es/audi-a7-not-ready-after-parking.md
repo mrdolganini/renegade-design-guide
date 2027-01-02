@@ -25,3 +25,7 @@ Audi USA 2062953/4
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005964-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10204962-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10234553-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi A7 e quattro de 2021 tiembla cuando entra el motor de gasolina justo después de arrancar la marcha. ¿Importa que la carga esté en la zona roja?](../../library-221/es/audi-a7-e-quattro-engine-start-shudder.md)

@@ -25,3 +25,8 @@ ATI 2530 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225839-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11006857-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026378-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تايكان 2025 تدق من قدّام على المطبات الصغيرة داخل المدينة. كيف أعرف إذا النشرة تشملها؟](taycan-front-clunk-1p8.md)
+- [بورشه · لماذا أسمع صريرًا أحيانًا عند ضغط دواسة الفرامل في كايين E-Hybrid؟](../../library-306/ar/cayenne-hybrid-brake-squeak.md)

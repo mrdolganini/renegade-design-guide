@@ -29,3 +29,8 @@ BMW DE 11/2026 · 954 I, 3GV (DE)
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw5er2026.pdf.coredownload.inline.pdf#page=14>
 - <https://rng-t.ru/wheels/forged-wheels-for-bmw-5-series-g60/>
 - <https://rng-t.ru/research/forged-wheel-documents/>
+
+## Читайте также
+
+- [У двух BMW i5 спереди 8,5J × 19. Можно взять комплект от другой версии?](../../library-306/ru/bmw-i5-19-inch-wheels.md)
+- [BMW G60 и i5 — как повторить парижский проект и выбрать губу](bmw-g60-i5-paris-vs-m5.md)

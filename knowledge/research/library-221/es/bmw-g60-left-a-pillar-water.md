@@ -24,3 +24,9 @@ Fuentes
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027770-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015857-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué cruje mi BMW G60 o M5 G90 junto al parabrisas al girar?](bmw-g60-g90-hood-hinge-creak.md)
+- [BMW · El techo silba pero no se moja el interior cuando llueve. ¿Puede haber una abertura?](bmw-roof-whistle-without-leak.md)
+- [Tras la lluvia aparece agua en el maletero de mi BMW X7. ¿Entra por el techo panorámico?](../../library-306/es/bmw-x7-water-in-trunk.md)

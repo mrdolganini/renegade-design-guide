@@ -54,3 +54,7 @@ Más sobre este modelo · ¿Basta indicar «pinza ATE» al pedir llantas forjada
 - <https://felgen.jfnet.de/pdf/00322124/00322124.pdf#page=5>
 - <https://uploads.audi-mediacenter.com/system/production/uploaded_files/873/file/07b84e9ae43aafe66c235dacc447a2b7194ef0eb/enBasisinfo_Audi_TT_RS.pdf?1473325640=&disposition=attachment#page=7>
 - <https://rng-t.com/es/research/audi-tt-ate-caliper-clearance/>
+
+## También te puede interesar
+
+- [¿Qué cambia si el Audi R8 Spyder y el GT comparten ancho de llanta?](audi-r8-spyder-gt-rim-width.md)

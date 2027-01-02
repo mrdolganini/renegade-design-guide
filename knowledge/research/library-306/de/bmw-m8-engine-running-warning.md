@@ -23,3 +23,7 @@ Quellen
 BMW USA · SIB 61 07 22 · Rev. 1 · 2022-05-09 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214984-9999.pdf>
+
+## Weitere Beiträge
+
+- [Eine rote Warnung erscheint und mein BMW beschleunigt nicht mehr. Was tue ich jetzt?](../../library-221/de/bmw-red-warning-loss-of-acceleration.md)

@@ -37,3 +37,7 @@ Ferrari · EN
 - <https://africa.michelin.com/en/auto/manufacturers/ferrari/purosangue/purosangue/2026/6.5-v12-725>
 - <https://rng-t.com/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/>
 - <https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_Purosangue_EN.pdf>
+
+## Further reading
+
+- [My Purosangue pulls right after the front tires were replaced. What should I check against the invoice?](../../library-221/en/ferrari-purosangue-pulls-after-new-front-tyres.md)

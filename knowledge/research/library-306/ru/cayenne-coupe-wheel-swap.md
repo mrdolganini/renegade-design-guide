@@ -58,3 +58,7 @@ Porsche · 2023 · EN
 - <https://rng-t.ru/wheels/forged-wheels-for-porsche-cayenne-coupe/>
 - <https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html>
 - <https://newsroom.porsche.com/en/2023/products/porsche-cayenne-world-premiere-auto-shanghai-31953.html>
+
+## Читайте также
+
+- [У Porsche 911 Carrera и Panamera спереди 19″. Как узнать размер задних шин?](../../library-221/ru/porsche-911-992-2-panamera-rear-tyres.md)

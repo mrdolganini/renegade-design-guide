@@ -21,3 +21,8 @@ Mercedes-AMG EN
 ---
 
 - <https://media.mercedes-benz.com/en/article/fc4ce1e7-0e7d-475e-86cb-220fc54e4859>
+
+## También te puede interesar
+
+- [Qué aporta pagar más por unas llantas forjadas](../../library-306/es/forged-vs-cast-wheels.md)
+- [¿Por qué suena un tictac junto a la rueda delantera derecha de mi C 63 parado?](../../library-306/es/mercedes-c63-front-wheel-tick.md)

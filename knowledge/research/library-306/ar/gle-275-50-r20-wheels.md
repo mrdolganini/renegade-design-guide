@@ -28,3 +28,9 @@ Mercedes-Benz A16740125007X45 · DE
 - <https://rng-t.com/ar/wheels/forged-wheels-for-mercedes-benz-gle-v167/>
 - <https://rng-t.com/ar/our-clients/mercedes-benz-gle-2025-for-mr-fox-automotive/>
 - <https://store.mercedes-benz.com/global/de/5-Doppelspeichen-Rad-50-8-cm-20-Zoll/A16740125007X45>
+
+## اقرأ أيضًا
+
+- [هل أطلب أربعة جنوط متطابقة مقاس 22 بوصة لمرسيدس مايباخ ⁦GLS 600⁩؟](../../library-221/ar/mercedes-maybach-22-inch-square-setup.md)
+- [تظهر في كتالوج ⁦GLE⁩ و⁦GLS⁩ أقراص فرامل أمامية بقطر 375 أو 400 مم. أي قالب أطلب؟](../../library-221/ar/gle-gls-375-400-brake-discs.md)
+- [سيارتي GLS سبعة مقاعد، هل تكفي صورة اللوحة في الكتيب لطلب الجنوط؟](../../library-221/ar/mercedes-gls-x167-wheel-load-seven-seats.md)

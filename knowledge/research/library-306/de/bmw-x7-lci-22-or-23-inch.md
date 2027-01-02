@@ -54,3 +54,7 @@ Michelin · Reifenkennzeichnung
 - <https://rng-t.com/de/research/bmw-x7-g07-22-zoll-felgenbreite/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained>
+
+## Weitere Beiträge
+
+- [Mein X7 hat das M Sportpaket. Wie prüfe ich den Abstand zwischen Felgenspeichen und vorderem Bremssattel?](../../library-221/de/bmw-x7-g07-m-sport-brake-clearance.md)

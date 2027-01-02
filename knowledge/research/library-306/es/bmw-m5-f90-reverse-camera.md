@@ -22,3 +22,7 @@ BMW 66 08 17 R5
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174316-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10171498-9999.pdf>
+
+## También te puede interesar
+
+- [BMW · Al meter la marcha atrás aparece la vista cenital en otro recuadro. ¿Me fío de las líneas?](../../library-221/es/bmw-reverse-camera-overhead-view.md)

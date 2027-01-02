@@ -25,3 +25,8 @@ Mopar · 19-001-13 Rev. A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10136893-9999.pdf>
+
+## Further reading
+
+- [Durango / Ram 1500 / Grand Cherokee · All four tires were inflated. Why does the truck still pull left?](durango-ram-grand-cherokee-pulling-after-tire-change.md)
+- [My SRT8 rattles over small bumps. Is the rear suspension worn out?](../../library-306/en/jeep-srt8-rear-rattle.md)

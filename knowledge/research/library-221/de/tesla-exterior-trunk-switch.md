@@ -20,3 +20,8 @@ Tesla Model X Long Range / Plaid · Rear Trunk
 
 - <https://service.tesla.com/docs/Public/OwnersManual/models/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
 - <https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
+
+## Weitere Beiträge
+
+- [Die Heckklappe meines Audi öffnet per Schlüssel, aber nicht am Griff. Ist der Antrieb defekt?](../../library-306/de/audi-tailgate-handle.md)
+- [Tesla · Nach dem Regen ist die Ladung trotz geschlossener Abdeckung nass. Ist sie defekt?](../../library-306/de/tesla-bed-cover-rain.md)

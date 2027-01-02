@@ -64,3 +64,7 @@ Catalogue · Dodge Durango (RU · Essential)
 - <https://rng-t.com/body_kit/dodge-durango-body-kit-body_kit/body-kit-for-dodge-durango/>
 - <https://rng-t.ru/our-clients/dodge-durango-body-kit-by-rng-design/>
 - <https://rng-t.ru/body_kit/dodge-durango-body-kit/body-kit-for-dodge-durango/>
+
+## Further reading
+
+- [Both Durangos run 295/45 ZR20 tyres. Will one set of rims fit either car?](../../library-221/en/dodge-durango-srt-hellcat-wheel-fitment.md)

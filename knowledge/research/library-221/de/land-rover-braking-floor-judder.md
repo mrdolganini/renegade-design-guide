@@ -36,3 +36,9 @@ JLR SFCC 2021
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199031-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199971-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10200781-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum tickt mein Defender beim langsamen Einparken vorne?](land-rover-defender-steering-click-parking.md)
+- [Mein Q8 von 2021 vibriert nur beim Bremsen. Im Bericht steht „Bremsscheiben geprüft“. Welche Werte fehlen?](audi-q8-vibration-under-braking.md)
+- [Warum ruckelt mein Defender beim Einparken in der Kurve hinten?](../../library-306/de/defender-parking-judder.md)

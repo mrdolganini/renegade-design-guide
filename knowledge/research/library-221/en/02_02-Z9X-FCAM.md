@@ -17,3 +17,8 @@ Send the marked photo and model year to your RNG advisor. Request the exact prod
 ---
 
 - <https://rng-t.com/accesories/other/zeekr-9x-front-fender-camera-trims-carbon/>
+
+## Further reading
+
+- [Carbon fibre headlight trims for ZEEKR 9X compared with gloss black](zeekr-9x-headlight-trims-carbon-vs-gloss-black.md)
+- [ZEEKR 9X — Which trim sits above the grille and which goes below the lights?](../../library-306/en/zeekr-9x-trim-positions.md)

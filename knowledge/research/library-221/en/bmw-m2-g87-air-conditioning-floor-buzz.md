@@ -31,3 +31,8 @@ BMW NA · 33 03 18 · 11.2018
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002861-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218378-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10152663-9999.pdf>
+
+## Further reading
+
+- [Why is my BMW’s check engine light on with code 8013FE in the climate module?](bmw-ihka-fault-8013fe.md)
+- [Something rattles in the right front footwell over bumps. Is it my BMW’s suspension?](../../library-306/en/bmw-footwell-rattle.md)

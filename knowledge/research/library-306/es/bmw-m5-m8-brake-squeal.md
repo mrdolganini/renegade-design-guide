@@ -19,3 +19,8 @@ Fuentes
 BMW 34 07 14 R3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244237-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué suenan como una turbina los frenos traseros de mi BMW M5 G90?](../../library-221/es/bmw-m5-g90-rear-brake-turbine-noise.md)
+- [¿Por qué vibra el volante de mi BMW M al frenar y luego oigo un zumbido?](../../library-221/es/bmw-m-compound-brake-hum.md)

@@ -22,3 +22,7 @@ BMW USA 64 11 26 Rev 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040185-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039087-0001.pdf>
+
+## Further reading
+
+- [Why is the back of my BMW 7 Series G70 LCI colder than the display setting?](../../library-221/en/bmw-g70-lci-rear-cabin-too-cold.md)

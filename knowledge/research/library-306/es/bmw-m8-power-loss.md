@@ -19,3 +19,7 @@ Fuentes
 BMW of North America · 12 30 19 rev. 3
 
 - <https://static.nhtsa.gov/odi/rcl/2019/RCRIT-19V883-6579.pdf>
+
+## También te puede interesar
+
+- [Mi BMW Serie 7 G70 con motor S68T ha perdido potencia y muestra un aviso amarillo. ¿Qué le digo al taller?](../../library-221/es/bmw-g70-s68t-power-loss.md)

@@ -30,3 +30,7 @@ Toyota JP · 070208
 - <https://manual.toyota.jp/landcruiser/huselect/2310/hu/ja/html/home.html>
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch07se020406.php>
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch07se020408.php>
+
+## También te puede interesar
+
+- [Veo el símbolo de la batería en mi Land Cruiser 300. ¿Tengo que cambiarla?](../../library-221/es/land-cruiser-300-battery-warning-japan.md)

@@ -32,3 +32,8 @@ Mercedes-Benz 2024090014 · 3
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021821-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008081-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11023650-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué parpadea el testigo ESP de mi Mercedes-AMG C 63 o se queda encendido?](../../library-221/es/mercedes-amg-c63-w206-esp-light.md)
+- [¿Por qué mi C 63 deja de cargar justo al 30%?](../../library-221/es/mercedes-c63-charging-stops-30-percent.md)

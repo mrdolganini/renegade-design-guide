@@ -28,3 +28,7 @@ Otro caso — el GLE 167 no se desbloquea tras estar aparcado
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLE%20COUPE_OM.pdf#page=147>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLS_SUV_OManual.pdf#page=172>
 - <https://rng-t.com/es/research/mercedes-gle-167-access/>
+
+## También te puede interesar
+
+- [La llave está dentro pero el coche dice que no la encuentra. ¿Qué puedo probar?](dodge-key-fob-not-detected.md)

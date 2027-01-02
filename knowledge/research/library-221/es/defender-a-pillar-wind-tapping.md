@@ -32,3 +32,7 @@ JLR N472
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180853-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180854-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185364-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Defender traquetea en los baches. ¿Roza el kit de carrocería?](../../library-306/es/defender-body-kit-rattle.md)

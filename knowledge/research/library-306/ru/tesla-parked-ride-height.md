@@ -23,3 +23,7 @@ Tesla Model X Long Range / Plaid · Air Suspension
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-52FD0453-C200-4757-AC74-8D9BC4F00937.html>
 - <https://www.tesla.com/ownersmanual/models/en_us/GUID-F1B6801A-8946-41AD-8CF9-7A963CDA38E4.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_us/GUID-F1B6801A-8946-41AD-8CF9-7A963CDA38E4.html>
+
+## Читайте также
+
+- [На парковке поворачиваю руль и слышу скрип спереди Tesla. Это рулевая рейка?](../../library-221/ru/tesla-front-suspension-creak-while-steering.md)

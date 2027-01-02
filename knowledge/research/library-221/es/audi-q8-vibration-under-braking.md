@@ -23,3 +23,10 @@ Audi 2075120/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036921-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué noto golpes rítmicos bajo los pies al frenar con el Defender?](land-rover-braking-floor-judder.md)
+- [Se han encendido ABS y ESC en mi Audi. ¿Cambio el sensor?](audi-abs-esc-wheel-speed-signal.md)
+- [GLE / GLS · RS Q8 · Oigo un silbido al detenerme. ¿Por qué me preguntan si ya cambié las pastillas?](../../library-306/es/gle-gls-rs-q8-braking.md)
+- [Mi Audi cruje bajo los pies al frenar. ¿Son las pastillas?](../../library-306/es/audi-braking-crunch.md)

@@ -17,3 +17,7 @@ Sources
 BMW · SIB 34 06 25 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## Further reading
+
+- [BMW G60 / G70 / G09 / I20 · I hear a click as I release the brake. Is it the pads?](../../library-221/en/bmw-click-brake-release.md)

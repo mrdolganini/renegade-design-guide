@@ -17,3 +17,7 @@ Sources
 BMW SIB 24 01 26 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031572-0001.pdf>
+
+## Further reading
+
+- [The check engine light came on when I plugged in my BMW M5 G90. How can I tell whether it actually charged?](../../library-221/en/bmw-m5-g90-charging-check-engine.md)

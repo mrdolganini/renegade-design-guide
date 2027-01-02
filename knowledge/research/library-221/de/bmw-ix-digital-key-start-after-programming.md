@@ -24,3 +24,8 @@ BMW USA · Digital Key / Digital Key Plus · 4
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227565-9999.pdf>
 - <https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/2025/GSG_BMWDigitalKey.pdf>
+
+## Weitere Beiträge
+
+- [BMW erkennt den Schlüssel nach dem Update nur gelegentlich. Brauche ich einen neuen?](bmw-key-detection-after-software-update.md)
+- [Am BMW iX entriegelt die Heckklappe per Schlüssel, bleibt aber unten. Was prüfen lassen?](../../library-306/de/bmw-ix-door-unlocks.md)

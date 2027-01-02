@@ -30,3 +30,8 @@ Mercedes-Benz LI77.20-P-073486 v2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032586-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029024-0001.pdf>
+
+## Читайте также
+
+- [На G 63 W465 при выезде из гаража почти не видно картинку сзади. Как отличить засветку от пропажи изображения?](mercedes-g63-w465-rear-camera-visibility.md)
+- [После дождя в багажнике Audi Q5 мокро и крышка перестала открываться. Эти проблемы связаны?](../../library-306/ru/audi-q5-wet-trunk.md)

@@ -30,3 +30,7 @@ Porsche USA 31/20 rev. 8
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186492-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178003-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024155-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Taycan von 2021 hing am Ladekabel und reagierte morgens nicht. Hilft ein Bildschirmfoto des Ladevorgangs?](../../library-221/de/taycan-12v-last-charge-session.md)

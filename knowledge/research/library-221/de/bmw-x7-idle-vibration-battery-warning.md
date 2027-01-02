@@ -23,3 +23,8 @@ BMW of North America B11 01 19 · 2019
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10163027-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW X7 verlangt Kühlmittel, obwohl der Stand bei kaltem Motor stimmt. Warum?](bmw-x7-coolant-level-message.md)
+- [Mein X7 hing wochenlang am 12-V-Ladegerät. Warum ist die Stellung der Motorhaube wichtig?](../../library-306/de/bmw-x7-12v-charging.md)

@@ -23,3 +23,8 @@ Tesla · SB-24-10-002
 ---
 
 - <https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-24-10-002_Tighten_Front_Frame_Rail_Bolts.pdf>
+
+## Читайте также
+
+- [На Cybertruck шину съедает изнутри. Как показать место мастеру?](cybertruck-inner-tire-wear.md)
+- [Припарковал Tesla, а через некоторое время она стала ниже. Это утечка?](../../library-306/ru/tesla-parked-ride-height.md)

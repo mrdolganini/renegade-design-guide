@@ -23,3 +23,7 @@ Sources
 Porsche · 76/25
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024069-0001.pdf>
+
+## Further reading
+
+- [My 911 Carrera with PDK vibrates. Does grease near the flywheel mean it needs replacing?](../../library-221/en/porsche-911-992-pdk-flywheel-vibration.md)

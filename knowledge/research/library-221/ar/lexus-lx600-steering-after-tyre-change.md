@@ -31,3 +31,8 @@ Lexus LX 600 JP · 475
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=469>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=468>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=477>
+
+## اقرأ أيضًا
+
+- [بورشه · سيارتي كايين تسحب إلى جهة واحدة بعد تغيير الإطارات، ماذا أطلب من الورشة؟](cayenne-pulls-after-tyre-change.md)
+- [عبّيت الإطارات الأربعة والسيارة ما زالت تسحب يسار. ماذا أفحص؟ · ⁦Durango / Ram 1500 / Grand Cherokee⁩](durango-ram-grand-cherokee-pulling-after-tire-change.md)

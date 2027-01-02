@@ -19,3 +19,7 @@ Sources
 BMW NA 61 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187478-9999.pdf>
+
+## Further reading
+
+- [My BMW X7 shakes even at idle. Why is the battery warning on too?](../../library-221/en/bmw-x7-idle-vibration-battery-warning.md)

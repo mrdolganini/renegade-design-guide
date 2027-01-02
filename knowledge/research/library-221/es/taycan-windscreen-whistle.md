@@ -21,3 +21,8 @@ Porsche SY 19/24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252570-0001.pdf>
+
+## También te puede interesar
+
+- [Hay agua en el maletero trasero del Taycan después de llover. ¿Por qué revisar el alerón?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [Mi BMW X7 silba en autopista. ¿Por qué importa si suena abajo o al lado del parabrisas?](../../library-306/es/bmw-x7-windshield-whistle.md)

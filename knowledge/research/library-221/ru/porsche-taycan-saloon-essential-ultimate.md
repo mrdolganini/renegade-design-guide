@@ -85,3 +85,9 @@ Porsche Newsroom · Taycan (EN) ↗
 - <https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-porsche-taycan/>
 - <https://rng-t.ru/accesories/hood-covers/carbon-hood-for-porsche-taycan/>
 - <https://rng-t.ru/accesories/spoilers/carbon-spoiler-for-porsche-taycan/>
+
+## Читайте также
+
+- [Подойдут ли моему Taycan диски 21″ как у Turbo GT с пакетом Weissach?](taycan-turbo-gt-21-inch-wheel-approval.md)
+- [После дождя в заднем багажнике Taycan мокро. Что проверить у спойлера?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [После снятия бампера на Taycan 2021 года появилось предупреждение ассистентов. Как узнать, выполняли ли WNL4?](../../library-306/ru/taycan-bumper-removal.md)

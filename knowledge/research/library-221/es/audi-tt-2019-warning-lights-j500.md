@@ -19,3 +19,9 @@ Audi USA 2063526/3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252002-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué sigue encendido el testigo del airbag del Audi R8 si el del ESC ya se apagó?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [Mi Audi TT de 2020 cruje al girar el volante en parado. ¿Qué cambia si solo oigo un clic al empezar a moverme marcha atrás?](audi-tt-steering-creak-while-parked.md)
+- [Audi · Mi TT RS avisó de un fallo de propulsión y la diagnosis sale limpia. ¿Qué hago?](../../library-306/es/audi-tt-rs-drive-warning.md)

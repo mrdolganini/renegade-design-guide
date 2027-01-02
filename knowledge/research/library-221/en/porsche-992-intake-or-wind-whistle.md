@@ -29,3 +29,8 @@ Porsche 92/26
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037830-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037832-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037848-0001.pdf>
+
+## Further reading
+
+- [My Porsche 911 rattles at the rear over bumps. Could it be an engine mount?](porsche-911-992-rear-knock-engine-mounts.md)
+- [Porsche · Why does my 911 Carrera turbo estimate include an exhaust manifold?](../../library-306/en/porsche-911-power-loss.md)

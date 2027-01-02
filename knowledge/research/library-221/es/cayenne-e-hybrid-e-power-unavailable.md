@@ -23,3 +23,8 @@ Porsche Cars North America · 156/22
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10233960-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Cayenne E-Hybrid indica PSM failed y el pedal del freno baja más. ¿Qué significa?](cayenne-e-hybrid-psm-wsc7.md)
+- [¿Por qué mi Cayenne Hybrid carga en casa y en el aparcamiento no arranca la carga?](../../library-306/es/cayenne-hybrid-charging.md)

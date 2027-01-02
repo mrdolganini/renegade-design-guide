@@ -26,3 +26,8 @@ BMW · G80 · BMW · G82 · BMW · G83 US
 - <https://www.press.bmwgroup.com/global/article/detail/T0319930EN/production-start-for-iconic-sports-car-at-bmw-group%E2%80%99s-munich-plant?language=en>
 - <https://www.press.bmwgroup.com/deutschland/article/attachment/T0319883DE/464470#page=1>
 - <https://www.press.bmwgroup.com/usa/article/attachment/T0333478EN_US/480066#page=1>
+
+## Further reading
+
+- [My BMW stopped recognising the key reliably after an update. Do I need a new fob?](bmw-key-detection-after-software-update.md)
+- [My BMW won’t unlock at the handle, then the key works again after I press a button. Why?](../../library-306/en/bmw-door-handle-unresponsive.md)

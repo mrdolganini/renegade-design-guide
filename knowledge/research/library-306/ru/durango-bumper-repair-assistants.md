@@ -30,3 +30,8 @@
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036355-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036354-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036353-0001.pdf>
+
+## Читайте также
+
+- [Dodge Durango · Включаю заднюю передачу, экран работает, но сзади ничего не видно. Заказывать камеру?](../../library-221/ru/durango-reverse-camera-screen.md)
+- [На схеме диагностики Durango 2024 блок багажника красный. Это значит, что нужно обновить ПО?](../../library-221/ru/durango-2024-power-liftgate-plgm.md)

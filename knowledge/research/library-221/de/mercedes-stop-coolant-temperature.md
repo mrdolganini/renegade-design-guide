@@ -31,3 +31,8 @@ GLS MY24 US · PDF 462–463
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_G_Wagon_OManual.pdf#page=421>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLS_SUV_OManual.pdf#page=425>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=462>
+
+## Weitere Beiträge
+
+- [Die Klimaanlage meines GLS bläst nach dem Befüllen wieder warme Luft. Ist die Dauer der Kühlung wichtig?](gls-air-conditioning-warm-after-recharge.md)
+- [Mercedes · Warum heizt mein GLE nach dem Start statt zu kühlen?](../../library-306/de/mercedes-gle-ac.md)

@@ -21,3 +21,8 @@ Rolls-Royce · 65217845-01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194321-9999.pdf>
+
+## Further reading
+
+- [My GLS started blowing warm air again after an A/C recharge. Does it matter how long it stayed cold?](gls-air-conditioning-warm-after-recharge.md)
+- [Porsche Cayenne · The air turns warm, then recovers on its own. Why are there no codes?](../../library-306/en/cayenne-ac-warm-air.md)

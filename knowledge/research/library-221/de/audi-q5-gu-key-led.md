@@ -31,3 +31,7 @@ Mehr zu diesem Modell · Die Heckklappe meines Audi Q5 klickt nur beim Funkschl�
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029381-0001.pdf>
 - <https://www.audiusa.com/en/support/help/video-tutorials/models/new-q5/layer/>
 - <https://rng-t.com/de/research/audi-q5-gu-tailgate-click-key/>
+
+## Weitere Beiträge
+
+- [Mein Audi hat einen Funkschlüssel und einen losen Schlüsselbart. Fehlt etwas?](audi-rs6-avant-key-set-57i3.md)

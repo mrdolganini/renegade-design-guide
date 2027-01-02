@@ -19,3 +19,7 @@ Quellen
 BMW NA · SIB 51 15 23 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242881-0001.pdf>
+
+## Weitere Beiträge
+
+- [Die untere Heckklappe meines X7 summt und bleibt stehen. Reicht die Erstzulassung 2021 zur Prüfung?](../../library-221/de/bmw-x7-lower-tailgate-stops.md)

@@ -33,3 +33,7 @@ Más sobre este modelo · ¿Por qué mi Maserati Levante registra fallos de ence
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039988-0001.pdf>
 - <https://ownerdocumentation.maserati.com/>
 - <https://rng-t.com/es/research/maserati-levante-misfires-one-bank/>
+
+## También te puede interesar
+
+- [El símbolo de batería de mi Levante se ha encendido en marcha. ¿Demuestra que la batería está agotada?](levante-battery-warning-while-driving.md)

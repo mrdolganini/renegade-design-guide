@@ -30,3 +30,8 @@ Jeep SRT MY2017 · PDF 140, 167, 174
 
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10138851-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee_SRT/4405.pdf#page=140>
+
+## Weitere Beiträge
+
+- [ABS und ESC leuchten beim Durango SRT 392. Was braucht die Werkstatt?](dodge-durango-srt-392-abs-esc-warning.md)
+- [Mein Grand Cherokee SRT quietscht nur gelegentlich beim Bremsen. Brauche ich neue Beläge?](../../library-306/de/grand-cherokee-srt-brake-whistle.md)

@@ -23,3 +23,9 @@ Taycan 34/25 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V896-2258.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11033365-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024108-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein LX 600 zeigt in R ein anderes Bild. Ist die Kamera defekt?](lexus-lx600-reverse-camera-switching.md)
+- [Mehrere Assistenzsysteme meines Porsche sind nicht verfügbar. Warum prüft die Werkstatt die in der Frontkamera gespeicherte FIN?](porsche-driver-assistance-zfas-vin.md)
+- [Nach dem Neustart funktionieren die Assistenten wieder. Muss das Steuergerät im Porsche neu?](../../library-306/de/porsche-assistants-offline.md)

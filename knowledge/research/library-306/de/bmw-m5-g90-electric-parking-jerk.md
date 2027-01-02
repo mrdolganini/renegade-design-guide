@@ -17,3 +17,7 @@ Quellen
 BMW SIB 24 01 26 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031572-0001.pdf>
+
+## Weitere Beiträge
+
+- [Nach dem Anschließen des Ladekabels leuchtet die Motorkontrollleuchte meines BMW M5 G90. Wie sehe ich, ob Strom geflossen ist?](../../library-221/de/bmw-m5-g90-charging-check-engine.md)

@@ -28,3 +28,8 @@ Porsche · 84/25 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029199-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037045-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025065-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mehrere Assistenzsysteme meines Porsche sind nicht verfügbar. Warum prüft die Werkstatt die in der Frontkamera gespeicherte FIN?](../../library-221/de/porsche-driver-assistance-zfas-vin.md)
+- [Porsche · Beim Rückwärtsfahren bleibt ein Bildfeld schwarz. Die anderen Kameras funktionieren. Gilt der Rückruf?](../../library-221/de/porsche-rear-camera-partial-image-recall.md)

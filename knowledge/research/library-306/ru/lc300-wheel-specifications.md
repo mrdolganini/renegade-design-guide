@@ -38,3 +38,7 @@ AP Racing · EN
 - <https://toyota.jp/pages/contents/faq/2.0/pdf/228/0196271.pdf#page=1>
 - <https://rng-t.ru/wheels/forged-wheels-for-toyota-land-cruiser-300/>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## Читайте также
+
+- [На сколько миллиметров уменьшится высота боковины шины LC300 при переходе с 18″ на 20″?](../../library-221/ru/toyota-lc300-tire-sidewall-18-vs-20.md)

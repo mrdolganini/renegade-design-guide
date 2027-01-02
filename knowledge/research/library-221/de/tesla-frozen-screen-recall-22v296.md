@@ -31,3 +31,10 @@ Tesla · SB-22-00-009 · 1
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V296-9024.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V296-0832.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V296-0266.pdf>
+
+## Weitere Beiträge
+
+- [Mercedes · Warum bleibt der mittlere Bildschirm im GLE trotz funktionierender Instrumente dunkel?](gle-instruments-on-centre-screen-dark.md)
+- [Muss ich einen Batterietermin buchen oder schaltet sich mein Tesla gerade ab?](tesla-low-voltage-alerts-shutdown.md)
+- [Bei meinem Levante von 2019 fällt CarPlay aus. Ist das dasselbe wie ein Neustart bei hoher Lautstärke?](levante-carplay-dropouts-or-reboot.md)
+- [Der Bildschirm im Cybertruck startet nach einem Update neu. Wie prüfe ich den zeitlichen Ablauf?](cybertruck-display-restart-after-update.md)

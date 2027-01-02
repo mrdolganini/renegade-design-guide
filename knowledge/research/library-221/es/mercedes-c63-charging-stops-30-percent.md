@@ -36,3 +36,8 @@ Mercedes-Benz · C Sedan MY24 · 208
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000706-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036192-0001.pdf>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_C%20Sedan%20Owners%20Manual.pdf#page=210>
+
+## También te puede interesar
+
+- [¿Por qué parpadea el testigo ESP de mi Mercedes-AMG C 63 o se queda encendido?](mercedes-amg-c63-w206-esp-light.md)
+- [Mi C 63 E Performance no arranca, ¿sigue disponible el modo eléctrico?](../../library-306/es/mercedes-c63-e-performance-start.md)

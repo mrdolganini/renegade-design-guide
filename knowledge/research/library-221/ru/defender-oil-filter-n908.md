@@ -20,3 +20,8 @@ NHTSA · N908
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V450-8905.PDF#page=1>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V450-1441.pdf>
+
+## Читайте также
+
+- [На трассе Defender показал перегрев, а через минуту стрелка вернулась. Можно ехать?](../../library-306/ru/defender-highway-overheat.md)
+- [Почему Defender просит долить антифриз, если в бачке MAX?](../../library-306/ru/defender-coolant-level-warning.md)

@@ -57,3 +57,7 @@ shop.tesla.com
 - <https://shop.tesla.com/product/cybertruck-20_-core-wheel-and-pirelli-winter-tire-package>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-tesla-cybertruck/>
 - <https://rng-t.com/ar/research/forged-wheel-documents/>
+
+## اقرأ أيضًا
+
+- [ماذا تعني زيادة 30 مم لكل جانب في ⁦Tesla Cybertruck⁩؟](../../library-306/ar/tesla-cybertruck-arch-width-30-mm.md)

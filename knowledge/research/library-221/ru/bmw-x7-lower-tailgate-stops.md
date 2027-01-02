@@ -24,3 +24,8 @@ BMW 51 02 22 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10201143-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238075-9999.pdf>
+
+## Читайте также
+
+- [BMW · На машине есть наклейка, а багажник на движение ноги не реагирует. Где датчик?](../../library-306/ru/bmw-tailgate-kick-sensor.md)
+- [Багажник BMW не открывается ни с ключа, ни из салона. С чего начать?](../../library-306/ru/bmw-tailgate-no-response.md)

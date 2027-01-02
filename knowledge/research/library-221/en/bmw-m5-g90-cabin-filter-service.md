@@ -23,3 +23,8 @@ BMW USA · 64 04 25 · rev. 3 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021112-0001.pdf>
+
+## Further reading
+
+- [Why is my BMW’s check engine light on with code 8013FE in the climate module?](bmw-ihka-fault-8013fe.md)
+- [BMW · Why does cold air suddenly turn warm even while driving?](../../library-306/en/bmw-ac-sudden-warm-air.md)

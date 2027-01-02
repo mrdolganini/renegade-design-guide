@@ -39,3 +39,9 @@ Audi 2069747/5 · 1–2,4–7
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245616-0001.pdf>
+
+## Читайте также
+
+- [Проекция на стекле Audi не включается, а после стоянки садится аккумулятор. Есть ли связь?](audi-head-up-display-battery-drain.md)
+- [Audi A8 / Q8 · Ошибка электросистемы 48 В. Сразу менять стартер-генератор?](audi-a8-q8-48v-starter-generator.md)
+- [Audi не заводится после стоянки. Что значит U300100 и нужно ли менять блок?](../../library-306/ru/audi-no-start-after-parking.md)

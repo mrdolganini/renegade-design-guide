@@ -40,3 +40,7 @@ Land Rover Defender
 - <https://files.pneu.jfnet.de/pdf/RZ-066164-A0-021/RZ-066164-A0-021-01~LR-5-120-72_5-ET32_BY-11023.pdf>
 - <https://felgen.jfnet.de/abe/KE8520_20_abe.pdf#page=58>
 - <https://rng-t.com/es/wheels/forged-wheels-for-land-rover-defender/>
+
+## También te puede interesar
+
+- [El informe del Defender 110 indica 1000 kg por llanta. ¿Por qué no duplicarlos?](../../library-221/es/defender-110-wheel-report-1000-kg.md)

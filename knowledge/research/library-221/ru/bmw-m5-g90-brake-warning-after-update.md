@@ -23,3 +23,10 @@ BMW USA · SIB 34 10 25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020910-0001.pdf>
+
+## Читайте также
+
+- [После подключения кабеля на BMW M5 G90 загорелся Check Engine. Как узнать, шла ли зарядка?](bmw-m5-g90-charging-check-engine.md)
+- [Почему при торможении BMW M5 G90 сзади гудит как турбина?](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [На Rolls-Royce Spectre загорелось предупреждение тормозной системы. Как проверить отзыв?](rolls-royce-spectre-brake-warning.md)
+- [После обновления BMW M5 пишет, что ехать нельзя. Это из-за ABS?](../../library-306/ru/bmw-m5-after-update.md)

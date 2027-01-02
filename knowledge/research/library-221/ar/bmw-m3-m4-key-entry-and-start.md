@@ -26,3 +26,8 @@ BMW · G80 · BMW · G82 · BMW · G83 US
 - <https://www.press.bmwgroup.com/global/article/detail/T0319930EN/production-start-for-iconic-sports-car-at-bmw-group%E2%80%99s-munich-plant?language=en>
 - <https://www.press.bmwgroup.com/deutschland/article/attachment/T0319883DE/464470#page=1>
 - <https://www.press.bmwgroup.com/usa/article/attachment/T0333478EN_US/480066#page=1>
+
+## اقرأ أيضًا
+
+- [بعد التحديث لم تعد BMW تتعرّف على المفتاح دائمًا. هل أحتاج إلى مفتاح جديد؟](bmw-key-detection-after-software-update.md)
+- [لا تفتح BMW عند لمس المقبض ثم يعمل المفتاح مجدداً بعد الضغط على زر. لماذا؟](../../library-306/ar/bmw-door-handle-unresponsive.md)

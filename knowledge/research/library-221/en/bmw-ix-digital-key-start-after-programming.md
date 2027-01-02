@@ -24,3 +24,8 @@ BMW USA · Digital Key / Digital Key Plus · 4
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227565-9999.pdf>
 - <https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/2025/GSG_BMWDigitalKey.pdf>
+
+## Further reading
+
+- [My BMW stopped recognising the key reliably after an update. Do I need a new fob?](bmw-key-detection-after-software-update.md)
+- [My BMW iX tailgate clicks open with the key but won’t lift. What should I check?](../../library-306/en/bmw-ix-door-unlocks.md)

@@ -25,3 +25,8 @@ BMW USA · SIB 64 05 26 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040184-0001.pdf>
+
+## Further reading
+
+- [Why is my BMW’s check engine light on with code 8013FE in the climate module?](bmw-ihka-fault-8013fe.md)
+- [My BMW AC is noisy and barely cools. Why flush the circuit?](../../library-306/en/bmw-ac-failure.md)

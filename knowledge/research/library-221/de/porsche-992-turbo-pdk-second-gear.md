@@ -23,3 +23,8 @@ Porsche · SY 24/23 · 2024-06-25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11003033-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein 911 Carrera mit PDK vibriert. Muss das Schwungrad wegen Fettspuren raus?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Porsche · Warum steht beim Turboladertausch am 911 Carrera auch der Abgaskrümmer im Angebot?](../../library-306/de/porsche-911-power-loss.md)

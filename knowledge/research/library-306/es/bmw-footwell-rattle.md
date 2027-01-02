@@ -24,3 +24,7 @@ BMW 61 01 24 · 2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013049-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005233-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué noto un zumbido bajo los pies al encender el aire en mi M2?](../../library-221/es/bmw-m2-g87-air-conditioning-floor-buzz.md)

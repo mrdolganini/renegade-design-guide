@@ -27,3 +27,9 @@ Porsche · Taycan · 26
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10219660-0001.pdf#page=1>
 - <https://newsroom.porsche.com/en/2022/products/porsche-taycan-model-range-software-update-2023-model-year-29112.html>
 - <https://newsroom.porsche.com/dam/jcr%3A93483663-c12b-43ca-98f5-b1b8b845e321/PAG%20Taycan%20Technology%20PM%20EN.pdf.PDF#page=26>
+
+## Further reading
+
+- [My BMW i5 shows fewer miles after an update. Has the battery lost capacity?](bmw-i5-range-after-update.md)
+- [My 2021 Taycan was plugged in but wouldn’t respond in the morning. Is a screenshot of the last session useful?](taycan-12v-last-charge-session.md)
+- [Porsche Taycan · Charging cuts out on hot days. Is the battery overheating?](../../library-306/en/taycan-charging-in-heat.md)

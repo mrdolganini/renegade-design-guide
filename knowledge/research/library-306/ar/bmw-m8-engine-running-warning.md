@@ -23,3 +23,7 @@
 BMW USA · SIB 61 07 22 · Rev. 1 · 2022-05-09 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214984-9999.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير أحمر ولم تعد سيارتي BMW تتسارع. ماذا أفعل الآن؟](../../library-221/ar/bmw-red-warning-loss-of-acceleration.md)

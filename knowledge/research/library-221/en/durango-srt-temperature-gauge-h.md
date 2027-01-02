@@ -20,3 +20,8 @@ Durango MY24 · PDF 251
 
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=250>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=251>
+
+## Further reading
+
+- [My 2020 Durango SRT 392 loses power and the lightning bolt flashes. What should I look for on the scan report?](durango-srt-392-etc-power-loss.md)
+- [What should I do if my Land Cruiser 300 shows a high coolant temperature warning?](../../library-306/en/land-cruiser-300-temperature-warning.md)

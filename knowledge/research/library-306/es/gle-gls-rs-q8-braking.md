@@ -24,3 +24,8 @@ Audi 2062052/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037485-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186555-0001.pdf>
+
+## También te puede interesar
+
+- [Para el GLE y el GLS figuran discos de freno delanteros de 375 o 400 mm. ¿Qué plantilla de freno pido?](../../library-221/es/gle-gls-375-400-brake-discs.md)
+- [Mi Q8 de 2021 vibra solo al frenar. El informe dice «discos comprobados». ¿Qué mediciones faltan?](../../library-221/es/audi-q8-vibration-under-braking.md)

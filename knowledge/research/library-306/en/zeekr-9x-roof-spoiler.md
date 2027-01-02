@@ -35,3 +35,7 @@ Body kit for Zeekr 9X
 - <https://rng-t.com/accesories/spoilers/zeekr-9x-tailgate-spoiler-carbon/>
 - <https://rng-t.com/accesories/spoilers/zeekr-9x-tailgate-spoiler-gloss-black/>
 - <https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/>
+
+## Further reading
+
+- [ZEEKR 8X Shadow / Dawn — What is the strip with the ZEEKR lettering called?](../../library-221/en/02_02-R2-8REAR.md)

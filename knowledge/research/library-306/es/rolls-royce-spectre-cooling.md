@@ -23,3 +23,7 @@ Fuentes
 Rolls-Royce NA · A 10 2026 02 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039813-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Spectre no muestra avisos. ¿Cómo compruebo si le afecta la campaña 24V-039?](../../library-221/es/rolls-royce-spectre-recall-24v039.md)

@@ -103,3 +103,7 @@ More on this model · BMW 5 G60 — What is the trim next to the front wheel cal
 - <https://rng-t.com/accesories/side-skirts/side-skirts-for-bmw-m5-g90/>
 - <https://rng-t.com/research/bmw-g60-spoiler-diffuser-code/>
 - <https://rng-t.com/research/bmw-g60-bumper-or-fender-insert/>
+
+## Further reading
+
+- [Why does the wheel shop ask about suspension when I order 21-inch wheels for my BMW 520i G60?](bmw-5-g60-21-inch-wheel-suspension.md)

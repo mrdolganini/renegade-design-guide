@@ -30,3 +30,8 @@ BMW NA · 26 04 26 · AWD
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf>
+
+## Further reading
+
+- [A red warning appeared and my BMW stopped accelerating. What do I do now?](bmw-red-warning-loss-of-acceleration.md)
+- [My BMW X6 or X7 cranks after parking but won’t start. Is the fuel pump bad?](../../library-306/en/bmw-x6-x7-cranks-no-start.md)

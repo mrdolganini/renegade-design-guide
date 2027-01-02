@@ -25,3 +25,7 @@ Audi USA 2060524/1
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022659-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022661-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179124-0001.pdf>
+
+## Читайте также
+
+- [На Levante 2019 года отваливается CarPlay. Это то же самое, что перезагрузка экрана на большой громкости?](../../library-221/ru/levante-carplay-dropouts-or-reboot.md)

@@ -54,3 +54,7 @@ BMW · G82 Competition · EN · 3
 - <https://newsroom.bmwgroup.com/emea/download/6f899575-dd4f-42db-9b92-a7d839779a7c/20260902111758744-657.pdf#page=1>
 - <https://newsroom.bmwgroup.com/emea/download/f43d7ad5-0fad-446b-b7bb-830d0d47a7bb/20260902111758807-153.pdf#page=3>
 - <https://rng-t.com/ar/research/bmw-m3-m2-m4-brake-clearance/>
+
+## اقرأ أيضًا
+
+- [هل تركب جنوط ⁦BMW M8⁩ كوبيه على الكشف أو غران كوبيه؟](bmw-m8-coupe-convertible-gran-coupe-wheels.md)

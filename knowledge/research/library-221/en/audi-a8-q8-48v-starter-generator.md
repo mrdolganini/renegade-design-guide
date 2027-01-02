@@ -22,3 +22,9 @@ A different US model year 2019 A8 or Q8 issue — no start and a dark instrument
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251623-0001.pdf>
 - <https://rng-t.com/research/audi-no-start-dark-cluster/>
+
+## Further reading
+
+- [My Audi won’t start after a night parked. The shop says the battery is flat. What should I ask before replacing it?](audi-overnight-battery-discharge.md)
+- [My Audi displayed several faults at once and lost power. Where should I start?](audi-multiple-warnings-power-loss.md)
+- [Does the starter-alternator recall apply to my Australian Audi?](../../library-306/en/audi-australia-starter-generator-recall.md)

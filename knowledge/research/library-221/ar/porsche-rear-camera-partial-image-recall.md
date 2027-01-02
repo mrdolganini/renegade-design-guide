@@ -23,3 +23,9 @@ Taycan 34/25 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V896-2258.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11033365-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024108-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تغيّرت الصورة في LX 600 عند اختيار R، فهل تعطلت الكاميرا؟](lexus-lx600-reverse-camera-switching.md)
+- [توقفت عدة أنظمة مساعدة في بورشه. لماذا يفحص الفني رقم الهيكل في بيانات الكاميرا؟](porsche-driver-assistance-zfas-vin.md)
+- [توقفت أنظمة المساعدة في بورشه ثم عادت بعد التشغيل. هل أغيّر الوحدة؟](../../library-306/ar/porsche-assistants-offline.md)

@@ -19,3 +19,7 @@
 Audi USA 2061277/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247498-0001.pdf>
+
+## Читайте также
+
+- [Вентилятор Levante шумит вовсю. Как описать, слабый обдув или нет холода?](../../library-221/ru/levante-blower-noise-or-low-airflow.md)

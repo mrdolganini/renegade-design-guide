@@ -35,3 +35,8 @@ GLE SUV MY2021 · 188 · 427
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026596-0001.pdf>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLE%20SUV_OM.pdf#page=190>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLE%20SUV_OM.pdf#page=429>
+
+## Further reading
+
+- [My 2025 G 63 came from the US. Does recall 25V254 mean the ESP has already failed?](mercedes-g63-25v254-esp-radar.md)
+- [My Q8 seemed to brake on an exit ramp. Why are there no fault codes?](../../library-306/en/audi-q8-unexpected-braking.md)

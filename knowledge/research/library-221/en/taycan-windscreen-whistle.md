@@ -21,3 +21,8 @@ Porsche SY 19/24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252570-0001.pdf>
+
+## Further reading
+
+- [Water in my Taycan’s rear trunk after rain — why check near the spoiler?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [My BMW X7 whistles on the highway. Why does it matter whether it comes from the bottom or side of the windshield?](../../library-306/en/bmw-x7-windshield-whistle.md)

@@ -24,3 +24,8 @@ Audi 2074303/12 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009929-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
+
+## Further reading
+
+- [My Audi is losing coolant. Why check a valve when replacing the pump?](../../library-306/en/audi-coolant-loss.md)
+- [My RS 6 Avant or RS 7 whistles occasionally. Why is the engine light on?](../../library-306/en/audi-rs6-rs7-whistle-warning.md)

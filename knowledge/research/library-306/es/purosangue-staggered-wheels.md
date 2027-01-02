@@ -37,3 +37,7 @@ Ferrari · EN
 - <https://africa.michelin.com/en/auto/manufacturers/ferrari/purosangue/purosangue/2026/6.5-v12-725>
 - <https://rng-t.com/es/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/>
 - <https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_Purosangue_EN.pdf>
+
+## También te puede interesar
+
+- [Mi Purosangue se desvía a la derecha tras cambiar los neumáticos delanteros. ¿Qué comparo con la factura?](../../library-221/es/ferrari-purosangue-pulls-after-new-front-tyres.md)

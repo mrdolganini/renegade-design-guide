@@ -33,3 +33,8 @@ Jeep SRT MY2017 · PDF 343–344
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10121744-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10224902-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee_SRT/4405.pdf#page=343>
+
+## Читайте также
+
+- [Dodge Durango · Включаю заднюю передачу, экран работает, но сзади ничего не видно. Заказывать камеру?](durango-reverse-camera-screen.md)
+- [В Cybertruck видны меню, но в режиме R нет картинки. Можно сдавать назад?](cybertruck-reverse-camera-image-missing.md)

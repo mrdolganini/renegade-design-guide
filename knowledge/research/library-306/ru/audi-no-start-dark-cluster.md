@@ -30,3 +30,7 @@ Audi 2055646/6
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10156501-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10176755-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
+
+## Читайте также
+
+- [Проекция на стекле Audi не включается, а после стоянки садится аккумулятор. Есть ли связь?](../../library-221/ru/audi-head-up-display-battery-drain.md)

@@ -39,3 +39,9 @@ Audi 2069747/5 · 1–2,4–7
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245616-0001.pdf>
+
+## También te puede interesar
+
+- [Audi · No funciona la proyección en el parabrisas y se descarga la batería al aparcar. ¿Están relacionados?](audi-head-up-display-battery-drain.md)
+- [Audi A8 / Q8 · Me sale un aviso del sistema de 48 V. ¿Tengo que cambiar el alternador de arranque?](audi-a8-q8-48v-starter-generator.md)
+- [Mi Audi no arranca después de aparcar. ¿Hay que cambiar la centralita por el U300100?](../../library-306/es/audi-no-start-after-parking.md)

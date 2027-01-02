@@ -54,3 +54,7 @@ Michelin · Маркировка шин
 - <https://rng-t.ru/research/bmw-x7-g07-raznoshirokie-diski-22/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained>
+
+## Читайте также
+
+- [На моём X7 есть пакет M Sport. Как понять, поместится ли суппорт за спицами?](../../library-221/ru/bmw-x7-g07-m-sport-brake-clearance.md)

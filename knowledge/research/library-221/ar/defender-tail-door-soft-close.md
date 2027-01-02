@@ -23,3 +23,8 @@ JLR · April 2022 · 35
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10211127-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا لا يرتفع باب صندوق LX 600 بعد إعادة توصيل البطارية؟](lexus-lx600-liftgate-battery-reconnection.md)
+- [أسمع طقطقة أمامية فوق المطبات، فهل يحتك طقم الهيكل في ديفندر؟](../../library-306/ar/defender-body-kit-rattle.md)

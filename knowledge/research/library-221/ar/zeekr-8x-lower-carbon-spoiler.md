@@ -41,3 +41,7 @@
 - <https://rng-t.com/ar/accesories/spoilers/zeekr-8x-shadow-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/ar/accesories/spoilers/zeekr-8x-ultra-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/ar/research/zeekr-8x-roof-spoiler-position/>
+
+## اقرأ أيضًا
+
+- [ZEEKR 8X Shadow / Dawn — ما اسم الشريط الذي يحمل حروف ZEEKR؟](02_02-R2-8REAR.md)

@@ -31,3 +31,7 @@ JLR SSM76487
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020213-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037117-0001.pdf>
+
+## Читайте также
+
+- [Вентилятор Levante шумит вовсю. Как описать, слабый обдув или нет холода?](../../library-221/ru/levante-blower-noise-or-low-airflow.md)

@@ -40,3 +40,7 @@ What a full BMW XM body kit may leave out
 - <https://rng-t.com/accesories/other/carbon-door-covers-for-bmw-xm/>
 - <https://rng-t.com/body_kit/bmw/bmw-xm/>
 - <https://rng-t.com/research/bmw-xm-kit-contents/>
+
+## Further reading
+
+- [BMW XM G09 — Which XM spoiler sits above the glass?](../../library-306/en/bmw-xm-g09-roof-or-tailgate-spoiler.md)

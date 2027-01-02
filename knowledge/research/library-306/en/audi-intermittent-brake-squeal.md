@@ -19,3 +19,7 @@ Sources
 Audi 2034181/24 · 1, 4–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242942-0001.pdf>
+
+## Further reading
+
+- [My Ghost II or Cullinan squeals when I brake gently to park. Do I need new discs?](../../library-221/en/ghost-cullinan-brake-squeal-parking.md)

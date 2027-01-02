@@ -30,3 +30,7 @@ Audi 2055646/6
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10156501-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10176755-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
+
+## También te puede interesar
+
+- [Audi · No funciona la proyección en el parabrisas y se descarga la batería al aparcar. ¿Están relacionados?](../../library-221/es/audi-head-up-display-battery-drain.md)

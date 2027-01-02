@@ -19,3 +19,9 @@ Toyota Australia 2026-06-30
 ---
 
 - <https://pressroom.toyota.com.au/PressRelease?pr-code=a6a9b738-bf2d-4d13-a81b-5beaa18a0094>
+
+## Читайте также
+
+- [На Land Cruiser 300 загорелся значок аккумулятора. Нужно покупать новый?](land-cruiser-300-battery-warning-japan.md)
+- [Мой LX 600 ползёт в нейтрали. Это отзыв из-за потери тяги?](lexus-lx600-neutral-creep-recalls.md)
+- [Что делать, если на Land Cruiser 300 загорелся индикатор высокой температуры?](../../library-306/ru/land-cruiser-300-temperature-warning.md)

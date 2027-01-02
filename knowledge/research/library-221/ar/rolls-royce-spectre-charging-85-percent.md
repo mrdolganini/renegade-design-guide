@@ -29,3 +29,8 @@ Electrify America · Charge history
 - <https://www.rolls-roycemotorcars.com/en_US/ownership/charging.html>
 - <https://www.electrifyamerica.com/soc-pilot/>
 - <https://www.electrifyamerica.com/mobile-faq/>
+
+## اقرأ أيضًا
+
+- [رولز رويس · لا يظهر تحذير في سيارتي سبيكتر. كيف أعرف إن كان الاستدعاء 24V-039 يشملها؟](rolls-royce-spectre-recall-24v039.md)
+- [بورشه · تايكان لا تبدأ الشحن، فلماذا يقترح المركز شاحنًا بقدرة أقل؟](../../library-306/ar/taycan-charging-failure.md)

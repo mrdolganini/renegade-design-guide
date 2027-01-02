@@ -17,3 +17,7 @@ Sources
 Audi USA 2061331/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10183457-0001.pdf>
+
+## Further reading
+
+- [Both ABS and ESC lights came on in my Audi. Do I need a new sensor?](../../library-221/en/audi-abs-esc-wheel-speed-signal.md)

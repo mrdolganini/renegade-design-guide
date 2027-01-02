@@ -17,3 +17,7 @@ Quellen
 BMW NA · 51 17 23 Rev. 1 · 2024-02-16 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10250371-0001.pdf>
+
+## Weitere Beiträge
+
+- [Die Türdichtung am BMW XM G09 oder M5 F90 löst sich an der Verbindungsstelle. Muss ich die ganze Dichtung ersetzen lassen?](../../library-221/de/bmw-xm-m5-door-seal-joint.md)

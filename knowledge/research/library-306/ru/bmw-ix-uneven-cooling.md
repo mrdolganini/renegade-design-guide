@@ -17,3 +17,8 @@ BMW США в 64 08 22 рассматривает iX I20 с начала про�
 BMW USA 64 08 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10228439-9999.pdf>
+
+## Читайте также
+
+- [На BMW горит Check Engine, а ошибка 8013FE записана в климате. Почему?](../../library-221/ru/bmw-ihka-fault-8013fe.md)
+- [BMW · Под моим iX лужа, а печка еле греет. Сломался отопитель?](../../library-221/ru/bmw-ix-weak-heating-coolant-leak.md)
