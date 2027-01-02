@@ -31,3 +31,9 @@ Audi 2057768/1 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036914-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144688-9999.pdf#page=46>
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10168781-0001.pdf>
+
+## Читайте также
+
+- [На Audi R8 погасла лампа ESC, а индикатор подушки безопасности всё ещё горит. Почему?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [На Q8 2021 года вибрация только при торможении. В отчёте написали «диски проверены». Какие цифры запросить?](audi-q8-vibration-under-braking.md)
+- [На Audi A5 горит ABS. Почему мастер проверяет проводку, если ошибка указывает на датчик?](../../library-306/ru/audi-a5-abs-warning.md)

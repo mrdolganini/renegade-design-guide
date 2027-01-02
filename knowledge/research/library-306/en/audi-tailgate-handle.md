@@ -17,3 +17,7 @@ Sources
 Audi USA · 2079214/6 · 1–3, 6–7
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040570-0001.pdf>
+
+## Further reading
+
+- [Tesla · The touchscreen opens the trunk but the outside switch does nothing. Is the latch faulty?](../../library-221/en/tesla-exterior-trunk-switch.md)

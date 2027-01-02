@@ -25,3 +25,10 @@ BMW · Part 573 · 2025-06-13
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-0855.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-7784.pdf#page=1>
+
+## Читайте также
+
+- [Почему BMW перестала ехать, хотя двигатель работает? Можно ли оставить её в P?](bmw-loss-of-drive-park-lock.md)
+- [В BMW появилась вибрация. Как узнать, касается ли меня замена двухмассового маховика?](bmw-dual-mass-flywheel-diagnosis.md)
+- [BMW 7 серии G70 с мотором S68T потеряла мощность. Что сообщить сервису о жёлтом предупреждении?](bmw-g70-s68t-power-loss.md)
+- [Мотор M8 уже работает, а машина пишет, что ключа нет. Что проверить?](../../library-306/ru/bmw-m8-engine-running-warning.md)

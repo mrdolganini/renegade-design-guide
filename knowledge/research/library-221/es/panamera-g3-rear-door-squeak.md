@@ -23,3 +23,8 @@ Porsche North America · 100/24 · 2024-07-17 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005766-0001.pdf>
+
+## También te puede interesar
+
+- [El asiento del Cayenne golpea o zumba al moverlo. ¿Hay que cambiar el bastidor?](../../library-306/es/cayenne-seat-noise.md)
+- [¿Por qué cuesta abrir la puerta de mi Maserati Levante cuando hace frío?](levante-soft-close-cold-weather.md)

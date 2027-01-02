@@ -19,3 +19,7 @@
 BMW USA · 17 02 20 · 2022-08-24
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10224198-9999.pdf>
+
+## Читайте также
+
+- [BMW X7 просит долить антифриз, хотя на холодную уровень нормальный. Почему?](../../library-221/ru/bmw-x7-coolant-level-message.md)

@@ -23,3 +23,8 @@ Lamborghini BI.11.19 rev. 01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10162708-9999.pdf>
+
+## Читайте также
+
+- [Urus работает неровно, но Check Engine не горит. Можно ли исключить пропуски?](lamborghini-urus-rough-running-no-mil.md)
+- [На Lamborghini Urus после сход-развала недоступен ассистент. Как проверить, нужна ли калибровка?](../../library-306/ru/urus-assistance-after-alignment.md)

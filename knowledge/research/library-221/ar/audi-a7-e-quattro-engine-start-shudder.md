@@ -23,3 +23,8 @@ Audi USA · 2071340/4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040561-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير أصفر في A7 وذكر الفحص مصهر الجهد العالي. هل أبدّله؟](../../library-306/ar/audi-a7-yellow-warning-fuse.md)
+- [أودي A7 لا تصبح جاهزة للقيادة بعد الوقوف، هل أحتاج إلى بطارية دفع جديدة؟](../../library-306/ar/audi-a7-not-ready-after-parking.md)

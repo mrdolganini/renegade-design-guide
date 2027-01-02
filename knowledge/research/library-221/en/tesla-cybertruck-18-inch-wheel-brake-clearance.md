@@ -57,3 +57,7 @@ Checking documents for a specific forged wheel variant
 - <https://shop.tesla.com/product/cybertruck-20_-core-wheel-and-pirelli-winter-tire-package>
 - <https://rng-t.com/wheels/forged-wheels-for-tesla-cybertruck/>
 - <https://rng-t.com/research/forged-wheel-documents/>
+
+## Further reading
+
+- [Tesla Cybertruck. What does 30 mm per side mean?](../../library-306/en/tesla-cybertruck-arch-width-30-mm.md)

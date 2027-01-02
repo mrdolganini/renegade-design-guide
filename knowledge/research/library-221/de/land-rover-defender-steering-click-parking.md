@@ -29,3 +29,7 @@ Anderes Symptom beim Defender – Ruckeln hinten bei langsamer Kurvenfahrt
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246414-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10217289-0001.pdf>
 - <https://rng-t.com/de/research/defender-parking-judder/>
+
+## Weitere Beiträge
+
+- [Warum spüre ich beim Bremsen im Defender ein rhythmisches Klopfen im Boden?](land-rover-braking-floor-judder.md)

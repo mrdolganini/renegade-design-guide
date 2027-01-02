@@ -32,3 +32,7 @@ Audi 2070349/6 · V6 TFSI · 1–5
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249580-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030999-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر رمز التبريد الأحمر في RS6 أو RS7، فهل أطفئ المحرك؟](../../library-221/ar/audi-rs6-rs7-red-coolant-warning.md)

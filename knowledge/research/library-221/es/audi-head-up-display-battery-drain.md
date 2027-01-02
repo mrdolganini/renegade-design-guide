@@ -21,3 +21,8 @@ Audi 2069055/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231072-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi no arranca por la mañana y dicen que la batería está descargada. ¿Qué pregunto antes de cambiarla?](audi-overnight-battery-discharge.md)
+- [Mi Audi no arranca y el cuadro no se enciende. ¿Se ha descargado la batería?](../../library-306/es/audi-no-start-dark-cluster.md)

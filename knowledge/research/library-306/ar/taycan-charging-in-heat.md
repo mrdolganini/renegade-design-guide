@@ -17,3 +17,8 @@
 Porsche 126/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10248240-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · طلبت تايكان التوقف وفقدت الدفع. ماذا أراجع بعد الوقوف؟](../../library-221/ar/taycan-amb5-stop-warning.md)
+- [تُظهر تايكان كيلومترات أقل بعد التحديث. هل زاد استهلاك الطاقة؟](../../library-221/ar/taycan-range-after-update.md)

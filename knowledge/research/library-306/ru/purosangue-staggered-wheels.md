@@ -37,3 +37,7 @@ Ferrari · EN
 - <https://africa.michelin.com/en/auto/manufacturers/ferrari/purosangue/purosangue/2026/6.5-v12-725>
 - <https://rng-t.ru/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/>
 - <https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_Purosangue_EN.pdf>
+
+## Читайте также
+
+- [Purosangue тянет вправо после замены передних шин. Что сверить со счётом?](../../library-221/ru/ferrari-purosangue-pulls-after-new-front-tyres.md)

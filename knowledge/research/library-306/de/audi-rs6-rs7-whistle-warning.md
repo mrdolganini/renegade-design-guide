@@ -21,3 +21,7 @@ Quellen
 Audi of America 2069351/4
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242909-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein RS6 oder RS7 zeigt das rote Kühlmittelsymbol. Soll ich den Motor abstellen?](../../library-221/de/audi-rs6-rs7-red-coolant-warning.md)

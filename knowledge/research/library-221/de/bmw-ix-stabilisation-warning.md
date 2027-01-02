@@ -21,3 +21,8 @@ BMW · SIB 61 01 26 · Rev. 2 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034462-0001.pdf>
+
+## Weitere Beiträge
+
+- [Im Winter fällt die Fahrassistenz meines BMW iX aus. Wie lässt sich die Grillheizung prüfen?](../../library-306/de/bmw-ix-winter-assistants.md)
+- [Mein BMW iX poltert auf Bodenwellen und knackt beim Einparken. Hängt das zusammen?](../../library-306/de/bmw-ix-front-knock.md)

@@ -27,3 +27,9 @@ Más sobre este modelo · Veo los menús de mi Cybertruck pero no la imagen al p
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-9A3B88F2-55FA-46C7-9ACA-6236EB8487F8.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html>
 - <https://rng-t.com/es/research/cybertruck-reverse-camera-image-missing/>
+
+## También te puede interesar
+
+- [En Off-Road Vitals de mi Cybertruck aparece una temperatura en amarillo o rojo. ¿Cómo sé si es la del motor o la de la batería?](cybertruck-off-road-vitals-temperature.md)
+- [La pantalla se bloqueó antes de enchufar el Tesla. ¿Me afecta la campaña 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [Mi Cybertruck no llegó al límite. ¿Cómo distingo una sesión interrumpida de otra que nunca empezó?](cybertruck-charge-limit-not-reached.md)

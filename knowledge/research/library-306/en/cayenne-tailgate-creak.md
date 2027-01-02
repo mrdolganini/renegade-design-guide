@@ -23,3 +23,7 @@ Sources
 Porsche Cars North America · TI 62/24 · 2025-11-10
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026359-0001.pdf>
+
+## Further reading
+
+- [Water in my Taycan’s rear trunk after rain — why check near the spoiler?](../../library-221/en/porsche-taycan-rear-trunk-water-spoiler.md)

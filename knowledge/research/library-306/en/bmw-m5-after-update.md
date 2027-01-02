@@ -23,3 +23,7 @@ Sources
 BMW NA 34 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187475-9999.pdf>
+
+## Further reading
+
+- [My BMW M5 showed a brake warning after programming. What should I check?](../../library-221/en/bmw-m5-g90-brake-warning-after-update.md)

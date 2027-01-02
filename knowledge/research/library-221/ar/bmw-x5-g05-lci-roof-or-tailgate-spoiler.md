@@ -26,3 +26,7 @@
 - <https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## اقرأ أيضًا
+
+- [BMW X5 G05 LCI — ما الحلية المناسبة للفتحة تحت المصباح؟](../../library-306/ar/bmw-x5-g05-lci-bumper-opening.md)

@@ -22,3 +22,8 @@ Porsche 26/25 rev. 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039066-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025134-0001.pdf>
+
+## Читайте также
+
+- [Taycan 2021 года стоял на зарядке, утром не реагирует. Сохранить скриншот последней сессии?](../../library-221/ru/taycan-12v-last-charge-session.md)
+- [Rolls-Royce Spectre перестал заряжаться на 85%. Как понять, кто завершил сеанс?](../../library-221/ru/rolls-royce-spectre-charging-85-percent.md)

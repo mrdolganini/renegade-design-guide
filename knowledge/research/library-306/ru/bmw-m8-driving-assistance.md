@@ -20,3 +20,7 @@ BMW 66 08 20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182624-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214992-9999.pdf>
+
+## Читайте также
+
+- [Подойдут ли диски с BMW M8 Coupé на кабриолет или Gran Coupé?](../../library-221/ru/bmw-m8-coupe-convertible-gran-coupe-wheels.md)

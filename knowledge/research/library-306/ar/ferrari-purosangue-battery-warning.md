@@ -24,3 +24,7 @@ Ferrari F175 · 12/2022
 
 - <https://techinfo-test.ferrari.com/static/security/files/81>
 - <https://techinfo-test.ferrari.com/static/security/files/43>
+
+## اقرأ أيضًا
+
+- [بعد صيانة بطارية 12 فولت في بوروسانغوي، الشنطة تفتح بالريموت بس ما تفتح من زر باب السائق. وش أسأل الورشة؟](../../library-221/ar/purosangue-tailgate-after-battery-service.md)

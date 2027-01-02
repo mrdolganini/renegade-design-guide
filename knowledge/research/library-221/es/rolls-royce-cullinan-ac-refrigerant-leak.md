@@ -21,3 +21,8 @@ Rolls-Royce · 65217845-01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194321-9999.pdf>
+
+## También te puede interesar
+
+- [Mi GLS volvió a echar aire caliente después de la recarga. ¿Importa cuánto duró el frío?](gls-air-conditioning-warm-after-recharge.md)
+- [Porsche Cayenne · Sale aire caliente y vuelve a enfriar solo. ¿Por qué no hay códigos?](../../library-306/es/cayenne-ac-warm-air.md)

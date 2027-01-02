@@ -25,3 +25,7 @@ Audi USA 2062953/4
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005964-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10204962-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10234553-0001.pdf>
+
+## Further reading
+
+- [My 2021 Audi A7 e quattro shudders as the petrol engine kicks in just after I pull away. Does it matter that the charge gauge is in the red?](../../library-221/en/audi-a7-e-quattro-engine-start-shudder.md)

@@ -21,3 +21,8 @@ Audi · 2059841/5 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249150-0001.pdf>
+
+## Further reading
+
+- [My Audi A8 or Q8 shows an air suspension fault. Do I need a new compressor?](audi-a8-q8-air-suspension-j775.md)
+- [My 2020 Q8 liftgate opens with the remote but not with a foot gesture. What should I check before buying a sensor?](../../library-306/en/audi-q8-tailgate-key-only.md)

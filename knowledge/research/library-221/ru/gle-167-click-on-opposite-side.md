@@ -28,3 +28,10 @@ Mercedes-Benz LI40.10-P-059248 v8
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035214-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024358-0001.pdf>
+
+## Читайте также
+
+- [Почему на малой скорости щёлкает крышка задней камеры GLE, хотя изображение в порядке?](gle-rear-camera-cover-click.md)
+- [Почему при резком торможении на E-Class слышен один щелчок?](mercedes-e-class-w213-single-brake-click.md)
+- [Mercedes · На кочках под GLE или GLS что-то гремит. Как проверить активный стабилизатор?](../../library-306/ru/mercedes-gle-gls-underbody-noise.md)
+- [После замены колёс в сборе на GLE SUV 2020 года появилась вибрация. Достаточно балансировки передних?](../../library-306/ru/gle-wheel-change-vibration.md)

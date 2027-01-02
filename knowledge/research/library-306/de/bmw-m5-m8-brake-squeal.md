@@ -19,3 +19,8 @@ Quellen
 BMW 34 07 14 R3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244237-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum heulen die hinteren Bremsen meines BMW M5 G90 wie eine Turbine?](../../library-221/de/bmw-m5-g90-rear-brake-turbine-noise.md)
+- [Beim Bremsen im BMW M zittert erst das Lenkrad, dann dröhnt es im Auto. Warum?](../../library-221/de/bmw-m-compound-brake-hum.md)

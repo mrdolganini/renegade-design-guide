@@ -33,3 +33,7 @@
 - <https://rng-t.com/ar/accesories/spoilers/carbon-roof-spoiler-for-bmw-xm/>
 - <https://rng-t.com/ar/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-xm/>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-xm/>
+
+## اقرأ أيضًا
+
+- [⁦BMW XM G09⁩ — كيف أميّز بين حلية الصدام وحلية الباب الخارجية؟](../../library-221/ar/bmw-xm-g09-bumper-inserts-or-door-trims.md)

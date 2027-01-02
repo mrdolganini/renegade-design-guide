@@ -23,3 +23,8 @@ Porsche Cars North America · ATI 2209.1 · 2022-05-11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213072-0001.pdf>
+
+## Читайте также
+
+- [Taycan попросил остановиться и перестал разгоняться. Что проверить после остановки?](taycan-amb5-stop-warning.md)
+- [Taycan не переходит в режим готовности. Виновата зарядная станция?](../../library-306/ru/taycan-not-ready.md)

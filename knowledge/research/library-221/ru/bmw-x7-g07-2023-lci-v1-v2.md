@@ -103,3 +103,7 @@ X7 G07 LCI — передняя губа V2 или задний диффузор
 - <https://rng-t.ru/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/>
 - <https://rng-t.ru/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7-2/>
 - <https://rng-t.ru/research/bmw-x7-g07-lci-front-lip-v2/>
+
+## Читайте также
+
+- [BMW X7 G07 / G07 LCI — можно ли перенести размер расширителей на рестайлинг?](../../library-306/ru/bmw-x7-g07-facelift-fitment.md)

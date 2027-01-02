@@ -24,3 +24,8 @@ BMW USA · Digital Key / Digital Key Plus · 4
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227565-9999.pdf>
 - <https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/2025/GSG_BMWDigitalKey.pdf>
+
+## اقرأ أيضًا
+
+- [بعد التحديث لم تعد BMW تتعرّف على المفتاح دائمًا. هل أحتاج إلى مفتاح جديد؟](bmw-key-detection-after-software-update.md)
+- [أسمع صوت فتح قفل الصندوق بمفتاح BMW iX لكن الباب لا يرتفع. ماذا أفحص؟](../../library-306/ar/bmw-ix-door-unlocks.md)

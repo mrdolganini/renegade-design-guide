@@ -45,3 +45,8 @@ Mercedes-Benz USA · MY2026
 - <https://hardrockoffroad.com/resources/off-road-wheel-load-capacity/>
 - <https://www.mbusa.com/content/mb-nafta/en_us/vehicles/model/gls/maybach/gls600z4.html>
 - <https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/pdf/CFR-2024-title49-vol6-sec567-4.pdf#page=2>
+
+## También te puede interesar
+
+- [¿Cuatro llantas idénticas de 21 pulgadas para el Rolls-Royce Wraith?](rolls-royce-wraith-21-inch-square-setup.md)
+- [Mi GLE lleva cuatro 275/50 R20, ¿puedo pedir cuatro llantas iguales?](../../library-306/es/gle-275-50-r20-wheels.md)

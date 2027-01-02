@@ -23,3 +23,8 @@ Porsche Cars North America · ATI 2209.1 · 2022-05-11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213072-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · طلبت تايكان التوقف وفقدت الدفع. ماذا أراجع بعد الوقوف؟](taycan-amb5-stop-warning.md)
+- [بورشه · تايكان لا تدخل وضع الاستعداد للقيادة، هل المشكلة في محطة الشحن؟](../../library-306/ar/taycan-not-ready.md)

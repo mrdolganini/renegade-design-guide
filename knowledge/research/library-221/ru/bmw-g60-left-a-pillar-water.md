@@ -24,3 +24,9 @@
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027770-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015857-0001.pdf>
+
+## Читайте также
+
+- [BMW G60 или M5 G90 скрипит в повороте. Почему звук слышен у стойки?](bmw-g60-g90-hood-hinge-creak.md)
+- [BMW · Слышен свист у крыши, а после дождя в салоне сухо. Может ли быть щель?](bmw-roof-whistle-without-leak.md)
+- [После дождя в багажнике BMW X7 мокро. Это течёт панорамная крыша?](../../library-306/ru/bmw-x7-water-in-trunk.md)

@@ -19,3 +19,7 @@ Fuentes
 BMW NA · SIB 51 15 23 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242881-0001.pdf>
+
+## También te puede interesar
+
+- [Mi X7 es de 2021. Se oye un zumbido abajo al abrir el portón. ¿Sirve la fecha de matriculación para consultar el boletín?](../../library-221/es/bmw-x7-lower-tailgate-stops.md)

@@ -24,3 +24,9 @@ Quellen
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027770-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015857-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum knarzt mein BMW G60 oder M5 G90 in Kurven an der A-Säule?](bmw-g60-g90-hood-hinge-creak.md)
+- [BMW · Das Dach pfeift, bleibt bei Regen aber trocken. Kann ein Spalt vorliegen?](bmw-roof-whistle-without-leak.md)
+- [Nach dem Regen ist der Kofferraum meines BMW X7 nass. Liegt es am Panoramadach?](../../library-306/de/bmw-x7-water-in-trunk.md)

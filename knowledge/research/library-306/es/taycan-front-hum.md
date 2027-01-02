@@ -23,3 +23,7 @@ Fuentes
 Porsche Cars North America · SY 86/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240406-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan de 2025 da un golpe delante al pasar por pequeños baches en ciudad. ¿Cómo compruebo si entra en el boletín?](../../library-221/es/taycan-front-clunk-1p8.md)

@@ -26,3 +26,9 @@ Mercedes-Benz LI82.85-P-071623 v4
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026952-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240163-0001.pdf>
+
+## Читайте также
+
+- [Mercedes-Benz · USA MY2021 — На ходу загорелось предупреждение 12 В. Глушить двигатель или оставить работающим?](03_03-MB-12V-MY21.md)
+- [Почему на малой скорости щёлкает крышка задней камеры GLE, хотя изображение в порядке?](gle-rear-camera-cover-click.md)
+- [Экран Tesla завис ещё до подключения к быстрой зарядке. Подходит ли отзыв 22V-296?](tesla-frozen-screen-recall-22v296.md)

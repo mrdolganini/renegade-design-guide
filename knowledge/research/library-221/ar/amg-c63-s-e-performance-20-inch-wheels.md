@@ -21,3 +21,8 @@ Mercedes-AMG EN
 ---
 
 - <https://media.mercedes-benz.com/en/article/fc4ce1e7-0e7d-475e-86cb-220fc54e4859>
+
+## اقرأ أيضًا
+
+- [ماذا تحصل عليه مقابل فرق السعر بين الجنوط المطروقة والمصبوبة؟](../../library-306/ar/forged-vs-cast-wheels.md)
+- [لماذا أسمع تكتكة قرب العجلة الأمامية اليمنى في C 63 والسيارة واقفة؟](../../library-306/ar/mercedes-c63-front-wheel-tick.md)

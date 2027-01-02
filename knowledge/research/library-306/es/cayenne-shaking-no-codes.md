@@ -19,3 +19,7 @@ Fuentes
 Porsche 41/21 · 2021-04-23
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10191746-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Urus tiembla sin encender el testigo del motor. ¿Puede fallar la combustión?](../../library-221/es/lamborghini-urus-rough-running-no-mil.md)

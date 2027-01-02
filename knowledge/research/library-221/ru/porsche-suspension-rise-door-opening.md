@@ -34,3 +34,10 @@ Porsche Panamera · Comfort entry
 - <https://newsroom.porsche.com/en_US/2024/products/02062024_The_new_2025-_Porsche_Taycan_models.html>
 - <https://newsroom.porsche.com/en_US/2024/products/porsche-new-panamera-e-hybrid-variants-35289.html>
 - <https://newsroom.porsche.com/en/press-kits/panamera/chassis-and-brakes.html>
+
+## Читайте также
+
+- [На Audi A8 или Q8 загорелась ошибка пневмоподвески. Менять компрессор?](audi-a8-q8-air-suspension-j775.md)
+- [BMW X5 опустился сразу после остановки. Почему утром он снова выше?](bmw-x5-parking-height-change.md)
+- [На GLS 2024 года при погрузке опустилась задняя часть. Что означает лампа кнопки в багажнике?](gls-2024-rear-lowering-while-loading.md)
+- [Почему на Taycan звук меняется вместе с высотой руля?](../../library-306/ru/taycan-ride-height-noise.md)

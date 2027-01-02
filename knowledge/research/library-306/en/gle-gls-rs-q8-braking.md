@@ -24,3 +24,8 @@ Audi 2062052/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037485-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186555-0001.pdf>
+
+## Further reading
+
+- [GLE and GLS listings show 375 or 400 mm front brake discs. Which brake template should I request?](../../library-221/en/gle-gls-375-400-brake-discs.md)
+- [My 2021 Q8 vibrates only under braking. The invoice says “rotors checked.” Which readings should I ask for?](../../library-221/en/audi-q8-vibration-under-braking.md)

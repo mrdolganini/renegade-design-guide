@@ -17,3 +17,8 @@
 BMW USA 64 08 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10228439-9999.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تضيء لمبة المحرك في BMW ويظهر الرمز 8013FE في وحدة المكيّف؟](../../library-221/ar/bmw-ihka-fault-8013fe.md)
+- [BMW · وجدت بقعة تحت سيارتي iX والتدفئة ضعيفة، فهل تعطل السخان؟](../../library-221/ar/bmw-ix-weak-heating-coolant-leak.md)

@@ -29,3 +29,7 @@ Otro síntoma del Defender — tirones atrás al girar despacio
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246414-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10217289-0001.pdf>
 - <https://rng-t.com/es/research/defender-parking-judder/>
+
+## También te puede interesar
+
+- [¿Por qué noto golpes rítmicos bajo los pies al frenar con el Defender?](land-rover-braking-floor-judder.md)

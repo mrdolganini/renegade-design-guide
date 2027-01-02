@@ -28,3 +28,7 @@ BMW 54 11 19 · 7 · 18, 20–21, 24
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
+
+## Weitere Beiträge
+
+- [Die linke A-Säule meines G60 von 2024 ist feucht. Fällt mein Wagen unter die Maßnahme zum Wasserablauf?](../../library-221/de/bmw-g60-left-a-pillar-water.md)

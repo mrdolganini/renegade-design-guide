@@ -22,3 +22,7 @@
 
 - <https://rng-t.com/ar/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/>
 - <https://rng-t.com/ar/research/zeekr-8x-lower-carbon-spoiler/>
+
+## اقرأ أيضًا
+
+- [ZEEKR 8X Shadow / Dawn — ما اسم الشريط الذي يحمل حروف ZEEKR؟](02_02-R2-8REAR.md)

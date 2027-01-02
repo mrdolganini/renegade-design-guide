@@ -21,3 +21,8 @@ FCA US · 18-084-23 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243231-9999.pdf>
+
+## Further reading
+
+- [My 2020 Grand Cherokee lost power and logged P0606. Does the shop need to know whether it’s an SRT or a Trackhawk?](../../library-306/en/grand-cherokee-power-loss.md)
+- [Why did my Jeep stop shifting after losing power?](../../library-306/en/jeep-shifting-power-limit.md)

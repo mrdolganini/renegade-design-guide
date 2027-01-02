@@ -30,3 +30,8 @@ Audi of America · 22V225 · EN
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2852.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V225-5117.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2365.pdf>
+
+## También te puede interesar
+
+- [Mi Audi A6 2.0 da tirones en marcha. ¿Qué debe revisar el taller si aparece P010600 o P023600?](../../library-221/es/audi-a6-20-hesitation-g31.md)
+- [¿Por qué suena a chapa mi Audi R8 al acelerar entre 2.000 y 2.500 rpm?](../../library-221/es/audi-r8-rattle-2000-2500-rpm.md)

@@ -30,3 +30,8 @@ Fuentes
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036355-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036354-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036353-0001.pdf>
+
+## También te puede interesar
+
+- [Dodge Durango · La pantalla funciona pero al poner la R no veo la imagen. ¿Cambio la cámara?](../../library-221/es/durango-reverse-camera-screen.md)
+- [En el escáner de mi Durango 2024 sale en rojo el módulo de la cajuela. ¿Eso confirma que necesita la actualización?](../../library-221/es/durango-2024-power-liftgate-plgm.md)

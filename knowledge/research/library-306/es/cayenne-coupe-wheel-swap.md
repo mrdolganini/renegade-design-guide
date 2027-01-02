@@ -58,3 +58,7 @@ Porsche · 2023 · EN
 - <https://rng-t.com/es/wheels/forged-wheels-for-porsche-cayenne-coupe/>
 - <https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html>
 - <https://newsroom.porsche.com/en/2023/products/porsche-cayenne-world-premiere-auto-shanghai-31953.html>
+
+## También te puede interesar
+
+- [El Porsche 911 Carrera y el Panamera llevan llantas de 19″ delante. ¿Cómo compruebo la medida de los neumáticos traseros de cada uno?](../../library-221/es/porsche-911-992-2-panamera-rear-tyres.md)

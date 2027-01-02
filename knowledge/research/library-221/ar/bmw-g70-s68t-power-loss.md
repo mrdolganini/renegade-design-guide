@@ -21,3 +21,8 @@ BMW USA 17 01 26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035398-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير أحمر ولم تعد سيارتي BMW تتسارع. ماذا أفعل الآن؟](bmw-red-warning-loss-of-acceleration.md)
+- [فقدت سيارتي BMW M8 الدفع وظهر حرف N أثناء السير. ماذا أفعل؟](../../library-306/ar/bmw-m8-power-loss.md)

@@ -29,3 +29,8 @@ BMW M · DE
 - <https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
 - <https://www.bmw-m.com/de/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
+
+## اقرأ أيضًا
+
+- [لماذا تطلب BMW X7 إضافة سائل تبريد مع أن المستوى طبيعي والمحرك بارد؟](bmw-x7-coolant-level-message.md)
+- [بورشه · لماذا يظهر تنبيه تبريد البطارية عند توقف مكيف 911 GTS عن التبريد؟](../../library-306/ar/porsche-911-gts-cooling.md)

@@ -81,3 +81,8 @@ vehicleinfo.mopar.com · PDF 2
 - <https://rng-t.com/ar/wheels/forged-wheels-for-jeep-srt-wk2/>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-jeep-trackhawk/>
 - <https://rng-t.com/ar/research/forged-wheel-documents/>
+
+## اقرأ أيضًا
+
+- [فئتا دورانجو تستخدمان إطارات ⁦295/45 ZR20⁩. هل يركب طقم الجنوط نفسه على السيارتين؟](dodge-durango-srt-hellcat-wheel-fitment.md)
+- [هل يستحق الشتاء شراء طقم جنوط ثانٍ؟](../../library-306/ar/second-wheel-set.md)

@@ -20,3 +20,8 @@ BMW 51 16 20
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214982-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10175279-9999.pdf>
+
+## Further reading
+
+- [BMW · My roof whistles but the cabin stays dry in rain. Could there still be a gap?](../../library-221/en/bmw-roof-whistle-without-leak.md)
+- [My Taycan whistles near the windscreen at speed. Do I need new glass?](../../library-221/en/taycan-windscreen-whistle.md)

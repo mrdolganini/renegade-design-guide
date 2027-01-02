@@ -19,3 +19,7 @@ Fuentes
 BMW 51 19 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027768-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué cruje mi BMW G60 o M5 G90 junto al parabrisas al girar?](../../library-221/es/bmw-g60-g90-hood-hinge-creak.md)

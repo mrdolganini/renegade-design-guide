@@ -24,3 +24,10 @@ Audi 2073034/9 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025405-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027353-0001.pdf>
+
+## Читайте также
+
+- [На Audi Q5 загорелась жёлтая лампа пневмоподвески. Уже заказывать клапаны?](audi-q5-gu-air-suspension-j1330.md)
+- [Почему на Audi Q8 иногда не опускается задняя часть кузова при погрузке?](audi-q8-loading-height.md)
+- [Porsche поднимается, когда открываю дверь. Как понять, просела ли подвеска за ночь?](porsche-suspension-rise-door-opening.md)
+- [Maserati Levante · Машина не поднимается. Уже менять компрессор?](maserati-levante-air-suspension-not-rising.md)

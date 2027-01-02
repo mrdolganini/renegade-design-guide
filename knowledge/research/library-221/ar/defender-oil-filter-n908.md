@@ -20,3 +20,8 @@ NHTSA · N908
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V450-8905.PDF#page=1>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V450-1441.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير السخونة في ديفندر ثم عاد المؤشر لطبيعته. هل أواصل القيادة؟](../../library-306/ar/defender-highway-overheat.md)
+- [لماذا تطلب ديفندر إضافة سائل التبريد والمستوى عند MAX؟](../../library-306/ar/defender-coolant-level-warning.md)

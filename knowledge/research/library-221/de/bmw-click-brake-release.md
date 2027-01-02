@@ -26,3 +26,8 @@ BMW 35 01 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013115-0001.pdf>
+
+## Weitere Beiträge
+
+- [Beim Bremsen im BMW M zittert erst das Lenkrad, dann dröhnt es im Auto. Warum?](bmw-m-compound-brake-hum.md)
+- [Warum knarzt mein BMW eine Sekunde nach dem Stillstand hinten?](../../library-306/de/bmw-rear-knock-after-stop.md)

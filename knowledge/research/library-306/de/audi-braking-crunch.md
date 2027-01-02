@@ -17,3 +17,7 @@ Quellen
 Audi · 2062633/5 · 2–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11023741-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Q8 von 2021 vibriert nur beim Bremsen. Im Bericht steht „Bremsscheiben geprüft“. Welche Werte fehlen?](../../library-221/de/audi-q8-vibration-under-braking.md)

@@ -22,3 +22,8 @@ Porsche 26/25 rev. 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039066-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025134-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan de 2021 estaba enchufado y por la mañana no respondía. ¿Sirve la captura del último proceso de carga?](../../library-221/es/taycan-12v-last-charge-session.md)
+- [Mi Rolls-Royce Spectre dejó de cargar al 85 %. ¿Fue la estación?](../../library-221/es/rolls-royce-spectre-charging-85-percent.md)

@@ -25,3 +25,9 @@ Porsche SY 57/26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037056-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تايكان 2022 تصفّر قبل الوقوف مباشرة. وش أذكر للورشة عن الفرامل؟](taycan-2022-brake-squeal-before-stop.md)
+- [بورشه · لماذا أسمع طنينًا من مقدمة تايكان حتى وهي متوقفة؟](../../library-306/ar/taycan-front-hum.md)
+- [بورشه · لماذا يتغير الصرير مع ارتفاع المقود في تايكان؟](../../library-306/ar/taycan-ride-height-noise.md)

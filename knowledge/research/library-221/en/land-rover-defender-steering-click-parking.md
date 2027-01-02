@@ -29,3 +29,7 @@ A different Defender symptom — rear judder in a slow turn
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246414-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10217289-0001.pdf>
 - <https://rng-t.com/research/defender-parking-judder/>
+
+## Further reading
+
+- [Why do I feel a rhythmic thump under my feet when I brake in my Defender?](land-rover-braking-floor-judder.md)

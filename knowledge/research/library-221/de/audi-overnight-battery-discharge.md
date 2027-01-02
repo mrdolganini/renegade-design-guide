@@ -39,3 +39,9 @@ Audi 2069747/5 · 1–2,4–7
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245616-0001.pdf>
+
+## Weitere Beiträge
+
+- [Audi · Das Head-up-Display bleibt aus und nach dem Parken ist die Batterie leer. Hängt das zusammen?](audi-head-up-display-battery-drain.md)
+- [Audi A8 / Q8 · Das 48-Volt-System meldet einen Fehler. Muss der Riemenstartergenerator neu?](audi-a8-q8-48v-starter-generator.md)
+- [Mein Audi springt nach dem Parken nicht an. Muss bei U300100 das Steuergerät neu?](../../library-306/de/audi-no-start-after-parking.md)

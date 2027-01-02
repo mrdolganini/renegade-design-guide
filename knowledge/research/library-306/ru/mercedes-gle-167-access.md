@@ -17,3 +17,7 @@ U116000 в электронном замке зажигания EZS указыв
 Mercedes-Benz LI54.10-P-071596
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179957-9999.pdf>
+
+## Читайте также
+
+- [Mercedes-Benz SmartKey · Ключ лежит в салоне, а машина просит положить его на метку. Где она?](../../library-221/ru/mercedes-smartkey-marked-position.md)

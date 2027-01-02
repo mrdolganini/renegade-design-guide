@@ -17,3 +17,7 @@ Quellen
 BMW · SIB 34 06 25 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## Weitere Beiträge
+
+- [BMW G60 / G70 / G09 / I20 · Beim Lösen der Bremse knackt es. Sind es die Beläge?](../../library-221/de/bmw-click-brake-release.md)

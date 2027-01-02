@@ -22,3 +22,7 @@ Mehr zu diesem Modell · Unterer Carbon-Heckklappenspoiler für ZEEKR 8X
 
 - <https://rng-t.com/de/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/>
 - <https://rng-t.com/de/research/zeekr-8x-lower-carbon-spoiler/>
+
+## Weitere Beiträge
+
+- [ZEEKR 8X Shadow / Dawn – Wie heißt die Leiste mit dem ZEEKR-Schriftzug?](02_02-R2-8REAR.md)

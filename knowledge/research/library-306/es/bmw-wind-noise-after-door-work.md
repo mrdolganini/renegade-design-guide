@@ -17,3 +17,7 @@ Fuentes
 BMW NA · 51 17 23 Rev. 1 · 2024-02-16 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10250371-0001.pdf>
+
+## También te puede interesar
+
+- [La goma de la puerta de mi BMW XM G09 o M5 F90 se ha soltado por la unión. ¿Hay que cambiarla entera?](../../library-221/es/bmw-xm-m5-door-seal-joint.md)

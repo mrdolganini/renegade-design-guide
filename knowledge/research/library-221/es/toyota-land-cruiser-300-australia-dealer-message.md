@@ -19,3 +19,9 @@ Toyota Australia 2026-06-30
 ---
 
 - <https://pressroom.toyota.com.au/PressRelease?pr-code=a6a9b738-bf2d-4d13-a81b-5beaa18a0094>
+
+## También te puede interesar
+
+- [Veo el símbolo de la batería en mi Land Cruiser 300. ¿Tengo que cambiarla?](land-cruiser-300-battery-warning-japan.md)
+- [Mi LX 600 avanza en punto muerto. ¿Es la campaña por pérdida de propulsión?](lexus-lx600-neutral-creep-recalls.md)
+- [¿Qué hago si la aguja de temperatura del Land Cruiser 300 llega a la zona roja?](../../library-306/es/land-cruiser-300-temperature-warning.md)

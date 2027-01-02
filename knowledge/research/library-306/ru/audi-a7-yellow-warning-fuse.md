@@ -26,3 +26,8 @@ Audi USA 2062953/1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227028-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10208264-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10190518-0001.pdf>
+
+## Читайте также
+
+- [Когда заряд на Audi A7 e quattro 2021 года в красной зоне, машину трясёт при запуске бензинового двигателя на ходу. Что записать для сервиса?](../../library-221/ru/audi-a7-e-quattro-engine-start-shudder.md)
+- [На Audi одновременно загорелись ошибки разных систем и пропала тяга. С чего начать?](../../library-221/ru/audi-multiple-warnings-power-loss.md)

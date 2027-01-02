@@ -35,3 +35,9 @@ NHTSA · VIN
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V697-6508.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCRIT-24V697-4497.pdf>
 - <https://www.nhtsa.gov/recalls>
+
+## Further reading
+
+- [My BMW M5 showed a brake warning after programming. What should I check?](bmw-m5-g90-brake-warning-after-update.md)
+- [My Spectre shows no warning. How do I check recall 24V-039?](rolls-royce-spectre-recall-24v039.md)
+- [My Cullinan RR31 feels harder to steer. What should the workshop check before blaming the battery?](rolls-royce-cullinan-steering-4822e2.md)

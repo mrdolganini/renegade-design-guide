@@ -21,3 +21,8 @@ Audi 2069055/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231072-0001.pdf>
+
+## Further reading
+
+- [My Audi won’t start after a night parked. The shop says the battery is flat. What should I ask before replacing it?](audi-overnight-battery-discharge.md)
+- [My Audi won’t start and the instruments stay dark. Is the battery flat?](../../library-306/en/audi-no-start-dark-cluster.md)

@@ -23,3 +23,8 @@ JLR · April 2022 · 35
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10211127-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué no sube el portón del LX 600 tras conectar la batería?](lexus-lx600-liftgate-battery-reconnection.md)
+- [Mi Defender traquetea en los baches. ¿Roza el kit de carrocería?](../../library-306/es/defender-body-kit-rattle.md)

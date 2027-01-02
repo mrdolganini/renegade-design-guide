@@ -30,3 +30,8 @@ Jeep SRT MY2017 · PDF 140, 167, 174
 
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10138851-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee_SRT/4405.pdf#page=140>
+
+## También te puede interesar
+
+- [Se encendieron ABS y ESC en mi Durango SRT 392. ¿Qué digo en el taller?](dodge-durango-srt-392-abs-esc-warning.md)
+- [A veces oigo un chirrido agudo al frenar con mi Grand Cherokee SRT. ¿Cambio las pastillas?](../../library-306/es/grand-cherokee-srt-brake-whistle.md)

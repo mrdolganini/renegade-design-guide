@@ -19,3 +19,8 @@ Toyota Land Cruiser 300 · 充電警告灯（警告ブザー）
 ---
 
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch07se020403.php>
+
+## También te puede interesar
+
+- [Land Cruiser 300 · ¿Me corresponde la campaña australiana si el cuadro me pide ir al concesionario?](toyota-land-cruiser-300-australia-dealer-message.md)
+- [¿El motor de arranque gira despacio, con normalidad o nada?](../../library-306/es/toyota-starter-speed.md)

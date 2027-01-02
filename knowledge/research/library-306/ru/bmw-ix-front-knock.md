@@ -32,3 +32,7 @@ BMW NA 32 01 25
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036379-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013039-0001.pdf>
+
+## Читайте также
+
+- [BMW · Сразу после запуска iX пишет про стабилизацию. Какие ошибки показать сервису?](../../library-221/ru/bmw-ix-stabilisation-warning.md)

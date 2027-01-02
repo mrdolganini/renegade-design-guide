@@ -33,3 +33,10 @@ FCA 18-083-23
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223791-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=88>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243229-9999.pdf>
+
+## Further reading
+
+- [My Durango SRT 392 showed ABS and ESC lights. What should I report?](dodge-durango-srt-392-abs-esc-warning.md)
+- [The engine is running but the battery light is still on. Do I need a new battery?](dodge-battery-warning-engine-running.md)
+- [Dodge Durango SRT · The gauge reached H. Do I shut the engine off immediately?](durango-srt-temperature-gauge-h.md)
+- [My 2021 Durango Hellcat thumps on shifts with the A/C on. Does the 392 bulletin apply?](../../library-306/en/durango-hellcat-shifting.md)

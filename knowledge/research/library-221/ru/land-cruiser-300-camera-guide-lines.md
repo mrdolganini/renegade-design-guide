@@ -17,3 +17,8 @@ Toyota Land Cruiser 300 · T-Connect
 ---
 
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch04se050418.php>
+
+## Читайте также
+
+- [Включаю заднюю передачу на LX 600 и вижу другую картинку. Камера сломалась?](lexus-lx600-reverse-camera-switching.md)
+- [После ремонта заднего бампера перестал работать контроль слепых зон?](../../library-306/ru/toyota-blind-spot-after-bumper-repair.md)

@@ -23,3 +23,8 @@ BMW NA · 41 01 24 · 2025-08-19 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022859-0001.pdf>
+
+## También te puede interesar
+
+- [En mi BMW G60 de 2024 hay humedad en el pilar delantero izquierdo. ¿Cómo sé si me corresponde la revisión del desagüe del techo solar?](bmw-g60-left-a-pillar-water.md)
+- [En mi BMW G60 o M5 G90 suena algo abajo a la izquierda al pasar por baches. ¿Qué puede ser?](../../library-306/es/bmw-g60-m5-g90-rattle.md)

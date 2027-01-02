@@ -24,3 +24,8 @@ Audi USA 2047758/13
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015769-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025240-0001.pdf>
+
+## También te puede interesar
+
+- [En mi TT de 2019 se encienden varios testigos al arrancar. ¿Basta con enviar una foto del aviso ABS?](audi-tt-2019-warning-lights-j500.md)
+- [Audi · El volante cruje al agarrarlo por abajo. ¿Es la columna de dirección?](../../library-306/es/audi-steering-wheel-creak.md)

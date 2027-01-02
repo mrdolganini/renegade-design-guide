@@ -24,3 +24,7 @@ Audi 2059240/1 · TT
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036907-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10173908-0001.pdf>
+
+## También te puede interesar
+
+- [En mi Audi TT se gasta un solo borde del neumático. ¿Basta con medir el dibujo en un punto?](../../library-221/es/audi-tt-uneven-tire-wear-measurement.md)

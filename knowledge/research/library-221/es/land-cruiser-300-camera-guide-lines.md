@@ -17,3 +17,8 @@ Toyota Land Cruiser 300 · T-Connect
 ---
 
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch04se050418.php>
+
+## También te puede interesar
+
+- [Al poner la marcha atrás en mi LX 600 cambia la imagen. ¿Ha fallado la cámara?](lexus-lx600-reverse-camera-switching.md)
+- [¿Ha dejado de funcionar el detector de ángulo muerto tras reparar la parte trasera?](../../library-306/es/toyota-blind-spot-after-bumper-repair.md)

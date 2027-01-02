@@ -31,3 +31,9 @@ Audi 2057768/1 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036914-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144688-9999.pdf#page=46>
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10168781-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum leuchtet beim Audi R8 die Airbaglampe weiter, obwohl die ESC-Leuchte aus ist?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [Mein Q8 von 2021 vibriert nur beim Bremsen. Im Bericht steht „Bremsscheiben geprüft“. Welche Werte fehlen?](audi-q8-vibration-under-braking.md)
+- [Beim Audi A5 leuchtet ABS. Warum die Leitung prüfen, wenn der Fehler den Sensor nennt?](../../library-306/de/audi-a5-abs-warning.md)

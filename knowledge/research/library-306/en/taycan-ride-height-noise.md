@@ -28,3 +28,8 @@ Porsche ATI 2212
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037055-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034602-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213069-0001.pdf>
+
+## Further reading
+
+- [My Porsche rises when I open the door. Did the suspension sag overnight?](../../library-221/en/porsche-suspension-rise-door-opening.md)
+- [My 2025 Taycan clunks up front on small bumps around town. How do I check whether the bulletin applies?](../../library-221/en/taycan-front-clunk-1p8.md)

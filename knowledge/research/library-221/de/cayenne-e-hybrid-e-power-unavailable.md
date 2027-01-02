@@ -23,3 +23,8 @@ Porsche Cars North America · 156/22
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10233960-0001.pdf>
+
+## Weitere Beiträge
+
+- [PSM failed im Cayenne E-Hybrid – warum fühlt sich der Bremspedalweg länger an?](cayenne-e-hybrid-psm-wsc7.md)
+- [Warum lädt mein Cayenne Hybrid zu Hause, aber im Parkhaus nicht?](../../library-306/de/cayenne-hybrid-charging.md)

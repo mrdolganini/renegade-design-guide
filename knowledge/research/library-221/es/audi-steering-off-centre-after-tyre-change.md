@@ -36,3 +36,7 @@ Si el Audi sigue vibrando después del equilibrado
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025326-0001.pdf>
 - <https://rng-t.com/es/research/audi-vibration-after-balancing/>
+
+## También te puede interesar
+
+- [Audi RS 6 / RS 7 / Q8 · Se gasta un borde del neumático trasero. ¿Por qué volver si ya hice la 42L1?](audi-rear-tire-wear-after-42l1.md)

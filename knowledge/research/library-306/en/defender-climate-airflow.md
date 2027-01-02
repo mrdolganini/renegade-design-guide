@@ -31,3 +31,7 @@ JLR SSM76487
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020213-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037117-0001.pdf>
+
+## Further reading
+
+- [My Levante’s fan is loud. How do I describe an airflow problem versus a cooling problem?](../../library-221/en/levante-blower-noise-or-low-airflow.md)

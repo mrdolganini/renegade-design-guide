@@ -24,3 +24,10 @@ Audi 2073034/9 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025405-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027353-0001.pdf>
+
+## Further reading
+
+- [My Audi Q5 shows a yellow air suspension warning. Do I need new valves?](audi-q5-gu-air-suspension-j1330.md)
+- [Why won’t my Audi Q8 always lower the rear for loading?](audi-q8-loading-height.md)
+- [My Porsche rises when I open the door. Did the suspension sag overnight?](porsche-suspension-rise-door-opening.md)
+- [Maserati Levante · My Levante won’t rise. Is it time for a compressor?](maserati-levante-air-suspension-not-rising.md)

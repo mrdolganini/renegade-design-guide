@@ -25,3 +25,8 @@ Rolls-Royce · Spectre · EU Tyre Information
 ---
 
 - <https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/common/brochures/eu-tyre-information/spectre/EU_Tyre_Information_Spectre.pdf#page=1>
+
+## Further reading
+
+- [Four identical 21-inch wheels for a Rolls-Royce Wraith?](rolls-royce-wraith-21-inch-square-setup.md)
+- [Will wheels from a Ghost II fit a Cullinan Black Badge?](../../library-306/en/cullinan-black-badge-wheels.md)

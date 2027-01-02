@@ -23,3 +23,8 @@ Audi USA · 2071340/4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040561-0001.pdf>
+
+## Further reading
+
+- [My A7 shows a yellow warning. Does the fuse fault mean I need a new fuse?](../../library-306/en/audi-a7-yellow-warning-fuse.md)
+- [My Audi A7 won’t enter drive readiness after parking. Does it need a new traction battery?](../../library-306/en/audi-a7-not-ready-after-parking.md)

@@ -28,3 +28,9 @@ BMW NA · 34 06 25 · 2025-05-02
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013041-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## Further reading
+
+- [My BMW M5 showed a brake warning after programming. What should I check?](bmw-m5-g90-brake-warning-after-update.md)
+- [Why does my BMW M steering wheel shake before I hear a drone when braking?](bmw-m-compound-brake-hum.md)
+- [My BMW M5 or M8 squeals just before it stops. Are the pads worn?](../../library-306/en/bmw-m5-m8-brake-squeal.md)

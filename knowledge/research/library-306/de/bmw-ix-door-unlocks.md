@@ -19,3 +19,7 @@ Quellen
 BMW 51 24 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10230731-9999.pdf>
+
+## Weitere Beiträge
+
+- [Seit der Programmierung öffnet sich mein iX mit dem Handy in der Tasche. Warum muss es zum Losfahren in die Ablage?](../../library-221/de/bmw-ix-digital-key-start-after-programming.md)

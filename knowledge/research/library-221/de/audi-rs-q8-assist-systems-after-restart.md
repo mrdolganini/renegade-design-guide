@@ -17,3 +17,8 @@ Audi 2071958/1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244540-0001.pdf>
+
+## Weitere Beiträge
+
+- [Nach der Reparatur meldet mein Audi einen Ausfall der Assistenten. Ist eine Kalibrierung nötig?](../../library-306/de/audi-assistance-after-repair.md)
+- [Mein Q8 bremste auf der Ausfahrt scheinbar von selbst. Warum ist kein Fehler gespeichert?](../../library-306/de/audi-q8-unexpected-braking.md)

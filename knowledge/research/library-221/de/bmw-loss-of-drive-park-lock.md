@@ -30,3 +30,8 @@ BMW NA · 26 04 26 · AWD
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf>
+
+## Weitere Beiträge
+
+- [Eine rote Warnung erscheint und mein BMW beschleunigt nicht mehr. Was tue ich jetzt?](bmw-red-warning-loss-of-acceleration.md)
+- [Mein BMW X6 oder X7 springt nach dem Parken trotz drehendem Anlasser nicht an. Liegt es an der Kraftstoffpumpe?](../../library-306/de/bmw-x6-x7-cranks-no-start.md)

@@ -22,3 +22,7 @@ Porsche 209/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186362-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185117-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué mi Taycan pasa solo a N o P al detenerse?](../../library-221/es/taycan-shifts-to-neutral-at-stop.md)

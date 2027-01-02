@@ -22,3 +22,9 @@ WNQ2 • 208/20 · WNQ2 • 24.02.2023
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10232438-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10232590-0001.pdf>
+
+## También te puede interesar
+
+- [Porsche Taycan berlina con Essential o Ultimate](porsche-taycan-saloon-essential-ultimate.md)
+- [Mi Taycan silba junto al parabrisas a cierta velocidad, ¿tengo que cambiarlo?](taycan-windscreen-whistle.md)
+- [El portón del Cayenne chirría cerrado. ¿Hace falta otra cerradura?](../../library-306/es/cayenne-tailgate-creak.md)

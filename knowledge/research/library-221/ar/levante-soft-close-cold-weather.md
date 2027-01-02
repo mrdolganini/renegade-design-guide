@@ -31,3 +31,7 @@ MAS002453 · 2021-01-05 · ملغاة
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194136-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187434-9999.pdf>
 - <https://rng-t.com/ar/research/levante-door-trim-wind-noise/>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع صريرًا عند العتبة حين أفتح أحد الأبواب الجانبية الخلفية في بورشه باناميرا؟](panamera-g3-rear-door-squeak.md)

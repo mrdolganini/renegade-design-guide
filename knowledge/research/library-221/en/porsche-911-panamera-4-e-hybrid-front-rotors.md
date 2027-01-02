@@ -50,3 +50,8 @@ Brembo 992110
 - <https://newsroom.porsche.com/dam/jcr%3A5f3af6f6-7e71-41c1-85ed-51f215261b42/PAG_911Carrera_EN.pdf#page=3>
 - <https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr%3Ab4a2775a-13bc-44c5-a91e-2d3e938a837a/pag-panamera-4-e-hybrid-td-en.pdf#page=4>
 - <https://www.bremboparts.com/europe/en/catalogue/porsche-911-992-3-0-carrera-992110/000137161-1>
+
+## Further reading
+
+- [The Porsche 911 Carrera and Panamera both have 19-inch front wheels. How do I check the rear tyre size for each?](porsche-911-992-2-panamera-rear-tyres.md)
+- [How to check brake clearance on a BMW X7 LCI](../../library-306/en/wheel-brake-clearance.md)

@@ -21,3 +21,8 @@ Audi · 2059841/5 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249150-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi A8 o Q8 indica un fallo de suspensión neumática. ¿Tengo que cambiar el compresor?](audi-a8-q8-air-suspension-j775.md)
+- [En mi Q8 de 2020 el portón abre con el mando pero no con el pie. ¿Qué dato pido antes de comprar el sensor?](../../library-306/es/audi-q8-tailgate-key-only.md)

@@ -30,3 +30,8 @@
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036355-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036354-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036353-0001.pdf>
+
+## اقرأ أيضًا
+
+- [الشاشة تعمل لكن صورة الخلف تختفي عند وضع القير على R. هل أشتري كاميرا؟ · ⁦Dodge Durango⁩](../../library-221/ar/durango-reverse-camera-screen.md)
+- [باب الشنطة الكهربائي في دورانجو 2024 ما يفتح. كيف أعرف إذا جهاز الفحص يتصل بوحدة الباب قبل ما أوافق على التحديث؟](../../library-221/ar/durango-2024-power-liftgate-plgm.md)

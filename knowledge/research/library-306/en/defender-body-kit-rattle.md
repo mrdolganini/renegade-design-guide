@@ -22,3 +22,8 @@ JLR SSM 75110
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245027-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182380-0001.pdf>
+
+## Further reading
+
+- [My Defender’s tail door won’t pull itself shut. Has soft close failed?](../../library-221/en/defender-tail-door-soft-close.md)
+- [My Defender makes a tapping sound in the wind. Is it the A-pillar trim?](../../library-221/en/defender-a-pillar-wind-tapping.md)

@@ -37,3 +37,8 @@ BMW DE 12/2026 · 741 M / 915 M / 742 M (DE)
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx5m-bmwx6m.pdf.coredownload.pdf#page=9>
 - <https://rng-t.ru/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://rng-t.ru/research/tyre-markings/>
+
+## Читайте также
+
+- [BMW · На всех четырёх шинах один размер. Можно ли поменять колёса местами?](../../library-306/ru/bmw-equal-tyre-sizes.md)
+- [В объявлении о BMW X5 или X6 написано M Sport. Как узнать, какие там тормоза?](../../library-306/ru/bmw-x5-x6-m-sport-wheels.md)

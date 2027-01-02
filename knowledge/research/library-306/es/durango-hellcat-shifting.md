@@ -26,3 +26,7 @@ FCA · 21-018-22 · TCM
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225283-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214643-9999.pdf>
+
+## También te puede interesar
+
+- [Mi Durango SRT 392 modelo 2020 se queda sin fuerza y parpadea el rayito. ¿Qué debe decir el reporte del escáner?](../../library-221/es/durango-srt-392-etc-power-loss.md)

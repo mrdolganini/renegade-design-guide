@@ -23,3 +23,8 @@ Tesla · SB-24-10-002
 ---
 
 - <https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-24-10-002_Tighten_Front_Frame_Rail_Bolts.pdf>
+
+## Further reading
+
+- [My Cybertruck tire is wearing on the inside. How do I show the shop where?](cybertruck-inner-tire-wear.md)
+- [I parked my Tesla and came back to find it lower. Is the suspension leaking?](../../library-306/en/tesla-parked-ride-height.md)

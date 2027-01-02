@@ -101,3 +101,7 @@ RNG · Париж ↗
 - <https://rng-t.ru/accesories/side-skirts/side-skirts-for-bmw-m5-g90/>
 - <https://rng-t.ru/research/bmw-g60-spoiler-diffuser-code/>
 - <https://rng-t.ru/research/bmw-g60-bumper-or-fender-insert/>
+
+## Читайте также
+
+- [Зачем при заказе дисков 21″ для BMW 520i G60 спрашивают про подвеску?](bmw-5-g60-21-inch-wheel-suspension.md)

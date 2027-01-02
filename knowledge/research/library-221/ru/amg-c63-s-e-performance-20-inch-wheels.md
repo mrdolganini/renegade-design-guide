@@ -21,3 +21,8 @@ Mercedes-AMG EN
 ---
 
 - <https://media.mercedes-benz.com/en/article/fc4ce1e7-0e7d-475e-86cb-220fc54e4859>
+
+## Читайте также
+
+- [Кованые или литые диски — что покупатель получает за доплату](../../library-306/ru/forged-vs-cast-wheels.md)
+- [Почему у C 63 тикает возле правого переднего колеса даже на месте?](../../library-306/ru/mercedes-c63-front-wheel-tick.md)

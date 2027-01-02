@@ -23,3 +23,7 @@ Sources
 Porsche Cars North America · SY 86/23
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240406-0001.pdf>
+
+## Further reading
+
+- [My 2025 Taycan clunks up front on small bumps around town. How do I check whether the bulletin applies?](../../library-221/en/taycan-front-clunk-1p8.md)

@@ -22,3 +22,9 @@ Otro caso en los A8 y Q8 de EE. UU. del año modelo 2019 — no arranca y el cua
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251623-0001.pdf>
 - <https://rng-t.com/es/research/audi-no-start-dark-cluster/>
+
+## También te puede interesar
+
+- [Mi Audi no arranca por la mañana y dicen que la batería está descargada. ¿Qué pregunto antes de cambiarla?](audi-overnight-battery-discharge.md)
+- [Mi Audi muestra varios fallos de golpe y ha perdido potencia. ¿Por dónde empiezo?](audi-multiple-warnings-power-loss.md)
+- [¿Afecta la llamada a revisión del alternador de arranque a mi Audi importado de Australia?](../../library-306/es/audi-australia-starter-generator-recall.md)

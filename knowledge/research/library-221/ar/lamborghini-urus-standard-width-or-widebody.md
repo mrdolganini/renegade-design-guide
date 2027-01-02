@@ -64,3 +64,8 @@ Lamborghini Urus SE · PDF · 6 (EN)
 - <https://rng-t.com/ar/body_kit/lamborghini/lamborghini-urus/>
 - <https://rng-t.ru/body_kit/lamborghini-body-kits/lamborghini-urus/>
 - <https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/gateway_urus/se/2024/brochure/08_06/Lamborghini%20URUS_SE_2024_WCAG_EN.pdf#page=6>
+
+## اقرأ أيضًا
+
+- [إطارات أوروس عندي مثل بيرفورمانتي، هل تناسبني جنوطها؟](urus-performante-wheel-compatibility.md)
+- [أي طقم Essential من رولز رويس يشمل توسعات الرفارف؟](../../library-306/ar/rolls-royce-essential-widebody.md)

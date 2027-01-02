@@ -21,3 +21,7 @@ Audi · 2070152/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235335-0001.pdf>
+
+## اقرأ أيضًا
+
+- [توقفت أودي R8 عن التسارع للحظات. هل يشملها استدعاء ناقل الحركة؟](../../library-306/ar/audi-r8-acceleration-loss.md)

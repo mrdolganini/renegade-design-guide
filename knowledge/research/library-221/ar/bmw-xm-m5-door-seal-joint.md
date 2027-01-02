@@ -31,3 +31,8 @@ BMW North America · XM G09 · 51 08 23 · 2023-05-16 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030306-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238077-9999.pdf>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-xm/>
+
+## اقرأ أيضًا
+
+- [BMW · أسمع صفيرًا من السقف والمقصورة جافة بعد المطر، فهل توجد فجوة؟](bmw-roof-whistle-without-leak.md)
+- [BMW · بعد إصلاح الباب أسمع صفيرًا عند العمود الأوسط. لماذا يفحص الفني المرآة؟](../../library-306/ar/bmw-wind-noise-after-door-work.md)

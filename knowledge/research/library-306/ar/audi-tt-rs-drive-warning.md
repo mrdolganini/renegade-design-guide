@@ -23,3 +23,7 @@ Audi USA 2067757/2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030996-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240144-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10230576-0001.pdf>
+
+## اقرأ أيضًا
+
+- [في TT موديل 2019 تطلع عدة لمبات عند التشغيل. تكفي صورة لمبة ABS؟](../../library-221/ar/audi-tt-2019-warning-lights-j500.md)

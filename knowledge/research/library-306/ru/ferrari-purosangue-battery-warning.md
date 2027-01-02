@@ -24,3 +24,7 @@ Ferrari F175 · 12/2022
 
 - <https://techinfo-test.ferrari.com/static/security/files/81>
 - <https://techinfo-test.ferrari.com/static/security/files/43>
+
+## Читайте также
+
+- [После работ с батареей 12 В багажник Purosangue открывается с брелока, а кнопкой на двери водителя нет. Что уточнить в сервисе?](../../library-221/ru/purosangue-tailgate-after-battery-service.md)

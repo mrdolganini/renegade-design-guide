@@ -30,3 +30,8 @@ Audi 2074843/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038042-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036919-0001.pdf>
+
+## اقرأ أيضًا
+
+- [تآكل طرف الكفر الخلفي رغم تنفيذ 42L1. لماذا أراجع الوكيل مرة أخرى؟ · ⁦Audi RS 6 / RS 7 / Q8⁩](../../library-221/ar/audi-rear-tire-wear-after-42l1.md)
+- [بعد تغيير إطارات أودي صار المقود مائلًا. هل أحتاج إلى ضبط الزوايا؟](../../library-221/ar/audi-steering-off-centre-after-tyre-change.md)

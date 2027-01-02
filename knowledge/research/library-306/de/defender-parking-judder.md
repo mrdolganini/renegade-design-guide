@@ -20,3 +20,8 @@ JLR SFCC 2023
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231448-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231372-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum tickt mein Defender beim langsamen Einparken vorne?](../../library-221/de/land-rover-defender-steering-click-parking.md)
+- [Warum spüre ich beim Bremsen im Defender ein rhythmisches Klopfen im Boden?](../../library-221/de/land-rover-braking-floor-judder.md)

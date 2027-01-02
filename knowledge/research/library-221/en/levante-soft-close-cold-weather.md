@@ -31,3 +31,7 @@ More on this model · My Levante whistles near the door at speed. Did the new tr
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10194136-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187434-9999.pdf>
 - <https://rng-t.com/research/levante-door-trim-wind-noise/>
+
+## Further reading
+
+- [Why does my Porsche Panamera squeak when I open a rear door?](panamera-g3-rear-door-squeak.md)

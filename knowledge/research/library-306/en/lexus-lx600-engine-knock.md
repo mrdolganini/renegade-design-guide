@@ -23,3 +23,8 @@ Toyota USA 2025-11-06
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V381-9460.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V767-5381.pdf>
 - <https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-and-lexus-gx-and-lx-vehicles/>
+
+## Further reading
+
+- [My LX 600 creeps in Neutral. Is that the loss-of-drive recall?](../../library-221/en/lexus-lx600-neutral-creep-recalls.md)
+- [My LX 600 shows a high engine coolant temperature warning. Should I open the hood if I see steam?](../../library-221/en/lexus-lx600-high-coolant-temperature.md)

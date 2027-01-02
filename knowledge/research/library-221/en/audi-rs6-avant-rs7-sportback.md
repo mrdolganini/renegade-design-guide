@@ -95,3 +95,7 @@ More on this model · Audi RS6 Avant C8 — Which pieces run down the sides of t
 - <https://rng-t.com/accesories/diffusers/carbon-diffuser-for-audi-rs7/>
 - <https://rng-t.com/research/audi-rs7-4k-front-lip/>
 - <https://rng-t.com/research/audi-rs6-c8-rear-window-side-trims/>
+
+## Further reading
+
+- [Can I move a 21-inch set from an Audi RS 6 to an RS 7?](audi-rs6-rs7-21-inch-wheel-transfer.md)

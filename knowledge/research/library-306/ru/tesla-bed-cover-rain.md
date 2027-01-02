@@ -17,3 +17,7 @@
 Tesla Cybertruck · Cargo Bed
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-F46A4E66-35C3-4F4E-B587-4D11A164A734.html>
+
+## Читайте также
+
+- [Tesla · С экрана багажник открывается, а снаружи кнопка молчит. Виноват замок?](../../library-221/ru/tesla-exterior-trunk-switch.md)

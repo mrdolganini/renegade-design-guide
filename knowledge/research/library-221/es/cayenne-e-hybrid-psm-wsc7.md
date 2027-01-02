@@ -24,3 +24,8 @@ WSC7 · WSC7 • VIN · 211/23 • 2019–2021 · 211/23 • 2022–2023
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019266-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11011655-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027031-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué no puedo usar E-Power si mi Cayenne aún tiene batería?](cayenne-e-hybrid-e-power-unavailable.md)
+- [¿Por qué cruje a veces el pedal de freno de mi Cayenne E-Hybrid?](../../library-306/es/cayenne-hybrid-brake-squeak.md)

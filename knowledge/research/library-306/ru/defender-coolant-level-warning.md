@@ -23,3 +23,7 @@ JLR SSM 75004
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186711-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186776-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179507-0001.pdf>
+
+## Читайте также
+
+- [Масло у фильтра Defender. Как проверить отзыв N908?](../../library-221/ru/defender-oil-filter-n908.md)

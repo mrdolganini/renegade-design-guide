@@ -21,3 +21,8 @@
 Porsche Cars North America · SY 171/21
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231393-0001.pdf>
+
+## Читайте также
+
+- [На Cayenne E-Hybrid загорелось PSM failed. Почему педаль тормоза стала уходить глубже?](../../library-221/ru/cayenne-e-hybrid-psm-wsc7.md)
+- [Taycan 2022 года пищит перед самой остановкой. Что сообщить сервису о тормозах?](../../library-221/ru/taycan-2022-brake-squeal-before-stop.md)

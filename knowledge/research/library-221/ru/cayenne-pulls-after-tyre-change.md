@@ -23,3 +23,9 @@ Porsche Cars North America · 89/11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10209869-0001.pdf>
+
+## Читайте также
+
+- [Lexus LX 600 · После шиномонтажа LX 600 уводит вправо, иногда дрожит руль. Сразу ехать на сход-развал?](lexus-lx600-steering-after-tyre-change.md)
+- [Почему при плавном разгоне Cayenne вибрация отдаёт в ноги?](../../library-306/ru/cayenne-acceleration-vibration.md)
+- [У Cayenne стирается внутренний край задней шины. Что проверить по VIN?](../../library-306/ru/cayenne-inner-tyre-wear.md)

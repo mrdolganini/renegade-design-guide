@@ -43,3 +43,9 @@ RealOEM 36_2351 · XZ02
 - <https://www.bremboparts.com/america/en/catalogue/rolls-royce-wraith-rr5-v12/000139294-1>
 - <https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0340875EN?language=en>
 - <https://www.realoem.com/bmw/enUS/showparts?diagId=36_2351&id=XZ02-EUR-02_2013_RR5_Rolls_Royce_Wraith>
+
+## اقرأ أيضًا
+
+- [عرضوا عليّ أربعة جنوط 9J ET34 لسيارة سبيكتر، ماذا أراجع في الخلف؟](rolls-royce-spectre-9j-et34-rear-axle.md)
+- [هل أطلب أربعة جنوط متطابقة مقاس 22 بوصة لمرسيدس مايباخ ⁦GLS 600⁩؟](mercedes-maybach-22-inch-square-setup.md)
+- [أي إطارات أطلب لجنوط غوست سيريز II مقاس 22 بوصة؟](../../library-306/ar/ghost-series-ii-22-inch-wheels.md)

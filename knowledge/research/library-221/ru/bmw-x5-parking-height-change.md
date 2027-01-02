@@ -26,3 +26,8 @@ BMW USA · 30.06.2026
 
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x5-and-ix5/>
 - <https://rng-t.ru/body_kit/bmw/bmw-x5-g65-body-kit/>
+
+## Читайте также
+
+- [Porsche поднимается, когда открываю дверь. Как понять, просела ли подвеска за ночь?](porsche-suspension-rise-door-opening.md)
+- [Grand Cherokee 2020 года за ночь просел на одну сторону. Раз в руководстве есть Quadra-Lift, значит, стоит пневма?](grand-cherokee-2020-overnight-sag.md)

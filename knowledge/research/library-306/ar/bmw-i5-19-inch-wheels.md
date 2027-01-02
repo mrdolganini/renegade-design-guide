@@ -36,3 +36,8 @@ BMW DE · Großkunden · PDF 24
 - <https://newsroom.bmwgroup.com/global/download/7d0d8217-971a-4dca-8f16-7cda13d9199c/20260723065903773-162.pdf>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/10.2026%20Winterkomplettr%C3%A4der%20Brosch%C3%BCre%20f%C3%BCr%20Gro%C3%9Fkunden.pdf.coredownload.pdf#page=24>
+
+## اقرأ أيضًا
+
+- [ليش يسألني البائع عن نوع التعليق لما أطلب جنوط 21 بوصة لسيارتي ⁦BMW 520i G60⁩؟](../../library-221/ar/bmw-5-g60-21-inch-wheel-suspension.md)
+- [انخفض عدد الكيلومترات المعروض في BMW i5 بعد التحديث. هل نقصت سعة البطارية؟](../../library-221/ar/bmw-i5-range-after-update.md)

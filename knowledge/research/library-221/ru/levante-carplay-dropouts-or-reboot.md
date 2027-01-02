@@ -21,3 +21,8 @@ Maserati North America · MAS002199/A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178707-9999.pdf>
+
+## Читайте также
+
+- [Экран Tesla завис ещё до подключения к быстрой зарядке. Подходит ли отзыв 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [MMI перезагружается без прикосновения к экрану. Подходит ли моя A5 под 91MM?](../../library-306/ru/audi-mmi-restarts.md)

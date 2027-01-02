@@ -25,3 +25,8 @@
 Porsche Cars North America · 121/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182239-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا لا تنتقل بورشه 911 توربو من الغيار الأول إلى الثاني عند الضغط على مقبض تبديل السرعات خلف المقود في الوضع اليدوي؟](../../library-221/ar/porsche-992-turbo-pdk-second-gear.md)
+- [أسمع صفيرًا في بورشه 911، كيف أميّز بين سحب الهواء والسقف؟](../../library-221/ar/porsche-992-intake-or-wind-whistle.md)

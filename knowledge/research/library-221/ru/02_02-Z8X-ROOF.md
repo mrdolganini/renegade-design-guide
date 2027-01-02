@@ -22,3 +22,7 @@
 
 - <https://rng-t.ru/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/>
 - <https://rng-t.ru/research/zeekr-8x-lower-carbon-spoiler/>
+
+## Читайте также
+
+- [ZEEKR 8X Shadow / Dawn — как называется планка с надписью ZEEKR?](02_02-R2-8REAR.md)

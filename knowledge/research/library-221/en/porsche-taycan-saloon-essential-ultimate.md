@@ -86,3 +86,9 @@ Porsche Newsroom · Taycan (EN) ↗
 - <https://rng-t.com/accesories/diffusers/carbon-diffuser-for-porsche-taycan/>
 - <https://rng-t.com/accesories/hood-covers/carbon-hood-for-porsche-taycan/>
 - <https://rng-t.com/accesories/spoilers/carbon-spoiler-for-porsche-taycan/>
+
+## Further reading
+
+- [Will 21-inch wheels like those on the Taycan Turbo GT with the Weissach package fit my Taycan?](taycan-turbo-gt-21-inch-wheel-approval.md)
+- [Water in my Taycan’s rear trunk after rain — why check near the spoiler?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [My 2021 Taycan shows an assistance warning after bumper removal. How can I tell if WNL4 was done?](../../library-306/en/taycan-bumper-removal.md)

@@ -21,3 +21,8 @@ BMW USA 11 09 24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013112-0001.pdf>
+
+## También te puede interesar
+
+- [Mi 911 Carrera con PDK vibra. ¿Hay que cambiar el volante bimasa por las marcas de grasa?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Ha aparecido un aviso rojo y mi BMW ya no acelera. ¿Qué hago ahora?](bmw-red-warning-loss-of-acceleration.md)

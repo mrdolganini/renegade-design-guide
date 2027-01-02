@@ -62,3 +62,8 @@ Brembo F 85 467
 - <https://www.bremboparts.com/europe/en/catalogue/audi-q8-4mn-4mt-50-tdi-mild-hybrid-quattro/000132151-1>
 - <https://www.bremboparts.com/africa/en/catalogue/caliper/F_85_466>
 - <https://www.bremboparts.com/europe/en/catalogue/caliper/F_85_467?isnewsletter=>
+
+## Further reading
+
+- [Can I move a 21-inch set from an Audi RS 6 to an RS 7?](../../library-221/en/audi-rs6-rs7-21-inch-wheel-transfer.md)
+- [Does the longer Audi A8 L 50 TDI need different wheels?](../../library-221/en/audi-a8-l-50-tdi-wheel-load.md)

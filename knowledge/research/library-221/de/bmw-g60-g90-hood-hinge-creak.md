@@ -23,3 +23,8 @@ BMW NA · 41 01 24 · 2025-08-19 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022859-0001.pdf>
+
+## Weitere Beiträge
+
+- [Die linke A-Säule meines G60 von 2024 ist feucht. Fällt mein Wagen unter die Maßnahme zum Wasserablauf?](bmw-g60-left-a-pillar-water.md)
+- [Im BMW G60 oder M5 G90 klappert es links unten auf unebener Straße. Was kann das sein?](../../library-306/de/bmw-g60-m5-g90-rattle.md)

@@ -24,3 +24,8 @@ Stellantis · 08-448-26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031337-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11041111-0001.pdf>
+
+## Further reading
+
+- [Why won’t my LX 600 liftgate rise after the battery was reconnected?](lexus-lx600-liftgate-battery-reconnection.md)
+- [My Durango says ACC is unavailable after bumper work. What does C14A4-00 mean?](../../library-306/en/durango-bumper-repair-assistants.md)

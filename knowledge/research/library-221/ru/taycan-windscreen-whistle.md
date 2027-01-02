@@ -21,3 +21,8 @@ Porsche SY 19/24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252570-0001.pdf>
+
+## Читайте также
+
+- [После дождя в заднем багажнике Taycan мокро. Что проверить у спойлера?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [На трассе в BMW X7 свистит у лобового стекла. Почему мастер спрашивает, снизу или сбоку?](../../library-306/ru/bmw-x7-windshield-whistle.md)

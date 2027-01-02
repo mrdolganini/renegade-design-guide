@@ -23,3 +23,8 @@ Porsche Cars North America · 156/22
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10233960-0001.pdf>
+
+## Further reading
+
+- [My Cayenne E-Hybrid says PSM failed. Why does the brake pedal feel longer?](cayenne-e-hybrid-psm-wsc7.md)
+- [Why does my Cayenne Hybrid charge at home but not in this garage?](../../library-306/en/cayenne-hybrid-charging.md)

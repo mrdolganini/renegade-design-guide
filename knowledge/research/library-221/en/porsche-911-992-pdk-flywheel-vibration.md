@@ -21,3 +21,10 @@ Porsche 11/14 • 22.01.2024
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249879-0001.pdf>
+
+## Further reading
+
+- [My BMW vibrates. How do I check whether the dual-mass flywheel campaign covers my car?](bmw-dual-mass-flywheel-diagnosis.md)
+- [My Porsche 911 rattles at the rear over bumps. Could it be an engine mount?](porsche-911-992-rear-knock-engine-mounts.md)
+- [Why won’t my Porsche 911 Turbo shift into second with the paddle?](porsche-992-turbo-pdk-second-gear.md)
+- [Porsche · My 911 has a check engine light and feels down on power. Why check the exhaust?](../../library-306/en/porsche-911-check-engine.md)

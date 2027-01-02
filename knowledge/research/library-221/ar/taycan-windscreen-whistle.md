@@ -21,3 +21,8 @@ Porsche SY 19/24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10252570-0001.pdf>
+
+## اقرأ أيضًا
+
+- [وجدت ماءً في صندوق تايكان الخلفي بعد المطر. لماذا يفحصون منطقة الجناح؟](porsche-taycan-rear-trunk-water-spoiler.md)
+- [أسمع صفيراً على الطريق السريع في BMW X7. لماذا يسأل الفني إن كان من أسفل الزجاج أم من الجانب؟](../../library-306/ar/bmw-x7-windshield-whistle.md)

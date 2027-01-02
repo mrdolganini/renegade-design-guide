@@ -31,3 +31,8 @@ BMW NA · 33 03 18 · 11.2018
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002861-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218378-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10152663-9999.pdf>
+
+## Читайте также
+
+- [На BMW горит Check Engine, а ошибка 8013FE записана в климате. Почему?](bmw-ihka-fault-8013fe.md)
+- [На кочках что-то гремит в ногах справа. У BMW стучит подвеска?](../../library-306/ru/bmw-footwell-rattle.md)

@@ -25,3 +25,7 @@
 Porsche · 119/25 · 10.02.2026 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029141-0001.pdf>
+
+## Читайте также
+
+- [На BMW M3 или M4 вижу 105 °C. Двигатель перегревается?](../../library-221/ru/bmw-m3-m4-s58-temperature-105.md)

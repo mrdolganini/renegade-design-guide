@@ -39,3 +39,8 @@ Michelin UK · Alignment & balancing
 - <https://www.michelin.es/auto/consejos/elegir-neumaticos/neumaticos-con-marcado-desarrollados-por-michelin>
 - <https://www.michelin.co.uk/auto/advice/change-tyres/tyre-wear>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## اقرأ أيضًا
+
+- [بعد صيانة بطارية 12 فولت في بوروسانغوي، الشنطة تفتح بالريموت بس ما تفتح من زر باب السائق. وش أسأل الورشة؟](purosangue-tailgate-after-battery-service.md)
+- [كيف يأتي قرص المكابح الأكبر داخل الجنط الأصغر في فيراري بوروسانغوي؟](../../library-306/ar/purosangue-staggered-wheels.md)

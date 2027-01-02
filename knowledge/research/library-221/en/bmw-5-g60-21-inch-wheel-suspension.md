@@ -29,3 +29,8 @@ For a forged alternative — checking the exact variant in the paperwork
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw5er2026.pdf.coredownload.inline.pdf#page=14>
 - <https://rng-t.com/wheels/forged-wheels-for-bmw-5-series-g60/>
 - <https://rng-t.com/research/forged-wheel-documents/>
+
+## Further reading
+
+- [Both BMW i5s have 8.5J × 19 fronts. Can I buy the other version’s set?](../../library-306/en/bmw-i5-19-inch-wheels.md)
+- [BMW G60 and i5 – recreating the Paris build and choosing a front lip](bmw-g60-i5-paris-vs-m5.md)

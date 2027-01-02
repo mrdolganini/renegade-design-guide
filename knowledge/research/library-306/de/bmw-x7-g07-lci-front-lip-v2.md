@@ -41,3 +41,7 @@ Bodykit für BMW X7 LCI
 - <https://rng-t.com/de/accesories/diffusers/carbon-diffuser-v2-for-bmw-x7-lci/>
 - <https://rng-t.com/de/accesories/diffusers/diffuser-v1-for-bmw-x7-lci/>
 - <https://rng-t.com/de/body_kit/bmw/bmw-x7-lci/>
+
+## Weitere Beiträge
+
+- [BMW X7 G07 aus 2023 – LCI erkennen und Bodykit auswählen](../../library-221/de/bmw-x7-g07-2023-lci-v1-v2.md)

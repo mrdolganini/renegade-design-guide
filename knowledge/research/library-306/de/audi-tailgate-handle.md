@@ -17,3 +17,7 @@ Quellen
 Audi USA · 2079214/6 · 1–3, 6–7
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040570-0001.pdf>
+
+## Weitere Beiträge
+
+- [Tesla · Die Heckklappe öffnet per Bildschirm, aber außen passiert nichts. Ist das Schloss defekt?](../../library-221/de/tesla-exterior-trunk-switch.md)

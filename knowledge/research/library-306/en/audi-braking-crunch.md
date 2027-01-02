@@ -17,3 +17,7 @@ Sources
 Audi · 2062633/5 · 2–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11023741-0001.pdf>
+
+## Further reading
+
+- [My 2021 Q8 vibrates only under braking. The invoice says “rotors checked.” Which readings should I ask for?](../../library-221/en/audi-q8-vibration-under-braking.md)

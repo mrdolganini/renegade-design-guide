@@ -21,3 +21,8 @@ Sources
 Audi of America 2059129/6
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009332-0001.pdf>
+
+## Further reading
+
+- [Why does my Audi Q8 sometimes pull away in second gear?](../../library-221/en/audi-q8-second-gear-start.md)
+- [My Ghost II or Cullinan jerks in a turn with no warning. Do I need a transfer box?](../../library-221/en/ghost-cullinan-jerk-while-turning.md)

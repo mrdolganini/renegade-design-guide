@@ -23,3 +23,9 @@ Porsche Cars North America · SY 183/21 · 2023-11-28 · 1, 5–6, 10–11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246448-0001.pdf>
+
+## Читайте также
+
+- [На 911 Carrera с PDK появилась вибрация. Надо ли менять маховик из-за следов смазки?](porsche-911-992-pdk-flywheel-vibration.md)
+- [В Porsche 911 появился тонкий свист. Как отличить шум впуска от шума крыши?](porsche-992-intake-or-wind-whistle.md)
+- [Porsche · На 911 скрипит под рулём. Как понять, дело в рейке или в накладке?](../../library-306/ru/porsche-911-steering-creak.md)

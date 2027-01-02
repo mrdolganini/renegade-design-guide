@@ -109,3 +109,8 @@ Porsche Panamera EN
 - <https://felgen.jfnet.de/pdf/00363145HA/00363145HA.pdf>
 - <https://newsroom.porsche.com/dam/jcr%3A86fc9a9b-ece1-4cca-9930-39a78e89baf3/992.2%20911%20Carrera%20and%20Carrera%20Cabriolet%20Technical%20Specifications.pdf.PDF#page=1>
 - <https://newsroom.porsche.com/dam/jcr%3Af70ca2d1-f5a5-4d16-a497-82d83f717aae/pag-panamera-td-en.pdf.PDF#page=3>
+
+## Weitere Beiträge
+
+- [Warum brauchen Porsche 911 und Panamera vorn trotz 19 Zoll eigene Schablonen?](porsche-911-panamera-4-e-hybrid-front-rotors.md)
+- [Passen die hinteren 20-Zoll-Räder des Cayenne aufs Coupé?](../../library-306/de/cayenne-coupe-wheel-swap.md)

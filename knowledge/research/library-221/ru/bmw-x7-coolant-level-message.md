@@ -24,3 +24,9 @@ BMW 17 01 22 · 2022
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249425-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215751-9999.pdf>
+
+## Читайте также
+
+- [На BMW M3 или M4 вижу 105 °C. Двигатель перегревается?](bmw-m3-m4-s58-temperature-105.md)
+- [BMW X7 трясёт даже на холостом ходу. Почему ещё и горит индикатор аккумулятора?](bmw-x7-idle-vibration-battery-warning.md)
+- [В BMW X7 стало жарко и под машиной жидкость. Эти симптомы связаны?](../../library-306/ru/bmw-x7-ac-fluid.md)

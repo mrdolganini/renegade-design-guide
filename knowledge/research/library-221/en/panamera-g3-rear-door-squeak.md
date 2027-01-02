@@ -23,3 +23,8 @@ Porsche North America · 100/24 · 2024-07-17 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005766-0001.pdf>
+
+## Further reading
+
+- [My Cayenne seat knocks or whines when it moves. Do I need a new frame?](../../library-306/en/cayenne-seat-noise.md)
+- [Why is my Maserati Levante door hard to open in cold weather?](levante-soft-close-cold-weather.md)

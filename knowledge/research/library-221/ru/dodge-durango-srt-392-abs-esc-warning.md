@@ -23,3 +23,9 @@ BRAKE
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=195>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=198>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
+
+## Читайте также
+
+- [На Durango SRT 392 2020 года пропадает тяга и мигает молния. Что искать в отчёте сканера?](durango-srt-392-etc-power-loss.md)
+- [На Grand Cherokee 2016 года не гаснут стоп-сигналы. Какие два показания педали запросить?](jeep-grand-cherokee-2016-brake-lights.md)
+- [На Durango 2020 года спереди щёлкает на тесном развороте. Важно, что машина уже катится?](../../library-306/ru/durango-front-click.md)

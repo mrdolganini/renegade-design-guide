@@ -25,3 +25,8 @@ ATI 2530 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225839-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11006857-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026378-0001.pdf>
+
+## Further reading
+
+- [My 2025 Taycan clunks up front on small bumps around town. How do I check whether the bulletin applies?](taycan-front-clunk-1p8.md)
+- [Why does my Cayenne E-Hybrid sometimes creak as I brake?](../../library-306/en/cayenne-hybrid-brake-squeak.md)

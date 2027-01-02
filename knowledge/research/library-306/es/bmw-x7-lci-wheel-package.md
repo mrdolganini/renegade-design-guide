@@ -57,3 +57,7 @@ Michelin UK · Equilibrado de ruedas
 - <https://rng-t.com/es/wheels/forged-wheels-for-bmw-x7-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## También te puede interesar
+
+- [Mi X7 lleva el paquete M Sport, ¿cómo sé si los radios libran la pinza?](../../library-221/es/bmw-x7-g07-m-sport-brake-clearance.md)

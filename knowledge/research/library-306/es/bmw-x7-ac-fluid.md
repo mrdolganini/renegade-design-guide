@@ -19,3 +19,7 @@ Fuentes
 BMW USA · 17 02 20 · 2022-08-24
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10224198-9999.pdf>
+
+## También te puede interesar
+
+- [¿Por qué mi BMW X7 pide refrigerante si el nivel en frío es correcto?](../../library-221/es/bmw-x7-coolant-level-message.md)

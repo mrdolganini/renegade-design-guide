@@ -22,3 +22,8 @@ LX 600 · 527–529
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=499>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=529>
+
+## اقرأ أيضًا
+
+- [أسمع طرقًا في محرك لكزس LX 600 ويضعف العزم. كيف أتحقق من الاستدعاءات الأمريكية؟](../../library-306/ar/lexus-lx600-engine-knock.md)
+- [ماذا أفعل إذا وصل مؤشر الحرارة في لاند كروزر 300 إلى المنطقة الحمراء؟](../../library-306/ar/land-cruiser-300-temperature-warning.md)

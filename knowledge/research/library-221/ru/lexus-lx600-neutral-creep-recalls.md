@@ -25,3 +25,8 @@ NHTSA 26LA01
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V125-1365.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V094-4568.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V094-4382.pdf>
+
+## Читайте также
+
+- [Land Cruiser 300 · На экране просьба обратиться к дилеру. Как узнать, касается ли меня программа Toyota Australia?](toyota-land-cruiser-300-australia-dealer-message.md)
+- [В Lexus LX 600 стучит двигатель и пропадает тяга. Как проверить отзывы в США?](../../library-306/ru/lexus-lx600-engine-knock.md)

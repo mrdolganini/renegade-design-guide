@@ -17,3 +17,7 @@ Quellen
 Tesla Cybertruck · Cargo Bed
 
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-F46A4E66-35C3-4F4E-B587-4D11A164A734.html>
+
+## Weitere Beiträge
+
+- [Tesla · Die Heckklappe öffnet per Bildschirm, aber außen passiert nichts. Ist das Schloss defekt?](../../library-221/de/tesla-exterior-trunk-switch.md)

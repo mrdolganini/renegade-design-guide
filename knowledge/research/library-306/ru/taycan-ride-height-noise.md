@@ -28,3 +28,8 @@ Porsche ATI 2212
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037055-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034602-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213069-0001.pdf>
+
+## Читайте также
+
+- [Porsche поднимается, когда открываю дверь. Как понять, просела ли подвеска за ночь?](../../library-221/ru/porsche-suspension-rise-door-opening.md)
+- [У Taycan 2025 года спереди стучит на мелких неровностях в городе. Как проверить применимость бюллетеня?](../../library-221/ru/taycan-front-clunk-1p8.md)

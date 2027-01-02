@@ -19,3 +19,7 @@ Quellen
 BMW NA 61 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187478-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW X7 vibriert schon im Stand. Warum leuchtet auch die Batteriewarnung?](../../library-221/de/bmw-x7-idle-vibration-battery-warning.md)

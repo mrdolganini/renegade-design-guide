@@ -17,3 +17,7 @@
 Mercedes-Benz LI07.61-P-076754 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10240156-0001.pdf>
+
+## اقرأ أيضًا
+
+- [Mercedes-Benz · USA MY2021 — ظهر تحذير بطارية 12 فولت أثناء القيادة. هل أطفئ المحرك أم أتركه يعمل؟](../../library-221/ar/03_03-MB-12V-MY21.md)

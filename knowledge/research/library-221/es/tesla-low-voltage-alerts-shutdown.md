@@ -32,3 +32,9 @@ Tesla Cybertruck · 48 V
 - <https://www.tesla.com/ownersmanual/models/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-32CD64C8-5661-45A8-BFB6-35603858F7FB.html>
+
+## También te puede interesar
+
+- [¿Por qué mi Tesla acelera menos y tarda más en cargar?](tesla-reduced-acceleration-slow-charging.md)
+- [La pantalla se bloqueó antes de enchufar el Tesla. ¿Me afecta la campaña 22V-296?](tesla-frozen-screen-recall-22v296.md)
+- [¿Vuelve el calor dos horas después de encender el aire desde el móvil?](../../library-306/es/tesla-remote-climate.md)

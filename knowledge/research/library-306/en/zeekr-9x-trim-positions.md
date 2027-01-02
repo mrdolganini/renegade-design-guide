@@ -33,3 +33,8 @@ Body kit for Zeekr 9X
 - <https://rng-t.com/accesories/other/zeekr-9x-front-bumper-trims-carbon/>
 - <https://rng-t.com/accesories/other/zeekr-9x-front-bumper-trims-gloss-black/>
 - <https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/>
+
+## Further reading
+
+- [ZEEKR 9X — Is the strip above the step a door moulding or a flare?](../../library-221/en/02_02-R2-9DOOR.md)
+- [Carbon fibre front fender camera trims for ZEEKR 9X](../../library-221/en/02_02-Z9X-FCAM.md)

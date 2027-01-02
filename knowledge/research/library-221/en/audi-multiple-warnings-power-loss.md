@@ -25,3 +25,9 @@ Audi · 2023-01-19 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V861-2127.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V861-4994.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V861-9075.pdf>
+
+## Further reading
+
+- [My Audi A6 2.0 hesitates while driving. What should the shop check if it finds P010600 or P023600?](audi-a6-20-hesitation-g31.md)
+- [Audi A8 / Q8 · The 48 V warning came on. Do I need a new starter-generator?](audi-a8-q8-48v-starter-generator.md)
+- [My A7 shows a yellow warning. Does the fuse fault mean I need a new fuse?](../../library-306/en/audi-a7-yellow-warning-fuse.md)

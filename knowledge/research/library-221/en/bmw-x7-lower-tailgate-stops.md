@@ -24,3 +24,8 @@ BMW 51 02 22 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10201143-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238075-9999.pdf>
+
+## Further reading
+
+- [BMW · There is a kick-to-open sticker. Why will the tailgate not respond?](../../library-306/en/bmw-tailgate-kick-sensor.md)
+- [My BMW boot won’t open from the key or the driver’s door. What should I check?](../../library-306/en/bmw-tailgate-no-response.md)

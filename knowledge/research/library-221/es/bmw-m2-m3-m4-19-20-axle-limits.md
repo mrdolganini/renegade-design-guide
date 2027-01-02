@@ -54,3 +54,7 @@ Más sobre este modelo · ¿Libran las llantas forjadas del M3 los frenos de un 
 - <https://newsroom.bmwgroup.com/emea/download/6f899575-dd4f-42db-9b92-a7d839779a7c/20260902111758744-657.pdf#page=1>
 - <https://newsroom.bmwgroup.com/emea/download/f43d7ad5-0fad-446b-b7bb-830d0d47a7bb/20260902111758807-153.pdf#page=3>
 - <https://rng-t.com/es/research/bmw-m3-m2-m4-brake-clearance/>
+
+## También te puede interesar
+
+- [¿Sirven las llantas del BMW M8 Coupé para el Cabrio o el Gran Coupé?](bmw-m8-coupe-convertible-gran-coupe-wheels.md)

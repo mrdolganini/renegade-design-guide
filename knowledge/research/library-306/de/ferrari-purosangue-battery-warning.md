@@ -24,3 +24,7 @@ Ferrari F175 · 12/2022
 
 - <https://techinfo-test.ferrari.com/static/security/files/81>
 - <https://techinfo-test.ferrari.com/static/security/files/43>
+
+## Weitere Beiträge
+
+- [Seit dem 12-Volt-Batterieservice am Purosangue funktioniert nur die Kofferraumentriegelung an der Fahrertür nicht. Was frage ich die Werkstatt?](../../library-221/de/purosangue-tailgate-after-battery-service.md)

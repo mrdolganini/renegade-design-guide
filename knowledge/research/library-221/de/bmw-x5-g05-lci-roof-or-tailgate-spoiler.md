@@ -26,3 +26,7 @@ Bodykit für BMW X5 G05 LCI
 - <https://rng-t.com/de/accesories/spoilers/carbon-rear-mid-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/de/accesories/spoilers/roof-spoiler-for-bmw-x5-lci/>
 - <https://rng-t.com/de/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## Weitere Beiträge
+
+- [BMW X5 G05 LCI — Welche Blende sitzt an der Öffnung unter dem Scheinwerfer?](../../library-306/de/bmw-x5-g05-lci-bumper-opening.md)

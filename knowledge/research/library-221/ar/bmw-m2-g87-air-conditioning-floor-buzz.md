@@ -31,3 +31,8 @@ BMW NA · 33 03 18 · 11.2018
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002861-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218378-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10152663-9999.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تضيء لمبة المحرك في BMW ويظهر الرمز 8013FE في وحدة المكيّف؟](bmw-ihka-fault-8013fe.md)
+- [BMW · أسمع خشخشة عند القدمين في الجهة الأمامية اليمنى فوق المطبات، هل السبب نظام التعليق؟](../../library-306/ar/bmw-footwell-rattle.md)

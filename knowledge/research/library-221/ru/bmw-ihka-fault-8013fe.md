@@ -21,3 +21,11 @@ BMW USA · SIB 64 13 25 · 2025-12-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026960-0001.pdf>
+
+## Читайте также
+
+- [В BMW 7 серии G70 LCI сзади холоднее, чем выставлено на экране. Почему?](bmw-g70-lci-rear-cabin-too-cold.md)
+- [Чувствую вибрацию под ногами в BMW M2. Что меняет включение кондиционера?](bmw-m2-g87-air-conditioning-floor-buzz.md)
+- [Меняю салонный фильтр на M5 G90. Что попросить указать в заказ-наряде по акции 64 04 25?](bmw-m5-g90-cabin-filter-service.md)
+- [BMW · Под моим iX лужа, а печка еле греет. Сломался отопитель?](bmw-ix-weak-heating-coolant-leak.md)
+- [Почему в BMW iX одна сторона салона охлаждается хуже другой?](../../library-306/ru/bmw-ix-uneven-cooling.md)

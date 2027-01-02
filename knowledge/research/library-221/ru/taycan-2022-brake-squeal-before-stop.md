@@ -25,3 +25,8 @@ ATI 2530 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225839-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11006857-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026378-0001.pdf>
+
+## Читайте также
+
+- [У Taycan 2025 года спереди стучит на мелких неровностях в городе. Как проверить применимость бюллетеня?](taycan-front-clunk-1p8.md)
+- [Почему на Cayenne E-Hybrid иногда скрипит тормоз при нажатии на педаль?](../../library-306/ru/cayenne-hybrid-brake-squeak.md)

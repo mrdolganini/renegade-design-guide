@@ -23,3 +23,8 @@ Porsche · SY 24/23 · 2024-06-25
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11003033-0001.pdf>
+
+## Further reading
+
+- [My 911 Carrera with PDK vibrates. Does grease near the flywheel mean it needs replacing?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Porsche · Why does my 911 Carrera turbo estimate include an exhaust manifold?](../../library-306/en/porsche-911-power-loss.md)

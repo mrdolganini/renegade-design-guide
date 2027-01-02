@@ -25,3 +25,8 @@ Mercedes-Benz · LI77.21-P-079102 · 2025-04-21 · 1–2, 4
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017205-0001.pdf>
+
+## اقرأ أيضًا
+
+- [مرسيدس · هل يأتي الصفير قرب الباب الأمامي في GLE من المرآة؟](gle-front-door-mirror-whistle.md)
+- [مرسيدس · لماذا أسمع صريرًا فوق الباب الخلفي في GLE أو GLS على المطبات؟](../../library-306/ar/mercedes-roof-creak.md)

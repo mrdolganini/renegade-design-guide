@@ -35,3 +35,7 @@
 - <https://rng-t.ru/accesories/spoilers/zeekr-9x-tailgate-spoiler-carbon/>
 - <https://rng-t.ru/accesories/spoilers/zeekr-9x-tailgate-spoiler-gloss-black/>
 - <https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/>
+
+## Читайте также
+
+- [ZEEKR 8X Shadow / Dawn — как называется планка с надписью ZEEKR?](../../library-221/ru/02_02-R2-8REAR.md)

@@ -29,3 +29,8 @@ Para una alternativa forjada — cómo verificar la variante en la documentació
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw5er2026.pdf.coredownload.inline.pdf#page=14>
 - <https://rng-t.com/es/wheels/forged-wheels-for-bmw-5-series-g60/>
 - <https://rng-t.com/es/research/forged-wheel-documents/>
+
+## También te puede interesar
+
+- [Ambos BMW i5 llevan 8,5J × 19 delante, ¿me sirve el juego del otro?](../../library-306/es/bmw-i5-19-inch-wheels.md)
+- [BMW G60 e i5 – cómo elegir el labio y recrear el proyecto de París](bmw-g60-i5-paris-vs-m5.md)

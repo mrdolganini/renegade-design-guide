@@ -58,3 +58,7 @@ Porsche · 2023 · EN
 - <https://rng-t.com/ar/wheels/forged-wheels-for-porsche-cayenne-coupe/>
 - <https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html>
 - <https://newsroom.porsche.com/en/2023/products/porsche-cayenne-world-premiere-auto-shanghai-31953.html>
+
+## اقرأ أيضًا
+
+- [في بورشه 911 كاريرا وباناميرا جنوط أمامية مقاس 19 بوصة. كيف أعرف مقاس الإطارات الخلفية لكل سيارة؟](../../library-221/ar/porsche-911-992-2-panamera-rear-tyres.md)

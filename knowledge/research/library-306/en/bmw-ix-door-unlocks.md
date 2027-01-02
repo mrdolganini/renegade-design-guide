@@ -19,3 +19,7 @@ Sources
 BMW 51 24 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10230731-9999.pdf>
+
+## Further reading
+
+- [After programming, my BMW iX unlocks with my phone in my pocket. Why do I need to put it in the tray to drive?](../../library-221/en/bmw-ix-digital-key-start-after-programming.md)

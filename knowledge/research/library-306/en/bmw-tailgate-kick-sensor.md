@@ -17,3 +17,7 @@ Sources
 BMW SIB 51 01 26 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027767-0001.pdf>
+
+## Further reading
+
+- [My X7’s lower tailgate hums and stops. Is a 2021 registration enough to check the bulletin?](../../library-221/en/bmw-x7-lower-tailgate-stops.md)

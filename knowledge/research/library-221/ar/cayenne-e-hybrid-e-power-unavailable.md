@@ -23,3 +23,8 @@ Porsche Cars North America · 156/22
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10233960-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهرت رسالة PSM failed في كايين E-Hybrid. لماذا أصبحت دواسة الفرامل تنزل أكثر؟](cayenne-e-hybrid-psm-wsc7.md)
+- [لماذا تشحن كايين هايبرد في المنزل ولا يبدأ الشحن في موقف السيارات؟](../../library-306/ar/cayenne-hybrid-charging.md)

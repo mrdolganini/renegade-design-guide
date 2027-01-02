@@ -29,3 +29,7 @@ NHTSA AMA9 · 21V-271
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10208513-0001.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V040-1276.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V271-7518.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · سيارتي كايين تسحب إلى جهة واحدة بعد تغيير الإطارات، ماذا أطلب من الورشة؟](../../library-221/ar/cayenne-pulls-after-tyre-change.md)

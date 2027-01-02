@@ -23,3 +23,10 @@ Audi 2075120/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036921-0001.pdf>
+
+## Читайте также
+
+- [Почему при нажатии на тормоз у Defender ритмично стучит под ногами?](land-rover-braking-floor-judder.md)
+- [На Audi одновременно загорелись ABS и ESC. Нужно сразу менять датчик?](audi-abs-esc-wheel-speed-signal.md)
+- [GLE / GLS · RS Q8 · Перед остановкой слышу свист. Почему сервис спрашивает, меняли ли колодки?](../../library-306/ru/gle-gls-rs-q8-braking.md)
+- [В Audi при торможении хрустит под ногами. Это колодки?](../../library-306/ru/audi-braking-crunch.md)

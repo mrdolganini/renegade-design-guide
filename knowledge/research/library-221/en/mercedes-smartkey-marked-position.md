@@ -28,3 +28,7 @@ A different case — a GLE 167 that will not unlock after parking
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLE%20COUPE_OM.pdf#page=147>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLS_SUV_OManual.pdf#page=172>
 - <https://rng-t.com/research/mercedes-gle-167-access/>
+
+## Further reading
+
+- [The key is inside but the car says it cannot find it. What can I try?](dodge-key-fob-not-detected.md)

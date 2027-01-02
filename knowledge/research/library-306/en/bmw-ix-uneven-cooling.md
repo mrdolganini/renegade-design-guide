@@ -17,3 +17,8 @@ Sources
 BMW USA 64 08 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10228439-9999.pdf>
+
+## Further reading
+
+- [Why is my BMW’s check engine light on with code 8013FE in the climate module?](../../library-221/en/bmw-ihka-fault-8013fe.md)
+- [BMW · My iX barely heats up and there is a puddle underneath. Has the heater failed?](../../library-221/en/bmw-ix-weak-heating-coolant-leak.md)

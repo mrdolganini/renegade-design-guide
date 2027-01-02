@@ -21,3 +21,7 @@ Fuentes
 Mopar · 11-001-13
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10128962-9999.pdf>
+
+## También te puede interesar
+
+- [Mi Grand Cherokee SRT8 es modelo 2014 y traquetea detrás del tablero al girar. ¿Por qué preguntan por fechas de 2013?](../../library-221/es/jeep-grand-cherokee-srt8-steering-rattle.md)

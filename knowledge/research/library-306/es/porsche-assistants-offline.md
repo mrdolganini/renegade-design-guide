@@ -28,3 +28,8 @@ Porsche · 84/25 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029199-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037045-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025065-0001.pdf>
+
+## También te puede interesar
+
+- [Varios asistentes de mi Porsche no están disponibles. ¿Por qué revisan el VIN del coche guardado en la cámara delantera?](../../library-221/es/porsche-driver-assistance-zfas-vin.md)
+- [Una cámara se queda en negro al poner la marcha atrás y las demás funcionan. ¿Entra mi Porsche en la campaña?](../../library-221/es/porsche-rear-camera-partial-image-recall.md)

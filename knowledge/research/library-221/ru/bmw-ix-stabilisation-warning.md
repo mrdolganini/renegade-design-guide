@@ -21,3 +21,8 @@ BMW · SIB 61 01 26 · Rev. 2 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034462-0001.pdf>
+
+## Читайте также
+
+- [На BMW iX зимой отключаются ассистенты. Как проверить обогрев передней решётки?](../../library-306/ru/bmw-ix-winter-assistants.md)
+- [На кочках BMW iX глухо стучит, а при парковке хрустит. Это одна поломка?](../../library-306/ru/bmw-ix-front-knock.md)

@@ -23,3 +23,8 @@ Tesla · SB-24-10-002
 ---
 
 - <https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-24-10-002_Tighten_Front_Frame_Rail_Bolts.pdf>
+
+## اقرأ أيضًا
+
+- [إطار سايبرتراك يتآكل من الداخل. كيف أحدد مكان الأثر للورشة؟](cybertruck-inner-tire-wear.md)
+- [رجعت إلى تسلا بعد ركنها ووجدتها أخفض. هل هناك تهريب هواء؟](../../library-306/ar/tesla-parked-ride-height.md)

@@ -57,3 +57,7 @@ Cómo comprobar la documentación de una variante concreta de llanta forjada
 - <https://shop.tesla.com/product/cybertruck-20_-core-wheel-and-pirelli-winter-tire-package>
 - <https://rng-t.com/es/wheels/forged-wheels-for-tesla-cybertruck/>
 - <https://rng-t.com/es/research/forged-wheel-documents/>
+
+## También te puede interesar
+
+- [Tesla Cybertruck. ¿Qué significan 30 mm por lado?](../../library-306/es/tesla-cybertruck-arch-width-30-mm.md)

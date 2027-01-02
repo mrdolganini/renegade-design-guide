@@ -40,3 +40,7 @@ Qué puede faltar en un kit de carrocería completo para el BMW XM
 - <https://rng-t.com/es/accesories/other/carbon-door-covers-for-bmw-xm/>
 - <https://rng-t.com/es/body_kit/bmw/bmw-xm/>
 - <https://rng-t.com/es/research/bmw-xm-kit-contents/>
+
+## También te puede interesar
+
+- [BMW XM G09 — ¿Alerón sobre la luneta o en el portón?](../../library-306/es/bmw-xm-g09-roof-or-tailgate-spoiler.md)

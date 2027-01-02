@@ -38,3 +38,7 @@ AP Racing · EN
 - <https://toyota.jp/pages/contents/faq/2.0/pdf/228/0196271.pdf#page=1>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-toyota-land-cruiser-300/>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
+
+## اقرأ أيضًا
+
+- [كم ينقص ارتفاع الجدار الجانبي للكفر إذا غيّرت جنوط لاندكروزر 300 من 18 إلى 20 بوصة؟](../../library-221/ar/toyota-lc300-tire-sidewall-18-vs-20.md)

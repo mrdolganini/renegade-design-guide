@@ -29,3 +29,8 @@ BMW M · DE
 - <https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
 - <https://www.bmw-m.com/de/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
+
+## Weitere Beiträge
+
+- [Mein BMW X7 verlangt Kühlmittel, obwohl der Stand bei kaltem Motor stimmt. Warum?](bmw-x7-coolant-level-message.md)
+- [Porsche · Warum meldet mein 911 GTS eine Störung der Batteriekühlung, wenn die Klimaanlage ausfällt?](../../library-306/de/porsche-911-gts-cooling.md)

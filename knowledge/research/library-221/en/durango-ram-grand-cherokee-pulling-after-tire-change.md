@@ -35,3 +35,9 @@ Grand Cherokee MY20 US/CA · 323, 325
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=292>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=383>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=325>
+
+## Further reading
+
+- [My 2014 Grand Cherokee SRT8 rattles behind the dash when I turn. Why ask about a 2013 build date?](jeep-grand-cherokee-srt8-steering-rattle.md)
+- [Lexus LX 600 · My LX 600 pulls right and the steering wheel sometimes shakes. Should I book an alignment first?](lexus-lx600-steering-after-tyre-change.md)
+- [My 2020 Durango clicks at the front on tight parking lot turns. Does it matter that it’s rolling?](../../library-306/en/durango-front-click.md)

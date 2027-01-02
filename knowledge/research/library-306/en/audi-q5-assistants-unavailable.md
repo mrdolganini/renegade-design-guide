@@ -24,3 +24,7 @@ Audi 2079729/4 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038050-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039230-0001.pdf>
+
+## Further reading
+
+- [My Audi Q5 shows a yellow air suspension warning. Do I need new valves?](../../library-221/en/audi-q5-gu-air-suspension-j1330.md)

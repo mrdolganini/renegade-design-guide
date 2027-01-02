@@ -23,3 +23,8 @@ Ferrari Purosangue · 12/2022 · 20, 22–25
 ---
 
 - <https://techinfo.ferrari.com/static/security/files/81>
+
+## Further reading
+
+- [My Purosangue pulls right after the front tires were replaced. What should I check against the invoice?](ferrari-purosangue-pulls-after-new-front-tyres.md)
+- [My Purosangue repeated a battery alert two minutes later. When does the timer start?](../../library-306/en/ferrari-purosangue-battery-warning.md)

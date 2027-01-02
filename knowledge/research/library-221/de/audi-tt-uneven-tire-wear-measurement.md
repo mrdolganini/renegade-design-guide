@@ -47,3 +47,8 @@ Audi España · TT RS Coupé
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144682-9999.pdf>
 - <https://www.audi.es/es/servicios-cliente/accesorios-recambios/recambios-originales/neumaticos/>
 - <https://www.audi.es/es/modelos/tt/tt-rs-coupe/>
+
+## Weitere Beiträge
+
+- [Audi RS 6 / RS 7 / Q8 · Hinten ist ein Reifen einseitig abgefahren. Warum nach 42L1 erneut zur Werkstatt?](audi-rear-tire-wear-after-42l1.md)
+- [Audi · Schleifgeräusch am TT RS – wie lässt sich ein loses Schutzblech erkennen?](../../library-306/de/audi-tt-rs-metal-scrape.md)

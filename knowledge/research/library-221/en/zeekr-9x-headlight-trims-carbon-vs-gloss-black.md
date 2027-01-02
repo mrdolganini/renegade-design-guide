@@ -34,3 +34,8 @@ ZEEKR 9X trim above and below the grille
 - <https://rng-t.com/accesories/other/zeekr-9x-headlight-trims-gloss-black/>
 - <https://rng-t.com/body_kit/zeekr/body-kit-for-zeekr-9x/>
 - <https://rng-t.com/research/zeekr-9x-trim-positions/>
+
+## Further reading
+
+- [Carbon fibre front fender camera trims for ZEEKR 9X](02_02-Z9X-FCAM.md)
+- [Two ZEEKR 9X builds with different parts lists](../../library-306/en/zeekr-9x-moscow-body-kits.md)

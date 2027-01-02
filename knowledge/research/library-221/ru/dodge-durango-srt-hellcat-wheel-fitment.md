@@ -62,3 +62,8 @@ vehicleinfo.mopar.com · PDF 2
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Durango/5622870_23_WD_OM_EN_USC_DIGITAL_E3.pdf#page=244>
 - <https://rng-t.ru/wheels/forged-wheels-for-dodge-durango/>
 - <https://rng-t.ru/research/tyre-markings/>
+
+## Читайте также
+
+- [Можно ли переставить двадцатые диски с Jeep SRT на Trackhawk?](jeep-grand-cherokee-srt-trackhawk-wheels.md)
+- [Dodge Durango SRT. Чем московский проект отличается от Essential](../../library-306/ru/dodge-durango-srt-moscow-build.md)

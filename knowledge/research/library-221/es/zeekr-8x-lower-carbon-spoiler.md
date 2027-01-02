@@ -41,3 +41,7 @@ Más sobre este modelo · Alerón de techo de fibra de carbono para ZEEKR 8X. C�
 - <https://rng-t.com/es/accesories/spoilers/zeekr-8x-shadow-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/es/accesories/spoilers/zeekr-8x-ultra-gloss-black-tailgate-spoiler/>
 - <https://rng-t.com/es/research/zeekr-8x-roof-spoiler-position/>
+
+## También te puede interesar
+
+- [ZEEKR 8X Shadow / Dawn — ¿Cómo se llama la moldura que lleva las letras ZEEKR?](02_02-R2-8REAR.md)

@@ -17,3 +17,7 @@
 Audi USA 2061331/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10183457-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ظهرت لمبتا ABS وESC معًا في أودي، هل أغيّر الحساس؟](../../library-221/ar/audi-abs-esc-wheel-speed-signal.md)

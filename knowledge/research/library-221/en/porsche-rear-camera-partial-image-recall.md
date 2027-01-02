@@ -23,3 +23,9 @@ Taycan 34/25 · 1–2
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V896-2258.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11033365-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024108-0001.pdf>
+
+## Further reading
+
+- [My LX 600 switched views when I selected R. Has the camera failed?](lexus-lx600-reverse-camera-switching.md)
+- [Several Porsche assists are unavailable. Why check the VIN in the camera data?](porsche-driver-assistance-zfas-vin.md)
+- [My Porsche driver aids came back after a restart. Do I need a new module?](../../library-306/en/porsche-assistants-offline.md)

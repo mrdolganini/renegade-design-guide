@@ -20,3 +20,8 @@ Tesla Model X Long Range / Plaid · Rear Trunk
 
 - <https://service.tesla.com/docs/Public/OwnersManual/models/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
 - <https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
+
+## Читайте также
+
+- [С ключа багажник Audi открывается, а с ручки нет. Придётся менять привод?](../../library-306/ru/audi-tailgate-handle.md)
+- [Tesla · После дождя шторка закрыта, а вещи в кузове мокрые. Это дефект?](../../library-306/ru/tesla-bed-cover-rain.md)

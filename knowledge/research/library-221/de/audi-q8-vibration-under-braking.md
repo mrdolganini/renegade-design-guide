@@ -23,3 +23,10 @@ Audi 2075120/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036921-0001.pdf>
+
+## Weitere Beiträge
+
+- [Warum spüre ich beim Bremsen im Defender ein rhythmisches Klopfen im Boden?](land-rover-braking-floor-judder.md)
+- [Bei meinem Audi leuchten ABS und ESC. Muss gleich ein neuer Sensor her?](audi-abs-esc-wheel-speed-signal.md)
+- [GLE / GLS · RS Q8 · Vorne pfeift es beim Anhalten. Warum fragt die Werkstatt nach dem letzten Belagwechsel?](../../library-306/de/gle-gls-rs-q8-braking.md)
+- [Beim Bremsen knackt es in meinem Audi unter den Füßen. Sind das die Beläge?](../../library-306/de/audi-braking-crunch.md)

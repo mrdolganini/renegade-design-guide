@@ -22,3 +22,7 @@ Porsche 209/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186362-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185117-0001.pdf>
+
+## Читайте также
+
+- [Taycan сам переключился в N или P при остановке. Что проверить?](../../library-221/ru/taycan-shifts-to-neutral-at-stop.md)

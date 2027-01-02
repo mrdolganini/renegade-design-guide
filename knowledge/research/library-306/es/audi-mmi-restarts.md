@@ -25,3 +25,7 @@ Audi USA 2060524/1
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022659-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022661-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179124-0001.pdf>
+
+## También te puede interesar
+
+- [En mi Levante de 2019 se corta CarPlay. ¿Es el mismo fallo que cuando se reinicia toda la pantalla al subir el volumen?](../../library-221/es/levante-carplay-dropouts-or-reboot.md)

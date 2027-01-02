@@ -32,3 +32,7 @@ Audi 2070349/6 · V6 TFSI · 1–5
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249580-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030999-0001.pdf>
+
+## Читайте также
+
+- [На RS6 или RS7 загорелся красный значок охлаждения. Глушить двигатель?](../../library-221/ru/audi-rs6-rs7-red-coolant-warning.md)

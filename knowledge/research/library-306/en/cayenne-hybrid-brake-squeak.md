@@ -21,3 +21,8 @@ Sources
 Porsche Cars North America · SY 171/21
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231393-0001.pdf>
+
+## Further reading
+
+- [My Cayenne E-Hybrid says PSM failed. Why does the brake pedal feel longer?](../../library-221/en/cayenne-e-hybrid-psm-wsc7.md)
+- [My 2022 Taycan squeals just before it stops. What brake details should I give the shop?](../../library-221/en/taycan-2022-brake-squeal-before-stop.md)

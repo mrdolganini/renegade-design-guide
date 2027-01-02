@@ -17,3 +17,7 @@
 BMW NA · 51 17 23 Rev. 1 · 2024-02-16 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10250371-0001.pdf>
+
+## اقرأ أيضًا
+
+- [انفصلت جلدة الباب عند الوصلة في ⁦BMW XM G09⁩ أو ⁦M5 F90⁩. هل أحتاج إلى تغييرها بالكامل؟](../../library-221/ar/bmw-xm-m5-door-seal-joint.md)

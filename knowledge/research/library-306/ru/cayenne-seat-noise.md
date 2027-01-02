@@ -24,3 +24,7 @@ Porsche Cars North America · ATI 2001
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242111-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10183499-0001.pdf>
+
+## Читайте также
+
+- [Почему при открывании задней боковой двери Porsche Panamera слышен скрип у порога?](../../library-221/ru/panamera-g3-rear-door-squeak.md)

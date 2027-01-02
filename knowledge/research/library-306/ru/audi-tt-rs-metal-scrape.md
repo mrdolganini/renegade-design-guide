@@ -24,3 +24,7 @@ Audi 2059240/1 · TT
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036907-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10173908-0001.pdf>
+
+## Читайте также
+
+- [Протектор на моём Audi TT стёрся с одной стороны. Хватит ли одного замера?](../../library-221/ru/audi-tt-uneven-tire-wear-measurement.md)

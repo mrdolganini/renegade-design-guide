@@ -37,3 +37,7 @@ Ferrari · EN
 - <https://africa.michelin.com/en/auto/manufacturers/ferrari/purosangue/purosangue/2026/6.5-v12-725>
 - <https://rng-t.com/ar/our-clients/ferrari-purosangue-with-full-carbon-body-kit-in-miami/>
 - <https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_Purosangue_EN.pdf>
+
+## اقرأ أيضًا
+
+- [بعد تغيير الإطارين الأماميين في بوروسانغوي تسحب السيارة يمينًا. ماذا أقارن بالفاتورة؟](../../library-221/ar/ferrari-purosangue-pulls-after-new-front-tyres.md)

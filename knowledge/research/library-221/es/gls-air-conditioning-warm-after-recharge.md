@@ -25,3 +25,9 @@ Mercedes-Benz LI83.30-P-077763 v29
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040070-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Mercedes pide que pare porque el refrigerante está demasiado caliente. ¿Puedo llegar al taller?](mercedes-stop-coolant-temperature.md)
+- [Mi Cullinan vuelve a echar aire caliente. ¿Por dónde se pierde el refrigerante?](rolls-royce-cullinan-ac-refrigerant-leak.md)
+- [Mercedes · ¿Por qué mi GLE deja de enfriar poco después de arrancar?](../../library-306/es/mercedes-gle-ac.md)

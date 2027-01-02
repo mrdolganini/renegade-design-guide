@@ -25,3 +25,7 @@ Quellen
 Porsche · 119/25 · 10.02.2026 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029141-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW M3 oder M4 zeigt 105 °C an. Wird der Motor zu heiß?](../../library-221/de/bmw-m3-m4-s58-temperature-105.md)

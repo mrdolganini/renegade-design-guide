@@ -32,3 +32,9 @@ Tesla Model X · BMS_a068
 - <https://www.tesla.com/ownersmanual/models/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/>
 - <https://www.tesla.com/ownersmanual/modelx/en_gb/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
+
+## Further reading
+
+- [Does my Tesla need a battery appointment or is it shutting down?](tesla-low-voltage-alerts-shutdown.md)
+- [My Cybertruck missed its charge limit. Did charging stop or never start?](cybertruck-charge-limit-not-reached.md)
+- [Did the cabin get hot two hours after you started climate from your phone?](../../library-306/en/tesla-remote-climate.md)

@@ -20,3 +20,10 @@ Lexus LX · 2025
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60W56_1_2411.pdf#page=119>
 - <https://manual.lexus.jp/lx/>
+
+## اقرأ أيضًا
+
+- [لاند روفر · باب صندوق ديفندر لا يسحب نفسه للإغلاق. هل تعطلت خاصية الإغلاق الناعم؟](defender-tail-door-soft-close.md)
+- [تغيّرت الصورة في LX 600 عند اختيار R، فهل تعطلت الكاميرا؟](lexus-lx600-reverse-camera-switching.md)
+- [باب الشنطة الكهربائي في دورانجو 2024 ما يفتح. كيف أعرف إذا جهاز الفحص يتصل بوحدة الباب قبل ما أوافق على التحديث؟](durango-2024-power-liftgate-plgm.md)
+- [المفتاح في جيبي والسيارة ما تشتغل. البطارية الضعيفة في الريموت أم السيارة؟ · ⁦LX 600 / Levante⁩](../../library-306/ar/lx600-levante-key-detection.md)

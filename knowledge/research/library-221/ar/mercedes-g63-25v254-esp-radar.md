@@ -39,3 +39,9 @@ Transport Canada 2025569
 - <https://api.nhtsa.gov/recalls/recallsByVehicle?make=MERCEDES-BENZ&model=AMG%20G63&modelYear=2025>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025215-mercedes-benz>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025569-mercedes-benz>
+
+## اقرأ أيضًا
+
+- [مرسيدس · ظهر تحذير بتقييد عمل مساعد الفرملة في GLE أو GLS، فهل أحتاج إلى تغيير الرادار؟](mercedes-gle-gls-active-brake-assist.md)
+- [صورة الريوس في ⁦G 63 W465⁩ مو واضحة عند الخروج من الكراج. كيف أشرح الفرق عن انقطاع الصورة؟](mercedes-g63-w465-rear-camera-visibility.md)
+- [ظهرت أعطال EBD وABS وESP معًا في مرسيدس والدواسة طبيعية. هل الفحص عاجل؟](mercedes-ebd-abs-esp-warning.md)

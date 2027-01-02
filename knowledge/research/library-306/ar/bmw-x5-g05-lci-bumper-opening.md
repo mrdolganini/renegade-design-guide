@@ -29,3 +29,7 @@
 - <https://rng-t.com/ar/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/>
 - <https://rng-t.com/ar/accesories/splitters/bmw-x5-lci-front-lip/>
 - <https://rng-t.com/ar/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## اقرأ أيضًا
+
+- [هل أطلب جناح السقف أم الجناح الأوسط لسيارة ⁦BMW X5 G05 LCI⁩؟](../../library-221/ar/bmw-x5-g05-lci-roof-or-tailgate-spoiler.md)

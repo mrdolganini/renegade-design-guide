@@ -17,3 +17,7 @@
 Audi USA · 2079214/6 · 1–3, 6–7
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040570-0001.pdf>
+
+## Читайте также
+
+- [Tesla · С экрана багажник открывается, а снаружи кнопка молчит. Виноват замок?](../../library-221/ru/tesla-exterior-trunk-switch.md)

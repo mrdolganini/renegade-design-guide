@@ -22,3 +22,7 @@ BMW NA 09 01 20 rev. 2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215750-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10190846-9999.pdf>
+
+## También te puede interesar
+
+- [Mi BMW reconoce la llave a veces desde la actualización. ¿Tengo que cambiarla?](../../library-221/es/bmw-key-detection-after-software-update.md)

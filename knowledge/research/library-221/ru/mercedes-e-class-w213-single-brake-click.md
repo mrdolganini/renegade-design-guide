@@ -28,3 +28,8 @@ Mercedes-Benz USA · E Sedan MY2021 · PDF 178, 412
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10186135-9999.pdf>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_E%20Sedan_OM.pdf#page=178>
+
+## Читайте также
+
+- [На GLE 167 поворачиваю влево, а щёлкает справа. Какую сторону указать в заявке?](gle-167-click-on-opposite-side.md)
+- [Почему у G 63 свистят передние тормоза на последних метрах?](../../library-306/ru/mercedes-g63-front-brake-whistle.md)

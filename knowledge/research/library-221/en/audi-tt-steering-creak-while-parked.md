@@ -24,3 +24,8 @@ Audi USA 2047758/13
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015769-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025240-0001.pdf>
+
+## Further reading
+
+- [Several lights come on when I start my 2019 TT. Is a photo of the ABS warning enough?](audi-tt-2019-warning-lights-j500.md)
+- [Audi · The wheel creaks when I grip the bottom. Is it the steering column?](../../library-306/en/audi-steering-wheel-creak.md)

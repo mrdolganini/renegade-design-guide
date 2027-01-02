@@ -31,3 +31,8 @@ BMW North America · XM G09 · 51 08 23 · 2023-05-16 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030306-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238077-9999.pdf>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
+
+## Читайте также
+
+- [BMW · Слышен свист у крыши, а после дождя в салоне сухо. Может ли быть щель?](bmw-roof-whistle-without-leak.md)
+- [BMW · После работ с дверью на скорости слышу свист у средней стойки. Почему мастер проверяет зеркало?](../../library-306/ru/bmw-wind-noise-after-door-work.md)

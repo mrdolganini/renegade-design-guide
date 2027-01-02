@@ -19,3 +19,9 @@ Toyota Australia 2026-06-30
 ---
 
 - <https://pressroom.toyota.com.au/PressRelease?pr-code=a6a9b738-bf2d-4d13-a81b-5beaa18a0094>
+
+## Weitere Beiträge
+
+- [Das Batteriesymbol im Land Cruiser 300 leuchtet. Brauche ich eine neue Batterie?](land-cruiser-300-battery-warning-japan.md)
+- [Mein LX 600 rollt in N an. Ist das der Rückruf wegen Antriebsausfalls?](lexus-lx600-neutral-creep-recalls.md)
+- [Was tun, wenn die Temperaturanzeige im Land Cruiser 300 im roten Bereich steht?](../../library-306/de/land-cruiser-300-temperature-warning.md)

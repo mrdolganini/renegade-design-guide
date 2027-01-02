@@ -31,3 +31,8 @@ BMW NA · 33 03 18 · 11.2018
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002861-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218378-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10152663-9999.pdf>
+
+## Weitere Beiträge
+
+- [Warum leuchtet die Motorkontrollleuchte, wenn BMW den Fehler 8013FE in der Klimaautomatik findet?](bmw-ihka-fault-8013fe.md)
+- [BMW · Vorne rechts im Fußraum klappert es auf Unebenheiten. Liegt es am Fahrwerk?](../../library-306/de/bmw-footwell-rattle.md)

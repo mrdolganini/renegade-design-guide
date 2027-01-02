@@ -24,3 +24,7 @@ Ferrari F175 · 12/2022
 
 - <https://techinfo-test.ferrari.com/static/security/files/81>
 - <https://techinfo-test.ferrari.com/static/security/files/43>
+
+## Further reading
+
+- [After 12 V battery service, my Purosangue tailgate opens with the key fob but not with the driver’s door switch. What should I ask the shop?](../../library-221/en/purosangue-tailgate-after-battery-service.md)

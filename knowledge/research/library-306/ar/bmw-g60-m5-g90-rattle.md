@@ -19,3 +19,7 @@
 BMW 51 19 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11027768-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع صريرًا عند العمود الأمامي في منعطفات الطريق بسيارة BMW G60 أو M5 G90؟](../../library-221/ar/bmw-g60-g90-hood-hinge-creak.md)

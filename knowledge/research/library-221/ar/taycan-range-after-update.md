@@ -27,3 +27,9 @@ Porsche · Taycan · 26
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10219660-0001.pdf#page=1>
 - <https://newsroom.porsche.com/en/2022/products/porsche-taycan-model-range-software-update-2023-model-year-29112.html>
 - <https://newsroom.porsche.com/dam/jcr%3A93483663-c12b-43ca-98f5-b1b8b845e321/PAG%20Taycan%20Technology%20PM%20EN.pdf.PDF#page=26>
+
+## اقرأ أيضًا
+
+- [انخفض عدد الكيلومترات المعروض في BMW i5 بعد التحديث. هل نقصت سعة البطارية؟](bmw-i5-range-after-update.md)
+- [تايكان 2021 كانت موصولة بالشاحن والصبح ما استجابت. تفيد صورة آخر جلسة شحن؟](taycan-12v-last-charge-session.md)
+- [يتوقف الشحن قبل النسبة المطلوبة في الحر. هل ارتفعت حرارة البطارية؟ · ⁦Porsche Taycan⁩](../../library-306/ar/taycan-charging-in-heat.md)

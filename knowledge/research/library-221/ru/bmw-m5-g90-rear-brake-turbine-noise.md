@@ -28,3 +28,9 @@ BMW NA · 34 06 25 · 2025-05-02
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013041-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## Читайте также
+
+- [На BMW M5 после обновления появилось предупреждение о тормозах. Что проверить?](bmw-m5-g90-brake-warning-after-update.md)
+- [При торможении на BMW M дрожит руль, затем появляется гул. Что проверить?](bmw-m-compound-brake-hum.md)
+- [BMW M5 или M8 пищит перед полной остановкой. Это износ колодок?](../../library-306/ru/bmw-m5-m8-brake-squeal.md)

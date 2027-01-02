@@ -25,3 +25,7 @@ Audi USA · 2074749/2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11007307-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تطن أودي Q8 quattro وتهتز عند الالتفاف في مساحة ضيقة؟](../../library-306/ar/audi-q8-quattro-turn-vibration.md)

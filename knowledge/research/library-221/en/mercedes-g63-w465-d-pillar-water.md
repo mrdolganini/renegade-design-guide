@@ -30,3 +30,8 @@ Mercedes-Benz LI77.20-P-073486 v2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032586-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029024-0001.pdf>
+
+## Further reading
+
+- [My G 63 W465 rear view is hard to see leaving the garage. How do I describe glare versus a missing picture?](mercedes-g63-w465-rear-camera-visibility.md)
+- [After rain my Audi Q5 boot is wet and the power tailgate won’t open. Could they be connected?](../../library-306/en/audi-q5-wet-trunk.md)

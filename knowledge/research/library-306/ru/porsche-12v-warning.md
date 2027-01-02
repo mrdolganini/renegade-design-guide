@@ -30,3 +30,7 @@ Porsche USA 31/20 rev. 8
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186492-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178003-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024155-0001.pdf>
+
+## Читайте также
+
+- [Taycan 2021 года стоял на зарядке, утром не реагирует. Сохранить скриншот последней сессии?](../../library-221/ru/taycan-12v-last-charge-session.md)

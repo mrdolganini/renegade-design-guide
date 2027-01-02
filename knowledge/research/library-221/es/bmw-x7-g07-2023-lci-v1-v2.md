@@ -105,3 +105,7 @@ X7 G07 LCI — ¿labio delantero V2 o difusor trasero V2?
 - <https://rng-t.com/es/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/>
 - <https://rng-t.com/es/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/>
 - <https://rng-t.com/es/research/bmw-x7-g07-lci-front-lip-v2/>
+
+## También te puede interesar
+
+- [BMW X7 G07 / G07 LCI — ¿Vale la misma anchura tras la actualización?](../../library-306/es/bmw-x7-g07-facelift-fitment.md)

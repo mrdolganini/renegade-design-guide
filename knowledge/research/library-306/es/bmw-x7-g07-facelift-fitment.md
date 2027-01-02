@@ -44,3 +44,7 @@ Kit de carrocería para BMW X7 LCI (restyling G07)
 - <https://rng-t.com/es/accesories/wide-body-elements/carbon-wide-body-extensions-for-bmw-x7-lci/>
 - <https://rng-t.com/es/body_kit/bmw/bmw-x7/>
 - <https://rng-t.com/es/body_kit/bmw/bmw-x7-lci/>
+
+## También te puede interesar
+
+- [BMW X7 G07 de 2023 – cómo reconocer el LCI y elegir el kit](../../library-221/es/bmw-x7-g07-2023-lci-v1-v2.md)

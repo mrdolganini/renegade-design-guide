@@ -22,3 +22,8 @@ Porsche 26/25 rev. 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039066-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025134-0001.pdf>
+
+## Further reading
+
+- [My 2021 Taycan was plugged in but wouldn’t respond in the morning. Is a screenshot of the last session useful?](../../library-221/en/taycan-12v-last-charge-session.md)
+- [My Rolls-Royce Spectre stopped charging at 85%. Did the station end the session?](../../library-221/en/rolls-royce-spectre-charging-85-percent.md)

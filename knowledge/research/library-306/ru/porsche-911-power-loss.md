@@ -25,3 +25,8 @@
 Porsche Cars North America · 121/20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182239-0001.pdf>
+
+## Читайте также
+
+- [Почему Porsche 911 Turbo не включает вторую с лепестка?](../../library-221/ru/porsche-992-turbo-pdk-second-gear.md)
+- [В Porsche 911 появился тонкий свист. Как отличить шум впуска от шума крыши?](../../library-221/ru/porsche-992-intake-or-wind-whistle.md)

@@ -19,3 +19,7 @@ Fuentes
 BMW 51 24 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10230731-9999.pdf>
+
+## También te puede interesar
+
+- [Desde que programaron mi iX se abre con el móvil en el bolsillo, pero para arrancar tengo que dejarlo en la bandeja. ¿Qué ha cambiado?](../../library-221/es/bmw-ix-digital-key-start-after-programming.md)

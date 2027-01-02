@@ -47,3 +47,10 @@ Forged wheels · Mercedes-Benz GLS X167
 - <https://media.mbusa.com/news/2020-mercedes-benz-gls-580-4matic-suv>
 - <https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/pdf/CFR-2024-title49-vol6-sec567-4.pdf#page=2>
 - <https://rng-t.com/wheels/forged-wheels-for-mercedes-benz-gls-x167/>
+
+## Further reading
+
+- [GLS X167 body kits before and after the facelift](mercedes-gls-x167-front-kit-comparison.md)
+- [GLE and GLS listings show 375 or 400 mm front brake discs. Which brake template should I request?](gle-gls-375-400-brake-discs.md)
+- [The rear of my 2024 GLS dropped while loading. What does the cargo area switch light mean?](gls-2024-rear-lowering-while-loading.md)
+- [My GLE has four 275/50 R20 tyres. Can I order four identical rims?](../../library-306/en/gle-275-50-r20-wheels.md)

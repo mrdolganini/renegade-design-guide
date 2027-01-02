@@ -31,3 +31,9 @@ Audi 2057768/1 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036914-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144688-9999.pdf#page=46>
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10168781-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تبقى لمبة الوسادة الهوائية مضاءة في أودي R8 بعد انطفاء لمبة ESC؟](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [الـ Q8 موديل 2021 ترجّ بس وقت الفرملة. التقرير يقول فحصنا الهوبات. وش الأرقام اللي أطلبها؟](audi-q8-vibration-under-braking.md)
+- [ظهرت لمبة ABS في Audi A5، لماذا يفحص الفني الأسلاك إذا كان الرمز يذكر الحساس؟](../../library-306/ar/audi-a5-abs-warning.md)

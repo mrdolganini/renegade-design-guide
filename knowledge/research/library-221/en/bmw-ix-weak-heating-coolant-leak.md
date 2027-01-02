@@ -30,3 +30,8 @@ GOV.UK · Highway Code · Annex 6
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029046-0001.pdf>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
+
+## Further reading
+
+- [Why is my BMW’s check engine light on with code 8013FE in the climate module?](bmw-ihka-fault-8013fe.md)
+- [Why does one side of my BMW iX stay warm?](../../library-306/en/bmw-ix-uneven-cooling.md)

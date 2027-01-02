@@ -23,3 +23,9 @@ Porsche Cars North America · SY 183/21 · 2023-11-28 · 1, 5–6, 10–11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246448-0001.pdf>
+
+## Further reading
+
+- [My 911 Carrera with PDK vibrates. Does grease near the flywheel mean it needs replacing?](porsche-911-992-pdk-flywheel-vibration.md)
+- [My Porsche 911 whistles. Is it coming from the intake or the roof?](porsche-992-intake-or-wind-whistle.md)
+- [Porsche · Is the squeak in my 911 coming from the rack or the steering wheel trim?](../../library-306/en/porsche-911-steering-creak.md)

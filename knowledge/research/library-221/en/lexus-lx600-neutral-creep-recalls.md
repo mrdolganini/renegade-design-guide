@@ -25,3 +25,8 @@ NHTSA 26LA01
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V125-1365.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V094-4568.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V094-4382.pdf>
+
+## Further reading
+
+- [Land Cruiser 300 · Does the request to visit my dealer mean the Australian service program applies?](toyota-land-cruiser-300-australia-dealer-message.md)
+- [My Lexus LX 600 knocks and hesitates. Which US recalls should I check?](../../library-306/en/lexus-lx600-engine-knock.md)

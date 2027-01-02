@@ -19,3 +19,9 @@ Toyota Australia 2026-06-30
 ---
 
 - <https://pressroom.toyota.com.au/PressRelease?pr-code=a6a9b738-bf2d-4d13-a81b-5beaa18a0094>
+
+## Further reading
+
+- [My Land Cruiser 300 shows a battery symbol. Do I need a new battery?](land-cruiser-300-battery-warning-japan.md)
+- [My LX 600 creeps in Neutral. Is that the loss-of-drive recall?](lexus-lx600-neutral-creep-recalls.md)
+- [What should I do if my Land Cruiser 300 shows a high coolant temperature warning?](../../library-306/en/land-cruiser-300-temperature-warning.md)

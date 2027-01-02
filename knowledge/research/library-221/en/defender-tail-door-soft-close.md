@@ -23,3 +23,8 @@ JLR · April 2022 · 35
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10211127-0001.pdf>
+
+## Further reading
+
+- [Why won’t my LX 600 liftgate rise after the battery was reconnected?](lexus-lx600-liftgate-battery-reconnection.md)
+- [My Defender rattles over bumps. Is the body kit touching something?](../../library-306/en/defender-body-kit-rattle.md)

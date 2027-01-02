@@ -29,3 +29,8 @@ Electrify America · Charge history
 - <https://www.rolls-roycemotorcars.com/en_US/ownership/charging.html>
 - <https://www.electrifyamerica.com/soc-pilot/>
 - <https://www.electrifyamerica.com/mobile-faq/>
+
+## Further reading
+
+- [My Spectre shows no warning. How do I check recall 24V-039?](rolls-royce-spectre-recall-24v039.md)
+- [My Taycan won’t charge. Why is the shop suggesting a lower-rated unit?](../../library-306/en/taycan-charging-failure.md)

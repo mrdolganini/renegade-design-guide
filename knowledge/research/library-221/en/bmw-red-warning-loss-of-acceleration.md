@@ -25,3 +25,10 @@ BMW · Part 573 · 2025-06-13
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-0855.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-7784.pdf#page=1>
+
+## Further reading
+
+- [My BMW lost drive but the engine kept running. Will Park hold it?](bmw-loss-of-drive-park-lock.md)
+- [My BMW vibrates. How do I check whether the dual-mass flywheel campaign covers my car?](bmw-dual-mass-flywheel-diagnosis.md)
+- [My BMW 7 Series G70 with the S68T engine lost power and showed a yellow warning. What should I tell the workshop?](bmw-g70-s68t-power-loss.md)
+- [Why does my M8 say the key is missing when the engine is already running?](../../library-306/en/bmw-m8-engine-running-warning.md)

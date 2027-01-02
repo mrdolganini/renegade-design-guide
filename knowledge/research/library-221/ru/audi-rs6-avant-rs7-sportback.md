@@ -93,3 +93,7 @@ RNG · Ульяновск ↗
 - <https://rng-t.ru/accesories/diffusers/carbon-diffuser-for-audi-rs7/>
 - <https://rng-t.ru/research/audi-rs7-4k-front-lip/>
 - <https://rng-t.ru/research/audi-rs6-c8-rear-window-side-trims/>
+
+## Читайте также
+
+- [У Audi RS 6 и RS 7 одинаковые 21″. Можно переставить комплект?](audi-rs6-rs7-21-inch-wheel-transfer.md)

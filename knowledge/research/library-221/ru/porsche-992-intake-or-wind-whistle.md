@@ -29,3 +29,8 @@ Porsche 92/26
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037830-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037832-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037848-0001.pdf>
+
+## Читайте также
+
+- [На Porsche 911 сзади что-то стучит на неровностях. Это опоры двигателя?](porsche-911-992-rear-knock-engine-mounts.md)
+- [Porsche · Почему при потере тяги у 911 Carrera сервис включил в смету выпускной коллектор?](../../library-306/ru/porsche-911-power-loss.md)

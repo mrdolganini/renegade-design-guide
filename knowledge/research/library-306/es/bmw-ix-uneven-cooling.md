@@ -17,3 +17,8 @@ Fuentes
 BMW USA 64 08 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10228439-9999.pdf>
+
+## También te puede interesar
+
+- [¿Por qué se enciende el testigo del motor de mi BMW si el código 8013FE es del climatizador?](../../library-221/es/bmw-ihka-fault-8013fe.md)
+- [BMW · Mi iX apenas calienta y veo un charco debajo. ¿Falló el calefactor?](../../library-221/es/bmw-ix-weak-heating-coolant-leak.md)

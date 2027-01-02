@@ -23,3 +23,9 @@ BRAKE
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=195>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=198>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=81>
+
+## También te puede interesar
+
+- [Mi Durango SRT 392 modelo 2020 se queda sin fuerza y parpadea el rayito. ¿Qué debe decir el reporte del escáner?](durango-srt-392-etc-power-loss.md)
+- [En mi Grand Cherokee 2016 se quedan prendidas las luces de freno. ¿Qué dos lecturas del pedal pido en la agencia?](jeep-grand-cherokee-2016-brake-lights.md)
+- [Mi Durango 2020 hace clic al dar una vuelta cerrada en el estacionamiento. ¿Importa que ya vaya avanzando?](../../library-306/es/durango-front-click.md)

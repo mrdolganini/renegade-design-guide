@@ -28,3 +28,8 @@ Audi USA · 2062323/2 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251498-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202577-0001.pdf>
+
+## Further reading
+
+- [My Audi displayed several faults at once and lost power. Where should I start?](audi-multiple-warnings-power-loss.md)
+- [My Audi R8 briefly stopped accelerating. Does the gearbox recall apply?](../../library-306/en/audi-r8-acceleration-loss.md)

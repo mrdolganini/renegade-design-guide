@@ -62,3 +62,8 @@ Reading the full tyre sidewall markings before ordering wheels
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Durango/5622870_23_WD_OM_EN_USC_DIGITAL_E3.pdf#page=244>
 - <https://rng-t.com/wheels/forged-wheels-for-dodge-durango/>
 - <https://rng-t.com/research/tyre-markings/>
+
+## Further reading
+
+- [Will my 20-inch SRT wheels fit a Trackhawk?](jeep-grand-cherokee-srt-trackhawk-wheels.md)
+- [Dodge Durango SRT. Five additions to Essential in Moscow](../../library-306/en/dodge-durango-srt-moscow-build.md)

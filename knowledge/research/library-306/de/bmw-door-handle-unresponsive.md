@@ -22,3 +22,7 @@ BMW 66 19 19 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179824-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174317-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW M3 oder M4 öffnet nicht am Türgriff und startet nicht. Liegt es am Schlüssel?](../../library-221/de/bmw-m3-m4-key-entry-and-start.md)

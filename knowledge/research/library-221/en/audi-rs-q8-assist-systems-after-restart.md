@@ -17,3 +17,8 @@ Audi 2071958/1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244540-0001.pdf>
+
+## Further reading
+
+- [My Audi says driver assistance is unavailable after repairs. Does it need calibration?](../../library-306/en/audi-assistance-after-repair.md)
+- [My Q8 seemed to brake on an exit ramp. Why are there no fault codes?](../../library-306/en/audi-q8-unexpected-braking.md)

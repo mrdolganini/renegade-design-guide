@@ -21,3 +21,8 @@
 Mercedes-Benz LI77.21-P-072113 v1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10186145-9999.pdf>
+
+## Читайте также
+
+- [Mercedes · На скорости свистит у передней двери GLE. Как проверить зеркало?](../../library-221/ru/gle-front-door-mirror-whistle.md)
+- [На неровностях сзади в потолке GLE Coupé что-то щёлкает. Это шторка?](../../library-221/ru/mercedes-gle-coupe-c167-roof-rattle.md)

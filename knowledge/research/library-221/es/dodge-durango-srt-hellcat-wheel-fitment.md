@@ -62,3 +62,8 @@ Cómo verificar el marcado completo del neumático antes de pedir las llantas
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Durango/5622870_23_WD_OM_EN_USC_DIGITAL_E3.pdf#page=244>
 - <https://rng-t.com/es/wheels/forged-wheels-for-dodge-durango/>
 - <https://rng-t.com/es/research/tyre-markings/>
+
+## También te puede interesar
+
+- [¿Puedo montar los rines de 20 de un Grand Cherokee SRT en un Trackhawk?](jeep-grand-cherokee-srt-trackhawk-wheels.md)
+- [Dodge Durango SRT con cinco extras sobre el kit Essential](../../library-306/es/dodge-durango-srt-moscow-build.md)

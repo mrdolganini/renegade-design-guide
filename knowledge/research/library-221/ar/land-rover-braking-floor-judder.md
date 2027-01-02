@@ -36,3 +36,9 @@ JLR SFCC 2021
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199031-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199971-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10200781-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا أسمع طقطقة من الأمام عند ركن ديفندر ولف المقود؟](land-rover-defender-steering-click-parking.md)
+- [الـ Q8 موديل 2021 ترجّ بس وقت الفرملة. التقرير يقول فحصنا الهوبات. وش الأرقام اللي أطلبها؟](audi-q8-vibration-under-braking.md)
+- [لماذا أشعر برجّة من الخلف عند لفّ المقود لدخول الموقف بديفندر؟](../../library-306/ar/defender-parking-judder.md)

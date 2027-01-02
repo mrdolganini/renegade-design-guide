@@ -103,3 +103,7 @@ Más sobre este modelo · BMW 5 G60 — ¿Cómo se llama la moldura junto a la r
 - <https://rng-t.com/es/accesories/side-skirts/side-skirts-for-bmw-m5-g90/>
 - <https://rng-t.com/es/research/bmw-g60-spoiler-diffuser-code/>
 - <https://rng-t.com/es/research/bmw-g60-bumper-or-fender-insert/>
+
+## También te puede interesar
+
+- [¿Por qué me preguntan por la suspensión al pedir llantas de 21 pulgadas para mi BMW 520i G60?](bmw-5-g60-21-inch-wheel-suspension.md)

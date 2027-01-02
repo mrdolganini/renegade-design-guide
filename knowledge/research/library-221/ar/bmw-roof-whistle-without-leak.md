@@ -29,3 +29,9 @@ BMW 54 11 19 · Rev 7 · 9, 18, 20, 24, 27
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
 - <https://rng-t.com/ar/research/bmw-x5-x6-x7-lci-wind-noise/>
+
+## اقرأ أيضًا
+
+- [انفصلت جلدة الباب عند الوصلة في ⁦BMW XM G09⁩ أو ⁦M5 F90⁩. هل أحتاج إلى تغييرها بالكامل؟](bmw-xm-m5-door-seal-joint.md)
+- [في ⁦BMW G60⁩ موديل 2024 بلل عند القائم الأمامي الأيسر. كيف أعرف إذا كان فحص تصريف فتحة السقف يشمل سيارتي؟](bmw-g60-left-a-pillar-water.md)
+- [أسمع صفيراً على الطريق السريع في BMW X7. لماذا يسأل الفني إن كان من أسفل الزجاج أم من الجانب؟](../../library-306/ar/bmw-x7-windshield-whistle.md)

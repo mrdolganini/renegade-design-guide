@@ -30,3 +30,8 @@ Audi 2074843/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038042-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036919-0001.pdf>
+
+## También te puede interesar
+
+- [Audi RS 6 / RS 7 / Q8 · Se gasta un borde del neumático trasero. ¿Por qué volver si ya hice la 42L1?](../../library-221/es/audi-rear-tire-wear-after-42l1.md)
+- [El volante de mi Audi ha quedado torcido al cambiar las ruedas. ¿Hace falta alinear?](../../library-221/es/audi-steering-off-centre-after-tyre-change.md)

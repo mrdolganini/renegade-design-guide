@@ -26,3 +26,7 @@ FCA · 21-018-22 · TCM
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225283-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214643-9999.pdf>
+
+## Читайте также
+
+- [На Durango SRT 392 2020 года пропадает тяга и мигает молния. Что искать в отчёте сканера?](../../library-221/ru/durango-srt-392-etc-power-loss.md)

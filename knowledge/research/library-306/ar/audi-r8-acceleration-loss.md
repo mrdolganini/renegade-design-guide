@@ -30,3 +30,8 @@ Audi of America · 22V225 · EN
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2852.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V225-5117.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V225-2365.pdf>
+
+## اقرأ أيضًا
+
+- [أودي A6 بمحرك 2.0 تتقطّع أثناء السير. ما الذي تفحصه الورشة إذا ظهر الرمز ⁦P010600⁩ أو ⁦P023600⁩؟](../../library-221/ar/audi-a6-20-hesitation-g31.md)
+- [لماذا أسمع رنينًا معدنيًا عند تسارع أودي R8 بين 2000 و2500 دورة في الدقيقة؟](../../library-221/ar/audi-r8-rattle-2000-2500-rpm.md)

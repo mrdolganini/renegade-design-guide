@@ -21,3 +21,7 @@ Audi · 2070152/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10235335-0001.pdf>
+
+## Further reading
+
+- [My Audi R8 briefly stopped accelerating. Does the gearbox recall apply?](../../library-306/en/audi-r8-acceleration-loss.md)

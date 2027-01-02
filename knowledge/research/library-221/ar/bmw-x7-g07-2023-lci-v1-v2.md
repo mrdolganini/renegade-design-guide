@@ -105,3 +105,7 @@ X7 G07 LCI — الشفة الأمامية V2 أم المشتت الخلفي V2�
 - <https://rng-t.com/ar/accesories/other/carbon-rear-bumper-inserts-for-bmw-x7/>
 - <https://rng-t.com/ar/accesories/other/carbon-rear-bumper-side-inserts-for-bmw-x7/>
 - <https://rng-t.com/ar/research/bmw-x7-g07-lci-front-lip-v2/>
+
+## اقرأ أيضًا
+
+- [BMW X7 G07 / G07 LCI — هل ينطبق عرض التوسعات نفسه بعد التحديث؟](../../library-306/ar/bmw-x7-g07-facelift-fitment.md)

@@ -22,3 +22,7 @@ BMW 66 19 19 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179824-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174317-9999.pdf>
+
+## Читайте также
+
+- [BMW M3 или M4 не открывается за ручку и не заводится. Виноват ключ?](../../library-221/ru/bmw-m3-m4-key-entry-and-start.md)

@@ -31,3 +31,7 @@ Mehr zu diesem Modell · Der Bildschirm im Cybertruck startet nach einem Update 
 - <https://www.tesla.com/support/recall-back-up-camera-feed>
 - <https://rng-t.com/de/research/tesla-assistants-after-service/>
 - <https://rng-t.com/de/research/cybertruck-display-restart-after-update/>
+
+## Weitere Beiträge
+
+- [Beim Grand Cherokee von 2017 wird der Bildschirm im Rückwärtsgang blau. Was sollte vor dem Kamerakauf im Bericht stehen?](grand-cherokee-2017-blue-reverse-screen.md)

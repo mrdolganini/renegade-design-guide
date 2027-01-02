@@ -25,3 +25,8 @@ Audi USA · 2072680/1 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249155-0001.pdf>
+
+## Further reading
+
+- [My Audi came with one remote and a loose key blade. Was the other remote lost?](audi-rs6-avant-key-set-57i3.md)
+- [My RS 6 Avant tailgate button does nothing. Do I need a new motor?](../../library-306/en/audi-rs6-avant-tailgate-button.md)

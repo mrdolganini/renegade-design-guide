@@ -24,3 +24,8 @@ Audi 2062052/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037485-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186555-0001.pdf>
+
+## Weitere Beiträge
+
+- [Für GLE und GLS sind vorn Bremsscheiben mit 375 oder 400 mm angegeben. Welche Bremsschablone brauche ich?](../../library-221/de/gle-gls-375-400-brake-discs.md)
+- [Mein Q8 von 2021 vibriert nur beim Bremsen. Im Bericht steht „Bremsscheiben geprüft“. Welche Werte fehlen?](../../library-221/de/audi-q8-vibration-under-braking.md)

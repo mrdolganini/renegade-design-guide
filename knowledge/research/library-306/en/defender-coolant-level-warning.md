@@ -23,3 +23,7 @@ JLR SSM 75004
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186711-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10186776-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179507-0001.pdf>
+
+## Further reading
+
+- [Oil near the Defender filter. Does recall N908 apply?](../../library-221/en/defender-oil-filter-n908.md)

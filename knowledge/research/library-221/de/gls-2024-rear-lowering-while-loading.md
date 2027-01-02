@@ -37,3 +37,8 @@ GLS MY2024 · PDF 479
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=259>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=260>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=479>
+
+## Weitere Beiträge
+
+- [Genügt für meinen siebensitzigen GLS das abgebildete Typschild im Handbuch?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [Mein Porsche hebt sich beim Türöffnen. Ist er über Nacht abgesackt?](porsche-suspension-rise-door-opening.md)

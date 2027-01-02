@@ -23,3 +23,8 @@ BMW USA · 64 04 25 · rev. 3 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11021112-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué se enciende el testigo del motor de mi BMW si el código 8013FE es del climatizador?](bmw-ihka-fault-8013fe.md)
+- [BMW · ¿Por qué sale aire caliente en marcha sin tocar los mandos?](../../library-306/es/bmw-ac-sudden-warm-air.md)

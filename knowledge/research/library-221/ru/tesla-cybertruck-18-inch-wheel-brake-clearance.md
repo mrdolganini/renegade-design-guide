@@ -56,3 +56,7 @@ shop.tesla.com
 - <https://shop.tesla.com/product/cybertruck-20_-core-wheel-and-pirelli-winter-tire-package>
 - <https://rng-t.ru/wheels/forged-wheels-for-tesla-cybertruck/>
 - <https://rng-t.ru/research/forged-wheel-documents/>
+
+## Читайте также
+
+- [Tesla Cybertruck. Что означают 30 мм на каждой арке](../../library-306/ru/tesla-cybertruck-shirina-arok-30-mm.md)

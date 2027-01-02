@@ -36,3 +36,9 @@ JLR SFCC 2021
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199031-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199971-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10200781-0001.pdf>
+
+## Further reading
+
+- [Why does my Defender click at the front when I turn into a parking space?](land-rover-defender-steering-click-parking.md)
+- [My 2021 Q8 vibrates only under braking. The invoice says “rotors checked.” Which readings should I ask for?](audi-q8-vibration-under-braking.md)
+- [Why does the rear of my Defender shudder as I turn into a parking space?](../../library-306/en/defender-parking-judder.md)

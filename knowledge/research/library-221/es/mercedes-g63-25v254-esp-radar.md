@@ -39,3 +39,9 @@ Transport Canada 2025569
 - <https://api.nhtsa.gov/recalls/recallsByVehicle?make=MERCEDES-BENZ&model=AMG%20G63&modelYear=2025>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025215-mercedes-benz>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025569-mercedes-benz>
+
+## También te puede interesar
+
+- [Mercedes · Mi GLE o GLS avisa de que la ayuda de frenado está limitada. ¿Hay que cambiar el radar?](mercedes-gle-gls-active-brake-assist.md)
+- [En mi G 63 W465 apenas se ve la imagen trasera al salir del garaje. ¿Cómo lo distingo de una pantalla sin señal?](mercedes-g63-w465-rear-camera-visibility.md)
+- [Mi Mercedes indica fallos de EBD, ABS y ESP a la vez. ¿Es urgente si el pedal se siente normal?](mercedes-ebd-abs-esp-warning.md)

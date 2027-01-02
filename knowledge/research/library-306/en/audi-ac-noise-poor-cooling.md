@@ -19,3 +19,7 @@ Sources
 Audi USA 2061277/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247498-0001.pdf>
+
+## Further reading
+
+- [My Levante’s fan is loud. How do I describe an airflow problem versus a cooling problem?](../../library-221/en/levante-blower-noise-or-low-airflow.md)

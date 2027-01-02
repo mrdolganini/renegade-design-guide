@@ -21,3 +21,11 @@ BMW USA · SIB 64 13 25 · 2025-12-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026960-0001.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا يشعر ركاب الخلف في BMW الفئة السابعة G70 LCI بالبرد رغم ضبط الحرارة؟](bmw-g70-lci-rear-cabin-too-cold.md)
+- [لماذا أشعر باهتزاز تحت قدمي عند تشغيل مكيف BMW M2؟](bmw-m2-g87-air-conditioning-floor-buzz.md)
+- [بغيّر فلتر المكيّف في ⁦M5 G90⁩. وش أطلب يكتبون في أمر الصيانة بخصوص ⁦64 04 25⁩؟](bmw-m5-g90-cabin-filter-service.md)
+- [BMW · وجدت بقعة تحت سيارتي iX والتدفئة ضعيفة، فهل تعطل السخان؟](bmw-ix-weak-heating-coolant-leak.md)
+- [لماذا تبقى جهة من المقصورة دافئة في BMW iX؟](../../library-306/ar/bmw-ix-uneven-cooling.md)

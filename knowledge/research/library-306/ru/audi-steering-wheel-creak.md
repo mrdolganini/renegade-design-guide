@@ -19,3 +19,8 @@
 Audi 2080117/3 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040577-0001.pdf>
+
+## Читайте также
+
+- [На Audi TT 2020 года хрустит при повороте руля на месте. А если щелчок слышен только в начале движения назад?](../../library-221/ru/audi-tt-steering-creak-while-parked.md)
+- [На Wraith скрипит прямо за рулём, когда его поворачиваю. Придётся менять блок?](../../library-221/ru/rolls-royce-wraith-steering-wheel-creak.md)

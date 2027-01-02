@@ -29,3 +29,7 @@
 - <https://rng-t.com/ar/accesories/spoilers/roof-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/ar/accesories/spoilers/rear-spoiler-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/ar/body_kit/mercedes-benz/mercedes-benz-gls-167/>
+
+## اقرأ أيضًا
+
+- [مقارنة مقدمة GLS X167 قبل التحديث وبعده](../../library-221/ar/mercedes-gls-x167-front-kit-comparison.md)

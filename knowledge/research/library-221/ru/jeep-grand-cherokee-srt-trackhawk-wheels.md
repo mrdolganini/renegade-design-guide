@@ -81,3 +81,8 @@ vehicleinfo.mopar.com · PDF 2
 - <https://rng-t.ru/wheels/forged-wheels-for-jeep-srt-wk2/>
 - <https://rng-t.ru/wheels/forged-wheels-for-jeep-trackhawk/>
 - <https://rng-t.ru/research/forged-wheel-documents/>
+
+## Читайте также
+
+- [У обоих Durango шины 295/45 ZR20. Можно купить один комплект дисков на любую версию?](dodge-durango-srt-hellcat-wheel-fitment.md)
+- [Когда стоит купить второй комплект дисков на зиму](../../library-306/ru/second-wheel-set.md)

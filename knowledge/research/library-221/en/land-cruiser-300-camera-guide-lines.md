@@ -17,3 +17,8 @@ Toyota Land Cruiser 300 · T-Connect
 ---
 
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch04se050418.php>
+
+## Further reading
+
+- [My LX 600 switched views when I selected R. Has the camera failed?](lexus-lx600-reverse-camera-switching.md)
+- [Did blind spot monitoring stop working after rear bumper repairs?](../../library-306/en/toyota-blind-spot-after-bumper-repair.md)

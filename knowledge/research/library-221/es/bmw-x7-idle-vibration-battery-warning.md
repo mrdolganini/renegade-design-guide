@@ -23,3 +23,8 @@ BMW of North America B11 01 19 · 2019
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10163027-9999.pdf>
+
+## También te puede interesar
+
+- [¿Por qué mi BMW X7 pide refrigerante si el nivel en frío es correcto?](bmw-x7-coolant-level-message.md)
+- [Mi X7 estuvo semanas con el mantenedor de 12 V. ¿Por qué preguntan si el capó estaba cerrado?](../../library-306/es/bmw-x7-12v-charging.md)

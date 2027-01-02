@@ -39,3 +39,9 @@ Transport Canada 2025569
 - <https://api.nhtsa.gov/recalls/recallsByVehicle?make=MERCEDES-BENZ&model=AMG%20G63&modelYear=2025>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025215-mercedes-benz>
 - <https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2025569-mercedes-benz>
+
+## Weitere Beiträge
+
+- [Mercedes · Muss bei dieser Meldung im GLE oder GLS der Radarsensor ersetzt werden?](mercedes-gle-gls-active-brake-assist.md)
+- [Beim Ausfahren aus der Garage erkenne ich beim G 63 W465 kaum das Rückfahrbild. Wie beschreibe ich die Störung?](mercedes-g63-w465-rear-camera-visibility.md)
+- [Mein Mercedes meldet gleichzeitig Fehler bei EBD, ABS und ESP. Wie dringend ist das bei normalem Pedalgefühl?](mercedes-ebd-abs-esp-warning.md)

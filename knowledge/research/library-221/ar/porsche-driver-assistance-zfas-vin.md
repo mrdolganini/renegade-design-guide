@@ -30,3 +30,8 @@ Porsche · 37/26 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026391-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032436-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · عند الرجوع تختفي صورة كاميرا واحدة وبقية الصور تعمل. هل يشمل الاستدعاء سيارتي؟](porsche-rear-camera-partial-image-recall.md)
+- [توقفت أنظمة المساعدة في بورشه ثم عادت بعد التشغيل. هل أغيّر الوحدة؟](../../library-306/ar/porsche-assistants-offline.md)

@@ -37,3 +37,8 @@ GLS MY2024 · PDF 479
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=259>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=260>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=479>
+
+## Further reading
+
+- [Can I use the plate pictured in the handbook to order wheels for my seven-seat GLS?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [My Porsche rises when I open the door. Did the suspension sag overnight?](porsche-suspension-rise-door-opening.md)

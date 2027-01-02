@@ -23,3 +23,8 @@ Audi of America · 2081057/1 · 2026-02-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029434-0001.pdf>
+
+## Further reading
+
+- [My Audi A8 or Q8 shows an air suspension fault. Do I need a new compressor?](audi-a8-q8-air-suspension-j775.md)
+- [Several Q5 assists are unavailable. Do the radars need calibration?](../../library-306/en/audi-q5-assistants-unavailable.md)

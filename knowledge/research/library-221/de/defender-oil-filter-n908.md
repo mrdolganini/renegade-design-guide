@@ -20,3 +20,8 @@ NHTSA · N908
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V450-8905.PDF#page=1>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V450-1441.pdf>
+
+## Weitere Beiträge
+
+- [Mein Defender meldet Überhitzung, dann fällt der Zeiger wieder. Darf ich weiterfahren?](../../library-306/de/defender-highway-overheat.md)
+- [Warum soll ich beim Defender Kühlmittel nachfüllen, obwohl der Stand bei MAX liegt?](../../library-306/de/defender-coolant-level-warning.md)

@@ -23,3 +23,9 @@ Porsche Cars North America · 89/11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10209869-0001.pdf>
+
+## Further reading
+
+- [Lexus LX 600 · My LX 600 pulls right and the steering wheel sometimes shakes. Should I book an alignment first?](lexus-lx600-steering-after-tyre-change.md)
+- [Why can I feel my Cayenne vibrating through my feet as I ease onto the gas?](../../library-306/en/cayenne-acceleration-vibration.md)
+- [Why is the inside edge of my Cayenne’s rear tire wearing out?](../../library-306/en/cayenne-inner-tyre-wear.md)

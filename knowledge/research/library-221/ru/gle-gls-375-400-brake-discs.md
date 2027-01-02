@@ -56,3 +56,9 @@ Brembo 167.987
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gle-v167-gle-450-4-matic-167-159/000152944-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-450-mild-hybrid-4-matic-167-959/000154534-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-maybach-600-eq-boost-4-matic-167-987/000138595-1>
+
+## Читайте также
+
+- [Для заказа дисков на семиместный GLS хватит фотографии таблички из инструкции?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [GLE / GLS · RS Q8 · Перед остановкой слышу свист. Почему сервис спрашивает, меняли ли колодки?](../../library-306/ru/gle-gls-rs-q8-braking.md)
+- [На GLE четыре шины 275/50 R20. Можно заказать четыре одинаковых диска?](../../library-306/ru/gle-275-50-r20-wheels.md)

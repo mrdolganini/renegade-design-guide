@@ -23,3 +23,9 @@ Porsche Cars North America · 89/11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10209869-0001.pdf>
+
+## También te puede interesar
+
+- [Lexus LX 600 · Mi LX 600 se va a la derecha y a veces vibra el volante. ¿Pido primero una alineación?](lexus-lx600-steering-after-tyre-change.md)
+- [¿Por qué noto un temblor bajo los pies al acelerar suavemente en mi Cayenne?](../../library-306/es/cayenne-acceleration-vibration.md)
+- [Mi Cayenne desgasta el neumático trasero por dentro. ¿Qué indica el VIN?](../../library-306/es/cayenne-inner-tyre-wear.md)

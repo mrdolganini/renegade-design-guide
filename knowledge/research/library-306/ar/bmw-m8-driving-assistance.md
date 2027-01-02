@@ -20,3 +20,7 @@ BMW 66 08 20
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182624-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214992-9999.pdf>
+
+## اقرأ أيضًا
+
+- [هل تركب جنوط ⁦BMW M8⁩ كوبيه على الكشف أو غران كوبيه؟](../../library-221/ar/bmw-m8-coupe-convertible-gran-coupe-wheels.md)

@@ -34,3 +34,7 @@ To check fitment, share the model, year and trim. The linked product does not es
 - <https://manual.toyota.jp/landcruiser/huselect/2310/hu/ja/html/home.html>
 - <https://manual.toyota.jp/landcruiser300/navi/2310/cv/ja_JP/contents/vhch04se050410.php>
 - <https://rng-t.com/accesories/bumpers/rear-bumper-for-toyota-land-cruiser-300/>
+
+## Further reading
+
+- [My Land Cruiser 300 shows the rear view but the lines are gone. What should I check?](../../library-221/en/land-cruiser-300-camera-guide-lines.md)

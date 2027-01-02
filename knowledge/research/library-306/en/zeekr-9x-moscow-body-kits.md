@@ -56,3 +56,8 @@ If the 9X extensions appear only under labour, check who supplies them. In both 
 - <https://rng-t.ru/our-clients/two-zeekr-9x-builds-in-moscow/>
 - <https://rng-t.ru/our-clients/one-of-one-zeekr-9x-by-rng-design-and-a1/>
 - <https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/>
+
+## Further reading
+
+- [ZEEKR 9X — Is the strip above the step a door moulding or a flare?](../../library-221/en/02_02-R2-9DOOR.md)
+- [Carbon fibre headlight trims for ZEEKR 9X compared with gloss black](../../library-221/en/zeekr-9x-headlight-trims-carbon-vs-gloss-black.md)

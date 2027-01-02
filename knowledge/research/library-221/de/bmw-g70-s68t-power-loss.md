@@ -21,3 +21,8 @@ BMW USA 17 01 26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035398-0001.pdf>
+
+## Weitere Beiträge
+
+- [Eine rote Warnung erscheint und mein BMW beschleunigt nicht mehr. Was tue ich jetzt?](bmw-red-warning-loss-of-acceleration.md)
+- [Mein BMW M8 verliert den Antrieb und zeigt N an. Was tun?](../../library-306/de/bmw-m8-power-loss.md)

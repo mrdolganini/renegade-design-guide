@@ -41,3 +41,7 @@ OZ · Production
 - <https://rng-t.com/ar/category/wheels/>
 - <https://www.tirerack.com/upgrade-garage/how-are-wheels-constructed>
 - <https://www.ozracing.com/world-of-oz/technology/production>
+
+## اقرأ أيضًا
+
+- [هل كل جنوط مرسيدس AMG C 63 S E PERFORMANCE بقياس 20 بوصة مطروقة؟](../../library-221/ar/amg-c63-s-e-performance-20-inch-wheels.md)

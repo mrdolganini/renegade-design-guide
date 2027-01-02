@@ -17,3 +17,7 @@
 BMW SIB 24 01 26 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11031572-0001.pdf>
+
+## Читайте также
+
+- [После подключения кабеля на BMW M5 G90 загорелся Check Engine. Как узнать, шла ли зарядка?](../../library-221/ru/bmw-m5-g90-charging-check-engine.md)

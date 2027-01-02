@@ -22,3 +22,7 @@ BMW NA 09 01 20 rev. 2
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10215750-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10190846-9999.pdf>
+
+## اقرأ أيضًا
+
+- [بعد التحديث لم تعد BMW تتعرّف على المفتاح دائمًا. هل أحتاج إلى مفتاح جديد؟](../../library-221/ar/bmw-key-detection-after-software-update.md)

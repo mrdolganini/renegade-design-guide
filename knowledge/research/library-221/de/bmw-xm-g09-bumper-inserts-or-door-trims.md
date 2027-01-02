@@ -40,3 +40,7 @@ Was im Komplettpaket für den BMW XM fehlen kann
 - <https://rng-t.com/de/accesories/other/carbon-door-covers-for-bmw-xm/>
 - <https://rng-t.com/de/body_kit/bmw/bmw-xm/>
 - <https://rng-t.com/de/research/bmw-xm-kit-contents/>
+
+## Weitere Beiträge
+
+- [BMW XM G09 — Dachkante oder Heckklappe beim XM?](../../library-306/de/bmw-xm-g09-roof-or-tailgate-spoiler.md)

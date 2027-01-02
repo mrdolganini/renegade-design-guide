@@ -39,3 +39,9 @@ Audi 2069747/5 · 1–2,4–7
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245616-0001.pdf>
+
+## Further reading
+
+- [My Audi head-up display stays off and the battery goes flat while parked. Could they be linked?](audi-head-up-display-battery-drain.md)
+- [Audi A8 / Q8 · The 48 V warning came on. Do I need a new starter-generator?](audi-a8-q8-48v-starter-generator.md)
+- [My Audi won’t start after parking. Does U300100 mean I need a new control unit?](../../library-306/en/audi-no-start-after-parking.md)

@@ -30,3 +30,8 @@ BMW NA · 26 04 26 · AWD
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf>
+
+## También te puede interesar
+
+- [Ha aparecido un aviso rojo y mi BMW ya no acelera. ¿Qué hago ahora?](bmw-red-warning-loss-of-acceleration.md)
+- [Mi BMW X6 o X7 gira pero no arranca después de aparcar. ¿Falla la bomba de combustible?](../../library-306/es/bmw-x6-x7-cranks-no-start.md)

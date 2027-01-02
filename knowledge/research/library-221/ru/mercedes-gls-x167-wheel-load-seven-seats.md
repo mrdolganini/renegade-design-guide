@@ -47,3 +47,10 @@ MBUSA · 580
 - <https://media.mbusa.com/news/2020-mercedes-benz-gls-580-4matic-suv>
 - <https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/pdf/CFR-2024-title49-vol6-sec567-4.pdf#page=2>
 - <https://rng-t.ru/wheels/forged-wheels-for-mercedes-benz-gls-x167/>
+
+## Читайте также
+
+- [Обвес GLS X167 до и после рестайлинга — что меняется спереди](mercedes-gls-x167-front-kit-comparison.md)
+- [Для GLE и GLS указаны передние тормозные диски 375 или 400 мм. Какой шаблон запросить?](gle-gls-375-400-brake-discs.md)
+- [На GLS 2024 года при погрузке опустилась задняя часть. Что означает лампа кнопки в багажнике?](gls-2024-rear-lowering-while-loading.md)
+- [На GLE четыре шины 275/50 R20. Можно заказать четыре одинаковых диска?](../../library-306/ru/gle-275-50-r20-wheels.md)

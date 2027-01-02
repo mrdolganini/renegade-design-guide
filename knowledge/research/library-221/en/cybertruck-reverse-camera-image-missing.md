@@ -31,3 +31,7 @@ More on this model · My Cybertruck screen restarted after an update. How can I 
 - <https://www.tesla.com/support/recall-back-up-camera-feed>
 - <https://rng-t.com/research/tesla-assistants-after-service/>
 - <https://rng-t.com/research/cybertruck-display-restart-after-update/>
+
+## Further reading
+
+- [My 2017 Grand Cherokee shows a blue screen in reverse. What should the report say before I approve a camera?](grand-cherokee-2017-blue-reverse-screen.md)

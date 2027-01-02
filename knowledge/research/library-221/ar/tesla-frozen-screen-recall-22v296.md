@@ -31,3 +31,10 @@ Tesla · SB-22-00-009 · 1
 - <https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V296-9024.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V296-0832.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V296-0266.pdf>
+
+## اقرأ أيضًا
+
+- [مرسيدس · لماذا تعمل العدادات وتبقى الشاشة الوسطى في GLE سوداء؟](gle-instruments-on-centre-screen-dark.md)
+- [هل أحجز موعدًا لتغيير البطارية أم أن تسلا ستتوقف الآن؟](tesla-low-voltage-alerts-shutdown.md)
+- [في ليفانتي 2019 يفصل كاربلاي. هل هذا نفس عطل إعادة تشغيل الشاشة عند رفع الصوت؟](levante-carplay-dropouts-or-reboot.md)
+- [أعادت شاشة Cybertruck تشغيل نفسها بعد التحديث. كيف أراجع توقيت المشكلة؟](cybertruck-display-restart-after-update.md)

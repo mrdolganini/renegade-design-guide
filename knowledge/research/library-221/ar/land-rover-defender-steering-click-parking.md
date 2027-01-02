@@ -29,3 +29,7 @@ JLR · SSM75779 · 2022-07-05
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246414-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10217289-0001.pdf>
 - <https://rng-t.com/ar/research/defender-parking-judder/>
+
+## اقرأ أيضًا
+
+- [لماذا أشعر بدقات متتابعة تحت قدمي عند الضغط على فرامل ديفندر؟](land-rover-braking-floor-judder.md)

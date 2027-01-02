@@ -19,3 +19,7 @@ Fuentes
 Audi 2034181/24 · 1, 4–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10242942-0001.pdf>
+
+## También te puede interesar
+
+- [En mi Ghost II o Cullinan oigo un chirrido la primera vez que freno suavemente. ¿Tengo que cambiar los discos?](../../library-221/es/ghost-cullinan-brake-squeal-parking.md)

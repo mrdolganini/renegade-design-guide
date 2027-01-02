@@ -26,3 +26,9 @@ Mercedes-Benz LI54.71-P-080180 v4
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030287-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11030096-0001.pdf>
+
+## Читайте также
+
+- [Mercedes · Почему в GLE приборы работают, а экран посередине остаётся чёрным?](gle-instruments-on-centre-screen-dark.md)
+- [На G 63 W465 при выезде из гаража почти не видно картинку сзади. Как отличить засветку от пропажи изображения?](mercedes-g63-w465-rear-camera-visibility.md)
+- [На GLE 167 поворачиваю влево, а щёлкает справа. Какую сторону указать в заявке?](gle-167-click-on-opposite-side.md)

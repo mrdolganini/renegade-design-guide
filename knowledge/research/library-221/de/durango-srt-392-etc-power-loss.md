@@ -33,3 +33,10 @@ FCA 18-083-23
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223791-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=88>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243229-9999.pdf>
+
+## Weitere Beiträge
+
+- [ABS und ESC leuchten beim Durango SRT 392. Was braucht die Werkstatt?](dodge-durango-srt-392-abs-esc-warning.md)
+- [Der Motor läuft und die Batterielampe bleibt an. Brauche ich eine neue Batterie?](dodge-battery-warning-engine-running.md)
+- [Dodge Durango SRT · Der Zeiger steht auf H. Muss der Motor sofort aus?](durango-srt-temperature-gauge-h.md)
+- [Mein Durango Hellcat von 2021 schlägt beim Schalten mit laufender Klimaanlage. Passt der Hinweis für den 392?](../../library-306/de/durango-hellcat-shifting.md)

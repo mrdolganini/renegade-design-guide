@@ -56,3 +56,9 @@ Brembo 167.987
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gle-v167-gle-450-4-matic-167-159/000152944-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-450-mild-hybrid-4-matic-167-959/000154534-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-maybach-600-eq-boost-4-matic-167-987/000138595-1>
+
+## También te puede interesar
+
+- [¿Sirve la foto de la placa del manual para pedir llantas para mi GLS de siete plazas?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [GLE / GLS · RS Q8 · Oigo un silbido al detenerme. ¿Por qué me preguntan si ya cambié las pastillas?](../../library-306/es/gle-gls-rs-q8-braking.md)
+- [Mi GLE lleva cuatro 275/50 R20, ¿puedo pedir cuatro llantas iguales?](../../library-306/es/gle-275-50-r20-wheels.md)

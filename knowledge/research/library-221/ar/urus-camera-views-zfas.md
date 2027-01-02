@@ -23,3 +23,8 @@ Lamborghini BI.11.19 rev. 01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10162708-9999.pdf>
+
+## اقرأ أيضًا
+
+- [محرك Urus يرتجف ولمبة المحرك مطفأة. هل يمكن استبعاد خلل الاحتراق؟](lamborghini-urus-rough-running-no-mil.md)
+- [لامبورغيني · تعطّل أحد أنظمة المساعدة في أوروس بعد ضبط زوايا العجلات. هل كانت المعايرة مطلوبة؟](../../library-306/ar/urus-assistance-after-alignment.md)

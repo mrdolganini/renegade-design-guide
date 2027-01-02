@@ -20,3 +20,10 @@ Lexus LX · 2025
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60W56_1_2411.pdf#page=119>
 - <https://manual.lexus.jp/lx/>
+
+## Читайте также
+
+- [Дверь багажника Defender не дотягивается до замка. Как узнать, есть ли доводчик?](defender-tail-door-soft-close.md)
+- [Включаю заднюю передачу на LX 600 и вижу другую картинку. Камера сломалась?](lexus-lx600-reverse-camera-switching.md)
+- [На схеме диагностики Durango 2024 блок багажника красный. Это значит, что нужно обновить ПО?](durango-2024-power-liftgate-plgm.md)
+- [LX 600 / Levante · Ключ в кармане, машина не заводится. Села батарейка в ключе или аккумулятор?](../../library-306/ru/lx600-levante-key-detection.md)

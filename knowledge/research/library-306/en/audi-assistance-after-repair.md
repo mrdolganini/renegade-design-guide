@@ -25,3 +25,7 @@ Audi USA 2055188/14 · B200FFA
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10249158-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002155-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025360-0001.pdf>
+
+## Further reading
+
+- [Audi RS Q8 · The assists came back after a restart. Does the bumper have to come off again?](../../library-221/en/audi-rs-q8-assist-systems-after-restart.md)

@@ -25,3 +25,8 @@ Mopar · 19-001-13 Rev. A
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2013/MC-10136893-9999.pdf>
+
+## Читайте также
+
+- [Durango / Ram 1500 / Grand Cherokee · После переобувки машину тянет влево, хотя накачали все четыре колеса. Что проверить?](durango-ram-grand-cherokee-pulling-after-tire-change.md)
+- [На мелких кочках у SRT8 сзади звенит металл. Обязательно ли менять подвеску?](../../library-306/ru/jeep-srt8-rear-rattle.md)

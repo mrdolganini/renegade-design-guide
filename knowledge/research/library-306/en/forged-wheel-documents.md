@@ -29,3 +29,8 @@ UN R124 · EN · Corrigendum · OJ L 70 · 09.03.2007 · Annex 10 · PDF 24–25
 - <https://rng-t.com/category/wheels/>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29#page=29>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29R%2801%29#page=24>
+
+## Further reading
+
+- [My Audi RS 4 Avant has matching tyres. Why ask for both axle limits?](../../library-221/en/audi-rs4-avant-axle-loads.md)
+- [Will 21-inch wheels like those on the Taycan Turbo GT with the Weissach package fit my Taycan?](../../library-221/en/taycan-turbo-gt-21-inch-wheel-approval.md)

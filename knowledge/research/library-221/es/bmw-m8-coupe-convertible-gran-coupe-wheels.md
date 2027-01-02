@@ -80,3 +80,8 @@ BMW · F91 / F92 · EN
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=1>
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=3>
 - <https://newsroom.bmwgroup.com/emea/the-bmw-m8-competition-coupe-and-bmw-m8-competition-convertible/>
+
+## También te puede interesar
+
+- [¿Tengo que cambiar los dos radares si aparece Driving Assistance en mi BMW M8?](../../library-306/es/bmw-m8-driving-assistance.md)
+- [¿Sirve un juego de 19 y 20 pulgadas para los BMW M2, M3 y M4?](bmw-m2-m3-m4-19-20-axle-limits.md)

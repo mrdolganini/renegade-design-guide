@@ -19,3 +19,7 @@ Quellen
 BMW of North America · 12 30 19 rev. 3
 
 - <https://static.nhtsa.gov/odi/rcl/2019/RCRIT-19V883-6579.pdf>
+
+## Weitere Beiträge
+
+- [Mein BMW 7er G70 mit S68T-Motor verliert Leistung und zeigt eine gelbe Warnung. Was sollte ich der Werkstatt mitteilen?](../../library-221/de/bmw-g70-s68t-power-loss.md)

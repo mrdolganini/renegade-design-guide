@@ -24,3 +24,8 @@ Audi USA 2047758/13
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11015769-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025240-0001.pdf>
+
+## اقرأ أيضًا
+
+- [في TT موديل 2019 تطلع عدة لمبات عند التشغيل. تكفي صورة لمبة ABS؟](audi-tt-2019-warning-lights-j500.md)
+- [أودي · أسمع صريرًا حين أمسك المقود من أسفل، فهل المشكلة في عمود التوجيه؟](../../library-306/ar/audi-steering-wheel-creak.md)

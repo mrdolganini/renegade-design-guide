@@ -20,3 +20,8 @@ Durango MY24 · PDF 251
 
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=250>
 - <https://vehicleinfo.mopar.com/assets/publications/en-ca/Dodge/2024/Durango/5538915_24_WD_OM_EN_USC_DIGITAL_E1.pdf#page=251>
+
+## También te puede interesar
+
+- [Mi Durango SRT 392 modelo 2020 se queda sin fuerza y parpadea el rayito. ¿Qué debe decir el reporte del escáner?](durango-srt-392-etc-power-loss.md)
+- [¿Qué hago si la aguja de temperatura del Land Cruiser 300 llega a la zona roja?](../../library-306/es/land-cruiser-300-temperature-warning.md)

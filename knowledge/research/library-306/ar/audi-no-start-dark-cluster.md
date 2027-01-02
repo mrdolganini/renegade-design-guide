@@ -30,3 +30,7 @@ Audi 2055646/6
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10156501-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10176755-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247494-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أودي · اختفى العرض على الزجاج الأمامي وتفرغ البطارية أثناء الوقوف. هل هناك صلة؟](../../library-221/ar/audi-head-up-display-battery-drain.md)

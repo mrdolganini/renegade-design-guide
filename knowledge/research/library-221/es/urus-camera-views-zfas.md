@@ -23,3 +23,8 @@ Lamborghini BI.11.19 rev. 01
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10162708-9999.pdf>
+
+## También te puede interesar
+
+- [Mi Urus tiembla sin encender el testigo del motor. ¿Puede fallar la combustión?](lamborghini-urus-rough-running-no-mil.md)
+- [Tras alinear las ruedas de mi Urus, un asistente no está disponible. ¿Faltó calibrarlo?](../../library-306/es/urus-assistance-after-alignment.md)

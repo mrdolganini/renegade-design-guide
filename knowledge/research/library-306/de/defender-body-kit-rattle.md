@@ -22,3 +22,8 @@ JLR SSM 75110
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10245027-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10182380-0001.pdf>
+
+## Weitere Beiträge
+
+- [Die Hecktür meines Defender zieht sich nicht zu. Ist die Zuziehhilfe defekt?](../../library-221/de/defender-tail-door-soft-close.md)
+- [Bei Wind klopft es an der A-Säule meines Defender. Liegt es an der Blende?](../../library-221/de/defender-a-pillar-wind-tapping.md)

@@ -36,3 +36,9 @@ JLR SFCC 2021
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199031-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199971-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10200781-0001.pdf>
+
+## Читайте также
+
+- [На парковке спереди щёлкает, когда выворачиваю руль Defender. Что проверить?](land-rover-defender-steering-click-parking.md)
+- [На Q8 2021 года вибрация только при торможении. В отчёте написали «диски проверены». Какие цифры запросить?](audi-q8-vibration-under-braking.md)
+- [Почему на парковке Defender подёргивается сзади, когда я поворачиваю?](../../library-306/ru/defender-parking-judder.md)

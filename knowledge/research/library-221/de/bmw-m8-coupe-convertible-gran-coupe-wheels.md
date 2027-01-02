@@ -80,3 +80,8 @@ BMW · F91 / F92 · EN
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=1>
 - <https://newsroom.bmwgroup.com/global/download/589d82a0-35e2-4b28-8007-d01c0f3ee6fb/20260722141128879-840.pdf#page=3>
 - <https://newsroom.bmwgroup.com/emea/the-bmw-m8-competition-coupe-and-bmw-m8-competition-convertible/>
+
+## Weitere Beiträge
+
+- [Müssen bei einer Assistenzwarnung am BMW M8 beide Radarsensoren neu?](../../library-306/de/bmw-m8-driving-assistance.md)
+- [Passt ein Satz in 19 und 20 Zoll auf BMW M2, M3 und M4?](bmw-m2-m3-m4-19-20-axle-limits.md)

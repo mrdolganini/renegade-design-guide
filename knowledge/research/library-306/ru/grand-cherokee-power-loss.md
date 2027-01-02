@@ -27,3 +27,7 @@ Jeep WK MY2020 · PDF 99–100
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223790-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223797-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=99>
+
+## Читайте также
+
+- [Мой Grand Cherokee SRT 6.4 2018 года не завёлся. Как проверить, связан ли код P0606 с этой попыткой запуска?](../../library-221/ru/grand-cherokee-srt-2018-p0606.md)

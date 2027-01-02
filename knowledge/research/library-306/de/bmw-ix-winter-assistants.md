@@ -24,3 +24,7 @@ BMW 66 10 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000507-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020947-0001.pdf>
+
+## Weitere Beiträge
+
+- [BMW · Mein iX meldet beim Start eine Störung der Fahrstabilisierung. Welche Fehler zählen?](../../library-221/de/bmw-ix-stabilisation-warning.md)

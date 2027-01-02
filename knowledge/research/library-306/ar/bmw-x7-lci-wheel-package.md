@@ -57,3 +57,7 @@ Michelin UK · ترصيص العجلات
 - <https://rng-t.com/ar/wheels/forged-wheels-for-bmw-x7-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## اقرأ أيضًا
+
+- [سيارتي X7 عليها باقة M Sport، كيف أتأكد أن الأذرع ما تحك بالكليبر؟](../../library-221/ar/bmw-x7-g07-m-sport-brake-clearance.md)

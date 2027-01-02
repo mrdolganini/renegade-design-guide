@@ -47,3 +47,8 @@ Audi España · TT RS Coupé
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144682-9999.pdf>
 - <https://www.audi.es/es/servicios-cliente/accesorios-recambios/recambios-originales/neumaticos/>
 - <https://www.audi.es/es/modelos/tt/tt-rs-coupe/>
+
+## Further reading
+
+- [Audi RS 6 / RS 7 / Q8 · One edge of my rear tire is worn. Why go back after 42L1?](audi-rear-tire-wear-after-42l1.md)
+- [Audi · What would confirm a loose brake shield on my TT RS?](../../library-306/en/audi-tt-rs-metal-scrape.md)

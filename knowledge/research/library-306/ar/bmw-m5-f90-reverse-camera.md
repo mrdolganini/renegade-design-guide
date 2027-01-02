@@ -22,3 +22,7 @@ BMW 66 08 17 R5
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174316-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10171498-9999.pdf>
+
+## اقرأ أيضًا
+
+- [BMW · تظهر الرؤية العلوية مكان الصورة الخلفية، فهل أعتمد على الخطوط؟](../../library-221/ar/bmw-reverse-camera-overhead-view.md)

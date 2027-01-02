@@ -29,3 +29,8 @@ UN R124 · EN · Corrigendum · OJ L 70 · 09.03.2007 · Annex 10 · PDF 24–25
 - <https://rng-t.ru/category/wheels/>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29#page=29>
 - <https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A42006X1227%2808%29R%2801%29#page=24>
+
+## Читайте также
+
+- [На Audi RS 4 Avant все шины одного размера. Зачем указывать нагрузку на каждую ось?](../../library-221/ru/audi-rs4-avant-axle-loads.md)
+- [Подойдут ли моему Taycan диски 21″ как у Turbo GT с пакетом Weissach?](../../library-221/ru/taycan-turbo-gt-21-inch-wheel-approval.md)

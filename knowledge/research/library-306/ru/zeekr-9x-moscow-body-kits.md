@@ -51,3 +51,8 @@
 - <https://rng-t.ru/our-clients/two-zeekr-9x-builds-in-moscow/>
 - <https://rng-t.ru/our-clients/one-of-one-zeekr-9x-by-rng-design-and-a1/>
 - <https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/>
+
+## Читайте также
+
+- [ZEEKR 9X — как отличить молдинг двери от расширителя арки?](../../library-221/ru/02_02-R2-9DOOR.md)
+- [Карбоновые окантовки фар для ZEEKR 9X. Сравнение с чёрным глянцем](../../library-221/ru/zeekr-9x-headlight-trims-carbon-vs-gloss-black.md)

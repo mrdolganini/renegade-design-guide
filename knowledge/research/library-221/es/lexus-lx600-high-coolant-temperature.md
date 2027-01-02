@@ -22,3 +22,8 @@ LX 600 · 527–529
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=499>
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60V69_1_2310.pdf#page=529>
+
+## También te puede interesar
+
+- [Mi Lexus LX 600 pierde fuerza y el motor golpetea. ¿Qué campañas de EE. UU. consulto?](../../library-306/es/lexus-lx600-engine-knock.md)
+- [¿Qué hago si la aguja de temperatura del Land Cruiser 300 llega a la zona roja?](../../library-306/es/land-cruiser-300-temperature-warning.md)

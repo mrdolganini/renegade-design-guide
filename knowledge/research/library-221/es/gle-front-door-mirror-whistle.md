@@ -25,3 +25,8 @@ Mercedes-Benz LI88.70-P-071478 v1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10178739-9999.pdf>
+
+## También te puede interesar
+
+- [Mi GLE Coupé hace clic sobre los asientos traseros en los baches. ¿Es la cortinilla?](mercedes-gle-coupe-c167-roof-rattle.md)
+- [Mercedes · ¿Por qué cruje el techo del GLE o GLS junto al asidero trasero?](../../library-306/es/mercedes-roof-creak.md)

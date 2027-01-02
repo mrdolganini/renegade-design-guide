@@ -26,3 +26,8 @@ NHTSA · VIN
 
 - <https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V143-5446.pdf>
 - <https://www.nhtsa.gov/recalls>
+
+## Further reading
+
+- [My Cullinan RR31 feels harder to steer. What should the workshop check before blaming the battery?](rolls-royce-cullinan-steering-4822e2.md)
+- [The upper hatch opens on my Cullinan but the lower section won’t move. What should I check?](../../library-306/en/cullinan-split-tailgate.md)

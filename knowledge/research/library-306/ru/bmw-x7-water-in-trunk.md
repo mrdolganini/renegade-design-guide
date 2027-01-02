@@ -28,3 +28,7 @@ BMW 54 11 19 · 7 · 18, 20–21, 24
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
+
+## Читайте также
+
+- [На BMW G60 2024 года мокнет обивка левой передней стойки. Как узнать, нужно ли проверить дренаж люка?](../../library-221/ru/bmw-g60-left-a-pillar-water.md)

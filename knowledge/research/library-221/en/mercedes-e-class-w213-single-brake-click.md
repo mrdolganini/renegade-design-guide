@@ -28,3 +28,8 @@ Mercedes-Benz USA · E Sedan MY2021 · PDF 178, 412
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10186135-9999.pdf>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_E%20Sedan_OM.pdf#page=178>
+
+## Further reading
+
+- [My GLE 167 clicks on the right when I turn left. Which side should I report?](gle-167-click-on-opposite-side.md)
+- [Why do the front brakes on my G 63 squeal just as I stop?](../../library-306/en/mercedes-g63-front-brake-whistle.md)

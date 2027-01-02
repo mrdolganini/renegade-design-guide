@@ -56,3 +56,9 @@ Brembo 167.987
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gle-v167-gle-450-4-matic-167-159/000152944-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-450-mild-hybrid-4-matic-167-959/000154534-1>
 - <https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-gls-x167-maybach-600-eq-boost-4-matic-167-987/000138595-1>
+
+## Weitere Beiträge
+
+- [Genügt für meinen siebensitzigen GLS das abgebildete Typschild im Handbuch?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [GLE / GLS · RS Q8 · Vorne pfeift es beim Anhalten. Warum fragt die Werkstatt nach dem letzten Belagwechsel?](../../library-306/de/gle-gls-rs-q8-braking.md)
+- [Viermal 275/50 R20 am GLE – kann ich vier gleiche Felgen bestellen?](../../library-306/de/gle-275-50-r20-wheels.md)

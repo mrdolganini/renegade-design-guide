@@ -63,3 +63,7 @@ If you only want the pieces below the XM headlights, mark them on a photo. Ask f
 - <https://rng-t.ru/our-clients/non-wide-body-kit-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
 - <https://rng-t.ru/our-clients/zelenyj-bmw-xm-s-glyanczevym-chernym-komplektom-v-niderlandah/>
+
+## Further reading
+
+- [BMW XM G09 — bumper inserts or door trims?](../../library-221/en/bmw-xm-g09-bumper-inserts-or-door-trims.md)

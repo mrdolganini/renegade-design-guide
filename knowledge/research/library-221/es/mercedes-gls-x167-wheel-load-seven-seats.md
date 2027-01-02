@@ -47,3 +47,10 @@ Llantas forjadas · Mercedes-Benz GLS X167
 - <https://media.mbusa.com/news/2020-mercedes-benz-gls-580-4matic-suv>
 - <https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/pdf/CFR-2024-title49-vol6-sec567-4.pdf#page=2>
 - <https://rng-t.com/es/wheels/forged-wheels-for-mercedes-benz-gls-x167/>
+
+## También te puede interesar
+
+- [GLS X167 antes y después de la actualización – el frontal](mercedes-gls-x167-front-kit-comparison.md)
+- [Para el GLE y el GLS figuran discos de freno delanteros de 375 o 400 mm. ¿Qué plantilla de freno pido?](gle-gls-375-400-brake-discs.md)
+- [En mi GLS de 2024 bajó la parte trasera al cargar. ¿Qué indica la luz del interruptor del maletero?](gls-2024-rear-lowering-while-loading.md)
+- [Mi GLE lleva cuatro 275/50 R20, ¿puedo pedir cuatro llantas iguales?](../../library-306/es/gle-275-50-r20-wheels.md)

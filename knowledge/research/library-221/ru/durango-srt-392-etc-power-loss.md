@@ -33,3 +33,10 @@ FCA 18-083-23
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223791-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Durango/P136150_20_WD_OM_EN_USC_DIGITAL.pdf#page=88>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243229-9999.pdf>
+
+## Читайте также
+
+- [На Durango SRT 392 загорелись ABS и ESC. Что сообщить сервису?](dodge-durango-srt-392-abs-esc-warning.md)
+- [Двигатель работает, а значок аккумулятора не гаснет. Покупать новую батарею?](dodge-battery-warning-engine-running.md)
+- [Dodge Durango SRT · Стрелка дошла до H. Глушить двигатель сразу?](durango-srt-temperature-gauge-h.md)
+- [На Durango Hellcat 2021 года при переключении с включённым кондиционером слышен удар. Подходит бюллетень от 392?](../../library-306/ru/durango-hellcat-shifting.md)

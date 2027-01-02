@@ -31,3 +31,7 @@ Más sobre este modelo · La pantalla del Cybertruck se reinició tras una actua
 - <https://www.tesla.com/support/recall-back-up-camera-feed>
 - <https://rng-t.com/es/research/tesla-assistants-after-service/>
 - <https://rng-t.com/es/research/cybertruck-display-restart-after-update/>
+
+## También te puede interesar
+
+- [Al poner reversa en mi Grand Cherokee 2017 aparece una pantalla azul. ¿Qué reviso en el reporte antes de autorizar una cámara?](grand-cherokee-2017-blue-reverse-screen.md)

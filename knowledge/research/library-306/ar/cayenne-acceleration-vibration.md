@@ -21,3 +21,7 @@
 Porsche Cars North America · SY 40/19
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10169735-0001.pdf>
+
+## اقرأ أيضًا
+
+- [بورشه · سيارتي كايين تسحب إلى جهة واحدة بعد تغيير الإطارات، ماذا أطلب من الورشة؟](../../library-221/ar/cayenne-pulls-after-tyre-change.md)

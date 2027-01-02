@@ -20,3 +20,8 @@ Tesla Model X Long Range / Plaid · Rear Trunk
 
 - <https://service.tesla.com/docs/Public/OwnersManual/models/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
 - <https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
+
+## También te puede interesar
+
+- [El portón de mi Audi abre con el mando pero no con el tirador. ¿Hay que cambiar el motor?](../../library-306/es/audi-tailgate-handle.md)
+- [Tesla · Después de llover se ha mojado la carga con la cubierta cerrada. ¿Está averiada?](../../library-306/es/tesla-bed-cover-rain.md)

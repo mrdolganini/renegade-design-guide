@@ -17,3 +17,7 @@ Fuentes
 BMW · SIB 34 06 25 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11018518-0001.pdf>
+
+## También te puede interesar
+
+- [BMW G60 / G70 / G09 / I20 · Al soltar el freno oigo un clic. ¿Son las pastillas?](../../library-221/es/bmw-click-brake-release.md)

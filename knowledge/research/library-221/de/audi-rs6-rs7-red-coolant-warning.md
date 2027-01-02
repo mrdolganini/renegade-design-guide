@@ -24,3 +24,8 @@ Audi 2074303/12 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009929-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Audi verliert Kühlmittel. Warum prüft die Werkstatt beim Pumpentausch ein Ventil?](../../library-306/de/audi-coolant-loss.md)
+- [Mein RS 6 Avant oder RS 7 pfeift manchmal. Warum leuchtet die Motorkontrollleuchte?](../../library-306/de/audi-rs6-rs7-whistle-warning.md)

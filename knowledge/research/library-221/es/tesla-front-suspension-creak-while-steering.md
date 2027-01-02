@@ -23,3 +23,8 @@ Tesla · SB-24-10-002
 ---
 
 - <https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-24-10-002_Tighten_Front_Frame_Rail_Bolts.pdf>
+
+## También te puede interesar
+
+- [Mi Cybertruck desgasta el neumático por dentro. ¿Cómo le enseño al taller dónde está la marca?](cybertruck-inner-tire-wear.md)
+- [He vuelto al coche y mi Tesla está más bajo. ¿Pierde aire la suspensión?](../../library-306/es/tesla-parked-ride-height.md)

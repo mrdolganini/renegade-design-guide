@@ -26,3 +26,8 @@ BMW 35 01 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11019564-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013115-0001.pdf>
+
+## Читайте также
+
+- [При торможении на BMW M дрожит руль, затем появляется гул. Что проверить?](bmw-m-compound-brake-hum.md)
+- [Почему BMW уже остановился, а сзади через секунду раздаётся скрип?](../../library-306/ru/bmw-rear-knock-after-stop.md)

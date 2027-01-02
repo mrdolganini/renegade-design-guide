@@ -32,3 +32,9 @@ Tesla Cybertruck · 48 V
 - <https://www.tesla.com/ownersmanual/models/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-32CD64C8-5661-45A8-BFB6-35603858F7FB.html>
+
+## اقرأ أيضًا
+
+- [لماذا أصبح تسارع تسلا أبطأ والشحن يستغرق وقتًا أطول؟](tesla-reduced-acceleration-slow-charging.md)
+- [تجمّدت شاشة تسلا قبل توصيل الكابل. هل ينطبق الاستدعاء 22V-296؟](tesla-frozen-screen-recall-22v296.md)
+- [هل عادت الحرارة إلى المقصورة بعد ساعتين من تشغيل المكيّف بالهاتف؟](../../library-306/ar/tesla-remote-climate.md)

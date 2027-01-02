@@ -20,3 +20,8 @@ Tesla Model X Long Range / Plaid · Rear Trunk
 
 - <https://service.tesla.com/docs/Public/OwnersManual/models/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
 - <https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html>
+
+## Further reading
+
+- [My Audi tailgate opens with the key but not the handle. Do I need a new motor?](../../library-306/en/audi-tailgate-handle.md)
+- [Tesla · My gear got wet under the closed tonneau cover. Is it defective?](../../library-306/en/tesla-bed-cover-rain.md)

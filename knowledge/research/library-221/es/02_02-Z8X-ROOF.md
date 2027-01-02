@@ -22,3 +22,7 @@ Más sobre este modelo · Alerón inferior de fibra de carbono para ZEEKR 8X
 
 - <https://rng-t.com/es/accesories/spoilers/zeekr-8x-carbon-roof-spoiler/>
 - <https://rng-t.com/es/research/zeekr-8x-lower-carbon-spoiler/>
+
+## También te puede interesar
+
+- [ZEEKR 8X Shadow / Dawn — ¿Cómo se llama la moldura que lleva las letras ZEEKR?](02_02-R2-8REAR.md)

@@ -24,3 +24,8 @@ BMW USA · Digital Key / Digital Key Plus · 4
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227565-9999.pdf>
 - <https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/2025/GSG_BMWDigitalKey.pdf>
+
+## Читайте также
+
+- [После обновления BMW хуже узнаёт ключ. Нужно ли менять брелок?](bmw-key-detection-after-software-update.md)
+- [На BMW iX замок отпирается с ключа, но дверь остаётся внизу. Что проверить?](../../library-306/ru/bmw-ix-door-unlocks.md)

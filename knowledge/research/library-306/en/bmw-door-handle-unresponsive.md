@@ -22,3 +22,7 @@ BMW 66 19 19 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179824-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174317-9999.pdf>
+
+## Further reading
+
+- [My BMW M3 or M4 won’t unlock at the handle or start. Is it the key?](../../library-221/en/bmw-m3-m4-key-entry-and-start.md)

@@ -20,3 +20,7 @@ ATI 2531 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10231401-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026390-0001.pdf>
+
+## Further reading
+
+- [Porsche Taycan saloon body kit from Essential to Ultimate](../../library-221/en/porsche-taycan-saloon-essential-ultimate.md)

@@ -29,3 +29,8 @@ BMW M · DE
 - <https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
 - <https://www.bmw-m.com/de/topics/magazine-article-pool/bmw-m3-m4-cooling-system.html>
+
+## Читайте также
+
+- [BMW X7 просит долить антифриз, хотя на холодную уровень нормальный. Почему?](bmw-x7-coolant-level-message.md)
+- [Porsche · В 911 GTS стало жарко. Почему на панели сообщение об охлаждении батареи?](../../library-306/ru/porsche-911-gts-cooling.md)

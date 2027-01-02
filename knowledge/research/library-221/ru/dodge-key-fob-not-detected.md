@@ -54,3 +54,8 @@ Ram 1500 MY24 US/CA · PDF 119
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=21>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=24>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=119>
+
+## Читайте также
+
+- [Mercedes-Benz SmartKey · Ключ лежит в салоне, а машина просит положить его на метку. Где она?](mercedes-smartkey-marked-position.md)
+- [LX 600 / Levante · Ключ в кармане, машина не заводится. Села батарейка в ключе или аккумулятор?](../../library-306/ru/lx600-levante-key-detection.md)

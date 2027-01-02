@@ -26,3 +26,8 @@ Audi ATU · 22–24
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002933-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2016/SB-10106088-2280.pdf>
+
+## Further reading
+
+- [Several lights come on when I start my 2019 TT. Is a photo of the ABS warning enough?](audi-tt-2019-warning-lights-j500.md)
+- [Both ABS and ESC lights came on in my Audi. Do I need a new sensor?](audi-abs-esc-wheel-speed-signal.md)

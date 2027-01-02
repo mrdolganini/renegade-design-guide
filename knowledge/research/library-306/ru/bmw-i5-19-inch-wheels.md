@@ -36,3 +36,8 @@ BMW DE · Großkunden · PDF 24
 - <https://newsroom.bmwgroup.com/global/download/7d0d8217-971a-4dca-8f16-7cda13d9199c/20260723065903773-162.pdf>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/10.2026%20Winterkomplettr%C3%A4der%20Brosch%C3%BCre%20f%C3%BCr%20Gro%C3%9Fkunden.pdf.coredownload.pdf#page=24>
+
+## Читайте также
+
+- [Зачем при заказе дисков 21″ для BMW 520i G60 спрашивают про подвеску?](../../library-221/ru/bmw-5-g60-21-inch-wheel-suspension.md)
+- [После обновления BMW i5 показывает меньше километров. Батарея потеряла ёмкость?](../../library-221/ru/bmw-i5-range-after-update.md)

@@ -33,3 +33,8 @@
 - <https://rng-t.ru/accesories/other/zeekr-9x-front-bumper-trims-carbon/>
 - <https://rng-t.ru/accesories/other/zeekr-9x-front-bumper-trims-gloss-black/>
 - <https://rng-t.ru/body_kit/zeekr-ru/body-kit-for-zeekr-9x/>
+
+## Читайте также
+
+- [ZEEKR 9X — как отличить молдинг двери от расширителя арки?](../../library-221/ru/02_02-R2-9DOOR.md)
+- [Карбоновые окантовки камер передних крыльев для ZEEKR 9X](../../library-221/ru/02_02-Z9X-FCAM.md)

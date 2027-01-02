@@ -23,3 +23,7 @@
 Porsche · 76/25
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024069-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أشعر برجّة في بورشه 911 كاريرا مع PDK. هل آثار الشحم تعني ضرورة تغيير دولاب الموازنة؟](../../library-221/ar/porsche-911-992-pdk-flywheel-vibration.md)

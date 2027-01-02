@@ -23,3 +23,10 @@ Audi 2075120/3 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036921-0001.pdf>
+
+## Further reading
+
+- [Why do I feel a rhythmic thump under my feet when I brake in my Defender?](land-rover-braking-floor-judder.md)
+- [Both ABS and ESC lights came on in my Audi. Do I need a new sensor?](audi-abs-esc-wheel-speed-signal.md)
+- [GLE / GLS · RS Q8 · Why does the shop ask if the pads were replaced when I mention a squeal just before stopping?](../../library-306/en/gle-gls-rs-q8-braking.md)
+- [My Audi creaks under my feet when I brake. Is it the pads?](../../library-306/en/audi-braking-crunch.md)

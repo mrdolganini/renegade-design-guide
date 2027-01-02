@@ -19,3 +19,7 @@ Fuentes
 BMW NA 61 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187478-9999.pdf>
+
+## También te puede interesar
+
+- [Mi BMW X7 vibra incluso parado. ¿Por qué aparece también el aviso de batería?](../../library-221/es/bmw-x7-idle-vibration-battery-warning.md)

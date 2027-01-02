@@ -23,3 +23,8 @@ Porsche North America · 100/24 · 2024-07-17 · 1–3
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11005766-0001.pdf>
+
+## Читайте также
+
+- [Сиденье Cayenne стучит или гудит, когда двигаю его вперёд. Нужен новый каркас?](../../library-306/ru/cayenne-seat-noise.md)
+- [Дверь Maserati Levante открывается с усилием в мороз. Что проверить?](levante-soft-close-cold-weather.md)

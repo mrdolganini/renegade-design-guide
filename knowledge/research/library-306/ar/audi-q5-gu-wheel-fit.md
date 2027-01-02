@@ -51,3 +51,7 @@ Audi · TDI · DE · 2024 · 1–2
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1119/file_en/7f879fa689e6211fe8e08cf0057f508e5cdd9b5b/eTD-Audi-Q5-SUV-TDI-quattro-S_tronic-150kW_241025.pdf?1729843389=&disposition=attachment#page=1>
 - <https://uploads.audi-mediacenter.com/system/production/car_motorizations/1119/file_de/7f879fa689e6211fe8e08cf0057f508e5cdd9b5b/TD-Audi-Q5-SUV-TDI-quattro-S_tronic-150kW_241025.pdf?1729843388=&disposition=attachment#page=1>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-audi-q5/>
+
+## اقرأ أيضًا
+
+- [هل تحتاج أودي A5 وQ5 إلى حمولة الجنط نفسها بقياس 17 بوصة؟](../../library-221/ar/audi-a5-q5-17-inch-load-rating.md)

@@ -23,3 +23,9 @@ Porsche Cars North America · SY 183/21 · 2023-11-28 · 1, 5–6, 10–11
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10246448-0001.pdf>
+
+## También te puede interesar
+
+- [Mi 911 Carrera con PDK vibra. ¿Hay que cambiar el volante bimasa por las marcas de grasa?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Mi Porsche 911 silba, ¿viene de la admisión o del techo?](porsche-992-intake-or-wind-whistle.md)
+- [Porsche · En mi 911, ¿chirría la dirección o la moldura del volante?](../../library-306/es/porsche-911-steering-creak.md)

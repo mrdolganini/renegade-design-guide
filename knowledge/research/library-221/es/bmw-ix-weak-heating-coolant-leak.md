@@ -30,3 +30,8 @@ GOV.UK · Highway Code · Annex 6
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029046-0001.pdf>
 - <https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security>
+
+## También te puede interesar
+
+- [¿Por qué se enciende el testigo del motor de mi BMW si el código 8013FE es del climatizador?](bmw-ihka-fault-8013fe.md)
+- [¿Por qué un lado del BMW iX sigue caliente?](../../library-306/es/bmw-ix-uneven-cooling.md)

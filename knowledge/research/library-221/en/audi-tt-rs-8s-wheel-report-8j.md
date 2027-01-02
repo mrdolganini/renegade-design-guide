@@ -54,3 +54,7 @@ More on this model · Is “ATE caliper” enough to order forged wheels for an 
 - <https://felgen.jfnet.de/pdf/00322124/00322124.pdf#page=5>
 - <https://uploads.audi-mediacenter.com/system/production/uploaded_files/873/file/07b84e9ae43aafe66c235dacc447a2b7194ef0eb/enBasisinfo_Audi_TT_RS.pdf?1473325640=&disposition=attachment#page=7>
 - <https://rng-t.com/research/audi-tt-ate-caliper-clearance/>
+
+## Further reading
+
+- [The Audi R8 Spyder and GT have the same rim widths. What changes?](audi-r8-spyder-gt-rim-width.md)

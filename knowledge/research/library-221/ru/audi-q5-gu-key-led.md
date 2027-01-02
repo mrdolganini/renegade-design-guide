@@ -31,3 +31,7 @@ Audi USA · Q5 FAQ
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029381-0001.pdf>
 - <https://www.audiusa.com/en/support/help/video-tutorials/models/new-q5/layer/>
 - <https://rng-t.ru/research/audi-q5-gu-tailgate-click-key/>
+
+## Читайте также
+
+- [Audi · Машина досталась с одним брелоком и отдельным жалом. Второй ключ потеряли?](audi-rs6-avant-key-set-57i3.md)

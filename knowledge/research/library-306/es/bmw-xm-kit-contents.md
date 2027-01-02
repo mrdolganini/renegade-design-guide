@@ -63,3 +63,7 @@ Si solo quieres las piezas bajo los faros del XM, márcalas en una foto. Pide l�
 - <https://rng-t.ru/our-clients/non-wide-body-kit-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
 - <https://rng-t.ru/our-clients/zelenyj-bmw-xm-s-glyanczevym-chernym-komplektom-v-niderlandah/>
+
+## También te puede interesar
+
+- [BMW XM G09 — ¿Inserto del paragolpes o moldura de puerta?](../../library-221/es/bmw-xm-g09-bumper-inserts-or-door-trims.md)

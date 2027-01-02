@@ -26,3 +26,7 @@ FCA · 21-018-22 · TCM
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10225283-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10214643-9999.pdf>
+
+## Weitere Beiträge
+
+- [Mein Durango SRT 392 von 2020 verliert Leistung und das Blitzsymbol blinkt. Was ist im Fehlerspeicher wichtig?](../../library-221/de/durango-srt-392-etc-power-loss.md)

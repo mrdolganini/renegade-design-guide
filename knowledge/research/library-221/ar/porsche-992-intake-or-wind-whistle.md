@@ -29,3 +29,8 @@ Porsche 92/26
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037830-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037832-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037848-0001.pdf>
+
+## اقرأ أيضًا
+
+- [أسمع طقطقة خلفية في بورشه 911 على الطرق المتموجة. هل السبب قواعد المحرك؟](porsche-911-992-rear-knock-engine-mounts.md)
+- [بورشه · لماذا يشمل عرض إصلاح التيربو في 911 كاريرا تغيير مجمع العادم؟](../../library-306/ar/porsche-911-power-loss.md)

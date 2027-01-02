@@ -29,3 +29,9 @@ X7 LCI – Windgeräusche nach dem Tausch eines Außenteils
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10244239-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11008111-0001.pdf>
 - <https://rng-t.com/de/research/bmw-x5-x6-x7-lci-wind-noise/>
+
+## Weitere Beiträge
+
+- [Die Türdichtung am BMW XM G09 oder M5 F90 löst sich an der Verbindungsstelle. Muss ich die ganze Dichtung ersetzen lassen?](bmw-xm-m5-door-seal-joint.md)
+- [Die linke A-Säule meines G60 von 2024 ist feucht. Fällt mein Wagen unter die Maßnahme zum Wasserablauf?](bmw-g60-left-a-pillar-water.md)
+- [Mein BMW X7 pfeift auf der Autobahn. Warum fragt die Werkstatt nach Unterkante oder Seite der Frontscheibe?](../../library-306/de/bmw-x7-windshield-whistle.md)

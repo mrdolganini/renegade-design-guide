@@ -54,3 +54,7 @@ Mehr zu diesem Modell · Reicht „ATE-Sattel“ zur Bestellung von Schmiedefelg
 - <https://felgen.jfnet.de/pdf/00322124/00322124.pdf#page=5>
 - <https://uploads.audi-mediacenter.com/system/production/uploaded_files/873/file/07b84e9ae43aafe66c235dacc447a2b7194ef0eb/enBasisinfo_Audi_TT_RS.pdf?1473325640=&disposition=attachment#page=7>
 - <https://rng-t.com/de/research/audi-tt-ate-caliper-clearance/>
+
+## Weitere Beiträge
+
+- [Gleiche Felgenbreite beim Audi R8 Spyder und GT – was ändert sich?](audi-r8-spyder-gt-rim-width.md)

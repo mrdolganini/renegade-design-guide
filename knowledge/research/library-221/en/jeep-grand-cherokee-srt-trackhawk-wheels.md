@@ -81,3 +81,8 @@ For forged wheels — checking the paperwork for both axles
 - <https://rng-t.com/wheels/forged-wheels-for-jeep-srt-wk2/>
 - <https://rng-t.com/wheels/forged-wheels-for-jeep-trackhawk/>
 - <https://rng-t.com/research/forged-wheel-documents/>
+
+## Further reading
+
+- [Both Durangos run 295/45 ZR20 tyres. Will one set of rims fit either car?](dodge-durango-srt-hellcat-wheel-fitment.md)
+- [Is a dedicated winter wheel set worth buying?](../../library-306/en/second-wheel-set.md)

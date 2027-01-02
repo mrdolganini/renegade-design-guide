@@ -78,3 +78,8 @@ RNG · Poznań ↗
 - <https://rng-t.com/es/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/es/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-2024/>
 - <https://rng-t.com/es/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gls-x167/>
+
+## También te puede interesar
+
+- [¿Sirve la foto de la placa del manual para pedir llantas para mi GLS de siete plazas?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [Mercedes-Benz GLS X167 — ¿Cómo leo las referencias de los alerones del GLS?](../../library-306/es/mercedes-gls-x167-part-code.md)

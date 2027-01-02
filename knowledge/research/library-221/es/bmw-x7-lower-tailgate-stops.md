@@ -24,3 +24,8 @@ BMW 51 02 22 R1
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10201143-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10238075-9999.pdf>
+
+## También te puede interesar
+
+- [BMW · ¿Por qué no abre con el pie si lleva la pegatina?](../../library-306/es/bmw-tailgate-kick-sensor.md)
+- [El maletero de mi BMW no abre con el mando ni desde la puerta del conductor. ¿Qué compruebo?](../../library-306/es/bmw-tailgate-no-response.md)

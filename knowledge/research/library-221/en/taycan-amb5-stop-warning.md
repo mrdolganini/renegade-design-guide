@@ -33,3 +33,8 @@ Porsche · 106/21 · MY 2021
 - <https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V486-3851.PDF>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-0387.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V486-2543.pdf>
+
+## Further reading
+
+- [Why did my Taycan shift into N or P by itself as I stopped?](taycan-shifts-to-neutral-at-stop.md)
+- [Porsche Taycan · Charging cuts out on hot days. Is the battery overheating?](../../library-306/en/taycan-charging-in-heat.md)

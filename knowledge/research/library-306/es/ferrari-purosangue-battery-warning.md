@@ -24,3 +24,7 @@ Ferrari F175 · 12/2022
 
 - <https://techinfo-test.ferrari.com/static/security/files/81>
 - <https://techinfo-test.ferrari.com/static/security/files/43>
+
+## También te puede interesar
+
+- [Tras la revisión de la batería de 12 V, el portón de mi Purosangue abre con el mando pero no con el botón de la puerta del conductor. ¿Qué pregunto en el taller?](../../library-221/es/purosangue-tailgate-after-battery-service.md)

@@ -24,3 +24,7 @@ Mercedes-Benz LI42.15-P-070250 v6
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10195223-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10191291-9999.pdf>
+
+## Further reading
+
+- [Why did my E-Class make one sharp click under hard braking?](../../library-221/en/mercedes-e-class-w213-single-brake-click.md)

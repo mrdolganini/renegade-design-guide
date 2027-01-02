@@ -21,3 +21,11 @@ BMW USA · SIB 64 13 25 · 2025-12-18
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11026960-0001.pdf>
+
+## Further reading
+
+- [Why is the back of my BMW 7 Series G70 LCI colder than the display setting?](bmw-g70-lci-rear-cabin-too-cold.md)
+- [Why does the floor buzz under my feet when I switch on the AC in my M2?](bmw-m2-g87-air-conditioning-floor-buzz.md)
+- [My M5 G90 is due for a cabin filter. What should the work order say about 64 04 25?](bmw-m5-g90-cabin-filter-service.md)
+- [BMW · My iX barely heats up and there is a puddle underneath. Has the heater failed?](bmw-ix-weak-heating-coolant-leak.md)
+- [Why does one side of my BMW iX stay warm?](../../library-306/en/bmw-ix-uneven-cooling.md)

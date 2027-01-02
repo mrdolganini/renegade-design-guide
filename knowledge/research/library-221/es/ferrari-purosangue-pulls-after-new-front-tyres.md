@@ -39,3 +39,8 @@ Michelin UK · Alignment & balancing
 - <https://www.michelin.es/auto/consejos/elegir-neumaticos/neumaticos-con-marcado-desarrollados-por-michelin>
 - <https://www.michelin.co.uk/auto/advice/change-tyres/tyre-wear>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## También te puede interesar
+
+- [Tras la revisión de la batería de 12 V, el portón de mi Purosangue abre con el mando pero no con el botón de la puerta del conductor. ¿Qué pregunto en el taller?](purosangue-tailgate-after-battery-service.md)
+- [¿Cómo cabe el freno mayor del Ferrari Purosangue en la llanta menor?](../../library-306/es/purosangue-staggered-wheels.md)

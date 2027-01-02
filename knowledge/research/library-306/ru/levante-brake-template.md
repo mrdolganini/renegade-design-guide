@@ -38,3 +38,7 @@ Maserati USA · Zefiro
 - <https://www.maserati.com/content/dam/dealers/jp/default/MASERATI_INTERNATIONAL_Accessories_LEVANTE_EN.pdf#page=32>
 - <https://apracing.com/performance-upgrades/factory-big-brake-kits/inner-wheel-clearance>
 - <https://www.maserati.com/us/en/ownership/accessories/complete-wheels/levante-rims>
+
+## Читайте также
+
+- [На Levante спереди шины шириной 265 мм. Какой размер нужен сзади?](../../library-221/ru/maserati-levante-rear-tire-size.md)

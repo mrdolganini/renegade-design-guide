@@ -55,3 +55,7 @@ Michelin UK · Auswuchten von Rädern
 - <https://rng-t.com/de/wheels/forged-wheels-for-bmw-x7-lci/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing>
+
+## Weitere Beiträge
+
+- [Mein X7 hat das M Sportpaket. Wie prüfe ich den Abstand zwischen Felgenspeichen und vorderem Bremssattel?](../../library-221/de/bmw-x7-g07-m-sport-brake-clearance.md)

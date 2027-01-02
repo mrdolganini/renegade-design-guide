@@ -19,3 +19,8 @@ Fuentes
 Rolls-Royce · 00 51 41 05 00
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218396-9999.pdf>
+
+## También te puede interesar
+
+- [Rolls-Royce Cullinan Series II — ¿El inserto del portón es el alerón inferior?](../../library-221/es/02_02-Q-031.md)
+- [Oigo un traqueteo junto al pilar trasero derecho del Cullinan. ¿Le afecta la campaña 26V-143?](../../library-221/es/rolls-royce-cullinan-26v143.md)

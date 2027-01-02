@@ -36,3 +36,9 @@ JLR SFCC 2021
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199031-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10199971-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10200781-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué oigo un clic delante al girar mi Defender para aparcar?](land-rover-defender-steering-click-parking.md)
+- [Mi Q8 de 2021 vibra solo al frenar. El informe dice «discos comprobados». ¿Qué mediciones faltan?](audi-q8-vibration-under-braking.md)
+- [¿Por qué da tirones la parte trasera de mi Defender al aparcar?](../../library-306/es/defender-parking-judder.md)

@@ -33,3 +33,7 @@ Mehr zu diesem Modell · Warum meldet mein Maserati Levante Aussetzer auf nur ei
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039988-0001.pdf>
 - <https://ownerdocumentation.maserati.com/>
 - <https://rng-t.com/de/research/maserati-levante-misfires-one-bank/>
+
+## Weitere Beiträge
+
+- [Beim Fahren leuchtet im Levante das Batteriesymbol. Ist die Batterie verbraucht?](levante-battery-warning-while-driving.md)

@@ -53,3 +53,8 @@ Tesla Cybertruck body kit (RU · Essential)
 - <https://rng-t.com/our-clients/full-kit-for-tesla-cybertruck-in-poland/>
 - <https://rng-t.com/our-clients/south-korean-cybertruck-transformed-by-rng-design/>
 - <https://rng-t.ru/body_kit/tesla-body_kit/tesla-cybertruck/>
+
+## Further reading
+
+- [I found 18-inch Cybertruck wheels. What should I ask for before paying?](../../library-221/en/tesla-cybertruck-18-inch-wheel-brake-clearance.md)
+- [My Cybertruck tire is wearing on the inside. How do I show the shop where?](../../library-221/en/cybertruck-inner-tire-wear.md)

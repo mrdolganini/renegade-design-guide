@@ -23,3 +23,8 @@ BMW of North America B11 01 19 · 2019
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10163027-9999.pdf>
+
+## اقرأ أيضًا
+
+- [لماذا تطلب BMW X7 إضافة سائل تبريد مع أن المستوى طبيعي والمحرك بارد؟](bmw-x7-coolant-level-message.md)
+- [الـ X7 كانت على شاحن 12 فولت لأسابيع. ليش يهمهم إذا الكبوت كان مقفل؟](../../library-306/ar/bmw-x7-12v-charging.md)

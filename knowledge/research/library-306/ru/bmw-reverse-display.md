@@ -17,3 +17,7 @@
 BMW NA · SIB 66 31 19 · Rev. 2 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174318-9999.pdf>
+
+## Читайте также
+
+- [BMW · Включаю заднюю, а на месте камеры вид сверху. Можно доверять линиям?](../../library-221/ru/bmw-reverse-camera-overhead-view.md)

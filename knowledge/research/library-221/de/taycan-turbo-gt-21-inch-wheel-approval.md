@@ -36,3 +36,8 @@ newsroom.porsche.com · PDF 2
 - <https://rial.de/2021/11/25/felgenbezeichnung-verstehen-was-sie-wissen-muessen/>
 - <https://ask.porsche.com/international/owner-manual/>
 - <https://newsroom.porsche.com/dam/jcr%3Ad9a904ac-de67-4f68-b3bb-ab413e13dce4/pag-taycan-4s-cross-turismo-td-en.pdf.PDF#page=2>
+
+## Weitere Beiträge
+
+- [Porsche Taycan Limousine mit Essential oder Ultimate?](porsche-taycan-saloon-essential-ultimate.md)
+- [Welche Unterlagen sollten Sie für Schmiedefelgen anfordern?](../../library-306/de/forged-wheel-documents.md)

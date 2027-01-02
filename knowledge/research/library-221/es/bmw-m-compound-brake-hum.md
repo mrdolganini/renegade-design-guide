@@ -29,3 +29,9 @@ BMW USA SIB 34 10 19 Rev. 4 • A2, A4 · Rhode Island DMV • ABS • 43 · M3 
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-x5-m-and-x6-m>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible/>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-gran-coupe-and-m8-gran-coupe-competition>
+
+## También te puede interesar
+
+- [¿Por qué suenan como una turbina los frenos traseros de mi BMW M5 G90?](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [BMW G60 / G70 / G09 / I20 · Al soltar el freno oigo un clic. ¿Son las pastillas?](bmw-click-brake-release.md)
+- [Mi BMW M5 o M8 chirría justo antes de pararse. ¿Se han gastado las pastillas?](../../library-306/es/bmw-m5-m8-brake-squeal.md)

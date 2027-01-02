@@ -25,3 +25,7 @@ Audi USA 2060524/1
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022659-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022661-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10179124-0001.pdf>
+
+## Weitere Beiträge
+
+- [Bei meinem Levante von 2019 fällt CarPlay aus. Ist das dasselbe wie ein Neustart bei hoher Lautstärke?](../../library-221/de/levante-carplay-dropouts-or-reboot.md)

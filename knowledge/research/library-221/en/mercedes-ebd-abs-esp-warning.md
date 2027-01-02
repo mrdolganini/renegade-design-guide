@@ -29,3 +29,9 @@ GLS MY24 US · PDF 476
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_G_Wagon_OManual.pdf#page=439>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2021/Operators/MY21_GLS_SUV_OManual.pdf#page=452>
 - <https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2024/2024-owners-manuals/MY24_GLS%20SUV%20Owner%27s%20Manual.pdf#page=476>
+
+## Further reading
+
+- [My 2025 G 63 came from the US. Does recall 25V254 mean the ESP has already failed?](mercedes-g63-25v254-esp-radar.md)
+- [Why does the ESP light flash or stay on in my Mercedes-AMG C 63?](mercedes-amg-c63-w206-esp-light.md)
+- [Mercedes-AMG · Why does a front wheel make noise on tight turns in cold weather?](../../library-306/en/amg-cold-tight-turn.md)

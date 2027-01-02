@@ -28,3 +28,8 @@ Porsche ATI 2212
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037055-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11034602-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10213069-0001.pdf>
+
+## اقرأ أيضًا
+
+- [ترتفع بورشه عند فتح الباب. هل هبط التعليق أثناء الليل؟](../../library-221/ar/porsche-suspension-rise-door-opening.md)
+- [تايكان 2025 تدق من قدّام على المطبات الصغيرة داخل المدينة. كيف أعرف إذا النشرة تشملها؟](../../library-221/ar/taycan-front-clunk-1p8.md)

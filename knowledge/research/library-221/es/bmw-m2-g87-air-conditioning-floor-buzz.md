@@ -31,3 +31,8 @@ BMW NA · 33 03 18 · 11.2018
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002861-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218378-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10152663-9999.pdf>
+
+## También te puede interesar
+
+- [¿Por qué se enciende el testigo del motor de mi BMW si el código 8013FE es del climatizador?](bmw-ihka-fault-8013fe.md)
+- [Algo traquetea delante a la derecha al pasar por baches. ¿Es la suspensión de mi BMW?](../../library-306/es/bmw-footwell-rattle.md)

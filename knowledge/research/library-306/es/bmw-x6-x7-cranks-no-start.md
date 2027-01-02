@@ -22,3 +22,7 @@ BMW 16 06 23
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025670-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10247567-0001.pdf>
+
+## También te puede interesar
+
+- [El motor de mi BMW sigue en marcha, pero el coche no avanza. ¿Basta con dejar el cambio en P?](../../library-221/es/bmw-loss-of-drive-park-lock.md)

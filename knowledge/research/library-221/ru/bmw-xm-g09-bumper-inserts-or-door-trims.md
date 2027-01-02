@@ -40,3 +40,7 @@
 - <https://rng-t.ru/accesories/other/carbon-door-covers-for-bmw-xm/>
 - <https://rng-t.ru/body_kit/bmw/bmw-xm/>
 - <https://rng-t.ru/research/bmw-xm-kit-contents/>
+
+## Читайте также
+
+- [BMW XM G09 — козырёк над стеклом или спойлер на двери?](../../library-306/ru/bmw-xm-g09-spoyler-kryshi-ili-dveri.md)

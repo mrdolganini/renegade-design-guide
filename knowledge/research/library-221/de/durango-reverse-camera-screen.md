@@ -22,3 +22,8 @@ FCA 66B · rev. 3
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V436-2884.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V436-8166.pdf>
+
+## Weitere Beiträge
+
+- [Beim Grand Cherokee von 2017 wird der Bildschirm im Rückwärtsgang blau. Was sollte vor dem Kamerakauf im Bericht stehen?](grand-cherokee-2017-blue-reverse-screen.md)
+- [Seit der Stoßfängerreparatur fällt das ACC meines Durango aus. Was bedeutet C14A4-00?](../../library-306/de/durango-bumper-repair-assistants.md)

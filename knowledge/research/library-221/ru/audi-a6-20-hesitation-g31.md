@@ -28,3 +28,8 @@ Audi USA · 2062323/2 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251498-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202577-0001.pdf>
+
+## Читайте также
+
+- [На Audi одновременно загорелись ошибки разных систем и пропала тяга. С чего начать?](audi-multiple-warnings-power-loss.md)
+- [Audi R8 на мгновение перестала разгоняться. Как проверить отзыв коробки?](../../library-306/ru/audi-r8-acceleration-loss.md)

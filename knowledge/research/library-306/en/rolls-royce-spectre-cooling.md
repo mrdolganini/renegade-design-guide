@@ -23,3 +23,7 @@ Sources
 Rolls-Royce NA · A 10 2026 02 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11039813-0001.pdf>
+
+## Further reading
+
+- [My Spectre shows no warning. How do I check recall 24V-039?](../../library-221/en/rolls-royce-spectre-recall-24v039.md)

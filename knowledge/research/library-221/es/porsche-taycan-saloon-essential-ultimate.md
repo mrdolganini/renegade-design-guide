@@ -86,3 +86,9 @@ Porsche Newsroom · Taycan (EN) ↗
 - <https://rng-t.com/es/accesories/diffusers/carbon-diffuser-for-porsche-taycan/>
 - <https://rng-t.com/es/accesories/hood-covers/carbon-hood-for-porsche-taycan/>
 - <https://rng-t.com/es/accesories/spoilers/carbon-spoiler-for-porsche-taycan/>
+
+## También te puede interesar
+
+- [¿Le sirven a mi Taycan unas llantas de 21 como las del Turbo GT con paquete Weissach?](taycan-turbo-gt-21-inch-wheel-approval.md)
+- [Hay agua en el maletero trasero del Taycan después de llover. ¿Por qué revisar el alerón?](porsche-taycan-rear-trunk-water-spoiler.md)
+- [En mi Taycan de 2021 sale un aviso de asistentes tras desmontar el paragolpes. ¿Cómo sé si se aplicó la campaña WNL4?](../../library-306/es/taycan-bumper-removal.md)

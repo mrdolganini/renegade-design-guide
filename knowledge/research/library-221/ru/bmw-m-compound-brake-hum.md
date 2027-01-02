@@ -29,3 +29,9 @@ BMW USA SIB 34 10 19 Rev. 4 • A2, A4 · Rhode Island DMV • ABS • 43 · M3 
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-x5-m-and-x6-m>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible/>
 - <https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-gran-coupe-and-m8-gran-coupe-competition>
+
+## Читайте также
+
+- [Почему при торможении BMW M5 G90 сзади гудит как турбина?](bmw-m5-g90-rear-brake-turbine-noise.md)
+- [BMW G60 / G70 / G09 / I20 · Когда отпускаю тормоз, слышу щелчок. Это колодки?](bmw-click-brake-release.md)
+- [BMW M5 или M8 пищит перед полной остановкой. Это износ колодок?](../../library-306/ru/bmw-m5-m8-brake-squeal.md)

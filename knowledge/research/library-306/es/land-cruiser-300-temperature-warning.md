@@ -32,3 +32,9 @@ Toyota JP · Sobrecalentamiento
 - <https://manual.toyota.jp/landcruiser/huselect/2310/hu/ja/html/home.html>
 - <https://manual.toyota.jp/landcruiser/navi/2310/cv/ja_JP/contents/vhch07se020403.php>
 - <https://manual.toyota.jp/landcruiser/navi/2310/cv/ja_JP/contents/vhch07se020410.php>
+
+## También te puede interesar
+
+- [En mi LX 600 ha saltado el aviso de temperatura alta del refrigerante. ¿Abro el capó si veo vapor?](../../library-221/es/lexus-lx600-high-coolant-temperature.md)
+- [Land Cruiser 300 · ¿Me corresponde la campaña australiana si el cuadro me pide ir al concesionario?](../../library-221/es/toyota-land-cruiser-300-australia-dealer-message.md)
+- [Dodge Durango SRT · La aguja ha llegado a H. ¿Apago el motor enseguida?](../../library-221/es/durango-srt-temperature-gauge-h.md)

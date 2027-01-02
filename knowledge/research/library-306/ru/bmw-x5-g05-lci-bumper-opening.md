@@ -29,3 +29,7 @@
 - <https://rng-t.ru/accesories/other/carbon-front-fender-inserts-for-bmw-x5-lci/>
 - <https://rng-t.ru/accesories/splitters/bmw-x5-lci-front-lip/>
 - <https://rng-t.ru/body_kit/bmw/bmw-x5-g05-facelift/>
+
+## Читайте также
+
+- [Какой спойлер выбрать для BMW X5 G05 LCI — над стеклом или под ним?](../../library-221/ru/bmw-x5-g05-lci-roof-or-tailgate-spoiler.md)

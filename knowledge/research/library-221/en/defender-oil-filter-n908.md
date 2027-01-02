@@ -20,3 +20,8 @@ NHTSA · N908
 
 - <https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V450-8905.PDF#page=1>
 - <https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V450-1441.pdf>
+
+## Further reading
+
+- [My Defender warned of overheating and the gauge dropped back. Can I keep going?](../../library-306/en/defender-highway-overheat.md)
+- [Why does my Defender ask for coolant when the tank is at MAX?](../../library-306/en/defender-coolant-level-warning.md)

@@ -28,3 +28,8 @@ Audi USA · 2062323/2 · 1
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-10251498-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10202577-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein Audi meldet mehrere Fehler auf einmal und hat weniger Leistung. Wo fange ich an?](audi-multiple-warnings-power-loss.md)
+- [Mein Audi R8 beschleunigt kurz nicht mehr. Greift der Getrieberückruf?](../../library-306/de/audi-r8-acceleration-loss.md)

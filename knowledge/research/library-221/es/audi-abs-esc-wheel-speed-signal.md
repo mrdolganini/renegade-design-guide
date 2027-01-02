@@ -31,3 +31,9 @@ Audi 2057768/1 · 1
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036914-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2018/MC-10144688-9999.pdf#page=46>
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10168781-0001.pdf>
+
+## También te puede interesar
+
+- [¿Por qué sigue encendido el testigo del airbag del Audi R8 si el del ESC ya se apagó?](audi-r8-esc-airbag-warning-b13bcf2.md)
+- [Mi Q8 de 2021 vibra solo al frenar. El informe dice «discos comprobados». ¿Qué mediciones faltan?](audi-q8-vibration-under-braking.md)
+- [Se enciende el ABS en mi Audi A5. ¿Por qué revisar el cableado si el código menciona el sensor?](../../library-306/es/audi-a5-abs-warning.md)

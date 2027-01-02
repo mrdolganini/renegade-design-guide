@@ -21,3 +21,8 @@ BMW USA 11 09 24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013112-0001.pdf>
+
+## Читайте также
+
+- [На 911 Carrera с PDK появилась вибрация. Надо ли менять маховик из-за следов смазки?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Появилось красное предупреждение, и мой BMW перестал разгоняться. Что делать прямо сейчас?](bmw-red-warning-loss-of-acceleration.md)

@@ -23,3 +23,8 @@ Rolls-Royce NA · A 02 2025 02 · 1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11014823-0001.pdf>
+
+## Читайте также
+
+- [У моего Spectre нет предупреждений. Как узнать, касается ли меня отзыв 24V-039?](rolls-royce-spectre-recall-24v039.md)
+- [Cullinan заперся, хотя ключ был внутри багажника. Такое возможно?](../../library-306/ru/cullinan-key-locked-in-trunk.md)

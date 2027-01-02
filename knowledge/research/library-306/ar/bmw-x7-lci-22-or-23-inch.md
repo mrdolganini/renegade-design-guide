@@ -54,3 +54,7 @@ Michelin · قراءة رموز الإطارات
 - <https://rng-t.com/ar/research/bmw-x7-g07-22-inch-staggered-wheels/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained>
+
+## اقرأ أيضًا
+
+- [سيارتي X7 عليها باقة M Sport، كيف أتأكد أن الأذرع ما تحك بالكليبر؟](../../library-221/ar/bmw-x7-g07-m-sport-brake-clearance.md)

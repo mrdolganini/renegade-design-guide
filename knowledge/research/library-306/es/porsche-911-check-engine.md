@@ -23,3 +23,7 @@ Fuentes
 Porsche · 76/25
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11024069-0001.pdf>
+
+## También te puede interesar
+
+- [Mi 911 Carrera con PDK vibra. ¿Hay que cambiar el volante bimasa por las marcas de grasa?](../../library-221/es/porsche-911-992-pdk-flywheel-vibration.md)

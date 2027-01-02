@@ -22,3 +22,8 @@ Audi USA 2063793/1
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10226251-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10198483-0001.pdf>
+
+## Further reading
+
+- [Mercedes · My GLE or GLS says Active Brake Assist is restricted. Do I need a new radar?](../../library-221/en/mercedes-gle-gls-active-brake-assist.md)
+- [Audi RS Q8 · The assists came back after a restart. Does the bumper have to come off again?](../../library-221/en/audi-rs-q8-assist-systems-after-restart.md)

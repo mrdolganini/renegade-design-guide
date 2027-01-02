@@ -21,3 +21,8 @@ FCA US · 18-084-23 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2023/MC-10243231-9999.pdf>
+
+## اقرأ أيضًا
+
+- [جراند شيروكي 2020 ضعف عزمها وطلع ⁦P0606⁩. يفرق إذا كانت ⁦SRT⁩ أو تراك هوك؟](../../library-306/ar/grand-cherokee-power-loss.md)
+- [لماذا توقفت جيب عن تبديل الغيارات بعد ضعف العزم؟](../../library-306/ar/jeep-shifting-power-limit.md)

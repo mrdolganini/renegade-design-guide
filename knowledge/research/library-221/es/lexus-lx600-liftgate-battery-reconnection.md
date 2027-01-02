@@ -20,3 +20,10 @@ Lexus LX · 2025
 
 - <https://manual.lexus.jp/pdf/lx/LX600_OM_JP_M60W56_1_2411.pdf#page=119>
 - <https://manual.lexus.jp/lx/>
+
+## También te puede interesar
+
+- [El portón de mi Defender no termina de cerrarse solo. ¿Se ha averiado el cierre asistido?](defender-tail-door-soft-close.md)
+- [Al poner la marcha atrás en mi LX 600 cambia la imagen. ¿Ha fallado la cámara?](lexus-lx600-reverse-camera-switching.md)
+- [En el escáner de mi Durango 2024 sale en rojo el módulo de la cajuela. ¿Eso confirma que necesita la actualización?](durango-2024-power-liftgate-plgm.md)
+- [LX 600 / Levante · Tengo la llave en el bolsillo y no arranca. ¿Es la pila del mando o la batería del coche?](../../library-306/es/lx600-levante-key-detection.md)

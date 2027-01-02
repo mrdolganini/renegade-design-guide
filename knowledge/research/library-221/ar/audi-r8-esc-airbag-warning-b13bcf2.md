@@ -26,3 +26,8 @@ Audi ATU · 22–24
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11002933-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2016/SB-10106088-2280.pdf>
+
+## اقرأ أيضًا
+
+- [في TT موديل 2019 تطلع عدة لمبات عند التشغيل. تكفي صورة لمبة ABS؟](audi-tt-2019-warning-lights-j500.md)
+- [ظهرت لمبتا ABS وESC معًا في أودي، هل أغيّر الحساس؟](audi-abs-esc-wheel-speed-signal.md)

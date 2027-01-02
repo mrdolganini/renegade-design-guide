@@ -22,3 +22,7 @@ BMW 66 08 17 R5
 
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10174316-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10171498-9999.pdf>
+
+## Weitere Beiträge
+
+- [BMW · Beim Rückwärtsfahren erscheint die Draufsicht im falschen Feld. Stimmen die Linien?](../../library-221/de/bmw-reverse-camera-overhead-view.md)

@@ -25,3 +25,9 @@ Porsche SY 57/26
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037056-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Taycan de 2022 chirría justo antes de parar. ¿Qué dato de los frenos le paso al taller?](taycan-2022-brake-squeal-before-stop.md)
+- [¿Por qué zumba mi Taycan por delante incluso en parado?](../../library-306/es/taycan-front-hum.md)
+- [Porsche · ¿Por qué cambia el chirrido al ajustar la altura del volante?](../../library-306/es/taycan-ride-height-noise.md)

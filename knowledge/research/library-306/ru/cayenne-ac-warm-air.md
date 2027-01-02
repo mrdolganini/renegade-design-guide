@@ -15,3 +15,7 @@
 Porsche 06/26
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11035930-0001.pdf>
+
+## Читайте также
+
+- [Кондиционер в Cullinan снова дует тёплым. Куда уходит хладагент?](../../library-221/ru/rolls-royce-cullinan-ac-refrigerant-leak.md)

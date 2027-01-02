@@ -54,3 +54,8 @@ Ram 1500 MY24 US/CA · PDF 119
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=21>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=24>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf#page=119>
+
+## También te puede interesar
+
+- [Mercedes-Benz SmartKey · La llave está dentro. ¿Dónde está la zona marcada que indica la pantalla?](mercedes-smartkey-marked-position.md)
+- [LX 600 / Levante · Tengo la llave en el bolsillo y no arranca. ¿Es la pila del mando o la batería del coche?](../../library-306/es/lx600-levante-key-detection.md)

@@ -19,3 +19,7 @@
 BMW 51 24 22
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10230731-9999.pdf>
+
+## اقرأ أيضًا
+
+- [بعد البرمجة يفتح الـ ⁦iX⁩ والجوال في جيبي، بس ما يجهز للمشي إلا إذا حطيته في الدرج. وش أقول للورشة؟](../../library-221/ar/bmw-ix-digital-key-start-after-programming.md)

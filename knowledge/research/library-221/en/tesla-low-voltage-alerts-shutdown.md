@@ -32,3 +32,9 @@ Tesla Cybertruck · 48 V
 - <https://www.tesla.com/ownersmanual/models/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/modelx/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-32CD64C8-5661-45A8-BFB6-35603858F7FB.html>
+
+## Further reading
+
+- [Why is my Tesla slower to accelerate and taking longer to charge?](tesla-reduced-acceleration-slow-charging.md)
+- [My Tesla screen froze before I plugged in. Does recall 22V-296 apply?](tesla-frozen-screen-recall-22v296.md)
+- [Did the cabin get hot two hours after you started climate from your phone?](../../library-306/en/tesla-remote-climate.md)

@@ -21,3 +21,8 @@ BMW USA 11 09 24
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11013112-0001.pdf>
+
+## Weitere Beiträge
+
+- [Mein 911 Carrera mit PDK vibriert. Muss das Schwungrad wegen Fettspuren raus?](porsche-911-992-pdk-flywheel-vibration.md)
+- [Eine rote Warnung erscheint und mein BMW beschleunigt nicht mehr. Was tue ich jetzt?](bmw-red-warning-loss-of-acceleration.md)

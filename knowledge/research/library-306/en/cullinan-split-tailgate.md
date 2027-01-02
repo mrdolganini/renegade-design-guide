@@ -19,3 +19,8 @@ Sources
 Rolls-Royce · 00 51 41 05 00
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10218396-9999.pdf>
+
+## Further reading
+
+- [Rolls-Royce Cullinan Series II — Is the tailgate insert the lower spoiler?](../../library-221/en/02_02-Q-031.md)
+- [My Cullinan rattles near the right rear pillar. How do I check recall 26V-143?](../../library-221/en/rolls-royce-cullinan-26v143.md)

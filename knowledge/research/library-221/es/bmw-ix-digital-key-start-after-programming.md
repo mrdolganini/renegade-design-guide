@@ -24,3 +24,8 @@ BMW USA · Digital Key / Digital Key Plus · 4
 
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227565-9999.pdf>
 - <https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/2025/GSG_BMWDigitalKey.pdf>
+
+## También te puede interesar
+
+- [Mi BMW reconoce la llave a veces desde la actualización. ¿Tengo que cambiarla?](bmw-key-detection-after-software-update.md)
+- [El portón de mi BMW iX se desbloquea con el mando pero no se levanta. ¿Qué reviso?](../../library-306/es/bmw-ix-door-unlocks.md)

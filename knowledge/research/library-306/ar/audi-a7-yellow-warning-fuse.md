@@ -26,3 +26,8 @@ Audi USA 2062953/1
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10227028-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10208264-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10190518-0001.pdf>
+
+## اقرأ أيضًا
+
+- [في أودي ⁦A7 e quattro⁩ موديل 2021 أشعر برجّة عند تشغيل محرك البنزين بعد الانطلاق. هل يهم أن مؤشر الشحن في المنطقة الحمراء؟](../../library-221/ar/audi-a7-e-quattro-engine-start-shudder.md)
+- [ظهرت عدة أعطال معًا وضعف عزم سيارتي أودي. من أين أبدأ؟](../../library-221/ar/audi-multiple-warnings-power-loss.md)

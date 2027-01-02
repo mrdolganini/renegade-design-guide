@@ -30,3 +30,8 @@ Jeep SRT MY2017 · PDF 140, 167, 174
 
 - <https://static.nhtsa.gov/odi/tsbs/2017/MC-10138851-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee_SRT/4405.pdf#page=140>
+
+## اقرأ أيضًا
+
+- [ظهر تحذيرا ABS وESC في Durango SRT 392، فماذا أذكر للورشة؟](dodge-durango-srt-392-abs-esc-warning.md)
+- [جيب · أسمع صفيراً حاداً أحياناً عند الفرملة في جراند شيروكي SRT. هل أغيّر الفحمات؟](../../library-306/ar/grand-cherokee-srt-brake-whistle.md)

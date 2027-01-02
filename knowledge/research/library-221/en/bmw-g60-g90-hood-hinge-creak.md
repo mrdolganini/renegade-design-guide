@@ -23,3 +23,8 @@ BMW NA · 41 01 24 · 2025-08-19 · 1–2
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11022859-0001.pdf>
+
+## Further reading
+
+- [My 2024 G60 has a damp left A-pillar. How do I check whether the drain action covers my car?](bmw-g60-left-a-pillar-water.md)
+- [Something rattles low down on the left over bumps in my BMW G60 or M5 G90. What could it be?](../../library-306/en/bmw-g60-m5-g90-rattle.md)

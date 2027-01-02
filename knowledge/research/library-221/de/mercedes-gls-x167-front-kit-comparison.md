@@ -78,3 +78,8 @@ RNG · Posen ↗
 - <https://rng-t.com/de/accesories/splitters/front-bumper-insert-for-mercedes-benz-gls-x167/>
 - <https://rng-t.com/de/accesories/splitters/front-bumper-splitter-for-mercedes-benz-gls-2024/>
 - <https://rng-t.com/de/accesories/diffusers/carbon-diffuser-for-mercedes-benz-gls-x167/>
+
+## Weitere Beiträge
+
+- [Genügt für meinen siebensitzigen GLS das abgebildete Typschild im Handbuch?](mercedes-gls-x167-wheel-load-seven-seats.md)
+- [Mercedes-Benz GLS X167 — Wofür stehen die GLS-Spoilernummern?](../../library-306/de/mercedes-gls-x167-part-code.md)

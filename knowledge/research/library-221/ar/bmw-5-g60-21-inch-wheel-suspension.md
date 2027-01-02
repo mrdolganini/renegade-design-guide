@@ -29,3 +29,8 @@ BMW DE 11/2026 · 954 I, 3GV (DE)
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw5er2026.pdf.coredownload.inline.pdf#page=14>
 - <https://rng-t.com/ar/wheels/forged-wheels-for-bmw-5-series-g60/>
 - <https://rng-t.com/ar/research/forged-wheel-documents/>
+
+## اقرأ أيضًا
+
+- [سيارتا BMW i5 لهما جنط أمامي 8.5J × 19، هل أشتري طقم الفئة الأخرى؟](../../library-306/ar/bmw-i5-19-inch-wheels.md)
+- [كيف أختار الشفة الأمامية لسيارتي ⁦BMW G60⁩ أو ⁦i5⁩ وأطلب قطعًا مثل التي ظهرت في مشروع باريس؟](bmw-g60-i5-paris-vs-m5.md)

@@ -23,3 +23,7 @@
 BMW NA 34 01 21
 
 - <https://static.nhtsa.gov/odi/tsbs/2021/MC-10187475-9999.pdf>
+
+## اقرأ أيضًا
+
+- [ظهر تحذير الفرامل في BMW M5 بعد تحديث البرمجيات. ما الذي ينبغي أن تفحصه الورشة؟](../../library-221/ar/bmw-m5-g90-brake-warning-after-update.md)

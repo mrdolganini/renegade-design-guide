@@ -23,3 +23,8 @@ Toyota USA 2025-11-06
 - <https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V381-9460.pdf>
 - <https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V767-5381.pdf>
 - <https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-and-lexus-gx-and-lx-vehicles/>
+
+## اقرأ أيضًا
+
+- [تتحرك سيارتي LX 600 في وضع الحياد. هل هذا استدعاء فقدان قوة الدفع؟](../../library-221/ar/lexus-lx600-neutral-creep-recalls.md)
+- [طلع تحذير حرارة سائل تبريد المحرك في ⁦LX 600⁩ وفيه بخار. أفتح الكبوت؟](../../library-221/ar/lexus-lx600-high-coolant-temperature.md)

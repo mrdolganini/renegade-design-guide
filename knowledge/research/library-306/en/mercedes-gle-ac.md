@@ -26,3 +26,8 @@ Mercedes-Benz MC11017217
 
 - <https://static.nhtsa.gov/odi/tsbs/2019/MC-10170525-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11017217-0001.pdf>
+
+## Further reading
+
+- [My Mercedes tells me to stop because the coolant is too hot. Can I make it to the shop?](../../library-221/en/mercedes-stop-coolant-temperature.md)
+- [My GLS started blowing warm air again after an A/C recharge. Does it matter how long it stayed cold?](../../library-221/en/gls-air-conditioning-warm-after-recharge.md)

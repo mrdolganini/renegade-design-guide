@@ -27,3 +27,7 @@ Jeep WK MY2020 · PDF 99–100
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223790-9999.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2022/MC-10223797-9999.pdf>
 - <https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf#page=99>
+
+## اقرأ أيضًا
+
+- [لم تعمل سيارتي جراند شيروكي ⁦SRT 6.4⁩ موديل 2018. كيف تتأكد الورشة من أن الرمز ⁦P0606⁩ يخص محاولة التشغيل هذه؟](../../library-221/ar/grand-cherokee-srt-2018-p0606.md)

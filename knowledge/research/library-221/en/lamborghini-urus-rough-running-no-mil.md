@@ -27,3 +27,8 @@ Lamborghini · L636-B.04.24 · 2025-06-13 · 1
 ---
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020195-0001.pdf>
+
+## Further reading
+
+- [Several camera views on my Urus went blank at once. What should I ask for before approving a control unit replacement?](urus-camera-views-zfas.md)
+- [My Cayenne shudders under acceleration. Why check the engine before replacing the transfer case?](../../library-306/en/cayenne-shaking-no-codes.md)

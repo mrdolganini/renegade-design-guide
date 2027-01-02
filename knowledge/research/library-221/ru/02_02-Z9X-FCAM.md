@@ -17,3 +17,8 @@
 ---
 
 - <https://rng-t.ru/accesories/other/zeekr-9x-front-fender-camera-trims-carbon/>
+
+## Читайте также
+
+- [Карбоновые окантовки фар для ZEEKR 9X. Сравнение с чёрным глянцем](zeekr-9x-headlight-trims-carbon-vs-gloss-black.md)
+- [ZEEKR 9X — какие накладки видны сверху и снизу решётки?](../../library-306/ru/zeekr-9x-trim-positions.md)

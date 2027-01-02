@@ -20,3 +20,7 @@ Australia · REC-000026
 
 - <https://www.vehiclerecalls.gov.au/recalls/rec-000026>
 - <https://www.vehiclerecalls.gov.au/sites/default/files/recall-files/REC-000026-VIN-List-1.pdf>
+
+## Читайте также
+
+- [Audi A8 / Q8 · Ошибка электросистемы 48 В. Сразу менять стартер-генератор?](../../library-221/ru/audi-a8-q8-48v-starter-generator.md)

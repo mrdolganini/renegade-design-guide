@@ -24,3 +24,8 @@ Audi 2074303/12 · 1–5
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11009929-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032141-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Audi pierde refrigerante. ¿Por qué revisan una válvula al cambiar la bomba?](../../library-306/es/audi-coolant-loss.md)
+- [Mi RS 6 Avant o RS 7 silba a veces. ¿Por qué se enciende el testigo del motor?](../../library-306/es/audi-rs6-rs7-whistle-warning.md)

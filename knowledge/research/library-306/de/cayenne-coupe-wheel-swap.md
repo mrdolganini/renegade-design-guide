@@ -58,3 +58,7 @@ Porsche · 2023 · EN
 - <https://rng-t.com/de/wheels/forged-wheels-for-porsche-cayenne-coupe/>
 - <https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html>
 - <https://newsroom.porsche.com/en/2023/products/porsche-cayenne-world-premiere-auto-shanghai-31953.html>
+
+## Weitere Beiträge
+
+- [Porsche 911 Carrera und Panamera haben vorn 19 Zoll. Wie finde ich die jeweilige Reifengröße hinten?](../../library-221/de/porsche-911-992-2-panamera-rear-tyres.md)

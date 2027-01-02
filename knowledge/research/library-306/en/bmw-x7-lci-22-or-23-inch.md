@@ -54,3 +54,7 @@ Michelin · Tyre markings
 - <https://rng-t.com/research/bmw-x7-g07-22-inch-staggered-wheels/>
 - <https://newsroom.bmwgroup.com/americas/the-new-bmw-x7>
 - <https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/tire-markings-explained>
+
+## Further reading
+
+- [My X7 has M Sport trim. Will the front caliper clear the spokes?](../../library-221/en/bmw-x7-g07-m-sport-brake-clearance.md)

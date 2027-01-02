@@ -29,3 +29,9 @@ Tesla · Supercharging · Charging History
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-06CC33AC-2D99-4E39-8E8A-B4248FA1FD9C.html>
 - <https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html>
 - <https://www.tesla.com/support/charging/supercharging>
+
+## اقرأ أيضًا
+
+- [لماذا أصبح تسارع تسلا أبطأ والشحن يستغرق وقتًا أطول؟](tesla-reduced-acceleration-slow-charging.md)
+- [في شاشة ⁦Off-Road Vitals⁩ في سايبرتراك ظهرت درجة الحرارة بالأصفر أو الأحمر. كيف أعرف إن كانت للمحرك أم للبطارية؟](cybertruck-off-road-vitals-temperature.md)
+- [أعادت شاشة Cybertruck تشغيل نفسها بعد التحديث. كيف أراجع توقيت المشكلة؟](cybertruck-display-restart-after-update.md)

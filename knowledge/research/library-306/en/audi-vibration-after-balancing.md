@@ -30,3 +30,8 @@ Audi 2074843/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038042-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036919-0001.pdf>
+
+## Further reading
+
+- [Audi RS 6 / RS 7 / Q8 · One edge of my rear tire is worn. Why go back after 42L1?](../../library-221/en/audi-rear-tire-wear-after-42l1.md)
+- [My Audi’s steering wheel sits off-centre after a tyre change. Do I need an alignment?](../../library-221/en/audi-steering-off-centre-after-tyre-change.md)

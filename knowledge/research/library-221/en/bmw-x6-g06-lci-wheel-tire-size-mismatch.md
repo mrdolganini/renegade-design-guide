@@ -37,3 +37,8 @@ Finding the rim diameter on the tyre sidewall
 - <https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx5m-bmwx6m.pdf.coredownload.pdf#page=9>
 - <https://rng-t.com/wheels/forged-wheels-for-bmw-x6-lci/>
 - <https://rng-t.com/research/tyre-markings/>
+
+## Further reading
+
+- [BMW · All four tyres show the same size. Can the wheels change axles?](../../library-306/en/bmw-equal-tyre-sizes.md)
+- [The BMW X5 or X6 listing says M Sport. Which brakes does it have?](../../library-306/en/bmw-x5-x6-m-sport-wheels.md)

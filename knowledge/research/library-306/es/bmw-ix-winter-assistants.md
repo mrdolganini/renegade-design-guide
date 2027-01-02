@@ -24,3 +24,7 @@ BMW 66 10 25
 
 - <https://static.nhtsa.gov/odi/tsbs/2024/MC-11000507-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11020947-0001.pdf>
+
+## También te puede interesar
+
+- [BMW · Mi iX avisa de un problema de estabilidad al arrancar. ¿Qué códigos importan?](../../library-221/es/bmw-ix-stabilisation-warning.md)

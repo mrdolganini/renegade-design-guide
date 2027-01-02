@@ -29,3 +29,8 @@ Porsche 92/26
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037830-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037832-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037848-0001.pdf>
+
+## También te puede interesar
+
+- [Mi Porsche 911 traquetea por detrás en los baches. ¿Son los soportes del motor?](porsche-911-992-rear-knock-engine-mounts.md)
+- [Porsche · ¿Por qué incluye el taller el colector de escape al cambiar el turbo de mi 911 Carrera?](../../library-306/es/porsche-911-power-loss.md)

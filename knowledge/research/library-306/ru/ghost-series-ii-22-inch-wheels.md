@@ -33,3 +33,8 @@ Ghost Series II · EN
 - <https://rng-t.ru/wheels/forged-wheels-for-rolls-royce-ghost/>
 - <https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/common/brochures/eu-tyre-information/ghost/EU_Tyre_Information_Ghost.pdf>
 - <https://newsroom.rolls-roycemotorcars.com/ghost-series-ii-the-most-advanced-driver-focused-v12-rolls-royce-ever-created/>
+
+## Читайте также
+
+- [Rolls-Royce Ghost Series II — как заказать только спойлер на крышку багажника?](../../library-221/ru/02_02-Q-020.md)
+- [Четыре одинаковых диска на Rolls-Royce Wraith — как проверить заказ на 21″?](../../library-221/ru/rolls-royce-wraith-21-inch-square-setup.md)

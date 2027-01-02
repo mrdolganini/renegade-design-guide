@@ -32,3 +32,7 @@ JLR N472
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180853-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10180854-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2020/MC-10185364-0001.pdf>
+
+## Читайте также
+
+- [На кочках спереди гремит. Как понять, задевает ли обвес Defender?](../../library-306/ru/defender-body-kit-rattle.md)

@@ -30,3 +30,8 @@ Audi 2074843/3
 
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11038042-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11036919-0001.pdf>
+
+## Читайте также
+
+- [Audi RS 6 / RS 7 / Q8 · Заднюю шину съело с одного края. Мне уже делали 42L1, зачем ехать снова?](../../library-221/ru/audi-rear-tire-wear-after-42l1.md)
+- [После замены шин руль Audi стоит криво. Нужен сход-развал?](../../library-221/ru/audi-steering-off-centre-after-tyre-change.md)

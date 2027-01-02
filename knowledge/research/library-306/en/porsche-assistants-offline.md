@@ -28,3 +28,8 @@ Porsche · 84/25 · 1–2
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11029199-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11037045-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11025065-0001.pdf>
+
+## Further reading
+
+- [Several Porsche assists are unavailable. Why check the VIN in the camera data?](../../library-221/en/porsche-driver-assistance-zfas-vin.md)
+- [One camera view goes black in reverse but the others still work. Is my Porsche recalled?](../../library-221/en/porsche-rear-camera-partial-image-recall.md)

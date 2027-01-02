@@ -30,3 +30,8 @@ Porsche · 37/26 · 1–2
 
 - <https://static.nhtsa.gov/odi/tsbs/2025/MC-11026391-0001.pdf>
 - <https://static.nhtsa.gov/odi/tsbs/2026/MC-11032436-0001.pdf>
+
+## Further reading
+
+- [One camera view goes black in reverse but the others still work. Is my Porsche recalled?](porsche-rear-camera-partial-image-recall.md)
+- [My Porsche driver aids came back after a restart. Do I need a new module?](../../library-306/en/porsche-assistants-offline.md)
